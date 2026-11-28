@@ -3070,7 +3070,7 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
           'Remove from the heat.',
           'Add {{qty:THE MILK CUSTARD::Unsalted butter}} butter and {{qty:THE MILK CUSTARD::Vanilla extract}} vanilla, then whisk until smooth and glossy.'
         ],
-        stepImages: ['images/recipes/melktert/step-04-01.jpg', 'images/recipes/melktert/step-04-02.jpg']
+        stepImages: ['images/recipes/melktert/step-04-01.jpg', 'images/recipes/melktert/step-04-02.jpg','images/recipes/melktert/step-04-03.jpg','images/recipes/melktert/step-04-04.jpg']
       },
       {
         number: '05',
