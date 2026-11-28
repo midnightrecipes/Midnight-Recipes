@@ -2911,6 +2911,212 @@ If you're planning a Christmas party but don't have much time to prepare an elab
     ],
     mainIngredients: ['Coconut Milk', 'Cornstarch', 'Sugar', 'Cinnamon', 'Shredded Coconut'],
     usualsCategory: ''
+  },
+  {
+    slug: 'melktert',
+    title: 'South African Milk Tart (Melktert)',
+    source: 'Family & Tradition',
+    dish: 'Melktert',
+    cuisine: 'South African',
+    course: 'Desserts',
+    courseDisplay: 'Desserts',
+    categories: ['Desserts'],
+    dateAdded: '2026-11-28',
+    timeStamp: '10:52 PM',
+    description: 'A traditional South African milk tart with a buttery sweet crust and a smooth, creamy custard filling. Lightly sweetened and finished with a delicate dusting of cinnamon.',
+    heroImage: 'images/recipes/melktert/hero.jpg',
+    recipeImage: 'images/recipes/melktert/recipe.jpg',
+    usCupFractions: true,
+    stepQuantityConversion: true,
+    story: `Do you have something sitting in your fridge that you bought ages ago and keep forgetting to use?
+
+One day, I bought a carton of milk, thinking I would get through it pretty quickly. But somehow, it kept sitting there, and every time I opened the fridge, I felt a little pressure to finally use it.
+
+So I started looking for something that could turn that leftover milk into something worth making. That's when I came across **Melktert**, a traditional South African milk tart.
+
+Made with a simple milk-and-egg custard, a sweet buttery crust, and its signature dusting of cinnamon, it is a dessert that feels both comforting and uncomplicated.
+
+Melktert is enjoyed on many occasions, from afternoon tea and a sweet finish after dinner to holiday gatherings. Its gentle sweetness and familiar milky flavour make it easy to understand why it has remained a favourite for generations.
+
+What makes it special is that final layer of cinnamon. It might look like a simple milk custard pie, but that little dusting brings everything together.
+
+There are many variations, with some recipes adding vanilla, almond, or citrus peel. Some are baked with the custard, while others are chilled until set.
+
+Tonight, I wanted something simple. So I'm making an easy, no-fuss version with a smooth stovetop custard and a delicate dusting of cinnamon.`,
+    ingredientFile: [
+      {
+        name: 'WHOLE MILK',
+        tag: 'THE WHITE HERO',
+        details: [
+          ['Flavour', 'Mild, creamy, and naturally sweet.'],
+          ['BEST CHOICE', 'Whole milk (3.25%) for a richer, fuller custard.'],
+          ['WHY HERE', 'Milk is the heart of Melktert, giving the filling its signature creamy flavour.'],
+          ['SUBSTITUTE', '2% milk works, but the custard will be slightly less rich.']
+        ]
+      },
+      {name: 'ICING SUGAR',
+       tag: 'THE SECRET TO A TENDER CRUST',
+       details: [
+          ['FLAVOUR','Mild sweetness with no noticeable graininess.'],
+          ['WHY HERE','Icing sugar has a fine texture that blends easily into the butter and flour, creating a delicate, tender, and slightly crumbly tart crust. It gives the pastry a finer texture than regular granulated sugar.'],
+          ['SUBSTITUTE','Granulated sugar can be used, but the crust may have a slightly coarser texture. Replace the icing sugar with same amout of granulated sugar. Mix well with the butter to help the sugar dissolve.']
+        ]},
+      {
+        name: 'CORNSTARCH',
+        tag: 'THE THICKENING AGENT',
+        details: [
+          [
+            'WHY HERE',
+            'Works with the eggs to create a smooth, sliceable filling without using flour. Also, it gives the custard a silky, delicate consistency when properly cooked.'
+          ],
+          ['GOOD TO KNOW', 'Cook until gently bubbling for about a minute to remove the raw starch taste.'],
+          [
+            'SUBSTITUTE',
+            'Tapioca starch can be used, but the custard will have a slightly chewier, more elastic texture.'
+          ]
+        ]
+      },
+      {
+        name: 'GROUND CINNAMON',
+        tag: 'THE FACE OF MELKTERT',
+        details: [
+          ['FLAVOUR', 'Warm, sweet, and gently aromatic.'],
+          [
+            'WHY HERE',
+            'Cinnamon is the signature finishing touch that makes Melktert instantly recognisable.'
+          ]
+        ]
+      }
+    ],
+    ingredients: [
+      { group: 'THE SWEET CRUST' },
+      { amount: 180, unit: 'g', imperialAmount: 1.5, imperialUnit: 'cup', item: 'All-purpose flour' },
+      { amount: 40, unit: 'g', imperialAmount: 0.31, imperialUnit: 'cup', item: 'Icing sugar' },
+      { amount: 2.5, unit: 'g', imperialAmount: 3/8, imperialUnit: 'tsp', item: 'Salt' },
+      { amount: 113, unit: 'g', imperialAmount: 0.5, imperialUnit: 'cup', item: 'Unsalted butter, cold' },
+      { amount: 18, unit: 'g', imperialAmount: 1, imperialUnit: 'large', item: 'Egg yolk' },
+      { amount: 15, unit: 'ml', imperialAmount: 1, imperialUnit: 'tbsp', item: 'Cold water' },
+      { group: 'THE MILK CUSTARD' },
+      { amount: 500, unit: 'ml', imperialAmount: 2, imperialUnit: 'cup', item: 'Whole milk' },
+      { amount: 23, unit: 'g', imperialAmount: 3, imperialUnit: 'tbsp', item: 'Cornstarch' },
+      { amount: 63, unit: 'g', imperialAmount: 5, imperialUnit: 'tbsp', item: 'Sugar' },
+      { amount: 1, unit: 'pinch', imperialAmount: 1, imperialUnit: 'pinch', item: 'Salt' },
+      { amount: 114, unit: 'g', imperialAmount: 2, imperialUnit: 'large', item: 'Eggs' },
+      { amount: 14, unit: 'g', imperialAmount: 1, imperialUnit: 'tbsp', item: 'Unsalted butter' },
+      { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Vanilla extract' },
+      { unit: '', imperialUnit: '', item: 'Ground cinnamon, for dusting' }
+    ],
+    stats: { prep: '35 mins', cook: '35 mins', chill: '4 hrs+', total: '5 hrs 10 mins+', serves: '6-8', pan: '23 cm / 9-inch tart pan', quiet: '⭐⭐⭐⭐⭐' },
+    steps: [
+      {
+        number: '01',
+        title: 'MAKE THE DOUGH',
+        clock: '10:52 PM',
+        paragraphs: [
+          'Preheat the oven to 175°C / 350°F.',
+          'Combine {{qty:THE SWEET CRUST::All-purpose flour}} all-purpose flour, {{qty:THE SWEET CRUST::Icing sugar}} icing sugar, and {{qty:THE SWEET CRUST::Salt}} salt in a large bowl.',
+          'Cut {{qty:THE SWEET CRUST::Unsalted butter, cold}}  cold butter into small cubes and work it into the flour mixture until it resembles coarse crumbs.',
+          'Add {{qty:THE SWEET CRUST::Egg yolk}}  egg yolk and {{qty:THE SWEET CRUST::Cold water}} cold water. Mix until the dough starts to come together.',
+          'Add more cold water, a little at a time, only if needed.',
+          'Shape into a flat disc, wrap, and refrigerate until firm for about 30 mins.'
+        ],
+        stepNote: '**Midnight Shortcut:** Place the dough in the freezer for about 15 mins if you\'re short on time, until firm enough to roll out.',
+        stepImages: [
+          'images/recipes/melktert/step-01-01.jpg',
+          'images/recipes/melktert/step-01-02.jpg',
+          'images/recipes/melktert/step-01-03.jpg',
+          'images/recipes/melktert/step-01-04.jpg'
+        ]
+      },
+      {
+        number: '02',
+        title: 'BLIND-BAKE THE CRUST',
+        clock: '11:37 PM',
+        paragraphs: [
+          'Roll the chilled dough to about 3 mm thick and fit it into a 23 cm tart pan.',
+          'Prick the base with a fork, line with parchment paper, and fill with pie weights if you have them.',
+          'Bake for about 20 mins (15 minutes with the weights and bake for another 5-10 mins without weights.)',
+          'Let the tart shell cool completely.'
+        ],
+        stepImages: [
+          'images/recipes/melktert/step-02-01.jpg',
+          'images/recipes/melktert/step-02-02.jpg',
+          'images/recipes/melktert/step-02-03.jpg'
+        ]
+      },
+      {
+        number: '03',
+        title: 'PREPARE THE CUSTARD BASE',
+        clock: '11:47 PM',
+        paragraphs: [
+          'In a mixing bowl, combine {{qty:THE MILK CUSTARD::Sugar}} sugar, {{qty:THE MILK CUSTARD::Cornstarch}} cornstarch, and {{qty:THE MILK CUSTARD::Salt}} salt.',
+          'Add {{qty:THE MILK CUSTARD::Eggs}} eggs and whisk until smooth and completely lump-free.',
+          'Meanwhile, heat {{qty:THE MILK CUSTARD::Whole milk}} milk in a saucepan over medium heat until steaming, with small bubbles forming around the edges. Do not boil.'
+        ],
+        stepImages: [
+          'images/recipes/melktert/step-03-01.jpg',
+          'images/recipes/melktert/step-03-02.jpg',
+          'images/recipes/melktert/step-03-03.jpg'
+        ]
+      },
+      {
+        number: '04',
+        title: 'COOK THE CUSTARD',
+        clock: '11:57 PM',
+        paragraphs: [
+          'Slowly pour the warm milk into the egg mixture while whisking continuously.',
+          'Return the mixture to the saucepan and cook over medium-low heat, whisking constantly and scraping the bottom and corners.',
+          'Once the custard thickens and large bubbles appear, continue cooking for another minute while whisking.',
+          'Remove from the heat.',
+          'Add {{qty:THE MILK CUSTARD::Unsalted butter}} butter and {{qty:THE MILK CUSTARD::Vanilla extract}} vanilla, then whisk until smooth and glossy.'
+        ],
+        stepImages: ['images/recipes/melktert/step-04-01.jpg', 'images/recipes/melktert/step-04-02.jpg']
+      },
+      {
+        number: '05',
+        title: 'FILL THE TART & CHILL',
+        clock: '12:05 AM',
+        paragraphs: [
+          'Pour the warm custard into the cooled tart shell.',
+          'Smooth the surface with a spatula.',
+          'Let the tart cool until it is no longer steaming.',
+          'Refrigerate for at least 4 hours, preferably overnight, until fully set.'
+        ],
+        stepImages: ['images/recipes/melktert/step-05-01.jpg']
+      },
+      {
+        number: '06',
+        title: 'DUST WITH CINNAMON',
+        clock: 'NEXT DAY',
+        paragraphs: ['Dust lightly and evenly with ground cinnamon, and serve chilled.'],
+        stepImages: ['images/recipes/melktert/step-06-01.jpg']
+      }
+    ],
+    notes: [
+      [
+        'WHY WE TEMPER THE CUSTARD',
+        'At first, heating the milk, pouring it into the egg mixture, and then returning everything to the saucepan may seem like an unnecessary extra step. But this tempering method is one of the most reliable ways to make a smooth custard.\n\nGradually adding the warm milk to the egg mixture raises its temperature gently, helping prevent the eggs from scrambling. Returning the mixture to the saucepan then allows the custard to thicken evenly over controlled heat.\n\nOnce the custard becomes thick and large bubbles begin to appear, keep whisking and cook for about one more minute. This helps fully cook the cornstarch, remove its raw taste, and create a smooth custard that sets beautifully when chilled.\n\nKeep whisking throughout to prevent lumps and stop the custard from sticking to the bottom of the pan.'
+      ]
+    ],
+    finePrint: {
+      'BEST EATEN': 'Tomorrow, after chilled thoroughly.',
+      'MAKE AHEAD': 'Yes. Prepare the pie the day before serving so it has time to chill thoroughly.',
+      STORAGE: 'Cover and refrigerate for up to 3 days. Keep chilled until ready to serve.',
+      FREEZER: 'Freezing is not recommended. The custard may become watery or grainy after thawing, and the crust may lose its crisp texture.',
+      REHEAT: 'Not recommended. Melktert is traditionally enjoyed chilled or at room temperature.'
+    },
+    tags: [
+      'melktert',
+      'south african dessert',
+      'milk tart',
+      'traditional dessert',
+      'custard tart',
+      'cinnamon',
+      'homemade dessert',
+      'Holiday Staples'
+    ],
+    mainIngredients: ['milk', 'eggs', 'cornstarch', 'sugar', 'butter', 'cinnamon'],
+    usualsCategory: ''
   }
 ];
 
