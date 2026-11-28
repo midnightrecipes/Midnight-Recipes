@@ -317,6 +317,38 @@
       ]
     }
   },
+  "melktert": {
+    "hero": "images/recipes/melktert/hero.jpg",
+    "recipe": "images/recipes/melktert/recipe.jpg",
+    "steps": {
+      "01": [
+        "images/recipes/melktert/step-01-01.jpg",
+        "images/recipes/melktert/step-01-02.jpg",
+        "images/recipes/melktert/step-01-03.jpg",
+        "images/recipes/melktert/step-01-04.jpg"
+      ],
+      "02": [
+        "images/recipes/melktert/step-02-01.jpg",
+        "images/recipes/melktert/step-02-02.jpg",
+        "images/recipes/melktert/step-02-03.jpg"
+      ],
+      "03": [
+        "images/recipes/melktert/step-03-01.jpg",
+        "images/recipes/melktert/step-03-02.jpg",
+        "images/recipes/melktert/step-03-03.jpg"
+      ],
+      "04": [
+        "images/recipes/melktert/step-04-01.jpg",
+        "images/recipes/melktert/step-04-02.jpg"
+      ],
+      "05": [
+        "images/recipes/melktert/step-05-01.jpg"
+      ],
+      "06": [
+        "images/recipes/melktert/step-06-01.jpg"
+      ]
+    }
+  },
   "mexican-calabaza-en-tacha-pumpkin-pie": {
     "hero": "images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/hero.jpg",
     "recipe": "images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/recipe.jpg",
