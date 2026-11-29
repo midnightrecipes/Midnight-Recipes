@@ -3117,6 +3117,267 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
     ],
     mainIngredients: ['milk', 'eggs', 'cornstarch', 'sugar', 'butter', 'cinnamon'],
     usualsCategory: ''
+  },
+  {
+    slug: 'brown-butter-maple-pecan-pie',
+    title: 'Brown Butter Maple Pecan Pie',
+    source: 'Midnight Experiment',
+    sourceSecondary: 'Family & Tradition',
+    dish: 'Pecan Pie without Corn Syrup',
+    cuisine: 'American',
+    cuisineSecondary: 'Canadian',
+    course: 'Baking',
+    courseDisplay: 'Baking, Desserts',
+    categories: ['Baking', 'Desserts'],
+    dateAdded: '2026-11-29',
+    timeStamp: '12:43 AM',
+    description: 'A rich pecan pie without corn syrup, featuring toasted pecans, nutty brown butter, and the deep sweetness of maple syrup in a buttery homemade crust.',
+    heroImage: 'images/recipes/brown-butter-maple-pecan-pie/hero.jpg',
+    recipeImage: 'images/recipes/brown-butter-maple-pecan-pie/recipe.jpg',
+    usesUsual:'building-block-pie-crust',
+    usCupFractions: true,
+    stepQuantityConversion: true,
+    story: `It's the holiday season!
+
+While exploring holiday desserts from around the world, I came across pecan pie, a traditional holiday dessert in the United States and Canada. Its signature gooey filling, traditionally made with corn syrup and butter, sounded absolutely delicious.
+
+Now, there's nothing wrong with corn syrup itself, but personally, it's not really my thing. So I wanted to create my own version.
+
+This pie takes a slightly different direction from the traditional American pecan pie:
+
+-☆No corn syrup — maple syrup instead.
+-☆Brown butter adds a deep, nutty aroma that balances the sweetness.
+-☆Brown sugar brings rich caramel notes.
+-☆Plenty of pecans make the filling wonderfully nutty and rich.
+
+Of course, without corn syrup, the texture isn't exactly the same as a classic pecan pie. I used a little cornstarch to help stabilize the filling and create a smooth, gooey, caramel-like texture.
+
+Before settling on the recipe, I asked someone whose taste I really trust (she's a wonderful baker! ) She loved the pie, but pointed out that it wasn't quite a traditional pecan pie.
+
+Fair enough. I decided to give it a name of its own: **Brown Butter Maple Pecan Pie**.
+
+It's not meant to be a traditional pecan pie. It's my own midnight interpretation, inspired by a holiday classic and made with flavors I love. Not too sweet (at least, that's what my Canadian taste testers say!), this pie is lovely with a cup of coffee — even for breakfast.
+
+I hope you'll enjoy this little twist as much as I do!`,
+    ingredientFile: [
+      {
+        name: 'PECANS',
+        tag: 'THE STAR OF THE PIE',
+        details: [
+          [
+            'FLAVOUR',
+            'Pecans have a naturally buttery, mildly sweet, and nutty flavour that pairs beautifully with maple syrup and brown butter.'
+          ],
+          [
+            'WHY HERE',
+            'Chopped pecans are mixed into the filling, while whole pecan halves are arranged on top for contrasting textures and a beautiful finish.'
+          ],
+          [
+            'BEST CHOICE',
+            'Toasted pecans! Lightly toasting them before baking deepens their nutty aroma and brings out their natural sweetness.'
+          ]
+        ]
+      },
+      {
+        name: 'MAPLE SYRUP',
+        tag: 'A NATURALLY RICH SWEETNESS',
+        details: [
+          [
+            'FLAVOUR',
+            'Pure maple syrup adds a warm, woody sweetness that pairs beautifully with pecans and brown butter.'
+          ],
+          [
+            'WHY HERE',
+            'It replaces corn syrup in this recipe, giving the filling a distinctive maple-forward flavour.'
+          ],
+          [
+            'BEST CHOICE',
+            'Dark maple syrup (Robust Taste) adds a deeper maple flavour that stands up beautifully to the brown butter and toasted pecans. Amber maple syrup (Rich Taste) also works well for a more delicate flavour.'
+          ],
+          [
+            'SUBSTITUTION',
+            'Honey can replace maple syrup in the same amount, but it will give the pie a different floral sweetness and flavour.'
+          ]
+        ]
+      },
+      {
+        name: 'UNSALTED BUTTER',
+        tag: 'THE RICH, NUTTY DEPTH',
+        details: [
+          ['FLAVOUR', 'Butter adds richness and a creamy, rounded flavour to the filling.'],
+          [
+            'WHY BROWN',
+            'Cooking butter until its milk solids turn golden brown creates a toasted, nutty aroma that adds depth to the pie.'
+          ],
+          [
+            'TECHNIQUE',
+            'Watch carefully near the end, as the milk solids can burn quickly. Remove from the heat as soon as they turn golden brown.'
+          ],
+          [
+            'SALTED OR UNSALTED',
+            'Either can be used. Unsalted butter is recommended because it allows you to control the amount of salt in the recipe.'
+          ]
+        ]
+      },
+      {
+        name: 'LIGHT BROWN SUGAR',
+        tag: 'THE DEEP CARAMEL SWEETNESS',
+        details: [
+          ['FLAVOUR', 'Brown sugar adds molasses notes and a warm, caramel-like flavour to the filling.'],
+          ['MEASURING TIP', 'When measuring by cups, pack the brown sugar firmly into the measuring cup.'],
+          [
+            'SUBSTITUTION',
+            'Dark brown sugar can be used for a deeper molasses flavour and a richer caramel note.'
+          ]
+        ]
+      },
+      {
+        name: 'CORNSTARCH',
+        tag: 'A LITTLE HELPER WITH SETTING',
+        details: [
+          [
+            'WHY HERE',
+            'A small amount helps stabilize the filling and gives it a smoother, more cohesive texture while keeping it rich and gooey.'
+          ],
+          [
+            'MIXING TIP',
+            'Whisk the cornstarch together with the brown sugar before adding the eggs to prevent lumps. Alternatively, dissolve the cornstarch in a small amount of maple syrup before adding it to the filling.'
+          ]
+        ]
+      }
+    ],
+    ingredients: [
+      {group:'PIE CRUST',usualSlug:'building-block-pie-crust',usualLabel:'Building Block Pie Crust'},
+      { group: 'FILLING' },
+      { amount: 100, unit: 'g', imperialAmount: 1, imperialUnit: 'cup', item: 'Pecans, toasted, chopped' },
+      { amount: 80, unit: 'g', imperialAmount: 1/3, imperialUnit: 'cup', item: 'Unsalted butter' },
+      { amount: 140, unit: 'g', imperialAmount: 2/3, imperialUnit: 'cup', item: 'Light brown sugar' },
+      { amount: 83, unit: 'g', imperialAmount: 1/3, imperialUnit: 'cup', item: 'Maple syrup' },
+      { amount: 171, unit: 'g', imperialAmount: 3, imperialUnit: 'large', item: 'Eggs' },
+      { amount: 5, unit: 'g', imperialAmount: 2, imperialUnit: 'tsp', item: 'Cornstarch' },
+      { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Vanilla extract' },
+      { amount: 2, unit: 'g', imperialAmount: 1/3, imperialUnit: 'tsp', item: 'Salt' },
+      { group: 'TOPPING (optional)' },
+      { amount: 100, unit: 'g', imperialAmount: 1, imperialUnit: 'cup', item: 'Pecan haves, toasted' }
+    ],
+    stats: { prep: '45 mins', cook: '45 mins', chill: '1 hr+', total: '2 hr 30 mins+', serves: '6-8', pan: '23 cm / 9-inch pie dish', quiet: '⭐⭐⭐⭐' },
+    steps: [
+      {
+        number: '01',
+        title: 'TOAST THE PECANS',
+        clock: '12:43 AM',
+        paragraphs: [
+          'Preheat the oven to 175°C / 350°F.',
+          'Spread {{qty:FILLING::Pecans, toasted, chopped}} (for the filling) + {{qty:TOPPING (optional)::Pecan haves, toasted}} (for the topping) pecans  on a baking sheet and toast for 5-10 minutes, until fragrant.',
+          'Let cool completely. Roughly chop {{qty:FILLING::Pecans, toasted, chopped}} pecans and reserve the remaining {{qty:TOPPING (optional)::Pecan haves, toasted}} whole pecan halves for the topping.'
+        ],
+        stepImages: ['images/recipes/brown-butter-maple-pecan-pie/step-01-01.jpg']
+      },
+      {
+        number: '02',
+        title: 'MAKE THE CRUST',
+        clock: '12:45 AM',
+        paragraphs: [
+          'While the pecans are roasting… start making Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).'
+        ],
+        stepNote: '**Midnight Shortcut:**  Use a good-quality store-bought pie crust. Tonight is about the filling.'
+      },
+      {
+        number: '03',
+        title: 'BROWN THE BUTTER',
+        clock: '1:00 AM',
+        paragraphs: [
+          'Place {{qty:FILLING::Unsalted butter}} butter in a small saucepan over medium heat.',
+          'Melt, stirring occasionally, until the butter foams and the milk solids turn golden brown. It should smell nutty and toasted.',
+          'Immediately remove from the heat and let cool.'
+        ],
+        stepNote: 'Watch carefully once the butter begins to brown, as the milk solids can burn quickly.',
+        stepImages: [
+          'images/recipes/brown-butter-maple-pecan-pie/step-03-01.jpg',
+          'images/recipes/brown-butter-maple-pecan-pie/step-03-02.jpg'
+        ]
+      },
+      {
+        number: '04',
+        title: 'PREPARE THE FILLING',
+        clock: '1:05 AM',
+        paragraphs: [
+          'In a large mixing bowl, whisk {{qty:FILLING::Eggs}} eggs, and then add {{qty:FILLING::Light brown sugar}} brown sugar and {{qty:FILLING::Cornstarch}} cornstarch. Whisk gently until evenly combined and no dry pockets remain.',
+          'Gradually whisk in {{qty:FILLING::Maple syrup}} maple syrup, followed by cooled brown butter. Add {{qty:FILLING::Vanilla extract}} vanilla extract and {{qty:FILLING::Salt}} salt, mixing gently until smooth.',
+          'Stir in the chopped pecans with a spatula until evenly distributed.'
+        ],
+        stepImages: [
+          'images/recipes/brown-butter-maple-pecan-pie/step-04-01.jpg',
+          'images/recipes/brown-butter-maple-pecan-pie/step-04-02.jpg',
+          'images/recipes/brown-butter-maple-pecan-pie/step-04-03.jpg',
+          'images/recipes/brown-butter-maple-pecan-pie/step-04-04.jpg'
+        ]
+      },
+      {
+        number: '05',
+        title: 'ASSEMBLE & BAKE',
+        clock: '1:10 AM',
+        paragraphs: [
+          'Pour the filling into the blind-baked pie crust.',
+          'Arrange the reserved pecan halves over the surface in a decorative pattern.',
+          'Bake at 175°C / 350°F for approximately 30–40 minutes, until the edges are set and the centre still has a slight wobble.',
+          'If the crust edges and topped pecans brown too quickly, cover them loosely with foil.'
+        ],
+        stepImages: [
+          'images/recipes/brown-butter-maple-pecan-pie/step-05-01.jpg',
+          'images/recipes/brown-butter-maple-pecan-pie/step-05-02.jpg'
+        ]
+      },
+      {
+        number: '06',
+        title: 'COOL AND SET',
+        clock: '1:40 AM',
+        paragraphs: [
+          'Remove the pie from the oven and Allow it to cool until the filling has settled.',
+          'enjoy warm tonight or cilled tomorrow'
+        ],
+        stepImages: ['images/recipes/brown-butter-maple-pecan-pie/step-06-01.jpg']
+      }
+    ],
+    notes: [
+      [
+        'A Different Kind of Pecan Pie',
+        'This pie is inspired by the classic American pecan pie, but it is not intended to be an exact traditional version. Without corn syrup, the filling has a different texture and flavor, with maple syrup and brown butter taking centre stage.'
+      ],
+      [
+        'The Importance of Brown Butter',
+        'Brown butter adds a toasted, nutty aroma that complements the pecans. Remove it from the heat as soon as the milk solids turn golden brown to avoid bitterness.'
+      ],
+      [
+        'Uneven Surface?',
+        'Because this recipe uses maple syrup instead of corn syrup, the filling may puff up unevenly during baking, creating raised and sunken areas on the surface.\n\nDon\'t worry! As the pie cools, steam escapes and the filling settles and contracts, which may make some of the unevenness less noticeable.\n\nTry to distribute the filling evenly throughout the crust and arrange the pecans in a relatively uniform layer. Areas with more pecans may heat and puff differently from areas with fewer nuts.'
+      ],
+      [
+        'Avoid Overbaking',
+        'Be careful not to overbake the pie. The eggs provide much of the structure, and excessive baking can cause the filling to become firm and contract as it cools, sometimes leaving a noticeably sunken centre.\n\nThe pie is ready when the edges are set but the centre still has a slight wobble. It will continue to set as it cools.'
+      ]
+    ],
+    finePrint: {
+      'BEST EATEN': 'Tonight AND Tomorrow, best served at room temperature or slightly warmed, with the filling fully set.',
+      'MAKE AHEAD': 'Yes.',
+      STORAGE: 'Cover and refrigerate for up to 4 days.',
+      FREEZER: 'Freeze tightly wrapped slices for up to 2 months. Thaw overnight in the refrigerator.',
+      REHEAT: 'Warm individual slices in a 150°C / 300°F oven for about 8–10 minutes.'
+    },
+    tags: [
+      'pecan pie',
+      'maple',
+      'brown butter',
+      'homemade pie',
+      'American dessert',
+      'holiday baking',
+      'Thanksgiving dessert',
+      'Christmas dessert',
+      'corn syrup free',
+      'Holiday Staples'
+    ],
+    mainIngredients: ['pecans', 'maple syrup', 'brown butter', 'brown sugar', 'eggs'],
+    usualsCategory: ''
   }
 ];
 
