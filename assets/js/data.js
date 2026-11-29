@@ -3145,18 +3145,18 @@ Now, there's nothing wrong with corn syrup itself, but personally, it's not real
 
 This pie takes a slightly different direction from the traditional American pecan pie:
 
--☆No corn syrup — maple syrup instead.
--☆Brown butter adds a deep, nutty aroma that balances the sweetness.
--☆Brown sugar brings rich caramel notes.
--☆Plenty of pecans make the filling wonderfully nutty and rich.
+☆No corn syrup — maple syrup instead.
+☆Brown butter adds a deep, nutty aroma that balances the sweetness.
+☆Brown sugar brings rich caramel notes.
+☆Plenty of pecans make the filling wonderfully nutty and rich.
 
 Of course, without corn syrup, the texture isn't exactly the same as a classic pecan pie. I used a little cornstarch to help stabilize the filling and create a smooth, gooey, caramel-like texture.
 
-Before settling on the recipe, I asked someone whose taste I really trust (she's a wonderful baker! ) She loved the pie, but pointed out that it wasn't quite a traditional pecan pie.
+Before settling on the recipe, I asked someone whose taste I really trust (she's a wonderful baker!) She loved the pie, but pointed out that it wasn't quite a traditional pecan pie.
 
 Fair enough. I decided to give it a name of its own: **Brown Butter Maple Pecan Pie**.
 
-It's not meant to be a traditional pecan pie. It's my own midnight interpretation, inspired by a holiday classic and made with flavors I love. Not too sweet (at least, that's what my Canadian taste testers say!), this pie is lovely with a cup of coffee — even for breakfast.
+It's not meant to be a traditional pecan pie. It's my own midnight interpretation, inspired by a holiday classic and made with flavours I love. Not too sweet (at least, that's what my Canadian taste testers say!), this pie is lovely with a cup of coffee — even for breakfast.
 
 I hope you'll enjoy this little twist as much as I do!`,
     ingredientFile: [
@@ -3250,17 +3250,17 @@ I hope you'll enjoy this little twist as much as I do!`,
       {group:'PIE CRUST',usualSlug:'building-block-pie-crust',usualLabel:'Building Block Pie Crust'},
       { group: 'FILLING' },
       { amount: 100, unit: 'g', imperialAmount: 1, imperialUnit: 'cup', item: 'Pecans, toasted, chopped' },
-      { amount: 80, unit: 'g', imperialAmount: 1/3, imperialUnit: 'cup', item: 'Unsalted butter' },
+      { amount: 76, unit: 'g', imperialAmount: 1/3, imperialUnit: 'cup', item: 'Unsalted butter' },
       { amount: 140, unit: 'g', imperialAmount: 2/3, imperialUnit: 'cup', item: 'Light brown sugar' },
-      { amount: 83, unit: 'g', imperialAmount: 1/3, imperialUnit: 'cup', item: 'Maple syrup' },
+      { amount: 105, unit: 'g', imperialAmount: 1/3, imperialUnit: 'cup', item: 'Maple syrup' },
       { amount: 171, unit: 'g', imperialAmount: 3, imperialUnit: 'large', item: 'Eggs' },
       { amount: 5, unit: 'g', imperialAmount: 2, imperialUnit: 'tsp', item: 'Cornstarch' },
       { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Vanilla extract' },
       { amount: 2, unit: 'g', imperialAmount: 1/3, imperialUnit: 'tsp', item: 'Salt' },
       { group: 'TOPPING (optional)' },
-      { amount: 100, unit: 'g', imperialAmount: 1, imperialUnit: 'cup', item: 'Pecan haves, toasted' }
+      { amount: 100, unit: 'g', imperialAmount: 1, imperialUnit: 'cup', item: 'Pecan halves, toasted' }
     ],
-    stats: { prep: '45 mins', cook: '45 mins', chill: '1 hr+', total: '2 hr 30 mins+', serves: '6-8', pan: '23 cm / 9-inch pie dish', quiet: '⭐⭐⭐⭐' },
+    stats: { prep: '45 mins', cook: '45 mins', chill: '1 hr+', total: '2 hrs 30 mins+', serves: '6-8', pan: '23 cm / 9-inch pie dish', quiet: '⭐⭐⭐⭐' },
     steps: [
       {
         number: '01',
@@ -3268,8 +3268,8 @@ I hope you'll enjoy this little twist as much as I do!`,
         clock: '12:43 AM',
         paragraphs: [
           'Preheat the oven to 175°C / 350°F.',
-          'Spread {{qty:FILLING::Pecans, toasted, chopped}} (for the filling) + {{qty:TOPPING (optional)::Pecan haves, toasted}} (for the topping) pecans  on a baking sheet and toast for 5-10 minutes, until fragrant.',
-          'Let cool completely. Roughly chop {{qty:FILLING::Pecans, toasted, chopped}} pecans and reserve the remaining {{qty:TOPPING (optional)::Pecan haves, toasted}} whole pecan halves for the topping.'
+          'Spread {{qty:FILLING::Pecans, toasted, chopped}} (for the filling) + {{qty:TOPPING (optional)::Pecan halves, toasted}} (for the topping) pecans on a baking sheet and toast for 5-10 minutes, until fragrant.',
+          'Let cool completely. Roughly chop {{qty:FILLING::Pecans, toasted, chopped}} pecans and reserve the remaining {{qty:TOPPING (optional)::Pecan halves, toasted}} whole pecan halves for the topping.'
         ],
         stepImages: ['images/recipes/brown-butter-maple-pecan-pie/step-01-01.jpg']
       },
@@ -3333,8 +3333,8 @@ I hope you'll enjoy this little twist as much as I do!`,
         title: 'COOL AND SET',
         clock: '1:40 AM',
         paragraphs: [
-          'Remove the pie from the oven and Allow it to cool until the filling has settled.',
-          'enjoy warm tonight or cilled tomorrow'
+          'Remove the pie from the oven and allow it to cool until the filling has settled.',
+          'Enjoy warm tonight or chilled tomorrow'
         ],
         stepImages: ['images/recipes/brown-butter-maple-pecan-pie/step-06-01.jpg']
       }
@@ -3342,7 +3342,7 @@ I hope you'll enjoy this little twist as much as I do!`,
     notes: [
       [
         'A Different Kind of Pecan Pie',
-        'This pie is inspired by the classic American pecan pie, but it is not intended to be an exact traditional version. Without corn syrup, the filling has a different texture and flavor, with maple syrup and brown butter taking centre stage.'
+        'This pie is inspired by the classic American pecan pie, but it is not intended to be an exact traditional version. Without corn syrup, the filling has a different texture and flavour, with maple syrup and brown butter taking centre stage.'
       ],
       [
         'The Importance of Brown Butter',
@@ -3358,7 +3358,7 @@ I hope you'll enjoy this little twist as much as I do!`,
       ]
     ],
     finePrint: {
-      'BEST EATEN': 'Tonight AND Tomorrow, best served at room temperature or slightly warmed, with the filling fully set.',
+      'BEST EATEN': 'Tonight AND Tomorrow. Best served at room temperature or slightly warmed, with the filling fully set.',
       'MAKE AHEAD': 'Yes.',
       STORAGE: 'Cover and refrigerate for up to 4 days.',
       FREEZER: 'Freeze tightly wrapped slices for up to 2 months. Thaw overnight in the refrigerator.',
