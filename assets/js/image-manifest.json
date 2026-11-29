@@ -115,6 +115,32 @@
       ]
     }
   },
+  "brown-butter-maple-pecan-pie": {
+    "hero": "images/recipes/brown-butter-maple-pecan-pie/hero.jpg",
+    "recipe": "images/recipes/brown-butter-maple-pecan-pie/recipe.jpg",
+    "steps": {
+      "01": [
+        "images/recipes/brown-butter-maple-pecan-pie/step-01-01.jpg"
+      ],
+      "03": [
+        "images/recipes/brown-butter-maple-pecan-pie/step-03-01.jpg",
+        "images/recipes/brown-butter-maple-pecan-pie/step-03-02.jpg"
+      ],
+      "04": [
+        "images/recipes/brown-butter-maple-pecan-pie/step-04-01.jpg",
+        "images/recipes/brown-butter-maple-pecan-pie/step-04-02.jpg",
+        "images/recipes/brown-butter-maple-pecan-pie/step-04-03.jpg",
+        "images/recipes/brown-butter-maple-pecan-pie/step-04-04.jpg"
+      ],
+      "05": [
+        "images/recipes/brown-butter-maple-pecan-pie/step-05-01.jpg",
+        "images/recipes/brown-butter-maple-pecan-pie/step-05-02.jpg"
+      ],
+      "06": [
+        "images/recipes/brown-butter-maple-pecan-pie/step-06-01.jpg"
+      ]
+    }
+  },
   "building-block-pie-crust": {
     "hero": "images/recipes/building-block-pie-crust/hero.jpg",
     "recipe": null,
