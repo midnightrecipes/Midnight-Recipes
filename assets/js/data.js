@@ -3152,7 +3152,7 @@ This pie takes a slightly different direction from the traditional American peca
 
 Of course, without corn syrup, the texture isn't exactly the same as a classic pecan pie. I used a little cornstarch to help stabilize the filling and create a smooth, gooey, caramel-like texture.
 
-Before settling on the recipe, I asked someone whose taste I really trust (she's a wonderful baker!) She loved the pie, but pointed out that it wasn't quite a traditional pecan pie.
+Before settling on the recipe, I asked someone whose taste I really trust (she's a wonderful baker!). She loved the pie, but pointed out that it wasn't quite a traditional pecan pie.
 
 Fair enough. I decided to give it a name of its own: **Brown Butter Maple Pecan Pie**.
 
@@ -3241,7 +3241,7 @@ I hope you'll enjoy this little twist as much as I do!`,
           ],
           [
             'MIXING TIP',
-            'Whisk the cornstarch together with the brown sugar before adding the eggs to prevent lumps. Alternatively, dissolve the cornstarch in a small amount of maple syrup before adding it to the filling.'
+            'Whisk the cornstarch together with the brown sugar to prevent lumps. Alternatively, dissolve the cornstarch in a small amount of maple syrup before adding it to the filling.'
           ]
         ]
       }
@@ -3256,11 +3256,11 @@ I hope you'll enjoy this little twist as much as I do!`,
       { amount: 171, unit: 'g', imperialAmount: 3, imperialUnit: 'large', item: 'Eggs' },
       { amount: 5, unit: 'g', imperialAmount: 2, imperialUnit: 'tsp', item: 'Cornstarch' },
       { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Vanilla extract' },
-      { amount: 2, unit: 'g', imperialAmount: 1/3, imperialUnit: 'tsp', item: 'Salt' },
+      { amount: 3, unit: 'g', imperialAmount: 1/2, imperialUnit: 'tsp', item: 'Salt' },
       { group: 'TOPPING (optional)' },
       { amount: 100, unit: 'g', imperialAmount: 1, imperialUnit: 'cup', item: 'Pecan halves, toasted' }
     ],
-    stats: { prep: '45 mins', cook: '45 mins', chill: '1 hr+', total: '2 hrs 30 mins+', serves: '6-8', pan: '23 cm / 9-inch pie dish', quiet: '⭐⭐⭐⭐' },
+    stats: { prep: '1 hr', cook: '45 mins', chill: '1 hr+', total: '2 hrs 45 mins+', serves: '6-8', pan: '23 cm / 9-inch pie dish', quiet: '⭐⭐⭐⭐' },
     steps: [
       {
         number: '01',
@@ -3285,7 +3285,7 @@ I hope you'll enjoy this little twist as much as I do!`,
       {
         number: '03',
         title: 'BROWN THE BUTTER',
-        clock: '1:00 AM',
+        clock: '1:15 AM',
         paragraphs: [
           'Place {{qty:FILLING::Unsalted butter}} butter in a small saucepan over medium heat.',
           'Melt, stirring occasionally, until the butter foams and the milk solids turn golden brown. It should smell nutty and toasted.',
@@ -3300,7 +3300,7 @@ I hope you'll enjoy this little twist as much as I do!`,
       {
         number: '04',
         title: 'PREPARE THE FILLING',
-        clock: '1:05 AM',
+        clock: '1:20 AM',
         paragraphs: [
           'In a large mixing bowl, whisk {{qty:FILLING::Eggs}} eggs, and then add {{qty:FILLING::Light brown sugar}} brown sugar and {{qty:FILLING::Cornstarch}} cornstarch. Whisk gently until evenly combined and no dry pockets remain.',
           'Gradually whisk in {{qty:FILLING::Maple syrup}} maple syrup, followed by cooled brown butter. Add {{qty:FILLING::Vanilla extract}} vanilla extract and {{qty:FILLING::Salt}} salt, mixing gently until smooth.',
@@ -3316,12 +3316,12 @@ I hope you'll enjoy this little twist as much as I do!`,
       {
         number: '05',
         title: 'ASSEMBLE & BAKE',
-        clock: '1:10 AM',
+        clock: '1:25 AM',
         paragraphs: [
           'Pour the filling into the blind-baked pie crust.',
           'Arrange the reserved pecan halves over the surface in a decorative pattern.',
           'Bake at 175°C / 350°F for approximately 30–40 minutes, until the edges are set and the centre still has a slight wobble.',
-          'If the crust edges and topped pecans brown too quickly, cover them loosely with foil.'
+          'If the crust edges and the pecans on top brown too quickly, cover them loosely with foil.'
         ],
         stepImages: [
           'images/recipes/brown-butter-maple-pecan-pie/step-05-01.jpg',
@@ -3331,10 +3331,10 @@ I hope you'll enjoy this little twist as much as I do!`,
       {
         number: '06',
         title: 'COOL AND SET',
-        clock: '1:40 AM',
+        clock: '1:55 AM',
         paragraphs: [
           'Remove the pie from the oven and allow it to cool until the filling has settled.',
-          'Enjoy warm tonight or chilled tomorrow'
+          'Enjoy warm tonight or chilled tomorrow.'
         ],
         stepImages: ['images/recipes/brown-butter-maple-pecan-pie/step-06-01.jpg']
       }
