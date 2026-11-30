@@ -1039,7 +1039,7 @@ If the internet was calling it the world’s best chicken soup, I just had to fi
       'FREEZER':'Freezing may cause the coconut broth to separate and the mushrooms to soften. Stir well after reheating.',
       'REHEAT':'Reheat gently on the stovetop or in the microwave. Avoid bringing the soup to a hard boil.'
     },
-    tags:['Internet Find', 'Soups', 'Thai', 'Tom Kha Gai', 'Coconut Chicken Soup', 'Chicken', 'Coconut Milk', 'Galangal', 'Lemongrass', 'Makrut Lime Leaves', 'Mushrooms', 'Quick Dinner'],mainIngredients：['Chicken Thighs', 'Coconut Milk', 'Galangal', 'Lemongrass', 'Makrut Lime Leaves', 'Mushrooms'],
+    tags:['Internet Find', 'Soups', 'Thai', 'Tom Kha Gai', 'Coconut Chicken Soup', 'Chicken', 'Coconut Milk', 'Galangal', 'Lemongrass', 'Makrut Lime Leaves', 'Mushrooms', 'Quick Dinner'],mainIngredients:['Chicken Thighs', 'Coconut Milk', 'Galangal', 'Lemongrass', 'Makrut Lime Leaves', 'Mushrooms'],
     usualsCategory: ''
   },
 
@@ -1180,7 +1180,7 @@ And that's how this recipe came about. Sometimes, it's not the dish itself that 
   course: 'Main Dishes',
   courseDisplay: 'Main Dishes',
   categories: ['Main Dishes'],
-  mainIngredients: ['Ground Beef', 'Ground Pork', 'Onion', 'Eggs', 'Breadcrumbs', 'Milk'],
+  mainIngredients:['Ground Beef', 'Ground Pork', 'Onion', 'Eggs', 'Breadcrumbs', 'Milk'],
   dateAdded: '2026-10-08',
   timeStamp: '1:15 AM',
 
@@ -1370,7 +1370,7 @@ The patty is soft and bouncy, with a golden crust on the outside and plenty of j
     cuisine: 'American',
     course: 'Baking',
     courseDisplay: 'Baking, Desserts',
-    mainIngredients: ['Cream Cheese', 'Sour Cream', 'Whipping Cream', 'Eggs', 'Lemon Juice', 'Cornstarch'],
+    mainIngredients:['Cream Cheese', 'Sour Cream', 'Whipping Cream', 'Eggs', 'Lemon Juice', 'Cornstarch'],
     categories: ['Baking', 'Desserts'],
     dateAdded: '2026-10-10',
     timeStamp: '10:10 PM',
@@ -2466,7 +2466,7 @@ Try them with berries, jam, or honey and sour cream for a sweet breakfast, or go
       REHEAT: 'Reheat in a skillet over low heat or in an air fryer until warmed through and lightly crisp.'
     },
     tags: ['Internet Find', 'Breakfast & Brunch', 'Snacks', 'Eastern European', 'Russian', 'Ukrainian', 'Belarusian', 'Syrniki', 'Twarog', 'Tvorog', 'Farmers Cheese', 'Cottage Cheese', 'Pancakes'],
-    mainIngredients: ['Pressed Cottage Cheese, 'Twarog', 'Tvorog', 'Eggs', 'All-Purpose Flour', 'Sugar', 'Vanilla'],
+    mainIngredients:['Pressed Cottage Cheese, 'Twarog', 'Tvorog', 'Eggs', 'All-Purpose Flour', 'Sugar', 'Vanilla'],
     usualsCategory: ''
   },
   {
