@@ -9,8 +9,8 @@ window.MIDNIGHT_SITE = {
 
 window.MIDNIGHT_RECIPES = [
   {
-    slug:'chocolate-cream-comfort-pie', title:'Chocolate Cream Comfort Pie', source:'Movie & TV', original:'JULIE & JULIA (2009)', dish:'Chocolate Cream Pie', cuisine:'American', course:'Baking', courseDisplay:'Baking, Desserts', categories:['Baking','Desserts'], dateAdded:'2026-09-26', timeStamp:'11:20 PM',
-    description: 'Inspired by Julie & Julia, this silky dark chocolate cream pie features a rich espresso-kissed custard in a crisp graham cracker crust—pure midnight comfort.',
+    slug:'chocolate-cream-comfort-pie', title:'Dark Chocolate Cream Comfort Pie', source:'Movie & TV', original:'JULIE & JULIA (2009)', dish:'Dark Chocolate Cream Pie', cuisine:'American', course:'Baking', courseDisplay:'Baking, Desserts', categories:['Baking','Desserts'], dateAdded:'2026-09-26', timeStamp:'11:20 PM',
+    description: 'Homemade dark chocolate cream pie with a silky espresso-kissed custard filling and crisp graham cracker crust—inspired by Julie & Julia.',
     heroImage:'images/recipes/chocolate-cream-comfort-pie/hero.jpg', recipeImage:'images/recipes/chocolate-cream-comfort-pie/recipe.jpg',
     unitOverrides:{imperial:{'unsalted butter':'tbsp','unsalted butter melted':'tbsp'}},
     integerUnits:{metric:['unsweetened cocoa powder']},
@@ -133,21 +133,21 @@ The real secret here... Just use a dark chocolate that you’d happily eat strai
       'FREEZER':'Not applicable.',
       'REHEAT':'Not applicable.'
     },
-    tags:['Movie & TV','Baking','Desserts','American','Chocolate','Pie', 'Holiday Staples'], mainIngredients:['Chocolate','eggs','milk','cornstarch'], usualsCategory:''
+    tags:['Movie & TV', 'Baking', 'Desserts', 'American', 'Chocolate', 'Dark Chocolate', 'Pie', 'Chocolate Cream Pie', 'Espresso', 'Graham Cracker Crust', 'Make Ahead', 'Holiday Staples'], mainIngredients:['Dark Chocolate', 'Cocoa Powder', 'Egg Yolks', 'Whole Milk', 'Graham Crackers'], usualsCategory:''
   },
 
   {
     slug:'addictive-spicy-taiwan-ground-pork',
-    title:'Spicy Taiwan Ground Pork',
+    title:'Spicy Taiwan Ground Pork (Misen-Style Taiwan Ramen Mince)',
     source:'Restaurant',
     original:'Misen 味仙, Nagoya, Japan',
-    dish:'Taiwan Ramen — Taiwan Mince',
+    dish:'Misen-Style Taiwan Mince',
     cuisine:'Taiwan', cuisineSecondary:'Japanese',
     course:'Main Dishes',
     categories:['Main Dishes'],
     dateAdded:'2026-09-27',
     timeStamp:'11:14 PM',
-    description:'Recreating Nagoya’s famous Misen Taiwan Ramen mince at home. Fiery, garlic-packed ground pork over hot rice with a runny soft-boiled egg.',
+    description:'Easy Misen-inspired spicy Taiwan ground pork (Taiwan ramen mince) with garlic, chili, and doubanjiang served over rice with a soft-boiled egg.',
     heroImage:'images/recipes/addictive-spicy-taiwan-ground-pork/hero.jpg', recipeImage:'images/recipes/addictive-spicy-taiwan-ground-pork/recipe.jpg',
     unitOverrides:{imperial:{'sesame oil':'tbsp','soy sauce':'tbsp','Shaoxing wine':'tbsp','doubanjiang':'tbsp','sugar':'tsp'}},
     stepQuantityConversion:true,
@@ -272,14 +272,14 @@ ingredients:[
       'FREEZER':'Freeze the Taiwan mince in an airtight container for up to 1–2 months. Thaw in the refrigerator before reheating.',
       'REHEAT':'Reheat the mince in the microwave or on the stovetop. Add a splash of water if it becomes too dry.'
     },
-    tags:['Restaurant','Main Dishes','Japanese','Ground Pork','Ground Meat','Garlic','Fresh Red Chili','Garlic Chives','Doubanjiang'],
+    tags:['Restaurant', 'Main Dishes', 'Japanese', 'Taiwan', 'Ground Pork', 'Ground Meat', 'Garlic', 'Fresh Red Chili', 'Garlic Chives', 'Doubanjiang', 'Spicy', 'Rice Bowl'],
     mainIngredients:['Ground Pork','Garlic','Fresh Red Chili','Garlic Chives','Doubanjiang'],
     usualsCategory:''
   },
 
   {
     slug:'apple-creme-brulee',
-    title:'Apple Crème Brûlée',
+    title:'Apple Crème Brûlée (Cinnamon Apple Custard)',
     source:'Movie & TV',
     original:'Amélie (2001)',
     dish:'Crème Brûlée',
@@ -288,7 +288,7 @@ ingredients:[
     categories:['Desserts'],
     dateAdded:'2026-09-27',
     timeStamp:'11:20 PM',
-    description:'An Amélie-inspired French crème brûlée hiding tender cinnamon apples beneath a silky custard and brittle caramelized sugar top.',
+    description:'French apple crème brûlée with spiced cinnamon apples under a silky custard and crisp caramelized sugar top—inspired by Amélie.',
     heroImage:'images/recipes/apple-creme-brulee/hero.jpg', recipeImage:'images/recipes/apple-creme-brulee/recipe.jpg',
     unitOverrides:{metric:{'apples':'g','unsalted butter':'g','brown sugar':'g','lemon juice':'ml','ground cinnamon':'g','whole milk':'ml','35% whipping cream':'ml','granulated sugar':'g','granulated sugar, for brûlée':'g','vanilla extract':'ml'},imperial:{'apples':'cup','unsalted butter':'tbsp','brown sugar':'tbsp','lemon juice':'tbsp','granulated sugar':'tbsp','ground cinnamon':'tsp','vanilla extract':'tsp'}},
     integerUnits:{metric:['apples','unsalted butter','brown sugar','lemon juice','ground cinnamon','whole milk','35% whipping cream','granulated sugar','vanilla extract','granulated sugar, for brûlée','granulated sugar for br l e']},
@@ -391,15 +391,15 @@ I also used a blend of whole milk and whipping cream, even though a traditional 
       'FREEZER':'Not applicable.',
       'REHEAT':'Not applicable.'
     },
-    tags:['Dessert','French','Apples','CremeBrulee','Custard','Movie'],
-    mainIngredients:['Apples','Cream','Milk','Egg Yolks','Vanilla'],
+    tags:['Desserts','French','Apples','Creme Brulee','Custard','Movie & TV'],
+    mainIngredients:['Apples', 'Whipping Cream', 'Whole Milk', 'Egg Yolks', 'Cinnamon', 'Vanilla'],
     usualsCategory:''
   },
 
 
   {
     slug:'mexican-calabaza-en-tacha-pumpkin-pie',
-    title:'Mexican Pumpkin Pie', description:'Inspired by Coco, this Mexican-style pumpkin pie reimagines calabaza en tacha with whole-spice infused cream and a rich piloncillo-style glaze.',
+    title:'Calabaza en Tacha Pumpkin Pie (Mexican Spiced Pumpkin Pie)', description:'Mexican-inspired pumpkin pie reimagining calabaza en tacha with whole-spice infused cream, cinnamon, star anise, and orange-molasses glaze.',
     source:'Movie & TV', sourceSecondary:'Family & Tradition', original:'Coco (2017)', dish:'Calabaza en Tacha Inspired Pumpkin Pie', cuisine:'Mexican',
     course:'Baking', courseDisplay:'Baking, Desserts', categories:['Baking','Desserts'],
     dateAdded:'2026-09-27', timeStamp:'11:48 PM',
@@ -468,13 +468,12 @@ Tonight, I wanted to create something a little different from a standard pumpkin
       'FREEZER':'Freeze the fully cooled pie, wrapped tightly and placed in a freezer-safe container, for up to 1 month for best quality. Thaw overnight in the refrigerator before serving. The filling may be slightly softer after thawing.',
       'REHEAT':'Gently warm individual slices in a low oven if you prefer the pie warm.'
     },
-    tags:['Movie','Coco','Pie','Mexican','Pumpkin','DíaDeMuertos','Ofrenda','CalabazaenTacha','Baking','Dessert'], mainIngredients:['Pumpkin','Orange','Cinnamon','Molasses'], usualsCategory:''
-    
+    tags:['Movie & TV', 'Baking', 'Desserts', 'Mexican', 'Pumpkin', 'Pumpkin Pie', 'Pie', 'Calabaza en Tacha', 'Día de Muertos', 'Ofrenda', 'Cinnamon', 'Molasses', 'Make Ahead'], mainIngredients:['Pumpkin Purée', 'Dark Brown Sugar', 'Molasses', 'Orange', 'Cinnamon', 'Star Anise', 'Cloves'], usualsCategory:''
   },
   {
-    slug:'banana-banana-cream-pie', title:'Banana Banana Cream Pie', description:'Unapologetically banana-y! Overripe bananas cooked down into a rich, caramel-like custard inside a custom spiced biscuit crust.', source:'Midnight Experiment', dish:'Banana Cream Pie', cuisine:'American',
+    slug:'banana-banana-cream-pie', title:'Banana Banana Cream Pie', description:'Rich homemade banana cream pie made with skillet-cooked overripe bananas blended into silky custard, fresh banana halves, and a spiced biscuit crust.', source:'Midnight Experiment', dish:'Banana Cream Pie with Roasted Banana Custard & Spiced Crust', cuisine:'American',
     course:'Baking', courseDisplay:'Baking, Desserts', categories:['Baking','Desserts'], dateAdded:'2026-09-27', timeStamp:'2:55 AM',
-    tags:['Dessert','Baking','Banana','Pie'], heroImage:'images/recipes/banana-banana-cream-pie/hero.jpg', recipeImage:'images/recipes/banana-banana-cream-pie/recipe.jpg',
+    heroImage:'images/recipes/banana-banana-cream-pie/hero.jpg', recipeImage:'images/recipes/banana-banana-cream-pie/recipe.jpg',
     unitOverrides:{imperial:{'plain biscuits, finely crushed':'cup','unsalted butter, melted':'cup','whole milk':'cup','granulated sugar':'tbsp','cornstarch':'tbsp','35% Whipping Cream':'cup','Granulated Sugar, To Taste':'tbsp'}},
     densityOverrides:{'plain biscuits|cup':100,'granulated sugar|tbsp':35/3},
     usCupFractions:true,
@@ -592,12 +591,12 @@ ingredientFile:[
       'FREEZER':'Freezing is not recommended. The bananas may darken and the custard filling can become watery or change texture after thawing.',
       'REHEAT':'Not applicable.'
     },
-    mainIngredients:['Banana','Milk','Egg Yolks','Biscuits'], footerInspiredBy:'Midnight Experiment', footerCuisine:'American', footerCourse:'Baking, Desserts', footerMainIngredients:['Banana','Milk','Egg Yolks','Biscuits']
+    tags:['Baking', 'Desserts', 'American', 'Banana', 'Banana Cream Pie', 'Pie', 'Biscuit Crust', 'Cinnamon', 'Ginger', 'Make Ahead'], mainIngredients:['Bananas', 'Whole Milk', 'Egg Yolks', 'Biscuits', 'Cinnamon'],usualsCategory:''
   },
   {
-    slug:'sweet-potato-ginger-pie', title:'Sweet Potato Ginger Pie', description:'Inspired by Chinese sweet potato ginger soup, this silky pie pairs earthy sweet potato with the bright, warming kick of fresh ginger.', source:'Midnight Experiment', original:'N/A', cuisine:'Chinese', cuisineSecondary:'American',
+    slug:'sweet-potato-ginger-pie', title:'Sweet Potato Ginger Pie', description:'Creamy sweet potato ginger pie inspired by Chinese sweet potato ginger soup, balancing roasted sweet potato with fresh grated ginger and cinnamon.', source:'Midnight Experiment', dish:'Sweet Potato Ginger Pie with Spiced Sweet Potato Custard Pie',original:'', cuisine:'Chinese', cuisineSecondary:'American',
     course:'Baking', courseDisplay:'Baking, Desserts', categories:['Baking','Desserts'], dateAdded:'2026-09-27', timeStamp:'11:35 PM',
-    tags:['Midnight Experiment','Dessert','Baking','Chinese','American','Sweet Potato','Ginger','Pie'], heroImage:'images/recipes/sweet-potato-ginger-pie/hero.jpg', recipeImage:'images/recipes/sweet-potato-ginger-pie/recipe.jpg', usesUsual:'building-block-pie-crust', usCupFractions:true, forceCupUnits:true, stepQuantityConversion:true,
+    heroImage:'images/recipes/sweet-potato-ginger-pie/hero.jpg', recipeImage:'images/recipes/sweet-potato-ginger-pie/recipe.jpg', usesUsual:'building-block-pie-crust', usCupFractions:true, forceCupUnits:true, stepQuantityConversion:true,
     story:`This pie is inspired by a traditional Chinese Sweet Potato Ginger Dessert Soup (番薯姜糖水), a simple, soothing sweet soup made by simmering sweet potatoes with fresh ginger and sugar in water.
 
 I love how naturally sweet potato and ginger complement each other, the earthy sweetness of the sweet potato balanced by the warm, peppery kick of fresh ginger. I thought that combination would work beautifully in a pie, and I was right!
@@ -689,12 +688,12 @@ Don\'t over-sweeten it. The sweet potato provides natural sweetness, while cryst
       'FREEZER':'Freeze the fully cooled pie, wrapped tightly and placed in a freezer-safe container, for up to 1 month for best quality. Thaw overnight in the refrigerator. The filling may soften slightly after thawing.',
       'REHEAT':'Gently warm individual slices in a low oven if you prefer the pie warm.'
     },
-    mainIngredients:['Sweet Potato','Ginger','Cream','Cinnamon'], footerInspiredBy:'Traditional', footerCuisine:'Chinese · American', footerCourse:'Desserts', footerMainIngredients:['Sweet Potato','Ginger','Cream','Cinnamon']
+    tag:['Midnight Experiment', 'Baking', 'Desserts', 'Chinese', 'American', 'Sweet Potato', 'Fresh Ginger', 'Ginger', 'Pie', 'Cinnamon', 'Make Ahead'],mainIngredients:['Sweet Potatoes', 'Fresh Ginger', '10% Cream', 'Cinnamon', 'Eggs']
   },
   {
-    slug:'building-block-pie-crust', title:'Building Block Pie Crust', source:'The Usuals', cuisine:'American', course:'Baking', courseDisplay:'Baking', categories:['Baking'], dateAdded:'2026-09-27', timeStamp:'',
+    slug:'building-block-pie-crust', title:'Building Block Pie Crust', source:'The Usuals', cuisine:'American', course:'Baking', courseDisplay:'Baking', categories:['Baking'], dish:'Homemade Pie Crust (3 Ways: No-Bake, Partial & Full Blind-Bake)',dateAdded:'2026-09-27', timeStamp:'',
     isUsuals:true, usualsCategory:'BASES & CRUSTS', foundInIntro:'Recipes that use this crust...', hideRecipeTags:true,
-    description:'Our reliable, buttery go-to pie crust with three flexible baking methods: no pre-bake, partial, and full blind-bake for any pie.',
+    description:'Reliable homemade butter pie crust with instructions for no pre-bake, partial blind-bake, and full blind-bake for sweet or savory pies.',
     usualIntro:`This is our go-to pie crust — the one we come back to whenever a recipe needs a buttery, tender crust. Nothing fancy. Just a reliable crust that works.\n\nWe use it for sweet pies, savoury pies, and pretty much anything in between.\n\nAt Midnight Recipes, our pies take three different routes: some go into the oven with an unbaked crust (No Pre-Baking), some need a little head start (Partial Blind-Baking), and others need the crust fully baked before the filling goes in (Full Blind-Baking).\n\n**No Pre-Baking** is for pies like Sweet Cherry Pie, where the filling and crust bake together. For a double-crust pie, the second portion of dough becomes the top crust.\n\n**Partial Blind-Baking** gives the crust a head start before the filling goes in. We use this method for pies like [Classic Pumpkin Pie](recipes/recipe.html?slug=classic-pumpkin-pie) and [Sweet Potato Ginger Pie](recipes/recipe.html?slug=sweet-potato-ginger-pie), where the crust needs extra time to bake without overcooking the filling.\n\n**Full Blind-Baking** takes the crust all the way to golden and crisp before the filling is added. This is useful for pies with fillings that are already cooked or don't need to be baked.\n\nThree methods, one dependable crust. Choose the route that suits your pie.\n\nThis recipe makes enough for one double-crust pie, or two single-crust pies. If you only need a bottom crust, use half and freeze the rest. Or make the full batch anyway. Future-you might be grateful when the midnight urge to bake strikes.`,
     heroImage:'images/recipes/building-block-pie-crust/hero.jpg',
     unitOverrides:{imperial:{'all-purpose flour':'cup','cold unsalted butter, cubed':'cup','salt':'tsp'},metric:{'cold water':'ml'}},
@@ -773,13 +772,13 @@ Don\'t over-sweeten it. The sweet potato provides natural sweetness, while cryst
       'FREEZER':'Wrap unused dough tightly and freeze for up to 2 months for best quality. Thaw in the refrigerator before using. A shaped, unbaked pie shell can also be frozen; follow the individual pie recipe for baking from frozen or thawed.',
       'REHEAT':'Not applicable.'
     },
-    tags:['The Usuals','Bases & Crusts','Pie'], mainIngredients:['Flour','Butter','Salt','Pie']
+    tags:['The Usuals', 'Bases & Crusts', 'Pie', 'Pie Crust', 'Blind Bake', 'Butter Pastry', 'Make Ahead', 'Freezer Friendly'], mainIngredients:['All-Purpose Flour', 'Cold Unsalted Butter', 'Salt', 'Cold Water']
   },
 
   {
-    slug:'fun-key-lime-pie', title:'Fun(Key) Lime Pie', source:'Grocery Store Find', original:'', dish:'Lime Pie', cuisine:'American', dateAdded:'2026-10-08',
+    slug:'fun-key-lime-pie', title:'Easy Fun(Key) Lime Pie', source:'Grocery Store Find', original:'', dish:'Easy Persian Lime Pie with Toasted Meringue)', cuisine:'American', dateAdded:'2026-10-08',
     course:'Baking', courseDisplay:'Baking, Desserts', categories:['Baking','Desserts'], timeStamp:'11:20 PM',
-    description:'A brilliant (Key) Lime Pie alternative made with easy-to-find Persian limes, extra zest, sour cream, and a fluffy toasted meringue.',
+    description:'Easy key lime pie made with accessible Persian limes, extra lime zest, sweetened condensed milk, sour cream, and toasted meringue.',
     story:`Key Lime Pie is everywhere in Toronto. I kept seeing it in grocery store freezer sections and bakery display cases, almost as if it were just another everyday dessert.
 
 One night, I decided to make one myself and went looking for actual Key limes. 
@@ -911,12 +910,12 @@ It isn't a traditional Key Lime Pie, but it delivers all the creamy, tart, and s
       'FREEZER':'Freezing is not recommended for this meringue-topped pie. The meringue may weep or become watery, and its texture can change after thawing.',
       'REHEAT':'Not applicable.'
     },
-    tags:['Baking','Dessert','American','Lime','Key Lime Pie','Pie','Meringue','Toronto','Grocery Store Find'], mainIngredients:['Lime','Eggs','Cream','Pie'], usualsCategory:''
+    tags:['Grocery Store Find', 'Baking', 'Desserts', 'American', 'Lime', 'Key Lime Pie', 'Persian Lime', 'Pie', 'Meringue', 'Sweetened Condensed Milk', 'Sour Cream'], mainIngredients:['Limes', 'Sweetened Condensed Milk', 'Sour Cream', 'Eggs', 'Graham Crackers'], usualsCategory:''
   },
 
   {
     slug:'tom-kha-gai',
-    title:'Coconut Chicken Soup (Tom Kha Gai)',
+    title:'Tom Kha Gai (Coconut Chicken Soup)',
     source:'Internet Find',
     original:'TasteAtlas',
     originalUrl:'https://www.tasteatlas.com/',
@@ -924,10 +923,9 @@ It isn't a traditional Key Lime Pie, but it delivers all the creamy, tart, and s
     cuisine:'Thai',
     course:'Soups',
     courseDisplay:'Soups',
-    categories:['Soups'], mainIngredients:['Chicken','Coconut Milk','Galangal','Lemongrass','Mushrooms'],
-    dateAdded:'2026-10-08',
+    categories:['Soups'], dateAdded:'2026-10-08',
     timeStamp:'11:21 PM',
-    description:'TasteAtlas’s top chicken soup tested! A velvety Thai coconut broth infused with galangal, lemongrass, makrut lime, and gentle chili heat.',
+    description:'Authentic-style Thai Tom Kha Gai coconut chicken soup simmered with galangal, lemongrass, makrut lime leaves, mushrooms, fish sauce, and fresh lime.',
     story:`TasteAtlas had ranked Tom Kha Gai #1 on its list of the world’s best chicken soups. I was already familiar with Tom Yum, but somehow Tom Kha Gai had always stayed in the background for me.
 
 It sounded like a dream combination: creamy coconut milk, the bright citrus of makrut lime leaf and lemongrass, fresh lime acidity, and the gentle heat and peppery bite of chilies and galangal.
@@ -1041,13 +1039,12 @@ If the internet was calling it the world’s best chicken soup, I just had to fi
       'FREEZER':'Freezing may cause the coconut broth to separate and the mushrooms to soften. Stir well after reheating.',
       'REHEAT':'Reheat gently on the stovetop or in the microwave. Avoid bringing the soup to a hard boil.'
     },
-    tags:['Galangal','Makrut Lime Leaves','Lemongrass','Coconut Milk','Chicken'],
-    usualsCategory:''
+    tags:['Internet Find', 'Soups', 'Thai', 'Tom Kha Gai', 'Coconut Chicken Soup', 'Chicken', 'Coconut Milk', 'Galangal', 'Lemongrass', 'Makrut Lime Leaves', 'Mushrooms', 'Quick Dinner'],mainIngredients：['Chicken Thighs', 'Coconut Milk', 'Galangal', 'Lemongrass', 'Makrut Lime Leaves', 'Mushrooms']
   },
 
   {
     slug:'sweet-chili-peanut-chicken',
-    title:'Sweet Chili Peanut Chicken',
+    title:'rispy Sweet Chili Peanut Chicken (One-Pan Skillet)',
     source:'Travel',
     cuisine:'Thai',
     course:'Main Dishes',
@@ -1055,7 +1052,7 @@ If the internet was calling it the world’s best chicken soup, I just had to fi
     categories:['Main Dishes'],
     dateAdded:'2026-10-08',
     timeStamp:'10:15 PM',
-    description:'Crisp chicken thighs tossed in a homemade sweet chili, peanut butter, and garlic sauce inspired by street food in Thailand.',
+    description:'Quick 25-minute one-pan sweet chili peanut chicken with crispy cornstarch-coated chicken thighs tossed in a sweet, tangy, spicy peanut butter sauce.',
     story:`I first fell in love with the combination of sweet chili sauce and peanuts in Thailand. They were served alongside crispy Thai fish cakes (Tod Mun Pla), and honestly, I think I enjoyed the sauce just as much as the fish cakes, if not more.
 
 It was sweet, tangy, a little spicy, and had that nice crunch from the crushed peanuts. Such a simple combination, but I couldn't stop thinking about it even after I got back home.
@@ -1168,14 +1165,14 @@ And that's how this recipe came about. Sometimes, it's not the dish itself that 
       'FREEZER':'Freezing may reduce the coating’s crispness. If freezing, store the chicken and sauce separately.',
       'REHEAT':'Reheat in the oven or air fryer to restore some crispness. The microwave is convenient but will soften the coating.'
     },
-    tags:['Chicken','Peanut Butter','Sweet Chili','One-Pan','Weeknight Dinner'],
-    mainIngredients:['Chicken','Peanuts','Chili'],
+    tags:['Travel', 'Main Dishes', 'Thai', 'Chicken', 'Chicken Thighs', 'Peanut Butter', 'Peanuts', 'Sweet Chili', 'One-Pan', 'Quick Dinner', '25 Minutes'],
+    mainIngredients:['Chicken Thighs', 'Peanut Butter', 'Peanuts', 'Rice Vinegar', 'Sambal Oelek', 'Garlic', 'Ginger'],
     usualsCategory:''
   },
 {
   slug: 'moms-hamburg-steak',
-  title: 'Mom’s Hamburg Steak (Hambāgu)',
-  description: 'Japanese-style yoshoku comfort food. Juicy beef and pork patties coated in a rich, sweet-tangy homemade demi-glace sauce.',
+  title: 'Mom’s Japanese Hamburg Steak (Hambāgu with Demi-Glace Sauce)',
+  description: 'Juicy Japanese hamburg steak (hambāgu) made with a 6:4 beef and pork mix and simmered in a rich, sweet-savory ketchup, Worcestershire, and soy sauce glaze.',
   source: 'Memory',
   dish: 'Japanese Hamburg Steak',
   cuisine: 'Japanese',
@@ -1186,7 +1183,7 @@ And that's how this recipe came about. Sometimes, it's not the dish itself that 
   dateAdded: '2026-10-08',
   timeStamp: '1:15 AM',
 
-  story: `In Japan, hamburg steak is one of those dishes that feels like “haha no aji” (母の味) — literally, “the taste of mother.” It’s that familiar, nostalgic taste we associate with home and childhood.
+  story: `In Japan, hamburg steak (Hambāgu/ハンバーグ) is one of those dishes that feels like “haha no aji” (母の味) — literally, “the taste of mother.” It’s that familiar, nostalgic taste we associate with home and childhood.
 
 For me, hamburg steak is one of the dishes my mom used to make. When I was younger, I never really thought much about it. It was just hamburg steak — something that appeared on the dinner table.
 
@@ -1194,7 +1191,7 @@ But looking back, it’s actually not the easiest dish to make. You have to chop
 
 Maybe that’s what haha no aji really means. Not that every mom made the same dish, but that somewhere along the way, an ordinary meal becomes a taste you remember. And the hamburg steak you make for your own family might just become their favorite, the one they remember most.
 
-You might be more familiar with Salisbury steak, which is often served with a rich mushroom gravy. Japanese hamburg steak is a close cousin, but the biggest difference is the sauce: instead of mushroom gravy, it’s coated in a sweet, savory, and tangy Japanese-style demi-glace sauce made with ketchup, Worcestershire sauce, and soy sauce.
+You might be more familiar with Salisbury steak, which is often served with a rich mushroom gravy. Japanese hamburg steak is a close cousin, but the biggest difference is the sauce: instead of mushroom gravy, it’s coated in a sweet, savory, and tangy Japanese-style demi-glace sauce (デミグラスソース) made with ketchup, Worcestershire sauce, and soy sauce.
 
 The patty is soft and bouncy, with a golden crust on the outside and plenty of juicy, savory flavour in every bite!`,
 
@@ -1359,20 +1356,20 @@ The patty is soft and bouncy, with a golden crust on the outside and plenty of j
     'REHEAT': 'Reheat covered in a pan with a splash of water, or gently in the microwave.'
   },
 
-  tags: ['Memory', 'Japanese', 'Hamburg Steak', 'Ground Meat', 'Family Cooking', 'Demi-Glace Sauce'],
+  tags: ['Memory', 'Main Dishes', 'Japanese', 'Hamburg Steak', 'Hambagu', 'Ground Beef', 'Ground Pork', 'Ground Meat', 'Demi-Glace Sauce', 'Comfort Food', 'Freezer Friendly'],
   usualsCategory: ''
  },
   {
     slug: 'silky-cheesecake',
-    title: 'Silky Cheesecake',
-    description: 'Inspired by Haruki Murakami’s Norwegian Wood, this smooth, custard-like cheesecake balances rich cream cheese with a gentle sour cream tang.',
+    title: 'Silky Baked Cheesecake',
+    description: 'Smooth, silky baked cheesecake made with cream cheese, sour cream, and whipping cream in a water bath—inspired by Haruki Murakami’s Norwegian Wood.',
     source: 'Book',
     original: 'Norwegian Wood (1987) by Haruki Murakami',
-    dish: 'Cheesecake',
+    dish: 'Baked Cheesecake (Water-Bath Cream Cheese & Sour Cream)',
     cuisine: 'American',
     course: 'Baking',
     courseDisplay: 'Baking, Desserts',
-    mainIngredients: ['Cream Cheese', 'Sour Cream', 'Eggs', 'Whipping Cream', 'Lemon'],
+    mainIngredients: ['Cream Cheese', 'Sour Cream', 'Whipping Cream', 'Eggs', 'Lemon Juice', 'Cornstarch'],
     categories: ['Baking', 'Desserts'],
     dateAdded: '2026-10-10',
     timeStamp: '10:10 PM',
@@ -1508,16 +1505,16 @@ I may not know whether Midori would have chosen this one, but if cheesecake is y
       'FREEZER': 'Cheesecake can be frozen for longer storage. For the best texture, wrap individual slices tightly and place them in an airtight freezer-safe container. Use within 1 month for best quality. Thaw overnight in the refrigerator before serving. The texture may change slightly after freezing.',
       'REHEAT': 'Not applicable.'
     },
-    tags: ['cheesecake', 'baked cheesecake', 'creamy cheesecake', 'silky texture', 'cream cheese', 'water bath', 'make ahead dessert', 'Haruki Murakami', 'Norwegian Wood'],
+    tags:['Book', 'Baking', 'Desserts', 'American', 'Cheesecake', 'Baked Cheesecake', 'Creamy Cheesecake', 'Silky Cheesecake', 'Cream Cheese', 'Sour Cream', 'Water Bath', 'Make Ahead', 'Norwegian Wood', 'Haruki Murakami'],
     usualsCategory: ''
   },
   
   {
     slug: 'classic-pumpkin-pie',
     title: 'Classic Pumpkin Pie',
-    description: 'A Canadian Thanksgiving classic featuring a silky pumpkin filling and a custom warm autumn spice blend baked in a flaky butter crust.',
+    description: 'Classic Canadian & American pumpkin pie with a silky pumpkin purée custard, custom cinnamon-clove-nutmeg-ginger spice blend, and flaky butter crust.',
     source: 'Family & Tradition',
-    dish: 'Pumpkin Pie',
+    dish: 'Pumpkin Pie with Homemade Autumn Spice Blend & Butter Crust',
     cuisine: 'Canadian',
     cuisineSecondary: 'American',
     course: 'Baking',
@@ -1640,20 +1637,17 @@ details: [
       'REHEAT': 'Best chilled or at room temperature. For a warm slice, heat at 160°C / 325°F for 5–10 minutes.',
       'FREEZER': 'Freeze tightly wrapped individual slices for up to 1 month.'
     },
-    tags: ['Thanksgiving', 'Fall', 'Baking', 'Dessert', 'Pumpkin', 'Pie', 'Cinnamon', 'Make Ahead', 'Classic Pumpkin Pie'],
-    mainIngredients: ['Pumpkin', 'Pie', 'Eggs', 'Cream', 'Cinnamon'],
-    footerCuisine: 'Canadian · American',
-    footerCourse: 'Baking · Desserts',
-    footerMainIngredients: ['Pumpkin', 'Pie', 'Eggs', 'Cream', 'Cinnamon'],
+    tags: ['Family & Tradition', 'Baking', 'Desserts', 'Canadian', 'American', 'Thanksgiving', 'Fall', 'Pumpkin', 'Pumpkin Pie', 'Pie', 'Cinnamon', 'Pumpkin Pie Spice', 'Make Ahead'],
+    mainIngredients:['Pumpkin Purée', 'Brown Sugar', 'Eggs', 'Whole Milk', 'Whipping Cream', 'Cinnamon'],
     usualsCategory: ''
   },
   
   {
   slug: 'khai-yat-sai',
-  title: 'Thai Stuffed Omelette (Khai Yat Sai)',
-  description: 'A traditional Thai stuffed omelette wrapping savoury ground pork, tomato, and onion in a soft egg sheet with crushed peanuts.',
+  title: 'Khai Yat Sai (Thai Stuffed Omelette)',
+  description: 'Traditional Thai stuffed omelette (Khai Yat Sai) wrapping savory ground pork, tomato, onion, fish sauce, and oyster sauce in a soft egg sheet topped with peanuts.',
   source: 'Family & Tradition',
-  dish: 'Khai Yat Sai/ไข่ยัดไส้ ',
+  dish: 'Khai Yat Sai/ไข่ยัดไส้',
   cuisine: 'Thai',
   course: 'Sides',
   courseDisplay: 'Sides',
@@ -1813,40 +1807,14 @@ finePrint:{
       'FREEZER':'The cooked pork filling can be frozen in an airtight container for up to 1 month. Thaw overnight in the refrigerator and reheat thoroughly before serving.',
       'REHEAT':'Reheat the filling in a pan or microwave until piping hot. Prepare a fresh omelette and assemble just before serving.'
     },
-tags: [
-    'Thai',
-    'Thai Home Cooking',
-    'Stuffed Omelette',
-    'Eggs',
-    'Ground Pork','Ground Meat',
-    'Tomato',
-    'Family Meal',
-    'Easy Dinner',
-    'Comfort Food'
-  ],
-
-  mainIngredients: [
-    'Eggs',
-    'Ground Pork',
-    'Tomato',
-    'Onion'
-  ],
-
-  footerCuisine: 'Thai',
-  footerCourse: 'Sides',
-  footerMainIngredients: [
-    'Egg',
-    'Ground Pork',
-    'Tomato',
-    'Onion'
-  ],
-
-  usualsCategory: ''
+tags: ['Family & Tradition', 'Sides', 'Main Dishes', 'Thai', 'Khai Yat Sai', 'Stuffed Omelette', 'Omelette', 'Eggs', 'Ground Pork', 'Ground Meat', 'Tomato', 'Onion', 'Peanuts', 'Comfort Food'],
+mainIngredients:['Eggs', 'Ground Pork', 'Tomato', 'Onion', 'Fish Sauce', 'Oyster Sauce', 'Peanuts'],
+usualsCategory: ''
 },
 {
-  slug:'cowboy-bbq-sauce', title:'Cowboy BBQ Sauce', source:'The Usuals', cuisine:'American', course:'Sides', courseDisplay:'Sides', categories:['Sides'], dateAdded:'2026-11-04', timeStamp:'11:58 PM',
+  slug:'cowboy-bbq-sauce', title:'Homemade Cowboy BBQ Sauce (Smoky, Tangy & Sweet)', source:'The Usuals', cuisine:'American', course:'Sides', courseDisplay:'Sides', categories:['Sides'], dish:'Cowboy BBQ Sauce',dateAdded:'2026-11-04', timeStamp:'11:58 PM',
   isUsuals:true,usualsCategory:'SAUCES & DRESSINGS', foundInIntro:'Recipes that use this sauce...', hideRecipeTags:true,stepQuantityConversion:true,
-  description:'A quick, smoky, and tangy-sweet homemade BBQ sauce powered by apple cider vinegar, brown sugar, molasses, and smoked paprika.',
+  description:'Quick 5-minute homemade BBQ sauce made with ketchup, apple cider vinegar, brown sugar, molasses, smoked paprika, and cumin—great for grilling and meal prep.',
   usualIntro:`A go-to BBQ sauce we keep coming back to whenever we need a quick batch. Apple cider vinegar brings a bright tang, while brown sugar and molasses add a gentle sweetness. Smoked paprika and cumin give it a warm, smoky depth.
   
 It works beautifully with grilled meats, burgers, sandwiches, fries, and just about anything that could use a little BBQ goodness.
@@ -1910,13 +1878,13 @@ Keep a jar in the fridge, and you're always ready.`,
     }
   ],
 
-  stats:{prep:'5 mins',cook:'20 mins',total:'25 mins',serves:'About 1 cup',quiet:'⭐⭐⭐⭐☆'},
+  stats:{prep:'5 mins',cook:'5 mins',total:'10 mins',serves:'About 1 cup',quiet:'⭐⭐⭐⭐☆'},
 
   steps:[
     {number:'01',title:'EVERYTHING IN!',clock:'',paragraphs:[
         'Add {{qty:Ketchup}} ketchup, {{qty:Apple Cider Vinegar}} apple cider vinegar, {{qty:Water}} water, {{qty:Brown sugar}} brown sugar, {{qty:Molasses}} molasses, {{qty:Worcestershire sauce}} Worcestershire sauce, {{qty:Mustard powder}} mustard powder, {{qty:Ground cumin}} ground cumin, {{qty:Garlic powder}} garlic powder, {{qty:Onion powder}} onion powder, {{qty:Smoked paprika}} smoked paprika, {{qty:Black pepper}} black pepper, and {{qty:Salt}} salt to a small saucepan.',
         'Bring to a gentle simmer over low to medium-low heat.',
-        'Simmer for 15–20 minutes, stirring occasionally, until slightly thickened.',
+        'Simmer for 5-10 minutes, stirring occasionally, until slightly thickened.',
         'Let cool before using.'
       ],
       stepImages:[
@@ -1949,21 +1917,8 @@ Keep a jar in the fridge, and you're always ready.`,
     'REHEAT': 'Warm gently on the stovetop or in the microwave.'
   },
 
-  tags:[
-    'BBQ Sauce',
-    'Smoky',
-    'Tangy-Sweet',
-    'Ketchup',
-    'Molasses'
-  ],
-
-  mainIngredients:[
-    'Ketchup',
-    'Apple Cider Vinegar',
-    'Brown Sugar',
-    'Molasses',
-    'Smoked Paprika'
-  ]
+  tags:['The Usuals', 'Sauces & Dressings', 'Sides', 'American', 'BBQ Sauce', 'Homemade BBQ Sauce', 'Smoky', 'Tangy-Sweet', 'Ketchup', 'Molasses', 'Apple Cider Vinegar', 'Make Ahead'],
+  mainIngredients:['Ketchup', 'Apple Cider Vinegar', 'Brown Sugar', 'Molasses', 'Worcestershire Sauce', 'Smoked Paprika']
 },
   {
     slug:'lumberjack-cake',
@@ -1975,9 +1930,10 @@ Keep a jar in the fridge, and you're always ready.`,
     course:'Baking',
     courseDisplay:'Baking, Desserts',
     categories:['Baking','Desserts'],
+    dish:'Lumberjack Cake (Apple, Date & Caramelized Coconut Cake)',
     dateAdded:'2026-11-04',
     timeStamp:'10:20 PM',
-    description:'A soft apple and date cake topped with a golden, caramelized coconut crust. Rich, moist, and full of warm brown sugar flavour.',
+    description:'Moist Australian & New Zealand lumberjack cake packed with apples and dates and crowned with a golden, caramelized coconut topping.',
     heroImage:'images/recipes/lumberjack-cake/hero.jpg',
     recipeImage:'images/recipes/lumberjack-cake/recipe.jpg',
     usCupFractions:true,
@@ -2183,26 +2139,24 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
       'FREEZER':'Freeze individual slices in an airtight container for up to 2 months. Thaw overnight in the refrigerator.',
       'REHEAT':'Warm individual slices in a 300°F/150°C oven for 5–8 minutes or microwave briefly until warmed through. Overheating can dry out the coconut topping.'
     },
-    tags:[
-      'Australian', 'New Zealand', 'Kiwi', 'Cake', 'Apple', 'Dates', 'Coconut', 'Brown Sugar', 'Baking', 'Dessert', 'Afternoon Tea'
-    ],
-    mainIngredients:['Apples','Dates','Coconut','Brown Sugar','Butter'],
+    tags:['Book', 'Baking', 'Desserts', 'Australian', 'New Zealand', 'Cake', 'Apple Cake', 'Date Cake', 'Coconut Cake', 'Apples', 'Dates', 'Coconut', 'Brown Sugar', 'Afternoon Tea'],
+    mainIngredients:['Apples', 'Pitted Dates', 'Unsweetened Shredded Coconut', 'Butter', 'Brown Sugar', 'Flour'],
     usualsCategory:''
   },
   {
     slug:'beef-chili',
-    title:'Beef Chili',
+    title:'Hearty Beef Chili',
     source:'Restaurant',
     original:'Wendy’s',
     originalUrl:'https://www.wendys.com/blog/wendys-chili-101',
-    dish:'Chili',
+    dish:'Chili with Cocoa & Coffee Depth',
     cuisine:'American',
     course:'Main Dishes',
     courseDisplay:'Main Dishes',
     categories:['Main Dishes'],
     dateAdded:'2026-11-17',
     timeStamp:'10:45 PM',
-    description:'Inspired by Wendy’s beloved chili, this comforting classic gets a midnight twist with cocoa, coffee, and a bold blend of spices for a deeper, smokier flavour.',
+    description:'Comforting one-pot beef chili with kidney beans, tomatoes, corn, and a rich spice blend with cocoa, coffee, and chili powder—great for meal prep and leftovers.',
     heroImage:'images/recipes/beef-chili/hero.jpg',
     recipeImage:'images/recipes/beef-chili/recipe.jpg',
     usCupFractions:true,
@@ -2395,12 +2349,12 @@ A familiar classic, made for a midnight kitchen...☆彡`,
       'Make Ahead',
       'Leftovers'
     ],
-    mainIngredients:['Ground Beef','Kidney Beans','Tomatoes','Corn','Celery','Red Bell Pepper'],
+    mainIngredients:['Ground Beef', 'Kidney Beans', 'Crushed Tomatoes', 'Corn', 'Yellow Onion', 'Celery', 'Red Bell Pepper'],
     usualsCategory:''
   },
   {
     slug: 'syrniki-farmers-cheese-pancakes',
-    title: 'Farmer\'s Cheese Pancakes (Syrniki)',
+    title: 'Syrniki (Eastern European Farmer\’s Cheese / Twarog Pancakes)',
     source: 'Internet Find',
     dish: 'Syrniki / Syrnyky / Tvorozhniki',
     cuisine: 'Eastern European', cuisineSecondary:'Russian', cuisines: ['Ukraine'],
@@ -2409,7 +2363,7 @@ A familiar classic, made for a midnight kitchen...☆彡`,
     categories: ['Breakfast & Brunch', 'Snacks'],
     dateAdded: '2026-11-21',
     timeStamp: '11:26 PM',
-    description: 'Creamy, tender Eastern European cheese pancakes made with pressed cottage cheese (Twarog/Tvorog).',
+    description: 'Tender, creamy Eastern European syrniki pancakes made with pressed cottage cheese (twarog/tvorog), eggs, and minimal flour for sweet or savory toppings.',
     heroImage: 'images/recipes/syrniki-farmers-cheese-pancakes/hero.jpg',
     recipeImage: 'images/recipes/syrniki-farmers-cheese-pancakes/recipe.jpg',
     usCupFractions: true,
@@ -2510,35 +2464,22 @@ Try them with berries, jam, or honey and sour cream for a sweet breakfast, or go
       FREEZER: 'Freeze cooked and cooled Syrniki in a single layer, then transfer to a zip-top bag for up to 2 months.',
       REHEAT: 'Reheat in a skillet over low heat or in an air fryer until warmed through and lightly crisp.'
     },
-    tags: [
-      'twarog',
-      'tvorog',
-      'farmer\'s cheese',
-      'cottage cheese',
-      'pancakes',
-      'breakfast',
-      'brunch',
-      'snacks',
-      'eastern european',
-      'russian',
-      'ukrainian',
-      'belarusian'
-    ],
-    mainIngredients: ['cottage cheese', 'twarog', 'tvorog', 'eggs', 'all-purpose flour'],
+    tags: ['Internet Find', 'Breakfast & Brunch', 'Snacks', 'Eastern European', 'Russian', 'Ukrainian', 'Belarusian', 'Syrniki', 'Twarog', 'Tvorog', 'Farmers Cheese', 'Cottage Cheese', 'Pancakes'],
+    mainIngredients: ['Pressed Cottage Cheese, 'Twarog', 'Tvorog', 'Eggs', 'All-Purpose Flour', 'Sugar', 'Vanilla'],
     usualsCategory: ''
   },
   {
     slug: 'sichuan-kung-pao-chicken',
     title: 'Sichuan Kung Pao Chicken',
     source: 'Movie & TV',sourceSecondary:'Memory',
-    dish: 'Kung Pao Chicken / 宫保鸡丁',
+    dish: 'Kung Pao Chicken / 宫保鸡丁 with Numbing Huajiao, Chili & Peanuts',
     cuisine: 'Chinese',
     course: 'Main Dishes',
     courseDisplay: 'Main Dishes',
     categories: ['Main Dishes'],
     dateAdded: '2026-11-23',
     timeStamp: '12:32 AM',
-    description: 'From a childhood murder mystery to a late-night craving: making dangerously good Kung Pao Chicken loaded with numbing huajiao, red chilies, and peanuts.',
+    description: 'Quick 25-minute one-pan Sichuan kung pao chicken with tender chicken thighs, numbing Sichuan peppercorns (huajiao), fresh red chilies, Chinese black vinegar, and peanuts.',
     heroImage: 'images/recipes/sichuan-kung-pao-chicken/hero.jpg',
     recipeImage: 'images/recipes/sichuan-kung-pao-chicken/recipe.jpg',
     usCupFractions: true,
@@ -2724,13 +2665,13 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
       FREEZER: 'Freezing is possible, although the peanuts will lose their crunch and the sauce may change texture.',
       REHEAT: 'Reheat in a skillet over medium heat with a small splash of water to loosen the sauce. Add a few fresh roasted peanuts after reheating.'
     },
-    tags: ['Movie&TV', 'Memory', 'MainCourse', 'Chinese', 'Sichuan', 'SichuanPepper', 'Chicken', 'Thighs', 'Peanuts'],
-    mainIngredients: ['Chicken', 'Chicken Thighs', 'Sichuan Peppercorns', 'Fresh Red Chilies', 'Peanuts'],
+    tags: ['Movie & TV', 'Memory', 'Main Dishes', 'Chinese', 'Sichuan', 'Kung Pao Chicken', 'Sichuan Peppercorns', 'Huajiao', 'Chicken', 'Chicken Thighs', 'Peanuts', 'One-Pan', 'Spicy'],
+    mainIngredients:['Chicken Thighs', 'Sichuan Peppercorns (Huajiao)', 'Fresh Red Chilies', 'Roasted Peanuts', 'Chinese Black Vinegar', 'Soy Sauce'],
     usualsCategory: ''
   },
   {
     slug: 'tembleque',
-    title: 'Puerto Rican Coconut Pudding (Tembleque)',
+    title: 'Tembleque (Puerto Rican Vegan Coconut Pudding)',
     source: 'Family & Tradition',
     dish: 'Tembleque',
     cuisine: 'Puerto Rico',
@@ -2739,7 +2680,7 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
     categories: ['Desserts'],
     dateAdded: '2026-11-26',
     timeStamp: '10:09 PM',
-    description: 'An easy vegan Puerto Rican coconut pudding, traditionally enjoyed during Christmas and New Year\'s celebrations. This creamy dessert has a rich coconut flavour and a soft, wobbly texture.',
+    description: 'Easy make-ahead Puerto Rican coconut pudding (tembleque) that is naturally vegan, dairy-free, and gluten-free with a silky wobble and cinnamon finish.',
     heroImage: 'images/recipes/tembleque/hero.jpg',
     recipeImage: 'images/recipes/tembleque/recipe.jpg',
     usCupFractions: true,
@@ -2895,26 +2836,13 @@ If you're planning a Christmas party but don't have much time to prepare an elab
       FREEZER: 'Freezing is not recommended. The cornstarch pudding may become watery or grainy after thawing.',
       REHEAT: 'Not recommended. Tembleque is traditionally served cold.'
     },
-    tags: [
-      'Puerto Rico',
-      'Caribbean',
-      'Christmas',
-      'New Year',
-      'Holiday Dessert',
-      'Vegan',
-      'Dairy Free',
-      'Gluten Free',
-      'Coconut Pudding',
-      'Traditional Dessert',
-      'Make Ahead',
-      'Holiday Staples'
-    ],
-    mainIngredients: ['Coconut Milk', 'Cornstarch', 'Sugar', 'Cinnamon', 'Shredded Coconut'],
+    tags:['Family & Tradition', 'Desserts', 'Puerto Rico', 'Caribbean', 'Tembleque', 'Coconut Pudding', 'Vegan', 'Dairy Free', 'Gluten Free', 'Christmas', 'New Year', 'Holiday Dessert', 'Make Ahead', 'Holiday Staples'],
+    mainIngredients:['Coconut Milk', 'Cornstarch', 'Sugar', 'Cinnamon Stick', 'Ground Cinnamon', 'Shredded Coconut'],
     usualsCategory: ''
   },
   {
     slug: 'melktert',
-    title: 'South African Milk Tart (Melktert)',
+    title: 'Melktert (South African Custard Milk Tart with Cinnamon)',
     source: 'Family & Tradition',
     dish: 'Melktert',
     cuisine: 'South African',
@@ -2923,7 +2851,7 @@ If you're planning a Christmas party but don't have much time to prepare an elab
     categories: ['Desserts'],
     dateAdded: '2026-11-28',
     timeStamp: '10:52 PM',
-    description: 'A traditional South African milk tart with a buttery sweet crust and a smooth, creamy custard filling. Lightly sweetened and finished with a delicate dusting of cinnamon.',
+    description: 'Traditional South African milk tart (melktert) featuring a buttery sweet crust, smooth stovetop milk-and-egg custard, and a classic cinnamon dusting.',
     heroImage: 'images/recipes/melktert/hero.jpg',
     recipeImage: 'images/recipes/melktert/recipe.jpg',
     usCupFractions: true,
@@ -3105,25 +3033,16 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
       FREEZER: 'Freezing is not recommended. The custard may become watery or grainy after thawing, and the crust may lose its crisp texture.',
       REHEAT: 'Not recommended. Melktert is traditionally enjoyed chilled or at room temperature.'
     },
-    tags: [
-      'melktert',
-      'south african dessert',
-      'milk tart',
-      'traditional dessert',
-      'custard tart',
-      'cinnamon',
-      'homemade dessert',
-      'Holiday Staples'
-    ],
-    mainIngredients: ['milk', 'eggs', 'cornstarch', 'sugar', 'butter', 'cinnamon'],
+    tags: ['Family & Tradition', 'Desserts', 'South African', 'Melktert', 'Milk Tart', 'Custard Tart', 'Cinnamon', 'Homemade Dessert', 'Make Ahead', 'Holiday Staples'],
+    mainIngredients:['Whole Milk', 'Eggs', 'Cornstarch', 'Sugar', 'Butter', 'All-Purpose Flour', 'Icing Sugar', 'Cinnamon'],
     usualsCategory: ''
   },
   {
     slug: 'brown-butter-maple-pecan-pie',
-    title: 'Brown Butter Maple Pecan Pie',
+    title: 'Brown Butter Maple Pecan Pie Without Corn Syrup',
     source: 'Midnight Experiment',
     sourceSecondary: 'Family & Tradition',
-    dish: 'Pecan Pie without Corn Syrup',
+    dish: 'Maple Pecan Pie Without Corn Syrup (Brown Butter & Toasted Pecans)',
     cuisine: 'American',
     cuisineSecondary: 'Canadian',
     course: 'Baking',
@@ -3131,7 +3050,7 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
     categories: ['Baking', 'Desserts'],
     dateAdded: '2026-11-29',
     timeStamp: '12:43 AM',
-    description: 'A rich pecan pie without corn syrup, featuring toasted pecans, nutty brown butter, and the deep sweetness of maple syrup in a buttery homemade crust.',
+    description: 'Rich maple pecan pie made without corn syrup, combining nutty brown butter, pure maple syrup, brown sugar, and toasted pecans in a flaky pie crust.',
     heroImage: 'images/recipes/brown-butter-maple-pecan-pie/hero.jpg',
     recipeImage: 'images/recipes/brown-butter-maple-pecan-pie/recipe.jpg',
     usesUsual:'building-block-pie-crust',
@@ -3364,19 +3283,8 @@ I hope you'll enjoy this little twist as much as I do!`,
       FREEZER: 'Freeze tightly wrapped slices for up to 2 months. Thaw overnight in the refrigerator.',
       REHEAT: 'Warm individual slices in a 150°C / 300°F oven for about 8–10 minutes.'
     },
-    tags: [
-      'pecan pie',
-      'maple',
-      'brown butter',
-      'homemade pie',
-      'American dessert',
-      'holiday baking',
-      'Thanksgiving dessert',
-      'Christmas dessert',
-      'corn syrup free',
-      'Holiday Staples'
-    ],
-    mainIngredients: ['pecans', 'maple syrup', 'brown butter', 'brown sugar', 'eggs'],
+    tags:['Midnight Experiment', 'Family & Tradition', 'Baking', 'Desserts', 'American', 'Canadian', 'Pecan Pie', 'Maple Pecan Pie', 'No Corn Syrup', 'Corn Syrup Free', 'Brown Butter', 'Maple Syrup', 'Pecans', 'Thanksgiving', 'Christmas', 'Holiday Staples'],
+    mainIngredients:['Pecans', 'Maple Syrup', 'Unsalted Butter', 'Light Brown Sugar', 'Eggs', 'Cornstarch'],
     usualsCategory: ''
   }
 ];
