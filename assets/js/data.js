@@ -2466,7 +2466,7 @@ Try them with berries, jam, or honey and sour cream for a sweet breakfast, or go
       REHEAT: 'Reheat in a skillet over low heat or in an air fryer until warmed through and lightly crisp.'
     },
     tags: ['Internet Find', 'Breakfast & Brunch', 'Snacks', 'Eastern European', 'Russian', 'Ukrainian', 'Belarusian', 'Syrniki', 'Twarog', 'Tvorog', 'Farmers Cheese', 'Cottage Cheese', 'Pancakes'],
-    mainIngredients:['Pressed Cottage Cheese, 'Twarog', 'Tvorog', 'Eggs', 'All-Purpose Flour', 'Sugar', 'Vanilla'],
+    mainIngredients:['Pressed Cottage Cheese', 'Twarog', 'Tvorog', 'Eggs', 'All-Purpose Flour', 'Sugar', 'Vanilla'],
     usualsCategory: ''
   },
   {
