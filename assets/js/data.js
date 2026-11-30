@@ -1045,7 +1045,7 @@ If the internet was calling it the world’s best chicken soup, I just had to fi
 
   {
     slug:'sweet-chili-peanut-chicken',
-    title:'rispy Sweet Chili Peanut Chicken (One-Pan Skillet)',
+    title:'Crispy Sweet Chili Peanut Chicken (One-Pan Skillet)',
     source:'Travel',
     cuisine:'Thai',
     course:'Main Dishes',
