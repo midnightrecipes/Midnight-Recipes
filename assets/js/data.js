@@ -1039,7 +1039,8 @@ If the internet was calling it the world’s best chicken soup, I just had to fi
       'FREEZER':'Freezing may cause the coconut broth to separate and the mushrooms to soften. Stir well after reheating.',
       'REHEAT':'Reheat gently on the stovetop or in the microwave. Avoid bringing the soup to a hard boil.'
     },
-    tags:['Internet Find', 'Soups', 'Thai', 'Tom Kha Gai', 'Coconut Chicken Soup', 'Chicken', 'Coconut Milk', 'Galangal', 'Lemongrass', 'Makrut Lime Leaves', 'Mushrooms', 'Quick Dinner'],mainIngredients：['Chicken Thighs', 'Coconut Milk', 'Galangal', 'Lemongrass', 'Makrut Lime Leaves', 'Mushrooms']
+    tags:['Internet Find', 'Soups', 'Thai', 'Tom Kha Gai', 'Coconut Chicken Soup', 'Chicken', 'Coconut Milk', 'Galangal', 'Lemongrass', 'Makrut Lime Leaves', 'Mushrooms', 'Quick Dinner'],mainIngredients：['Chicken Thighs', 'Coconut Milk', 'Galangal', 'Lemongrass', 'Makrut Lime Leaves', 'Mushrooms'],
+    usualsCategory: ''
   },
 
   {
