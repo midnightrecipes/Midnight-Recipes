@@ -1109,7 +1109,7 @@ And that's how this recipe came about. Sometimes, it's not the dish itself that 
       {amount:3,unit:'g',imperialAmount:0.5,imperialUnit:'tsp',item:'Salt'},
       {amount:1,unit:'g',imperialAmount:0.25,imperialUnit:'tsp',item:'Black Pepper'},
       {amount:30,unit:'ml',imperialAmount:2,imperialUnit:'tbsp',item:'Neutral Oil, for Pan-Frying'},
-      {group:'SWEET CHILL PEANUT SAUCE'},
+      {group:'SWEET CHILI PEANUT SAUCE'},
       {amount:32,unit:'g',imperialAmount:2,imperialUnit:'tbsp',item:'100% Peanut Butter'},
       {amount:45,unit:'ml',imperialAmount:3,imperialUnit:'tbsp',item:'Water'},
       {amount:30,unit:'ml',imperialAmount:2,imperialUnit:'tbsp',item:'Rice Vinegar'},
@@ -1137,7 +1137,7 @@ And that's how this recipe came about. Sometimes, it's not the dish itself that 
       {number:'02',title:'BUILD THE SAUCE',clock:'10:25 PM',paragraphs:[
         'Reduce the heat to medium-low.',
         'Add the {{qty:Sambal Oelek}} sambal oelek, {{qty:Garlic, Finely Grated}} garlic, and {{qty:Fresh Ginger, Finely Grated}} fresh ginger to the skillet. Sauté for 20–30 seconds, stirring gently. Do not let the garlic burn.',
-        'Add the {{qty:100% Peanut Butter}} peanut butter, {{qty:Water}} water, {{qty:Rice Vinegar}} rice vinegar, {{qty:Granulated Sugar}} granulated sugar, {{qty:Soy Sauce}} soy sauce, and {{qty:Sweet Chili Peanut Sauce::Salt, or to taste}} salt.',
+        'Add the {{qty:100% Peanut Butter}} peanut butter, {{qty:Water}} water, {{qty:Rice Vinegar}} rice vinegar, {{qty:Granulated Sugar}} granulated sugar, {{qty:Soy Sauce}} soy sauce, and {{qty:SWEET CHILI PEANUT SAUCE::Salt, or to taste}} salt.',
         'Stir for 1–2 minutes until the sauce becomes smooth and glossy.',
         'Stir in the {{qty:Sesame Oil}} sesame oil.',
         'Taste and adjust the seasoning. Add a little more salt only if needed. If the sauce is too thick, add water a teaspoon at a time.'
