@@ -70,7 +70,7 @@ The real secret here... Just use a dark chocolate that you’d happily eat strai
   }
 ],
    ingredients:[
-      {group:'CRUST'},{amount:200,unit:'g',imperialAmount:1.6,imperialUnit:'cup',item:'Graham crackers, finely crushed'},
+      {group:'GRAHAM CRACKER CRUST'},{amount:200,unit:'g',imperialAmount:1.6,imperialUnit:'cup',item:'Graham crackers, finely crushed'},
       {amount:76,unit:'g',imperialAmount:0.33,imperialUnit:'cup',item:'Unsalted butter, melted'},
       {group:'CHOCOLATE FILLING'},
       {amount:150,unit:'g',imperialAmount:1,imperialUnit:'cup',item:'Dark chocolate, chopped'},
@@ -91,10 +91,10 @@ The real secret here... Just use a dark chocolate that you’d happily eat strai
     steps:[
       {number:'01',title:'CRUSH IT DOWN',clock:'11:20 PM',paragraphs:[
         'Preheat your oven to 175°C / 350°F.',
-        'Crush {{qty:CRUST::Graham crackers, finely crushed}} graham crackers finely.',
+        'Crush {{qty:GRAHAM CRACKER CRUST::Graham crackers, finely crushed}} graham crackers finely.',
         '**Food Processor (Fastest):** Pulse for about 30 seconds.',
         '**Quiet Mode:** Seal in a zip-top bag and roll with a rolling pin—perfect for late-night baking.',
-        'Add {{qty:CRUST::Unsalted butter, melted}} melted butter to the crushed graham crackers and mix until the crumbs are evenly coated.',
+        'Add {{qty:GRAHAM CRACKER CRUST::Unsalted butter, melted}} melted butter to the crushed graham crackers and mix until the crumbs are evenly coated.',
         'Press the crumb mixture firmly into a 9 inch / 23 cm pie dish using the flat bottom of a cup.',
         'Bake for 8–10 minutes. Let it cool.'
       ],stepNote:'**Midnight Shortcut:** Skip baking and freeze the crust while you make the filling.',stepImages:['images/recipes/chocolate-cream-comfort-pie/step-01-01.jpg','images/recipes/chocolate-cream-comfort-pie/step-01-02.jpg','images/recipes/chocolate-cream-comfort-pie/step-01-03.jpg']},
@@ -1103,13 +1103,13 @@ And that's how this recipe came about. Sometimes, it's not the dish itself that 
   }
 ],
     ingredients:[
-      {group:'Chicken'},
+      {group:'CRISPY CHICKEN'},
       {amount:454,unit:'g',imperialAmount:1,imperialUnit:'lb',item:'Chicken Thighs, Cut Into Bite-Sized Pieces'},
       {amount:24,unit:'g',imperialAmount:3,imperialUnit:'tbsp',item:'Cornstarch'},
       {amount:3,unit:'g',imperialAmount:0.5,imperialUnit:'tsp',item:'Salt'},
       {amount:1,unit:'g',imperialAmount:0.25,imperialUnit:'tsp',item:'Black Pepper'},
       {amount:30,unit:'ml',imperialAmount:2,imperialUnit:'tbsp',item:'Neutral Oil, for Pan-Frying'},
-      {group:'Sweet Chili Peanut Sauce'},
+      {group:'SWEET CHILL PEANUT SAUCE'},
       {amount:32,unit:'g',imperialAmount:2,imperialUnit:'tbsp',item:'100% Peanut Butter'},
       {amount:45,unit:'ml',imperialAmount:3,imperialUnit:'tbsp',item:'Water'},
       {amount:30,unit:'ml',imperialAmount:2,imperialUnit:'tbsp',item:'Rice Vinegar'},
@@ -1120,7 +1120,7 @@ And that's how this recipe came about. Sometimes, it's not the dish itself that 
       {amount:5,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Fresh Ginger, Finely Grated'},
       {amount:5,unit:'ml',imperialAmount:1,imperialUnit:'tsp',item:'Sesame Oil'},
       {amount:1.5,unit:'g',imperialAmount:0.125,imperialUnit:'tsp',item:'Salt, or to taste'},
-      {group:'Garnish'},
+      {group:'GARNISH'},
       {unit:'',item:'Roasted Peanuts, Roughly Crushed'},
       {unit:'',item:'Fresh Cilantro, Chopped'},
       {unit:'',item:'1–2 Lime Wedges'}
@@ -1129,7 +1129,7 @@ And that's how this recipe came about. Sometimes, it's not the dish itself that 
     steps:[
       {number:'01',title:'CRISP THE CHICKEN',clock:'10:15 PM',paragraphs:[
         'Pat the {{qty:Chicken Thighs, Cut Into Bite-Sized Pieces}} chicken thighs dry and cut them into bite-sized pieces.',
-        'Toss the chicken with the {{qty:Chicken::Cornstarch}} cornstarch, {{qty:Chicken::Salt}} salt, and {{qty:Black Pepper}} black pepper until evenly coated.',
+        'Toss the chicken with the {{qty:CRISPY CHICKEN::Cornstarch}} cornstarch, {{qty:CRISPY CHICKEN::Salt}} salt, and {{qty:Black Pepper}} black pepper until evenly coated.',
         'Heat the {{qty:Neutral Oil, for Pan-Frying}} neutral oil in a large skillet over medium-high heat.',
         'Arrange the chicken in a single layer. Cook for 3–4 minutes per side until golden and crisp. Work in batches if needed.',
         'Transfer the chicken to a plate, leaving about 1–2 teaspoons of oil in the skillet.'
@@ -2226,7 +2226,7 @@ A familiar classic, made for a midnight kitchen...☆彡`,
         imperialMinUnit:'tsp',
         imperialMaxUnit:'tsp',
         item:'Fresh lime juice'},
-      {group:'FOR SERVING'},
+      {group:'TO SERVE'},
       {unit:'',item:'Shredded cheddar cheese'},
       {unit:'',item:'Sour cream'},
       {unit:'',item:'Green onions, sliced'},
@@ -2918,14 +2918,14 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
       }
     ],
     ingredients: [
-      { group: 'THE SWEET CRUST' },
+      { group: 'SWEET CRUST' },
       { amount: 180, unit: 'g', imperialAmount: 1.5, imperialUnit: 'cup', item: 'All-purpose flour' },
       { amount: 40, unit: 'g', imperialAmount: 0.31, imperialUnit: 'cup', item: 'Icing sugar' },
       { amount: 2.5, unit: 'g', imperialAmount: 3/8, imperialUnit: 'tsp', item: 'Salt' },
       { amount: 113, unit: 'g', imperialAmount: 0.5, imperialUnit: 'cup', item: 'Unsalted butter, cold' },
       { amount: 18, unit: 'g', imperialAmount: 1, imperialUnit: 'large', item: 'Egg yolk' },
       { amount: 15, unit: 'ml', imperialAmount: 1, imperialUnit: 'tbsp', item: 'Cold water' },
-      { group: 'THE MILK CUSTARD' },
+      { group: 'MILK CUSTARD' },
       { amount: 500, unit: 'ml', imperialAmount: 2, imperialUnit: 'cup', item: 'Whole milk' },
       { amount: 23, unit: 'g', imperialAmount: 3, imperialUnit: 'tbsp', item: 'Cornstarch' },
       { amount: 63, unit: 'g', imperialAmount: 5, imperialUnit: 'tbsp', item: 'Sugar' },
@@ -2943,9 +2943,9 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
         clock: '10:52 PM',
         paragraphs: [
           'Preheat the oven to 175°C / 350°F.',
-          'Combine {{qty:THE SWEET CRUST::All-purpose flour}} all-purpose flour, {{qty:THE SWEET CRUST::Icing sugar}} icing sugar, and {{qty:THE SWEET CRUST::Salt}} salt in a large bowl.',
-          'Cut {{qty:THE SWEET CRUST::Unsalted butter, cold}}  cold butter into small cubes and work it into the flour mixture until it resembles coarse crumbs.',
-          'Add {{qty:THE SWEET CRUST::Egg yolk}}  egg yolk and {{qty:THE SWEET CRUST::Cold water}} cold water. Mix until the dough starts to come together.',
+          'Combine {{qty:SWEET CRUST::All-purpose flour}} all-purpose flour, {{qty:SWEET CRUST::Icing sugar}} icing sugar, and {{qty:SWEET CRUST::Salt}} salt in a large bowl.',
+          'Cut {{qty:SWEET CRUST::Unsalted butter, cold}}  cold butter into small cubes and work it into the flour mixture until it resembles coarse crumbs.',
+          'Add {{qty:SWEET CRUST::Egg yolk}}  egg yolk and {{qty:SWEET CRUST::Cold water}} cold water. Mix until the dough starts to come together.',
           'Add more cold water, a little at a time, only if needed.',
           'Shape into a flat disc, wrap, and refrigerate until firm for about 30 mins.'
         ],
@@ -2978,9 +2978,9 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
         title: 'PREPARE THE CUSTARD BASE',
         clock: '11:47 PM',
         paragraphs: [
-          'In a mixing bowl, combine {{qty:THE MILK CUSTARD::Sugar}} sugar, {{qty:THE MILK CUSTARD::Cornstarch}} cornstarch, and {{qty:THE MILK CUSTARD::Salt}} salt.',
-          'Add {{qty:THE MILK CUSTARD::Eggs}} eggs and whisk until smooth and completely lump-free.',
-          'Meanwhile, heat {{qty:THE MILK CUSTARD::Whole milk}} milk in a saucepan over medium heat until steaming, with small bubbles forming around the edges. Do not boil.'
+          'In a mixing bowl, combine {{qty:MILK CUSTARD::Sugar}} sugar, {{qty:MILK CUSTARD::Cornstarch}} cornstarch, and {{qty:MILK CUSTARD::Salt}} salt.',
+          'Add {{qty:MILK CUSTARD::Eggs}} eggs and whisk until smooth and completely lump-free.',
+          'Meanwhile, heat {{qty:MILK CUSTARD::Whole milk}} milk in a saucepan over medium heat until steaming, with small bubbles forming around the edges. Do not boil.'
         ],
         stepImages: [
           'images/recipes/melktert/step-03-01.jpg',
@@ -2997,7 +2997,7 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
           'Return the mixture to the saucepan and cook over medium-low heat, whisking constantly and scraping the bottom and corners.',
           'Once the custard thickens and large bubbles appear, continue cooking for another minute while whisking.',
           'Remove from the heat.',
-          'Add {{qty:THE MILK CUSTARD::Unsalted butter}} butter and {{qty:THE MILK CUSTARD::Vanilla extract}} vanilla, then whisk until smooth and glossy.'
+          'Add {{qty:MILK CUSTARD::Unsalted butter}} butter and {{qty:MILK CUSTARD::Vanilla extract}} vanilla, then whisk until smooth and glossy.'
         ],
         stepImages: ['images/recipes/melktert/step-04-01.jpg', 'images/recipes/melktert/step-04-02.jpg','images/recipes/melktert/step-04-03.jpg','images/recipes/melktert/step-04-04.jpg']
       },
