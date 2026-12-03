@@ -3407,7 +3407,7 @@ Let me know how close I got if you have tried their authentic menu!`,
     ],
     ingredients: [
       { group: 'CHICKEN FILLING' },
-      { amount: 454, unit: '', imperialAmount: 1, imperialUnit: 'lb', item: 'Ground Chicken' },
+      { amount: 454, unit: 'g', imperialAmount: 1, imperialUnit: 'lb', item: 'Ground Chicken' },
       { amount: 100, unit: 'g', imperialAmount: 1, imperialUnit: 'cup', item: 'Shiitake mushrooms, finely diced' },
       { amount: 115, unit: 'g', imperialAmount: 0.5, imperialUnit: 'cup', item: 'Water chestnuts, drained and diced' },
       { amount: 70, unit: 'g', imperialAmount: 0.5, imperialUnit: 'medium', item: 'Yellow onion, finely diced' },
@@ -3502,7 +3502,7 @@ Let me know how close I got if you have tried their authentic menu!`,
       },
       {
         number: '06',
-        title: 'WRAP WITH ROMAINE LETTUCE AND SERVE',
+        title: 'WRAP IN ROMAINE LETTUCE AND SERVE',
         clock: '09:30 PM',
         paragraphs: [
           'Carefully separate the leaves from {{qty:TO SERVE::Romaine lettuce}} romaine lettuce, wash under cold running water, and dry thoroughly.',
