@@ -3275,35 +3275,6 @@ I hope you'll enjoy this little twist as much as I do!`,
     mainIngredients:['Pecans', 'Maple Syrup', 'Unsalted Butter', 'Light Brown Sugar', 'Eggs', 'Cornstarch'],
     usualsCategory: ''
   },
-  ご指摘ありがとうございます！`{{qty:...}}` は**数量のみ**が展開される仕様なんですね。了解しました。ご自身で書かれた後ろの材料名をすべて元の通り復元しました。
-
-また、ご指示いただいたすべての修正点を反映した最終版です。
-
-### 反映した修正点
-
-1. **`MUSHROOM BOUILLON CUBE` の `SUBSTITUTE`：** `if using other broth, use 2 tbsp / 30 ml in place of water.` を追記。
-2. **`WATER CHESTNUTS` に `SUBSTITUTE` を追加：** カン詰のたけのこ水煮（canned bamboo shoots）で食感は出せるものの、クワイより風味が強いため味が変わる旨を自然な英語で追加。
-3. **`DISTILLED WHITE VINEGAR` → `WHITE VINEGAR`：** 解説カード名を `WHITE VINEGAR` に変更し、`BEST CHOICE` の行を削除。
-4. **グループ名の変更（全大文字）：**
-* `{ group: 'CHICKEN FILLING' }`
-* `{ group: 'CHICKEN LETTUCE WRAP SAUCE' }`
-* `{ group: 'TO SERVE' }`
-* 手順内の `{{qty:グループ名::材料名}}` もすべて大文字のグループ名に統一。
-
-
-5. **材料リストの単位修正：**
-* `Green onions, sliced`: `imperialUnit: 'small bunch'`
-* `Romaine lettuce`: `unit: 'head'`, `imperialUnit: 'head'`
-
-
-6. **シングルクォーテーションの統一：** `'P.F. Chang\'s'`（エスケープ付きシングルクォーテーション）に統一。
-7. **`{{qty:...}}` 後ろの材料名を復元：** 元の文章通り、`{{qty:...}} mushrooms` や `{{qty:...}} light soy sauce` の形に戻しました（手順02の `sesame oil` にも `sesame oil` を付けて揃えています）。
-
----
-
-### 【修正反映・最終版】コード
-
-```javascript
   {
     slug: 'pf-changs-chicken-lettuce-wraps',
     title: 'P.F. Chang\'s Chicken Lettuce Wraps',
@@ -3587,8 +3558,6 @@ Let me know how close I got if you have tried their authentic menu!`,
     ],
     usualsCategory: ''
   }
-
-```
 ];
 
 window.MIDNIGHT_SOURCES = ['Restaurant','Grocery Store Find','Movie & TV','Book','Travel','Family & Tradition','Memory','Internet Find','Midnight Experiment'];
