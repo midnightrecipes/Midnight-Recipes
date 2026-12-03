@@ -32,8 +32,7 @@ The real secret here... Just use a dark chocolate that you’d happily eat strai
     tag: "THE CRUST FOUNDATION",
     details: [["Why It Matters", "Creates a lightly sweet, crisp crust that balances the rich chocolate filling."],
       ["Baked vs. Unbaked", "Baking helps the crust stay crisp, even after chilling overnight. An unbaked crust saves time but tends to be softer and more moist. If making the pie ahead, baking is worth the extra few minutes."],
-      ["Substitute", "Digestive biscuits, chocolate wafers, Oreo-style cookies, or a store-bought pie crust."],
-      ["Midnight Fix", "For Oreo-style cookies, remove the filling first and adjust the butter as needed. The cookies already contain fat and sugar, so you may need less butter."]
+      ["Substitute", "Digestive biscuits, chocolate wafers, Oreo-style cookies, or a store-bought pie crust. If using Oreo-style cookies, remove the filling first and adjust the butter as needed. The cookies already contain fat and sugar, so you may need less butter."]
     ]
   },
   {
@@ -509,8 +508,7 @@ ingredientFile:[
     tag:'THE CRUST FOUNDATION',
     details:[
       ['Flavour','A crisp, spiced crumb crust featuring cinnamon, ginger, and nutmeg that beautifully balances the rich, sweet banana filling.'],
-      ['Substitute','Biscoff cookies or graham crackers.'],
-      ['Midnight Fix','If using Biscoff, skip the cinnamon, ginger, and nutmeg. Simply combine the crumbs with melted butter.'],
+      ['Substitute','Biscoff cookies or graham crackers. If using Biscoff, skip the cinnamon, ginger, and nutmeg. Simply combine the crumbs with melted butter.'],
       ['Crust Technique','Baking the crust for 8–10 minutes helps set its structure, preventing it from becoming soggy under the rich custard and fresh bananas.']
     ]
   },
@@ -1542,10 +1540,9 @@ I may not know whether Midori would have chosen this one, but if cheesecake is y
         tag: 'THE VELVETY BASE',
         details: [
           ['FLAVOUR', 'Earthy, mellow, and mildly sweet; it gives the filling its signature pumpkin flavour and creamy body.'],
-          ['BEST CHOICE', 'In Toronto/Canada, you’ll mostly find E.D. Smith “100% Pure Pumpkin” (make sure it says Pure, not Pumpkin Pie Mix!).'],
+          ['BEST CHOICE', 'In Toronto/Canada, you’ll mostly find E.D. Smith “100% Pure Pumpkin” (make sure it says Pure, not Pumpkin Pie Mix, which already contains sweeteners and spices.!).'],
           ['SUBSTITUTE', 'The same amount of steamed and puréed Kabocha squash or sweet potatoes. Avoid butternut squash, as its higher water content can make the filling too loose.'],
-          ['STORAGE', 'Freeze extra purée in airtight containers or Ziploc bags for up to 3 months.'],
-          ['MIDNIGHT FIX', 'Use pure pumpkin purée, not pumpkin pie mix, which already contains sweeteners and spices. If the purée seems unusually watery, drain it briefly before measuring so the filling is less likely to turn loose.']
+          ['STORAGE', 'Freeze extra purée in airtight containers or Ziploc bags for up to 3 months.']
         ]
       },
       {
@@ -2539,8 +2536,7 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
             'Dried chili flakes can be used instead. Start with ½ teaspoon and adjust to taste, as the heat level varies between brands.'
           ],
           [
-            'Midnight Fix',
-            'Remove the seeds for a milder result, or leave them in for extra heat. Briefly stir-fry the chilies with the aromatics to release their fragrance without burning them.'
+            'Midnight Fix', 'Remove the seeds for a milder result, or leave them in for extra heat. Briefly stir-fry the chilies with the aromatics to release their fragrance without burning them.'
           ]
         ]
       },
@@ -2550,18 +2546,9 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
         details: [
           ['Flavour', 'Mellow, tangy, slightly malty, with a subtle sweetness.'],
           ['Best Choice', 'Chinkiang vinegar (镇江香醋), a popular variety of Chinese black vinegar.'],
-          [
-            'Why Here',
-            'Its rounded acidity cuts through the richness of the chicken and peanuts while balancing the soy sauce and sugar.'
-          ],
-          [
-            'Substitute',
-            'Unseasoned rice vinegar can work, although it has a cleaner and lighter acidity.'
-          ],
-          [
-            'Midnight Fix For the sour tooth',
-            'I personally enjoy a little extra tang. Start with 1 tablespoon and add up to another teaspoon if you prefer a sharper, more pronounced acidity. Taste as you go to keep the sauce balanced.'
-          ]
+          ['Why Here','Its rounded acidity cuts through the richness of the chicken and peanuts while balancing the soy sauce and sugar.'],
+          ['Substitute','Unseasoned rice vinegar can work, although it has a cleaner and lighter acidity.'],
+          ['Midnight Fix For the sour tooth','I personally enjoy a little extra tang. Start with 1 tablespoon and add up to another teaspoon if you prefer a sharper, more pronounced acidity. Taste as you go to keep the sauce balanced.']
         ]
       },
       {
@@ -3287,7 +3274,321 @@ I hope you'll enjoy this little twist as much as I do!`,
     tags:['Midnight Experiment', 'Family & Tradition', 'Baking', 'Desserts', 'American', 'Canadian', 'Pecan Pie', 'Maple Pecan Pie', 'No Corn Syrup', 'Corn Syrup Free', 'Brown Butter', 'Maple Syrup', 'Pecans', 'Thanksgiving', 'Christmas', 'Holiday Staples'],
     mainIngredients:['Pecans', 'Maple Syrup', 'Unsalted Butter', 'Light Brown Sugar', 'Eggs', 'Cornstarch'],
     usualsCategory: ''
+  },
+  ご指摘ありがとうございます！`{{qty:...}}` は**数量のみ**が展開される仕様なんですね。了解しました。ご自身で書かれた後ろの材料名をすべて元の通り復元しました。
+
+また、ご指示いただいたすべての修正点を反映した最終版です。
+
+### 反映した修正点
+
+1. **`MUSHROOM BOUILLON CUBE` の `SUBSTITUTE`：** `if using other broth, use 2 tbsp / 30 ml in place of water.` を追記。
+2. **`WATER CHESTNUTS` に `SUBSTITUTE` を追加：** カン詰のたけのこ水煮（canned bamboo shoots）で食感は出せるものの、クワイより風味が強いため味が変わる旨を自然な英語で追加。
+3. **`DISTILLED WHITE VINEGAR` → `WHITE VINEGAR`：** 解説カード名を `WHITE VINEGAR` に変更し、`BEST CHOICE` の行を削除。
+4. **グループ名の変更（全大文字）：**
+* `{ group: 'CHICKEN FILLING' }`
+* `{ group: 'CHICKEN LETTUCE WRAP SAUCE' }`
+* `{ group: 'TO SERVE' }`
+* 手順内の `{{qty:グループ名::材料名}}` もすべて大文字のグループ名に統一。
+
+
+5. **材料リストの単位修正：**
+* `Green onions, sliced`: `imperialUnit: 'small bunch'`
+* `Romaine lettuce`: `unit: 'head'`, `imperialUnit: 'head'`
+
+
+6. **シングルクォーテーションの統一：** `'P.F. Chang\'s'`（エスケープ付きシングルクォーテーション）に統一。
+7. **`{{qty:...}}` 後ろの材料名を復元：** 元の文章通り、`{{qty:...}} mushrooms` や `{{qty:...}} light soy sauce` の形に戻しました（手順02の `sesame oil` にも `sesame oil` を付けて揃えています）。
+
+---
+
+### 【修正反映・最終版】コード
+
+```javascript
+  {
+    slug: 'pf-changs-chicken-lettuce-wraps',
+    title: 'P.F. Chang\'s Chicken Lettuce Wraps',
+    source: 'Restaurant',
+    original: 'P.F. Chang\'s',
+    dish: 'Chang\'s Chicken Lettuce Wraps',
+    cuisine: 'American',
+    cuisineSecondary: 'Chinese',
+    course: 'Appetizers',
+    courseDisplay: 'Appetizers, Main Dishes',
+    categories: ['Appetizers', 'Main Dishes'],
+    dateAdded: '2026-12-02',
+    timeStamp: '9:01 PM',
+    description: 'Savory, glossy minced chicken sautéed with shiitake mushrooms and crunchy water chestnuts in a deeply flavoured, dark umami glaze, served in crisp chilled romaine lettuce cups.',
+    heroImage: 'images/recipes/pf-changs-chicken-lettuce-wraps/hero.jpg',
+    recipeImage: 'images/recipes/pf-changs-chicken-lettuce-wraps/recipe.jpg',
+    usCupFractions: true,
+    stepQuantityConversion: true,
+    story: `One day, I was watching my favorite YouTuber's vlog visiting N.Y.C. During her trip, she visited P.F. Chang's several times. She shared their Chicken Lettuce Wraps with her friend the first time, and it was so good that the second time, she ordered it all for herself!
+
+It looked so delicious and I really wanted to try it, but there is no P.F. Chang's in Toronto. So I had to make it myself.
+
+I don't know if my recipe is an exact copycat of their Chicken Lettuce Wraps, but I really enjoyed my version. It is refreshing and light when wrapped in crisp romaine lettuce. Mushroom bouillon and chopped shiitake add deep umami flavor, while water chestnuts and romaine lettuce bring a great crunch and crispy texture.
+
+Let me know how close I got if you have tried their authentic menu!`,
+    ingredientFile: [
+      {
+        name: 'MUSHROOM BOUILLON CUBE',
+        tag: 'CONCENTRATED UMAMI BOOST',
+        details: [
+          ['FLAVOUR', 'Rich, earthy mushroom depth that mirrors commercial mushroom stock concentrates.'],
+          [
+            'WHY HERE',
+            'Adds savoury complexity to the reduced-water sauce without introducing extra liquid.'
+          ],
+          [
+            'TECHNIQUE',
+            'Finely crush the cube portion and dissolve it in lukewarm water before whisking in the cornstarch and remaining liquids.'
+          ],
+          [
+            'SUBSTITUTE',
+            'If using dried shiitake mushrooms, you can use the soaking liquid instead of water, or swap in another bouillon cube. If using mushroom broth or other broth, use 2 tbsp / 30 ml in place of water.'
+          ]
+        ]
+      },
+      {
+        name: 'SHIITAKE MUSHROOMS',
+        tag: 'FRESH UMAMI BOOST',
+        details: [
+          ['FLAVOUR', 'Woody, savoury aroma that blends seamlessly with ground chicken.'],
+          [
+            'TECHNIQUE',
+            'Cook off their moisture completely in the skillet before adding the chicken so the final glaze stays thick and glossy, and the mushroom flavour becomes concentrated.'
+          ],
+          ['SUBSTITUTE', 'Rehydrated dried shiitake mushrooms, cremini mushrooms, or white button mushrooms.']
+        ]
+      },
+      {
+        name: 'WATER CHESTNUTS',
+        tag: 'THE SIGNATURE CRUNCH',
+        details: [
+          [
+            'FLAVOUR',
+            'Crisp, snappy, and refreshing even after stir-frying, providing essential contrast to the tender ground chicken.'
+          ],
+          [
+            'WHY HERE',
+            'Added near the end of the vegetable sauté so they stay crunchy and do not release excess liquid into the pan.'
+          ],
+          [
+            'SUBSTITUTE',
+            'Canned bamboo shoots (in water) can provide a similar crunchy texture, though they have a stronger flavour than water chestnuts and will subtly change the overall taste.'
+          ]
+        ]
+      },
+      {
+        name: 'LIGHT BROWN SUGAR',
+        tag: 'WARM CARAMEL NOTES',
+        details: [
+          ['FLAVOUR', 'Mild caramel sweetness with subtle molasses undertones that round out the salty soy and oyster sauces.'],
+          ['WHY HERE', 'Adds body and depth to the glaze while keeping the sweetness balanced.'],
+          ['BEST CHOICE', 'Pack lightly into the measuring spoon for accurate sweetness.'],
+          [
+            'SUBSTITUTE',
+            'Dark brown sugar can be used, though its stronger molasses flavour may make the sauce slightly heavier. If you have neither brown sugar nor molasses, simply use granulated sugar.'
+          ]
+        ]
+      },
+      {
+        name: 'MOLASSES',
+        tag: 'THE SECRET TO THE DARK GLAZE',
+        details: [
+          ['FLAVOUR', 'Rich, bittersweet depth that balances the tangy vinegar and savoury umami notes.'],
+          [
+            'WHY HERE',
+            'Gives the sauce deep flavour plus P.F. Chang\'s signature dark mahogany colour without needing dark soy sauce.'
+          ],
+          ['SUBSTITUTE', 'Dark brown sugar (increase slightly and reduce granulated sugar) or a splash of dark soy sauce.']
+        ]
+      },
+      {
+        name: 'WHITE VINEGAR',
+        tag: 'THE BRIGHT FINISH',
+        details: [
+          ['FLAVOUR', 'Clean, sharp acidity that cuts through the richness of the sweet and savoury glaze.'],
+          ['WHY HERE', 'Balances the three types of sugar so the sauce tastes bright and addictive rather than heavy.'],
+          ['SUBSTITUTE', 'Rice vinegar (unseasoned) or apple cider vinegar in the same amount.']
+        ]
+      },
+      {
+        name: 'SHAOXING WINE OR SAKE',
+        tag: 'AROMATIC DEPTH',
+        details: [
+          ['FLAVOUR', 'Subtle fermented warmth and complexity typical of restaurant-style stir-fries.'],
+          ['WHY HERE', 'Removes any raw poultry notes and gives the sauce an authentic wok-fried aroma.'],
+          ['BEST CHOICE', 'Chinese Shaoxing cooking wine for classic flavour, or Japanese sake for a slightly cleaner finish.'],
+          ['SUBSTITUTE', 'Dry sherry, or omit and replace with an equal amount of water or broth.']
+        ]
+      },
+      {
+        name: 'ROMAINE LETTUCE',
+        tag: 'CRISP & REFRESHING CUP',
+        details: [
+          ['FLAVOUR', 'Cool, mild, and refreshing crunch that balances the hot, savoury chicken filling.'],
+          ['WHY HERE', 'Romaine is longer and crisper than iceberg lettuce, and its natural centre rib forms a sturdy boat shape that holds the filling neatly.'],
+          ['BEST CHOICE', 'Use the crisp, medium-sized inner leaves for the best boat shape and crunch.'],
+          ['SUBSTITUTE', 'Iceberg lettuce cups or butter (Boston/Bibb) lettuce leaves.']
+        ]
+      }
+    ],
+    ingredients: [
+      { group: 'CHICKEN FILLING' },
+      { amount: 454, unit: '', imperialAmount: 1, imperialUnit: 'lb', item: 'Ground Chicken' },
+      { amount: 100, unit: 'g', imperialAmount: 1, imperialUnit: 'cup', item: 'Shiitake mushrooms, finely diced' },
+      { amount: 115, unit: 'g', imperialAmount: 0.5, imperialUnit: 'cup', item: 'Water chestnuts, drained and diced' },
+      { amount: 70, unit: 'g', imperialAmount: 0.5, imperialUnit: 'medium', item: 'Yellow onion, finely diced' },
+      { amount: 5, unit: 'g', imperialAmount: 1, imperialUnit: 'clove', item: 'Garlic, minced' },
+      { amount: 5, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Fresh ginger, minced' },
+      { amount: 55, unit: 'g', imperialAmount: 1, imperialUnit: 'small bunch', item: 'Green onions, sliced' },
+      { amount: 15, unit: 'ml', imperialAmount: 1, imperialUnit: 'tbsp', item: 'Vegetable oil' },
+      { group: 'CHICKEN LETTUCE WRAP SAUCE' },
+      { amount: 3, unit: 'g', imperialAmount: 1/3, imperialUnit: '', item: 'Mushroom bouillon cube, finely crushed' },
+      { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Water, lukewarm' },
+      { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Light soy sauce' },
+      { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Oyster sauce' },
+      { amount: 7.5, unit: 'g', imperialAmount: 1, imperialUnit: 'tbsp', item: 'Granulated sugar' },
+      { amount: 9, unit: 'g', imperialAmount: 2, imperialUnit: 'tsp', item: 'Light brown sugar' },
+      { amount: 6, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Molasses' },
+      { amount: 10, unit: 'ml', imperialAmount: 2, imperialUnit: 'tsp', item: 'Distilled white vinegar' },
+      { amount: 10, unit: 'ml', imperialAmount: 2, imperialUnit: 'tsp', item: 'Shaoxing wine or sake' },
+      { amount: 7, unit: 'g', imperialAmount: 2, imperialUnit: 'tsp', item: 'Cornstarch' },
+      { amount: 4, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Garlic, minced' },
+      { amount: 3, unit: 'ml', imperialAmount: 0.5, imperialUnit: 'tsp', item: 'Sesame oil' },
+      { amount: 0.5, unit: 'g', imperialAmount: 1/8, imperialUnit: 'tsp', item: 'White pepper' },
+      { group: 'TO SERVE' },
+      { amount: 1, unit: 'head', imperialAmount: 1, imperialUnit: 'head', item: 'Romaine lettuce' }
+    ],
+    stats: { prep: '17 mins', cook: '13 mins', total: '30 mins', serves: '4', quiet: '⭐⭐⭐⭐' },
+    steps: [
+      {
+        number: '01',
+        title: 'PREP THE VEGETABLES',
+        clock: '09:01 PM',
+        paragraphs: [
+          'Finely dice {{qty:CHICKEN FILLING::Shiitake mushrooms, finely diced}} mushrooms, {{qty:CHICKEN FILLING::Water chestnuts, drained and diced}} water chestnuts, and {{qty:CHICKEN FILLING::Yellow onion, finely diced}} onion into small, even pieces.',
+          'Mince {{qty:CHICKEN FILLING::Garlic, minced}} (for the filling) + {{qty:CHICKEN LETTUCE WRAP SAUCE::Garlic, minced}} (for the sauce) garlic and {{qty:CHICKEN FILLING::Fresh ginger, minced}} ginger, and thinly slice {{qty:CHICKEN FILLING::Green onions, sliced}} green onions.'
+        ],
+        stepImages: ['images/recipes/pf-changs-chicken-lettuce-wraps/step-01-01.jpg']
+      },
+      {
+        number: '02',
+        title: 'PREP THE SAUCE',
+        clock: '09:06 PM',
+        paragraphs: [
+          'In a small bowl, dissolve {{qty:CHICKEN LETTUCE WRAP SAUCE::Mushroom bouillon cube, finely crushed}} mushroom bouillon cube in {{qty:CHICKEN LETTUCE WRAP SAUCE::Water, lukewarm}} lukewarm water until no solid bits remain.',
+          'Add {{qty:CHICKEN LETTUCE WRAP SAUCE::Light soy sauce}} light soy sauce, {{qty:CHICKEN LETTUCE WRAP SAUCE::Oyster sauce}} oyster sauce, {{qty:CHICKEN LETTUCE WRAP SAUCE::Granulated sugar}} granulated sugar, {{qty:CHICKEN LETTUCE WRAP SAUCE::Distilled white vinegar}} white vinegar, {{qty:CHICKEN LETTUCE WRAP SAUCE::Light brown sugar}} brown sugar, {{qty:CHICKEN LETTUCE WRAP SAUCE::Molasses}} molasses, and {{qty:CHICKEN LETTUCE WRAP SAUCE::Shaoxing wine or sake}} Shaoxing sake, whisking until the sugars dissolve.',
+          'Add {{qty:CHICKEN LETTUCE WRAP SAUCE::Cornstarch}} cornstarch and whisk until completely smooth, then stir in {{qty:CHICKEN LETTUCE WRAP SAUCE::Garlic, minced}} garlic, {{qty:CHICKEN LETTUCE WRAP SAUCE::Sesame oil}} sesame oil, and {{qty:CHICKEN LETTUCE WRAP SAUCE::White pepper}} white pepper. Set aside.'
+        ],
+        stepImages: ['images/recipes/pf-changs-chicken-lettuce-wraps/step-02-01.jpg']
+      },
+      {
+        number: '03',
+        title: 'SAUTÉ THE VEGETABLES',
+        clock: '09:18 PM',
+        paragraphs: [
+          'Heat {{qty:CHICKEN FILLING::Vegetable oil}} oil in a large skillet or wok over medium-high heat.',
+          'Add onion and sauté for approximately 1 minute, then add garlic and ginger and cook for 30 seconds until fragrant.',
+          'Add shiitake mushrooms and cook for 2–3 minutes until all excess moisture has evaporated.',
+          'Add water chestnuts and stir-fry for another minute.'
+        ],
+        stepNote: '**Midnight Tips:** Cook the shiitake mushrooms until their moisture completely evaporates before moving on.',
+        stepImages: [
+          'images/recipes/pf-changs-chicken-lettuce-wraps/step-03-01.jpg',
+          'images/recipes/pf-changs-chicken-lettuce-wraps/step-03-02.jpg',
+          'images/recipes/pf-changs-chicken-lettuce-wraps/step-03-03.jpg'
+        ]
+      },
+      {
+        number: '04',
+        title: 'ADD THE CHICKEN',
+        clock: '09:23 PM',
+        paragraphs: [
+          'Push the vegetables to one side of the pan and add {{qty:CHICKEN FILLING::Ground Chicken}} ground chicken to the empty space.',
+          'Break it apart with a spatula and cook, stirring frequently, until no longer pink and any released pan liquid has evaporated.'
+        ],
+        stepImages: [
+          'images/recipes/pf-changs-chicken-lettuce-wraps/step-04-01.jpg',
+          'images/recipes/pf-changs-chicken-lettuce-wraps/step-04-02.jpg'
+        ]
+      },
+      {
+        number: '05',
+        title: 'ADD THE SAUCE',
+        clock: '09:27 PM',
+        paragraphs: [
+          'Give the prepared sauce a thorough stir to redistribute the cornstarch, then pour it directly into the pan.',
+          'Toss continuously over medium to medium-high heat for 1–2 minutes until the sauce thickens into a dark, glossy glaze that coats the chicken and vegetables evenly.',
+          'Add green onion, stir briefly, and remove from heat.'
+        ],
+        stepNote: '**Midnight Tips:** The cornstarch settles quickly, so always give the sauce a thorough remix right before pouring it into the pan.',
+        stepImages: [
+          'images/recipes/pf-changs-chicken-lettuce-wraps/step-05-01.jpg',
+          'images/recipes/pf-changs-chicken-lettuce-wraps/step-05-02.jpg'
+        ]
+      },
+      {
+        number: '06',
+        title: 'WRAP WITH ROMAINE LETTUCE AND SERVE',
+        clock: '09:30 PM',
+        paragraphs: [
+          'Carefully separate the leaves from {{qty:TO SERVE::Romaine lettuce}} romaine lettuce, wash under cold running water, and dry thoroughly.',
+          'Trim any tough stem ends if necessary and refrigerate until crisp and ready to serve.',
+          'Arrange the chilled romaine lettuce cups on a serving platter alongside the hot chicken filling so everyone can spoon and wrap to order ☆彡'
+        ],
+        stepImages: ['images/recipes/pf-changs-chicken-lettuce-wraps/step-06-01.jpg']
+      }
+    ],
+    notes: [
+      [
+        'Umami + Umami',
+        'Layering mushroom bouillon, fresh shiitake mushrooms, and oyster sauce builds deep, restaurant-style umami without needing MSG or heavy sauces.'
+      ],
+      [
+        'Complex Sweetness',
+        'This sauce uses three kinds of sweetness—granulated sugar, light brown sugar, and molasses—for depth and colour, while distilled white vinegar sharpens the finish so it never tastes overly sweet.'
+      ],
+      [
+        'Why No Hoisin Sauce?',
+        'Many copycat recipes rely on hoisin sauce, likely as a shortcut to get that thick texture and dark colour. However, P.F. Chang\'s own bottled lettuce wrap sauce actually doesn\'t contain hoisin sauce—so this Midnight Experiment stays faithful to the real ingredient profile by building colour and body with molasses, oyster sauce, and cornstarch instead.'
+      ]
+    ],
+    finePrint: {
+      'BEST EATEN': 'Tonight. Immediately while the filling is piping hot and the romaine cups are crisp and chilled.',
+      'MAKE AHEAD': 'Yes. The sauce and chopped vegetables can be prepped up to 1 day in advance.',
+      STORAGE: 'Store leftover filling and lettuce leaves separately in airtight containers in the refrigerator for up to 3 days.',
+      FREEZER: 'Freeze cooked filling for up to 2 months. Thaw overnight in the refrigerator.',
+      REHEAT: 'Reheat filling in a skillet over medium heat with a splash of water for 2–3 minutes until hot.'
+    },
+    tags: [
+      'Restaurant inspired',
+      'main dishes',
+      'appetizers',
+      'chicken',
+      'american chinese',
+      'P.F. Chang\'s',
+      'Chicken Lettuce Wraps',
+      'low carbs',
+      'Lettuce Wraps',
+      'Stir Fry',
+      'copycat recipes'
+    ],
+    mainIngredients: [
+      'Ground Chicken',
+      'Ground meat',
+      'shiitake mushrooms',
+      'water chestnuts',
+      'oyster sauce',
+      'light soy sauce',
+      'molasses',
+      'romaine lettuce'
+    ],
+    usualsCategory: ''
   }
+
+```
 ];
 
 window.MIDNIGHT_SOURCES = ['Restaurant','Grocery Store Find','Movie & TV','Book','Travel','Family & Tradition','Memory','Internet Find','Midnight Experiment'];
