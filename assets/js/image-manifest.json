@@ -425,6 +425,34 @@
       ]
     }
   },
+  "pf-changs-chicken-lettuce-wraps": {
+    "hero": "images/recipes/pf-changs-chicken-lettuce-wraps/hero.jpg",
+    "recipe": "images/recipes/pf-changs-chicken-lettuce-wraps/recipe.jpg",
+    "steps": {
+      "01": [
+        "images/recipes/pf-changs-chicken-lettuce-wraps/step-01-01.jpg"
+      ],
+      "02": [
+        "images/recipes/pf-changs-chicken-lettuce-wraps/step-02-01.jpg"
+      ],
+      "03": [
+        "images/recipes/pf-changs-chicken-lettuce-wraps/step-03-01.jpg",
+        "images/recipes/pf-changs-chicken-lettuce-wraps/step-03-02.jpg",
+        "images/recipes/pf-changs-chicken-lettuce-wraps/step-03-03.jpg"
+      ],
+      "04": [
+        "images/recipes/pf-changs-chicken-lettuce-wraps/step-04-01.jpg",
+        "images/recipes/pf-changs-chicken-lettuce-wraps/step-04-02.jpg"
+      ],
+      "05": [
+        "images/recipes/pf-changs-chicken-lettuce-wraps/step-05-01.jpg",
+        "images/recipes/pf-changs-chicken-lettuce-wraps/step-05-02.jpg"
+      ],
+      "06": [
+        "images/recipes/pf-changs-chicken-lettuce-wraps/step-06-01.jpg"
+      ]
+    }
+  },
   "sichuan-kung-pao-chicken": {
     "hero": "images/recipes/sichuan-kung-pao-chicken/hero.jpg",
     "recipe": "images/recipes/sichuan-kung-pao-chicken/recipe.jpg",
