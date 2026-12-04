@@ -78,7 +78,7 @@ function pageFor(r) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="google-adsense-account" content="ca-pub-7114534041155445">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><meta name="theme-color" content="#BCC8CC">
-<link rel="canonical" href="${url}"><link rel="icon" href="/favicon.jpg" type="image/jpeg"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest">
+<link rel="canonical" href="${url}"><link rel="icon" href="/favicom.png" type="image/jpeg"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest">
 <meta property="og:type" content="article"><meta property="og:site_name" content="${NAME}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${esc(heroUrl)}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${esc(heroUrl)}">
 ${hero ? `<link rel="preload" as="image" href="/${esc(hero)}" fetchpriority="high">` : ''}
