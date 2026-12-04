@@ -21,7 +21,7 @@ window.MIDNIGHT_RECIPES = [
     storyQuote: '“I love that after a day when nothing is sure, you can come home and absolutely know that if you add egg yolks to chocolate and sugar and milk, it will get thick. It’s such a comfort.” — Julie & Julia (2009)',
     story:`This homemade chocolate cream pie features a rich, silky dark chocolate custard filling made with real chocolate, cocoa powder, and a hint of espresso, all nestled in a crisp graham cracker crust.
 
-Inspired by *Julie & Julia*, this pie is more than just a dessert. *Reine de Saba* (chocolate cake with sliced almonds) might be the most famous dessert from the film, but honestly, Julie’s whole emotional breakdown over making a chocolate cream pie is what totally spoke to me. No matter how messy or exhausting the day gets, the kitchen is always my favorite place to unwind.
+Inspired by *Julie & Julia*, this pie is more than just a dessert. *Reine de Saba* (chocolate cake with sliced almonds) might be the most famous dessert from the film, but honestly, Julie’s whole emotional breakdown over making a chocolate cream pie is what totally spoke to me. No matter how messy or exhausting the day gets, the kitchen is always my favourite place to unwind.
 
 It’s kind of funny, but the more tired I am, the more I actually want to bake late at night. There’s just something so comforting about tuning everything out and focusing on simple things—whisking milk, watching chocolate slowly melt, and just letting the night quiet down. Tonight, this pie was exactly what I needed. Rich, super chocolatey, and pure comfort in every bite.
 
@@ -55,8 +55,8 @@ The real secret here... Just use a dark chocolate that you’d happily eat strai
     name: "UNSWEETENED COCOA POWDER",
     tag: "THE CHOCOLATE DEEPENER",
     details: [["Why It Matters", "Adds a deeper, less sweet chocolate flavour that layers beautifully with dark chocolate."],
-      ["Best Choice", "Dutch-process cocoa is a good fit for this creamy filling. Its lower acidity, darker color, and smoother flavour complement the chocolate. Since this recipe does not rely on cocoa to activate baking soda, you can choose it for flavour and color."],
-      ["Substitute", "The same amount of natural unsweetened cocoa powder also works, though the flavour may be sharper and the color lighter."],
+      ["Best Choice", "Dutch-process cocoa is a good fit for this creamy filling. Its lower acidity, darker colour, and smoother flavour complement the chocolate. Since this recipe does not rely on cocoa to activate baking soda, you can choose it for flavour and colour."],
+      ["Substitute", "The same amount of natural unsweetened cocoa powder also works, though the flavour may be sharper and the colour lighter."],
       ["Midnight Fix", "Out of cocoa powder? You can try leaving it out and adding 20–30 g extra dark chocolate. This changes the balance of chocolate, fat, and starch, so the filling may set differently. Treat this as an adjustment to test rather than a guaranteed one-to-one replacement."]
     ]
   },
@@ -155,15 +155,15 @@ The real secret here... Just use a dark chocolate that you’d happily eat strai
     richTextNotes:true,
     story:`*Taiwan Ramen* (台湾ラーメン) at Misen (味仙) is absolute comfort food in my hometown, Nagoya, Japan. Despite the name, this fiery dish isn’t actually from Taiwan—the founder named it after his own Taiwanese heritage. It’s a true Nagoya original that evolved entirely in Japan, and the flavour is something you never really forget. Every time I go back home, I find myself drawn straight back to Misen, sitting at a noisy table surrounded by people happily sweating their way through a bowl.
 
-What makes it so addictive isn't just the heat—it’s that intense, punchy wallop of fresh chili and minced garlic seamlessly blended into rich, savory pork fat. It’s crazy spicy, but there’s this deep, craveable umami underneath that keeps you reaching for the next bite before the last one even settles. 
+What makes it so addictive isn't just the heat—it’s that intense, punchy wallop of fresh chili and minced garlic seamlessly blended into rich, savoury pork fat. It’s crazy spicy, but there’s this deep, craveable umami underneath that keeps you reaching for the next bite before the last one even settles. 
 
-Tonight, I’m taking that iconic flavour and making the ground pork the star, serving it over hot rice with a rich soft-boiled egg. As you break the egg, the creamy, runny yolk flows into the spicy mince, perfectly cutting through the fiery punch and rounding out all those sharp garlic notes. It’s dangerous, intensely savory, and so good it might just keep me up all night.`,
+Tonight, I’m taking that iconic flavour and making the ground pork the star, serving it over hot rice with a rich soft-boiled egg. As you break the egg, the creamy, runny yolk flows into the spicy mince, perfectly cutting through the fiery punch and rounding out all those sharp garlic notes. It’s dangerous, intensely savoury, and so good it might just keep me up all night.`,
     ingredientFile:[
   {
     name:'GROUND PORK (REGULAR)',
     tag:'THE FLAVOUR FOUNDATION',
     details:[
-      ['Why It Matters','The fat carries much of the dish’s flavour. As the pork renders, it absorbs the chili aroma and savory compounds from the doubanjiang, creating a glossy coating that clings to the meat and rice.'],
+      ['Why It Matters','The fat carries much of the dish’s flavour. As the pork renders, it absorbs the chili aroma and savoury compounds from the doubanjiang, creating a glossy coating that clings to the meat and rice.'],
       ['Best Choice','Look for ground pork with roughly 20–30% fat, often sold as regular rather than lean ground pork.'],
       ['Substitute','Ground chicken made with dark meat or ground turkey can work, but both are leaner. The result will still differ from pork cooked in its own fat.'],
       ['Midnight Fix','If the mince tastes dry because the pork is very lean, stir in a small splash of sesame or neutral oil at the end. Add a little at a time to keep the mince glossy rather than greasy.']
@@ -173,7 +173,7 @@ Tonight, I’m taking that iconic flavour and making the ground pork the star, s
     name:'FRESH RED CHILI',
     tag:'THE HEAT & BRIGHTNESS',
     details:[
-      ['Fresh vs. Dried','Dried chilies bring concentrated, rounded heat, while fresh red chilies add a brighter, sharper, fruitier punch. Their fresh chili character helps balance the savory pork fat and fermented bean paste.'],
+      ['Fresh vs. Dried','Dried chilies bring concentrated, rounded heat, while fresh red chilies add a brighter, sharper, fruitier punch. Their fresh chili character helps balance the savoury pork fat and fermented bean paste.'],
       ['Spice Adjustment','Finely chop the chili so it disperses throughout the mince. The inner ribs and surrounding membrane contain much of a chili’s capsaicin, so keeping them increases the heat. Remove some for a milder result. Seeds can carry capsaicin on their surfaces, but they are not the main source of heat.'],
       ['Substitute','For each fresh red chili, use 1 Fresno or mild red chili for a similar level of heat. Thai bird’s-eye chilies are much hotter, so use only ¼–½ chili. If using dried red chili flakes, start with ¼ tsp. You can also use ½–1 tsp of chili paste. Adjust the amount to taste.'],
       ['Storage','Refrigerate fresh chilies in a breathable bag or loosely wrapped. For longer storage, freeze whole or chopped chilies in an airtight freezer bag. They can be used straight from frozen in cooked dishes; thawing is not necessary. Frozen chilies will soften after thawing, so they are best used in stir-fries, sauces, and other cooked recipes.']
@@ -192,8 +192,8 @@ Tonight, I’m taking that iconic flavour and making the ground pork the star, s
     name:'DOUBANJIANG (四川豆瓣酱 / 豆板醤)',
     tag:'THE UMAMI POWERHOUSE',
     details:[
-      ['Flavour','Salty, fermented, savory, and spicy, with deep umami and a distinctive red chili aroma. Brands and styles vary in heat, saltiness, texture, and sweetness.'],
-      ['Why Fry It First','Frying doubanjiang briefly in the oil before adding the liquids helps release its chili color and aroma while softening its raw fermented edge. Fry for about 30–45 seconds, stirring constantly, until fragrant without scorching.'],
+      ['Flavour','Salty, fermented, savoury, and spicy, with deep umami and a distinctive red chili aroma. Brands and styles vary in heat, saltiness, texture, and sweetness.'],
+      ['Why Fry It First','Frying doubanjiang briefly in the oil before adding the liquids helps release its chili colour and aroma while softening its raw fermented edge. Fry for about 30–45 seconds, stirring constantly, until fragrant without scorching.'],
       ['Substitute','Use the same amount of gochujang as doubanjiang, or mix 2 parts red chili paste with 1 part dark miso as an alternative.'],
       ['Midnight Fix','Gochujang is sweeter than doubanjiang, so taste the dish and add a small pinch of salt if needed. If using the chili paste and miso mixture, adjust the amount of chili paste to your preferred heat level. Remember that soy sauce, oyster sauce, and bouillon also add salt, so taste before adding any extra.']
     ]
@@ -203,7 +203,7 @@ Tonight, I’m taking that iconic flavour and making the ground pork the star, s
     tag:'THE FRESH FINISH',
     details:[
       ['Flavour','Garlic chives add a fresh, sharp, garlicky flavour, a little crunch, and a vivid green finish that lifts the rich pork mince.'],
-      ['When to Add','Cut the chives into 2 inch / 5 cm pieces and add them near the end. Toss for about 30–45 seconds—just long enough to soften them slightly while keeping their color and fresh aroma.'],
+      ['When to Add','Cut the chives into 2 inch / 5 cm pieces and add them near the end. Toss for about 30–45 seconds—just long enough to soften them slightly while keeping their colour and fresh aroma.'],
       ['Substitute','Green onions (scallions) are an easy substitute. They are milder and less garlicky.'],
     ]
   }
@@ -247,7 +247,7 @@ ingredients:[
         'Add {{qty:soy sauce}} soy sauce, {{qty:oyster sauce}} oyster sauce, {{qty:gochujang}} gochujang, {{qty:Granulated Sugar}} sugar, {{qty:chicken bouillon powder}} chicken bouillon powder, and {{qty:water}} water.',
         'Stir everything together and bring to a simmer. Reduce the heat to low and simmer uncovered for 10–15 minutes.',
         'Do not completely dry out the mince.',
-        'The finished meat should be deeply colored, glossy and intensely savory, with a small amount of concentrated sauce and pork fat still coating the pan.'
+        'The finished meat should be deeply coloured, glossy and intensely savoury, with a small amount of concentrated sauce and pork fat still coating the pan.'
       ],stepImages:['images/recipes/addictive-spicy-taiwan-ground-pork/step-03-01.JPG','images/recipes/addictive-spicy-taiwan-ground-pork/step-03-02.JPG']},
       {number:'04',title:'FINISH WITH GARLIC CHIVES',clock:'11:34 PM',paragraphs:[
         'Add {{qty:garlic chives or green onion}} garlic chives.',
@@ -408,7 +408,7 @@ I also used a blend of whole milk and whipping cream, even though a traditional 
     recipeImage:'images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/recipe.jpg', usesUsual:'building-block-pie-crust',
     story:`Mexico's *Día de Muertos*, the traditional celebration featured in the movie *Coco*, centers around remembering and welcoming back loved ones who have passed away.
 
-Celebrated especially on November 1 and 2, families create vibrant ofrendas (altars) decorated with photographs, candles, marigolds, and the favorite foods that their loved ones enjoyed.
+Celebrated especially on November 1 and 2, families create vibrant ofrendas (altars) decorated with photographs, candles, marigolds, and the favourite foods that their loved ones enjoyed.
 
 Growing up in Japan, our summer tradition of welcoming ancestral spirits during *Obon* (お盆) was always quiet, solemn, and reflective. I wasn't used to a tradition that celebrates and remembers the dead in such a bright, warm, and lively way. When I watched *Coco*, I found that perspective beautiful and special.
 
@@ -691,7 +691,7 @@ Don\'t over-sweeten it. The sweet potato provides natural sweetness, while cryst
   {
     slug:'building-block-pie-crust', title:'Building Block Pie Crust', source:'The Usuals', cuisine:'American', course:'Baking', courseDisplay:'Baking', categories:['Baking'], dish:'Homemade Pie Crust (3 Ways: No-Bake, Partial & Full Blind-Bake)',dateAdded:'2026-09-27', timeStamp:'',
     isUsuals:true, usualsCategory:'BASES & CRUSTS', foundInIntro:'Recipes that use this crust...', hideRecipeTags:true,
-    description:'Reliable homemade butter pie crust with instructions for no pre-bake, partial blind-bake, and full blind-bake for sweet or savory pies.',
+    description:'Reliable homemade butter pie crust with instructions for no pre-bake, partial blind-bake, and full blind-bake for sweet or savoury pies.',
     usualIntro:`This is our go-to pie crust — the one we come back to whenever a recipe needs a buttery, tender crust. Nothing fancy. Just a reliable crust that works.\n\nWe use it for sweet pies, savoury pies, and pretty much anything in between.\n\nAt Midnight Recipes, our pies take three different routes: some go into the oven with an unbaked crust (No Pre-Baking), some need a little head start (Partial Blind-Baking), and others need the crust fully baked before the filling goes in (Full Blind-Baking).\n\n**No Pre-Baking** is for pies like Sweet Cherry Pie, where the filling and crust bake together. For a double-crust pie, the second portion of dough becomes the top crust.\n\n**Partial Blind-Baking** gives the crust a head start before the filling goes in. We use this method for pies like [Classic Pumpkin Pie](recipes/recipe.html?slug=classic-pumpkin-pie) and [Sweet Potato Ginger Pie](recipes/recipe.html?slug=sweet-potato-ginger-pie), where the crust needs extra time to bake without overcooking the filling.\n\n**Full Blind-Baking** takes the crust all the way to golden and crisp before the filling is added. This is useful for pies with fillings that are already cooked or don't need to be baked.\n\nThree methods, one dependable crust. Choose the route that suits your pie.\n\nThis recipe makes enough for one double-crust pie, or two single-crust pies. If you only need a bottom crust, use half and freeze the rest. Or make the full batch anyway. Future-you might be grateful when the midnight urge to bake strikes.`,
     heroImage:'images/recipes/building-block-pie-crust/hero.jpg',
     unitOverrides:{imperial:{'all-purpose flour':'cup','cold unsalted butter, cubed':'cup','salt':'tsp'},metric:{'cold water':'ml'}},
@@ -1117,7 +1117,7 @@ And that's how this recipe came about. Sometimes, it's not the dish itself that 
       {amount:5,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Garlic, Finely Grated'},
       {amount:5,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Fresh Ginger, Finely Grated'},
       {amount:5,unit:'ml',imperialAmount:1,imperialUnit:'tsp',item:'Sesame Oil'},
-      {amount:1.5,unit:'g',imperialAmount:0.125,imperialUnit:'tsp',item:'Salt, or to taste'},
+      {amount:1,unit:'pinch',imperialAmount:1,imperialUnit:'pinch',item:'Salt, or to taste'},
       {group:'GARNISH'},
       {unit:'',item:'Roasted Peanuts, Roughly Crushed'},
       {unit:'',item:'Fresh Cilantro, Chopped'},
@@ -1171,7 +1171,7 @@ And that's how this recipe came about. Sometimes, it's not the dish itself that 
 {
   slug: 'moms-hamburg-steak',
   title: 'Mom’s Japanese Hamburg Steak (Hambāgu with Demi-Glace Sauce)',
-  description: 'Juicy Japanese hamburg steak (hambāgu) made with a 6:4 beef and pork mix and simmered in a rich, sweet-savory ketchup, Worcestershire, and soy sauce glaze.',
+  description: 'Juicy Japanese hamburg steak (hambāgu) made with a 6:4 beef and pork mix and simmered in a rich, sweet-savoury ketchup, Worcestershire, and soy sauce glaze.',
   source: 'Memory',
   dish: 'Japanese Hamburg Steak',
   cuisine: 'Japanese',
@@ -1188,11 +1188,11 @@ For me, hamburg steak is one of the dishes my mom used to make. When I was young
 
 But looking back, it’s actually not the easiest dish to make. You have to chop the onion, knead the meat, shape each patty, cook them without drying them out, and then make the sauce. There’s definitely some work involved. And yet, my mom made it.
 
-Maybe that’s what haha no aji really means. Not that every mom made the same dish, but that somewhere along the way, an ordinary meal becomes a taste you remember. And the hamburg steak you make for your own family might just become their favorite, the one they remember most.
+Maybe that’s what haha no aji really means. Not that every mom made the same dish, but that somewhere along the way, an ordinary meal becomes a taste you remember. And the hamburg steak you make for your own family might just become their favourite, the one they remember most.
 
-You might be more familiar with Salisbury steak, which is often served with a rich mushroom gravy. Japanese hamburg steak is a close cousin, but the biggest difference is the sauce: instead of mushroom gravy, it’s coated in a sweet, savory, and tangy Japanese-style demi-glace sauce (デミグラスソース) made with ketchup, Worcestershire sauce, and soy sauce.
+You might be more familiar with Salisbury steak, which is often served with a rich mushroom gravy. Japanese hamburg steak is a close cousin, but the biggest difference is the sauce: instead of mushroom gravy, it’s coated in a sweet, savoury, and tangy Japanese-style demi-glace sauce (デミグラスソース) made with ketchup, Worcestershire sauce, and soy sauce.
 
-The patty is soft and bouncy, with a golden crust on the outside and plenty of juicy, savory flavour in every bite!`,
+The patty is soft and bouncy, with a golden crust on the outside and plenty of juicy, savoury flavour in every bite!`,
 
   heroImage: 'images/recipes/moms-hamburg-steak/hero.jpg',
   recipeImage: 'images/recipes/moms-hamburg-steak/recipe.jpg',
@@ -1204,7 +1204,7 @@ The patty is soft and bouncy, with a golden crust on the outside and plenty of j
       name: 'GROUND MEAT (BEEF & PORK MIX)',
       tag: 'The Juicy Foundation',
       details: [
-        ['WHY 6:4 RATIO?', 'A 6:4 ratio of ground beef to ground pork gives you a nice balance of flavour and juiciness. Beef brings a deep, savory flavour, while pork adds fat and tenderness to keep the patties moist.'],
+        ['WHY 6:4 RATIO?', 'A 6:4 ratio of ground beef to ground pork gives you a nice balance of flavour and juiciness. Beef brings a deep, savoury flavour, while pork adds fat and tenderness to keep the patties moist.'],
         ['SUBSTITUTE', 'You can use any ratio of ground beef and pork, or even 100% regular ground beef or 100% ground pork. If using beef, avoid extra-lean ground beef, as it may make the patties dry.']
       ]
     },
@@ -1420,13 +1420,13 @@ I may not know whether Midori would have chosen this one, but if cheesecake is y
     ],
     ingredients: [
       { amount: 250, unit: 'g', item: 'Cream cheese', imperialAmount: 1, imperialUnit: 'cup' },
-      { amount: 85, unit: 'g', item: 'Granulated sugar', imperialAmount: 0.35, imperialUnit: 'cup' },
+      { amount: 85, unit: 'g', item: 'Granulated sugar', imperialAmount: 0.425, imperialUnit: 'cup' },
       { amount: 170, unit: 'g', item: 'Sour cream', imperialAmount: 0.75, imperialUnit: 'cup' },
       { amount: 125, unit: 'ml', item: '35% whipping cream', imperialAmount: 0.5, imperialUnit: 'cup' },
       { amount: 114, unit: 'g', item: 'Eggs', imperialAmount: 2, imperialUnit: 'large' },
       { amount: 8, unit: 'g', item: 'Cornstarch', imperialAmount: 1, imperialUnit: 'tbsp' },
       { amount: 10, unit: 'ml', imperialAmount: 2, imperialUnit: 'tsp', item: 'Lemon juice' },
-      { amount: 2.5, unit: 'g', imperialAmount: 0.5, imperialUnit: 'tsp', item: 'Vanilla extract' }
+      { amount: 2.5, unit: 'ml', imperialAmount: 0.5, imperialUnit: 'tsp', item: 'Vanilla extract' }
     ],
     stats: { prep: '20 mins', cook: '45–50 mins', chill: '8 hrs+', total: '9 hrs 5 mins+', serves: '6-8', pan: '7 inch / 18 cm loaf pan', quiet: '⭐⭐⭐⭐⭐' },
     showPan: true,
@@ -1643,7 +1643,7 @@ details: [
   {
   slug: 'khai-yat-sai',
   title: 'Khai Yat Sai (Thai Stuffed Omelette)',
-  description: 'Traditional Thai stuffed omelette (Khai Yat Sai) wrapping savory ground pork, tomato, onion, fish sauce, and oyster sauce in a soft egg sheet topped with peanuts.',
+  description: 'Traditional Thai stuffed omelette (Khai Yat Sai) wrapping savoury ground pork, tomato, onion, fish sauce, and oyster sauce in a soft egg sheet topped with peanuts.',
   source: 'Family & Tradition',
   dish: 'Khai Yat Sai/ไข่ยัดไส้',
   cuisine: 'Thai',
@@ -2162,7 +2162,7 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
     story:`These days, food trends change so quickly that sometimes, it feels a little overwhelming—and honestly, a little easy to feel left behind.
 That’s why it’s kind of nice when a dish just stays the same.
 
-Take Wendy’s chili, for example. When Dave Thomas opened the first restaurant in Columbus, Ohio, in 1969, chili was already on the original menu. More than 50 years later, it’s still a fan favorite, pretty much just as it’s always been.
+Take Wendy’s chili, for example. When Dave Thomas opened the first restaurant in Columbus, Ohio, in 1969, chili was already on the original menu. More than 50 years later, it’s still a fan favourite, pretty much just as it’s always been.
 
 I love the idea of a comfort food that doesn’t need to chase every new trend to stay relevant. Maybe the best food doesn’t need to follow a trend. It just needs to be good enough to be passed down.
 And maybe that’s one of the best things about chili: there is no one right way to eat it.
@@ -2178,11 +2178,11 @@ A familiar classic, made for a midnight kitchen...☆彡`,
   tag:'THIS IS EVERYTHING!',
   details:[
     ['Chili powder','The backbone of the chili — warmth, heat, and classic chili flavour.'],
-    ['Ground cumin','Earthy, warm, and aromatic, giving the beef a deeper savory character.'],
+    ['Ground cumin','Earthy, warm, and aromatic, giving the beef a deeper savoury character.'],
     ['Smoked paprika','Adds gentle smokiness and a roasted, almost grilled quality.'],
     ['Dried oregano','Herbal and slightly peppery, balancing the richness of the beef and tomatoes.'],
     ['Unsweetened cocoa powder','Adds subtle bitterness and depth. It should disappear into the background rather than make the chili taste like chocolate.'],
-    ['Instant coffee powder','A tiny amount boosts the savory depth of the beef and tomatoes without making the chili taste like coffee.'],
+    ['Instant coffee powder','A tiny amount boosts the savoury depth of the beef and tomatoes without making the chili taste like coffee.'],
     ['Cayenne pepper','Clean, direct heat that gives the chili its extra punch.'],
     ['Freshly ground black pepper','Adds a sharper peppery bite and a lively finish.'],
     ['Salt','Enhances the overall flavour and balances the spices, beef, and tomatoes.']
@@ -2309,7 +2309,7 @@ A familiar classic, made for a midnight kitchen...☆彡`,
       ],
       [
         'The Coffee Trick',
-        'It works quietly in the background, adding another layer of savory depth without making the chili taste like coffee.'
+        'It works quietly in the background, adding another layer of savoury depth without making the chili taste like coffee.'
       ],
       [
         'Where the Punch Comes From',
@@ -2361,7 +2361,7 @@ A familiar classic, made for a midnight kitchen...☆彡`,
     categories: ['Breakfast & Brunch', 'Snacks'],
     dateAdded: '2026-11-21',
     timeStamp: '11:26 PM',
-    description: 'Tender, creamy Eastern European syrniki pancakes made with pressed cottage cheese (twarog/tvorog), eggs, and minimal flour for sweet or savory toppings.',
+    description: 'Tender, creamy Eastern European syrniki pancakes made with pressed cottage cheese (twarog/tvorog), eggs, and minimal flour for sweet or savoury toppings.',
     heroImage: 'images/recipes/syrniki-farmers-cheese-pancakes/hero.jpg',
     recipeImage: 'images/recipes/syrniki-farmers-cheese-pancakes/recipe.jpg',
     usCupFractions: true,
@@ -2374,9 +2374,9 @@ To my surprise, I discovered that the farmer’s cheese traditionally used to ma
 
 That’s one of the things I love about trying new recipes: you often discover ingredients that have been right in front of you all along.
 
-For my version, I wanted to keep the pancakes rich in cheese flavour and extra creamy, so I used less flour. The result is a wonderfully moist, tender center that pairs beautifully with both sweet and savory toppings.
+For my version, I wanted to keep the pancakes rich in cheese flavour and extra creamy, so I used less flour. The result is a wonderfully moist, tender center that pairs beautifully with both sweet and savoury toppings.
 
-Try them with berries, jam, or honey and sour cream for a sweet breakfast, or go savory with garlic and dill mayonnaise. They are going well with anything you like!`,
+Try them with berries, jam, or honey and sour cream for a sweet breakfast, or go savoury with garlic and dill mayonnaise. They are going well with anything you like!`,
     ingredientFile: [
       {
         name: 'PRESSED COTTAGE CHEESE (TWAROG / TVOROG)',
@@ -2396,7 +2396,7 @@ Try them with berries, jam, or honey and sour cream for a sweet breakfast, or go
       { amount: 62, unit: 'g', imperialAmount: 1/2, imperialUnit: 'cup', item: 'All-purpose flour' },
       { amount: 50, unit: 'g', imperialAmount: 4, imperialUnit: 'tbsp', item: 'Granulated sugar' },
       { amount: 2, unit: 'g', imperialAmount: 1/3, imperialUnit: 'tsp', item: 'Salt' },
-      { amount: 2.8, unit: 'g', imperialAmount: 1/2, imperialUnit: 'tsp', item: 'Vanilla extract' },
+      { amount: 2.5, unit: 'ml', imperialAmount: 1/2, imperialUnit: 'tsp', item: 'Vanilla extract' },
       { item: 'All-purpose flour, for shaping' },
       { item: 'Butter, for pan-frying' }
     ],
@@ -2573,7 +2573,7 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
       { amount: 454, unit: 'g', imperialAmount: 1, imperialUnit: 'lb', item: 'Chicken thighs, cut Into 2–3 cm pieces' },
       { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Soy sauce' },
       { amount: 10, unit: 'ml', imperialAmount: 2, imperialUnit: 'tsp', item: 'Shaoxing wine' },
-      { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Cornstarch' },
+      { amount: 2.5, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Cornstarch' },
       { group: 'AROMATICS & SPICES' },
       { amount: 2, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Sichuan peppercorns (huajiao), lightly crushed' },
       { amount: 5, unit: '', imperialAmount: 5, imperialUnit: '', item: 'Fresh red chilies, lightly crushed' },
@@ -2875,7 +2875,7 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
        details: [
           ['FLAVOUR','Mild sweetness with no noticeable graininess.'],
           ['WHY HERE','Icing sugar has a fine texture that blends easily into the butter and flour, creating a delicate, tender, and slightly crumbly tart crust. It gives the pastry a finer texture than regular granulated sugar.'],
-          ['SUBSTITUTE','Granulated sugar can be used, but the crust may have a slightly coarser texture. Replace the icing sugar with same amout of granulated sugar. Mix well with the butter to help the sugar dissolve.']
+          ['SUBSTITUTE','Granulated sugar can be used, but the crust may have a slightly coarser texture. Replace the icing sugar with same amount of granulated sugar. Mix well with the butter to help the sugar dissolve.']
         ]},
       {
         name: 'CORNSTARCH',
@@ -3159,7 +3159,7 @@ I hope you'll enjoy this little twist as much as I do!`,
       { amount: 100, unit: 'g', imperialAmount: 1, imperialUnit: 'cup', item: 'Pecans, toasted, chopped' },
       { amount: 76, unit: 'g', imperialAmount: 1/3, imperialUnit: 'cup', item: 'Unsalted butter' },
       { amount: 140, unit: 'g', imperialAmount: 2/3, imperialUnit: 'cup', item: 'Light brown sugar' },
-      { amount: 105, unit: 'g', imperialAmount: 1/3, imperialUnit: 'cup', item: 'Maple syrup' },
+      { amount: 83.33, unit: 'ml', imperialAmount: 1/3, imperialUnit: 'cup', item: 'Maple syrup' },
       { amount: 171, unit: 'g', imperialAmount: 3, imperialUnit: 'large', item: 'Eggs' },
       { amount: 5, unit: 'g', imperialAmount: 2, imperialUnit: 'tsp', item: 'Cornstarch' },
       { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Vanilla extract' },
@@ -3288,16 +3288,16 @@ I hope you'll enjoy this little twist as much as I do!`,
     categories: ['Appetizers', 'Main Dishes'],
     dateAdded: '2026-12-02',
     timeStamp: '9:01 PM',
-    description: 'Savory, glossy minced chicken sautéed with shiitake mushrooms and crunchy water chestnuts in a deeply flavoured, dark umami glaze, served in crisp chilled romaine lettuce cups.',
+    description: 'Savoury, glossy minced chicken sautéed with shiitake mushrooms and crunchy water chestnuts in a deeply flavoured, dark umami glaze, served in crisp chilled romaine lettuce cups.',
     heroImage: 'images/recipes/pf-changs-chicken-lettuce-wraps/hero.jpg',
     recipeImage: 'images/recipes/pf-changs-chicken-lettuce-wraps/recipe.jpg',
     usCupFractions: true,
     stepQuantityConversion: true,
-    story: `One day, I was watching my favorite YouTuber's vlog visiting N.Y.C. During her trip, she visited P.F. Chang's several times. She shared their Chicken Lettuce Wraps with her friend the first time, and it was so good that the second time, she ordered it all for herself!
+    story: `One day, I was watching my favourite YouTuber's vlog visiting N.Y.C. During her trip, she visited P.F. Chang's several times. She shared their Chicken Lettuce Wraps with her friend the first time, and it was so good that the second time, she ordered it all for herself!
 
 It looked so delicious and I really wanted to try it, but there is no P.F. Chang's in Toronto. So I had to make it myself.
 
-I don't know if my recipe is an exact copycat of their Chicken Lettuce Wraps, but I really enjoyed my version. It is refreshing and light when wrapped in crisp romaine lettuce. Mushroom bouillon and chopped shiitake add deep umami flavor, while water chestnuts and romaine lettuce bring a great crunch and crispy texture.
+I don't know if my recipe is an exact copycat of their Chicken Lettuce Wraps, but I really enjoyed my version. It is refreshing and light when wrapped in crisp romaine lettuce. Mushroom bouillon and chopped shiitake add deep umami flavour, while water chestnuts and romaine lettuce bring a great crunch and crispy texture.
 
 Let me know how close I got if you have tried their authentic menu!`,
     ingredientFile: [
@@ -3420,14 +3420,14 @@ Let me know how close I got if you have tried their authentic menu!`,
       { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Water, lukewarm' },
       { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Light soy sauce' },
       { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Oyster sauce' },
-      { amount: 7.5, unit: 'g', imperialAmount: 1, imperialUnit: 'tbsp', item: 'Granulated sugar' },
+      { amount: 12.5, unit: 'g', imperialAmount: 1, imperialUnit: 'tbsp', item: 'Granulated sugar' },
       { amount: 9, unit: 'g', imperialAmount: 2, imperialUnit: 'tsp', item: 'Light brown sugar' },
       { amount: 6, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Molasses' },
       { amount: 10, unit: 'ml', imperialAmount: 2, imperialUnit: 'tsp', item: 'Distilled white vinegar' },
       { amount: 10, unit: 'ml', imperialAmount: 2, imperialUnit: 'tsp', item: 'Shaoxing wine or sake' },
-      { amount: 7, unit: 'g', imperialAmount: 2, imperialUnit: 'tsp', item: 'Cornstarch' },
+      { amount: 5, unit: 'g', imperialAmount: 2, imperialUnit: 'tsp', item: 'Cornstarch' },
       { amount: 4, unit: 'g', imperialAmount: 1, imperialUnit: 'clove', item: 'Garlic, minced' },
-      { amount: 3, unit: 'ml', imperialAmount: 0.5, imperialUnit: 'tsp', item: 'Sesame oil' },
+      { amount: 2.5, unit: 'ml', imperialAmount: 0.5, imperialUnit: 'tsp', item: 'Sesame oil' },
       { amount: 0.5, unit: 'g', imperialAmount: 1/8, imperialUnit: 'tsp', item: 'White pepper' },
       { group: 'TO SERVE' },
       { amount: 1, unit: 'head', imperialAmount: 1, imperialUnit: 'head', item: 'Romaine lettuce' }
@@ -3437,7 +3437,7 @@ Let me know how close I got if you have tried their authentic menu!`,
       {
         number: '01',
         title: 'PREP THE VEGETABLES',
-        clock: '09:01 PM',
+        clock: '9:01 PM',
         paragraphs: [
           'Finely dice {{qty:CHICKEN FILLING::Shiitake mushrooms, finely diced}} mushrooms, {{qty:CHICKEN FILLING::Water chestnuts, drained and diced}} water chestnuts, and {{qty:CHICKEN FILLING::Yellow onion, finely diced}} onion into small, even pieces.',
           'Mince {{qty:CHICKEN FILLING::Garlic, minced}} (for the filling) + {{qty:CHICKEN LETTUCE WRAP SAUCE::Garlic, minced}} (for the sauce) garlic and {{qty:CHICKEN FILLING::Fresh ginger, minced}} ginger, and thinly slice {{qty:CHICKEN FILLING::Green onions, sliced}} green onions.'
@@ -3447,7 +3447,7 @@ Let me know how close I got if you have tried their authentic menu!`,
       {
         number: '02',
         title: 'PREP THE SAUCE',
-        clock: '09:06 PM',
+        clock: '9:06 PM',
         paragraphs: [
           'In a small bowl, dissolve {{qty:CHICKEN LETTUCE WRAP SAUCE::Mushroom bouillon cube, finely crushed}} mushroom bouillon cube in {{qty:CHICKEN LETTUCE WRAP SAUCE::Water, lukewarm}} lukewarm water until no solid bits remain.',
           'Add {{qty:CHICKEN LETTUCE WRAP SAUCE::Light soy sauce}} light soy sauce, {{qty:CHICKEN LETTUCE WRAP SAUCE::Oyster sauce}} oyster sauce, {{qty:CHICKEN LETTUCE WRAP SAUCE::Granulated sugar}} granulated sugar, {{qty:CHICKEN LETTUCE WRAP SAUCE::Distilled white vinegar}} white vinegar, {{qty:CHICKEN LETTUCE WRAP SAUCE::Light brown sugar}} brown sugar, {{qty:CHICKEN LETTUCE WRAP SAUCE::Molasses}} molasses, and {{qty:CHICKEN LETTUCE WRAP SAUCE::Shaoxing wine or sake}} Shaoxing sake or sake, whisking until the sugars dissolve.',
@@ -3458,7 +3458,7 @@ Let me know how close I got if you have tried their authentic menu!`,
       {
         number: '03',
         title: 'SAUTÉ THE VEGETABLES',
-        clock: '09:18 PM',
+        clock: '9:18 PM',
         paragraphs: [
           'Heat {{qty:CHICKEN FILLING::Vegetable oil}} oil in a large skillet or wok over medium-high heat.',
           'Add onion and sauté for approximately 1 minute, then add garlic and ginger and cook for 30 seconds until fragrant.',
@@ -3475,7 +3475,7 @@ Let me know how close I got if you have tried their authentic menu!`,
       {
         number: '04',
         title: 'ADD THE CHICKEN',
-        clock: '09:23 PM',
+        clock: '9:23 PM',
         paragraphs: [
           'Push the vegetables to one side of the pan and add {{qty:CHICKEN FILLING::Ground Chicken}} ground chicken to the empty space.',
           'Break it apart with a spatula and cook, stirring frequently, until no longer pink and any released pan liquid has evaporated.'
@@ -3488,7 +3488,7 @@ Let me know how close I got if you have tried their authentic menu!`,
       {
         number: '05',
         title: 'ADD THE SAUCE',
-        clock: '09:27 PM',
+        clock: '9:27 PM',
         paragraphs: [
           'Give the prepared sauce a thorough stir to redistribute the cornstarch, then pour it directly into the pan.',
           'Toss continuously over medium to medium-high heat for 1–2 minutes until the sauce thickens into a dark, glossy glaze that coats the chicken and vegetables evenly.',
@@ -3503,7 +3503,7 @@ Let me know how close I got if you have tried their authentic menu!`,
       {
         number: '06',
         title: 'WRAP IN ROMAINE LETTUCE AND SERVE',
-        clock: '09:30 PM',
+        clock: '9:30 PM',
         paragraphs: [
           'Carefully separate the leaves from {{qty:TO SERVE::Romaine lettuce}} romaine lettuce, wash under cold running water, and dry thoroughly.',
           'Trim any tough stem ends if necessary and refrigerate until crisp and ready to serve.',
