@@ -425,8 +425,8 @@ function instructionAmount(a,scale,unit,context='',r=null){
 }
 function instructionModeParts(value){
   const raw=String(value??'').trim();
-  const m=raw.match(/^\*\*((?:Midnight Shortcut|Midnight Compromise)(?:\s*[—-]\s*[^:*]+)?|Food Processor \(Fastest\)|Quiet Mode \(Silent\))\s*:\*\*\s*(.*)$/i)
-    || raw.match(/^((?:Midnight Shortcut|Midnight Compromise)(?:\s*[—-]\s*[^:*]+)?|Food Processor \(Fastest\)|Quiet Mode \(Silent\))\s*:\s*(.*)$/i);
+  const m=raw.match(/^\*\*((?:Midnight Shortcut|Midnight Compromise)(?:\s*[—-]\s*[^:*]+)?|Food Processor \(Fastest\)|Quiet Mode(?: \(Silent\))?)\s*:\*\*\s*(.*)$/i)
+    || raw.match(/^((?:Midnight Shortcut|Midnight Compromise)(?:\s*[—-]\s*[^:*]+)?|Food Processor \(Fastest\)|Quiet Mode(?: \(Silent\))?)\s*:\s*(.*)$/i);
   if(m)return {label:m[1],body:m[2]};
   const title=raw.match(/^(Midnight Shortcut|Midnight Compromise|Food Processor|Quiet Mode)(?:\s*[—-]\s*(Fastest|Silent|Microwave|Boil))?\s*:?\s*$/i);
   if(title){
