@@ -3035,7 +3035,7 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
     title: 'Brown Butter Maple Pecan Pie Without Corn Syrup',
     source: 'Midnight Experiment',
     sourceSecondary: 'Family & Tradition',
-    dish: 'Maple Pecan Pie Without Corn Syrup (Brown Butter & Toasted Pecans)',
+    dish: 'Pecan Pie Without Corn Syrup',
     cuisine: 'American',
     cuisineSecondary: 'Canadian',
     course: 'Baking',
