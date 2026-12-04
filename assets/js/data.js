@@ -137,7 +137,7 @@ The real secret here... Just use a dark chocolate that you’d happily eat strai
 
   {
     slug:'addictive-spicy-taiwan-ground-pork',
-    title:'Spicy Taiwan Ground Pork (Misen-Style Taiwan Ramen Mince)',
+    title:'Spicy Taiwan Ground Pork (Misen Style)',
     source:'Restaurant',
     original:'Misen 味仙, Nagoya, Japan',
     dish:'Misen-Style Taiwan Mince',
@@ -278,7 +278,7 @@ ingredients:[
 
   {
     slug:'apple-creme-brulee',
-    title:'Apple Crème Brûlée (Cinnamon Apple Custard)',
+    title:'Apple Crème Brûlée',
     source:'Movie & TV',
     original:'Amélie (2001)',
     dish:'Crème Brûlée',
@@ -398,7 +398,7 @@ I also used a blend of whole milk and whipping cream, even though a traditional 
 
   {
     slug:'mexican-calabaza-en-tacha-pumpkin-pie',
-    title:'Calabaza en Tacha Pumpkin Pie (Mexican Spiced Pumpkin Pie)', description:'Mexican-inspired pumpkin pie reimagining calabaza en tacha with whole-spice infused cream, cinnamon, star anise, and orange-molasses glaze.',
+    title:'Calabaza en Tacha Pumpkin Pie', description:'Mexican-inspired pumpkin pie reimagining calabaza en tacha with whole-spice infused cream, cinnamon, star anise, and orange-molasses glaze.',
     source:'Movie & TV', sourceSecondary:'Family & Tradition', original:'Coco (2017)', dish:'Calabaza en Tacha Inspired Pumpkin Pie', cuisine:'Mexican',
     course:'Baking', courseDisplay:'Baking, Desserts', categories:['Baking','Desserts'],
     dateAdded:'2026-09-27', timeStamp:'11:48 PM',
@@ -1170,7 +1170,7 @@ And that's how this recipe came about. Sometimes, it's not the dish itself that 
   },
 {
   slug: 'moms-hamburg-steak',
-  title: 'Mom’s Japanese Hamburg Steak (Hambāgu with Demi-Glace Sauce)',
+  title: 'Japanese Hamburg Steak (Hambāgu)',
   description: 'Juicy Japanese hamburg steak (hambāgu) made with a 6:4 beef and pork mix and simmered in a rich, sweet-savoury ketchup, Worcestershire, and soy sauce glaze.',
   source: 'Memory',
   dish: 'Japanese Hamburg Steak',
@@ -1643,7 +1643,7 @@ details: [
   {
   slug: 'khai-yat-sai',
   title: 'Khai Yat Sai (Thai Stuffed Omelette)',
-  description: 'Traditional Thai stuffed omelette (Khai Yat Sai) wrapping savoury ground pork, tomato, onion, fish sauce, and oyster sauce in a soft egg sheet topped with peanuts.',
+  description: 'Thai stuffed omelette (Khai Yat Sai) filled with savoury ground pork, tomato, onion, fish sauce, and oyster sauce, then topped with peanuts.',
   source: 'Family & Tradition',
   dish: 'Khai Yat Sai/ไข่ยัดไส้',
   cuisine: 'Thai',
@@ -2352,7 +2352,7 @@ A familiar classic, made for a midnight kitchen...☆彡`,
   },
   {
     slug: 'syrniki-farmers-cheese-pancakes',
-    title: 'Syrniki (Eastern European Farmer\’s Cheese / Twarog Pancakes)',
+    title: 'Syrniki (Eastern European Farmer\’s Cheese Pancakes)',
     source: 'Internet Find',
     dish: 'Syrniki / Syrnyky / Tvorozhniki',
     cuisine: 'Eastern European', cuisineSecondary:'Russian', cuisines: ['Ukraine'],
@@ -2477,7 +2477,7 @@ Try them with berries, jam, or honey and sour cream for a sweet breakfast, or go
     categories: ['Main Dishes'],
     dateAdded: '2026-11-23',
     timeStamp: '12:32 AM',
-    description: 'Quick 25-minute one-pan Sichuan kung pao chicken with tender chicken thighs, numbing Sichuan peppercorns (huajiao), fresh red chilies, Chinese black vinegar, and peanuts.',
+    description: 'Sichuan kung pao chicken with tender chicken thighs, Sichuan peppercorns (huajiao), red chilies, Chinese black vinegar, and peanuts. Ready in 25 minutes.',
     heroImage: 'images/recipes/sichuan-kung-pao-chicken/hero.jpg',
     recipeImage: 'images/recipes/sichuan-kung-pao-chicken/recipe.jpg',
     usCupFractions: true,
@@ -3288,7 +3288,7 @@ I hope you'll enjoy this little twist as much as I do!`,
     categories: ['Appetizers', 'Main Dishes'],
     dateAdded: '2026-12-02',
     timeStamp: '9:01 PM',
-    description: 'Savoury, glossy minced chicken sautéed with shiitake mushrooms and crunchy water chestnuts in a deeply flavoured, dark umami glaze, served in crisp chilled romaine lettuce cups.',
+    description: 'P.F. Chang’s-inspired chicken lettuce wraps with savoury minced chicken, shiitake mushrooms, crunchy water chestnuts, and a rich umami sauce, served in crisp romaine lettuce cups.',
     heroImage: 'images/recipes/pf-changs-chicken-lettuce-wraps/hero.jpg',
     recipeImage: 'images/recipes/pf-changs-chicken-lettuce-wraps/recipe.jpg',
     usCupFractions: true,
