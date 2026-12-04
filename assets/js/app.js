@@ -218,8 +218,14 @@ function stepPhoto(src,alt){return src?`<div class="photo-frame step-photo-frame
 function stepPhotoMarkup(s,r,i){
   const list=resolvedStepImages(s,r,i);
   if(!list.length)return '';
+
   const stepTitle=s.title||s.label||`Step ${i+1}`;
-  return `<div class="step-photos step-photos-${list.length}">${list.map((src,n)=>stepPhoto(src,`${r.title} — ${stepTitle}${list.length>1?` (photo ${n+1})`:''}`)).join('')}</div>`;
+  const alts=Array.isArray(s.stepImageAlts)?s.stepImageAlts:[];
+
+  return `<div class="step-photos step-photos-${list.length}">${list.map((src,n)=>stepPhoto(
+    src,
+    alts[n]||`${r.title} — ${stepTitle}${list.length>1?` (photo ${n+1})`:''}`
+  )).join('')}</div>`;
 }
 function categoryLink(type,value){const map={source:'pages/source.html',course:'pages/meal.html',cuisine:'pages/cuisine.html'};return href(map[type],{value})}
 function normalizeIngredientFile(value){
@@ -419,8 +425,8 @@ function instructionAmount(a,scale,unit,context='',r=null){
 }
 function instructionModeParts(value){
   const raw=String(value??'').trim();
-  const m=raw.match(/^\*\*((?:Midnight Shortcut|Midnight Compromise)(?:\s*[—-]\s*[^:*]+)?|Food Processor \(Fastest\)|Quiet Mode \(Silent\))\s*:\*\*\s*(.*)$/i)
-    || raw.match(/^((?:Midnight Shortcut|Midnight Compromise)(?:\s*[—-]\s*[^:*]+)?|Food Processor \(Fastest\)|Quiet Mode \(Silent\))\s*:\s*(.*)$/i);
+  const m=raw.match(/^\*\*((?:Midnight Shortcut|Midnight Compromise)(?:\s*[—-]\s*[^:*]+)?|Food Processor \(Fastest\)|Quiet Mode(?: \(Silent\))?)\s*:\*\*\s*(.*)$/i)
+    || raw.match(/^((?:Midnight Shortcut|Midnight Compromise)(?:\s*[—-]\s*[^:*]+)?|Food Processor \(Fastest\)|Quiet Mode(?: \(Silent\))?)\s*:\s*(.*)$/i);
   if(m)return {label:m[1],body:m[2]};
   const title=raw.match(/^(Midnight Shortcut|Midnight Compromise|Food Processor|Quiet Mode)(?:\s*[—-]\s*(Fastest|Silent|Microwave|Boil))?\s*:?\s*$/i);
   if(title){
