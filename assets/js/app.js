@@ -909,7 +909,73 @@ function renderIngredients(r,scale=1,unit='metric'){
   }).join('')
 }
 function renderInstructionSteps(r,scale,unit){document.querySelectorAll('.step').forEach((stepEl,i)=>{const s=r.steps?.[i];if(!s)return;const paragraphs=Array.isArray(s.paragraphs)?s.paragraphs:(s.text||'').split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);const copy=stepEl.querySelector('.step-copy');if(copy)copy.innerHTML=instructionBlock(paragraphs,r,scale,unit,s.title||'')+(s.stepNote?instructionParagraph(s.stepNote,true,r,scale,unit,false,s.title||''):'');});}
-function bindRecipe(r){let scale=1,unit=store.get('mr-unit')==='metric'?'metric':'imperial';window.__recipeScale=scale;window.__recipeUnit=unit;document.querySelectorAll('#unitToggle button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.unit===unit)));renderIngredients(r,scale,unit);renderInstructionSteps(r,scale,unit);document.querySelectorAll('#unitToggle button').forEach(b=>b.onclick=()=>{unit=b.dataset.unit;window.__recipeUnit=unit;store.set('mr-unit',unit);document.querySelectorAll('#unitToggle button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderIngredients(r,scale,unit);renderInstructionSteps(r,scale,unit)});const scaleInput=document.getElementById('recipeScale');const updateScale=()=>{const value=Number(scaleInput.value);if(!Number.isFinite(value)||value<0.5||Math.abs(value*2-Math.round(value*2))>1e-9)return;scale=value;window.__recipeScale=scale;renderIngredients(r,scale,unit);renderInstructionSteps(r,scale,unit)};scaleInput?.addEventListener('input',updateScale);document.querySelectorAll('[data-scale-step]').forEach(b=>b.addEventListener('click',()=>{const current=Number(scaleInput.value);const base=Number.isFinite(current)&&current>0?current:1;const next=Math.max(0.5,Number((base+(b.dataset.scaleStep==='up'?0.5:-0.5)).toFixed(2)));scaleInput.value=String(next);updateScale();}));document.querySelector('[data-jump]')?.addEventListener('click',()=>document.getElementById('the-recipe')?.scrollIntoView({behavior:'smooth'}));document.getElementById('shareRecipe')?.addEventListener('click',async()=>{const data={title:r.title,url:location.href};try{if(navigator.share)await navigator.share(data);else{await navigator.clipboard.writeText(location.href);alert('Recipe link copied.')}}catch(e){}});document.getElementById('printRecipe')?.addEventListener('click',async()=>{const isIOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);const isChromeIOS=/CriOS/i.test(navigator.userAgent);if(isIOS&&isChromeIOS){try{if(navigator.share){await navigator.share({title:r.title,url:location.href});return;}}catch(e){if(e?.name==='AbortError')return;}alert('To print on iPhone: tap Chrome’s Share button, then choose Print. If Print is not available, open this recipe in Safari and select Share → Print.');return;}try{window.print();}catch(e){alert('Printing is not available in this browser. Open this recipe in Safari and choose Share → Print.');}});bindReviews(r);bindCook();}
+function bindStepPhotoLightbox(){
+  const photos=document.querySelectorAll('.step-photos .step-photo-frame img');
+  if(!photos.length)return;
+
+  const overlay=document.createElement('div');
+  overlay.className='step-lightbox';
+  overlay.hidden=true;
+  overlay.innerHTML=`
+    <button type="button" class="step-lightbox-close" aria-label="Close image">×</button>
+    <img class="step-lightbox-image" alt="">
+    <p class="step-lightbox-caption"></p>
+  `;
+  document.body.appendChild(overlay);
+
+  const largeImage=overlay.querySelector('.step-lightbox-image');
+  const caption=overlay.querySelector('.step-lightbox-caption');
+  const closeButton=overlay.querySelector('.step-lightbox-close');
+
+  let previousImage=null;
+  let previousOverflow='';
+
+  const close=()=>{
+    if(overlay.hidden)return;
+    overlay.hidden=true;
+    document.body.style.overflow=previousOverflow;
+    previousImage?.focus();
+  };
+
+  const open=img=>{
+    previousImage=img;
+    previousOverflow=document.body.style.overflow;
+
+    largeImage.src=img.currentSrc||img.src;
+    largeImage.alt=img.alt;
+    caption.textContent=img.alt;
+
+    overlay.hidden=false;
+    document.body.style.overflow='hidden';
+    closeButton.focus();
+  };
+
+  photos.forEach(img=>{
+    img.tabIndex=0;
+    img.setAttribute('role','button');
+    img.setAttribute('aria-label','Enlarge step photo');
+
+    img.addEventListener('click',()=>open(img));
+
+    img.addEventListener('keydown',e=>{
+      if(e.key==='Enter'||e.key===' '){
+        e.preventDefault();
+        open(img);
+      }
+    });
+  });
+
+  closeButton.addEventListener('click',close);
+
+  overlay.addEventListener('click',e=>{
+    if(e.target===overlay)close();
+  });
+
+  document.addEventListener('keydown',e=>{
+    if(!overlay.hidden&&e.key==='Escape')close();
+  });
+}
+function bindRecipe(r){let scale=1,unit=store.get('mr-unit')==='metric'?'metric':'imperial';window.__recipeScale=scale;window.__recipeUnit=unit;document.querySelectorAll('#unitToggle button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.unit===unit)));renderIngredients(r,scale,unit);renderInstructionSteps(r,scale,unit);bindStepPhotoLightbox();document.querySelectorAll('#unitToggle button').forEach(b=>b.onclick=()=>{unit=b.dataset.unit;window.__recipeUnit=unit;store.set('mr-unit',unit);document.querySelectorAll('#unitToggle button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderIngredients(r,scale,unit);renderInstructionSteps(r,scale,unit)});const scaleInput=document.getElementById('recipeScale');const updateScale=()=>{const value=Number(scaleInput.value);if(!Number.isFinite(value)||value<0.5||Math.abs(value*2-Math.round(value*2))>1e-9)return;scale=value;window.__recipeScale=scale;renderIngredients(r,scale,unit);renderInstructionSteps(r,scale,unit)};scaleInput?.addEventListener('input',updateScale);document.querySelectorAll('[data-scale-step]').forEach(b=>b.addEventListener('click',()=>{const current=Number(scaleInput.value);const base=Number.isFinite(current)&&current>0?current:1;const next=Math.max(0.5,Number((base+(b.dataset.scaleStep==='up'?0.5:-0.5)).toFixed(2)));scaleInput.value=String(next);updateScale();}));document.querySelector('[data-jump]')?.addEventListener('click',()=>document.getElementById('the-recipe')?.scrollIntoView({behavior:'smooth'}));document.getElementById('shareRecipe')?.addEventListener('click',async()=>{const data={title:r.title,url:location.href};try{if(navigator.share)await navigator.share(data);else{await navigator.clipboard.writeText(location.href);alert('Recipe link copied.')}}catch(e){}});document.getElementById('printRecipe')?.addEventListener('click',async()=>{const isIOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);const isChromeIOS=/CriOS/i.test(navigator.userAgent);if(isIOS&&isChromeIOS){try{if(navigator.share){await navigator.share({title:r.title,url:location.href});return;}}catch(e){if(e?.name==='AbortError')return;}alert('To print on iPhone: tap Chrome’s Share button, then choose Print. If Print is not available, open this recipe in Safari and select Share → Print.');return;}try{window.print();}catch(e){alert('Printing is not available in this browser. Open this recipe in Safari and choose Share → Print.');}});bindReviews(r);bindCook();}
 
 function bindReviews(r){
   let rating=0,turnstileWidget=null,turnstileToken='';
@@ -1127,7 +1193,7 @@ const cuisines=[...new Map(recipes.flatMap(r=>cuisineValues(r)).filter(Boolean).
     return select;
   };
 
-  const timeFilter=makeSelect('COOKING TIME','searchTimeFilter',['30 minutes or less']);
+  const timeFilter=makeSelect('COOKING TIME','searchTimeFilter',['30 mins or less']);
   const ingredientFilter=makeSelect('INGREDIENT','searchIngredientFilter',ingredients);
   const cuisineFilter=makeSelect('CUISINE','searchCuisineFilter',cuisines);
 

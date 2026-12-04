@@ -1659,3 +1659,79 @@ body[data-page="home"] .category-card .photo-frame{
   margin:0;
   line-height:1.75;
 }
+
+/* Readability: keep recipe text comfortable to read. */
+.recipe-card .body-copy,
+.recipe-card .step-copy p,
+.recipe-card .ingredient-file-details p,
+.recipe-card .notes-list,
+.recipe-card .notes-list li,
+.recipe-card .method,
+.recipe-card .ing {
+  font-size: 16px;
+}
+
+/* Supporting text: never smaller than 14px. */
+.recipe-card .note-sub,
+.recipe-card .rate-prompt,
+.recipe-card .review-status,
+.recipe-card .ingredient-file-guide,
+.recipe-card .ingredient-file-link,
+.recipe-card .eyebrow,
+.recipe-card .usual-tag {
+  font-size: 14px;
+}
+
+/* Keep ingredient notes readable as well. */
+.recipe-card .ing .note {
+  font-size: 14px;
+}
+/* Step photo lightbox */
+.step-photos .step-photo-frame img {
+  cursor: zoom-in;
+}
+
+.step-lightbox[hidden] {
+  display: none;
+}
+
+.step-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 24px;
+  background: rgba(0,0,0,.94);
+}
+
+.step-lightbox-image {
+  display: block;
+  max-width: 96vw;
+  max-height: 88vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.step-lightbox-caption {
+  max-width: 90vw;
+  margin: 12px 0 0;
+  color: #fff;
+  font-size: 14px;
+  text-align: center;
+}
+
+.step-lightbox-close {
+  position: absolute;
+  top: 16px;
+  right: 22px;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 38px;
+  line-height: 1;
+  cursor: pointer;
+}
