@@ -294,7 +294,7 @@ html,body{max-width:100%;overflow-x:hidden}
  .rtop,.recipe-inner{grid-template-columns:1fr;gap:28px}
  .rtop .photo-frame{max-width:100%;}
  .recipe-card{padding:24px 18px 40px;margin-top:0}
- .rtitle{font-size:clamp(26px,7.5vw,34px);line-height:1.15;overflow-wrap:anywhere}
+ .rtitle{font-size:clamp(26px,7.5vw,34px);line-height:1.15;overflow-wrap:anywhere;font-weight:700;}
  .meta-line{font-size:15px;gap:10px;flex-wrap:wrap}
  .tags{font-size:15px;gap:7px 16px}
  .facts{font-size:16px}
@@ -356,7 +356,7 @@ html,body{max-width:100%;overflow-x:hidden}
  .tile p,.card .name,.category-card .name{font-size:16px}
  .rtop,.recipe-inner{grid-template-columns:1fr;gap:28px}
  .recipe-card{padding:24px 18px 40px;margin-top:0}
- .rtitle{font-size:clamp(26px,7.5vw,34px);line-height:1.15;overflow-wrap:anywhere}
+ .rtitle{font-size:clamp(26px,7.5vw,34px);line-height:1.15;overflow-wrap:anywhere;font-weight:700;}
  .meta-line{font-size:15px;gap:10px;flex-wrap:wrap}
  .tags{font-size:15px;gap:7px 16px}
  .facts{font-size:16px}
@@ -1738,8 +1738,8 @@ body[data-page="home"] .category-card .photo-frame{
 }
 @media (max-width: 720px) {
     .rname {
-        font-size: 27px;
-        line-height: 1.2;
+        font-size: 26px;
+        line-height: 1.15;
         font-weight: 700;
     }
 }
