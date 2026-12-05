@@ -102,7 +102,7 @@ a{color:inherit;}
   padding:34px 40px 46px;
 }
 .rtop{display:grid; grid-template-columns:1fr 470px; gap:40px; align-items:start;}
-.rtitle{font-family:var(--logo-font); font-size:58px; letter-spacing:0; margin:0 0 18px;}
+.rtitle{font-family:var(--logo-font); font-size:46px; letter-spacing:0; margin:0 0 18px;}
 .meta-line{display:flex; justify-content:space-between; font-size:19px; margin-bottom:10px;}
 .recipe-meta-divider{border-top:1px solid var(--line); margin:12px 0 14px; width:100%;}
 .tags{
@@ -294,7 +294,7 @@ html,body{max-width:100%;overflow-x:hidden}
  .rtop,.recipe-inner{grid-template-columns:1fr;gap:28px}
  .rtop .photo-frame{max-width:100%;}
  .recipe-card{padding:24px 18px 40px;margin-top:0}
- .rtitle{font-size:clamp(38px,12vw,58px);line-height:1.05;overflow-wrap:anywhere}
+ .rtitle{font-size:clamp(38px,12vw,46px);line-height:1.05;overflow-wrap:anywhere}
  .meta-line{font-size:15px;gap:10px;flex-wrap:wrap}
  .tags{font-size:15px;gap:7px 16px}
  .facts{font-size:16px}
@@ -356,7 +356,7 @@ html,body{max-width:100%;overflow-x:hidden}
  .tile p,.card .name,.category-card .name{font-size:16px}
  .rtop,.recipe-inner{grid-template-columns:1fr;gap:28px}
  .recipe-card{padding:24px 18px 40px;margin-top:0}
- .rtitle{font-size:clamp(38px,12vw,58px);line-height:1.05;overflow-wrap:anywhere}
+ .rtitle{font-size:clamp(38px,12vw,46px);line-height:1.05;overflow-wrap:anywhere}
  .meta-line{font-size:15px;gap:10px;flex-wrap:wrap}
  .tags{font-size:15px;gap:7px 16px}
  .facts{font-size:16px}
@@ -1674,6 +1674,7 @@ body[data-page="home"] .category-card .photo-frame{
 /* Supporting text: never smaller than 14px. */
 .recipe-card .note-sub,
 .recipe-card .rate-prompt,
+.recipe-card .quantity-label,
 .recipe-card .review-status,
 .recipe-card .ingredient-file-guide,
 .recipe-card .ingredient-file-link,
