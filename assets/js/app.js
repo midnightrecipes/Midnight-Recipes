@@ -153,6 +153,7 @@ function schemaStepText(t,r){
   if(t&&typeof t==='object'&&typeof t.text==='string')t=structuredInstructionText(t,r,1,'metric','');
 
   return String(t||'')
+    .replace(/\{\{fixed:([^}]*)\}\}/g,'$1')
     .replace(/\{\{approx:([^}]+)\}\}/g,(m,key)=>{
       const ing=(r.ingredients||[]).find(i=>i&&String(i.item).toLowerCase()===String(key).toLowerCase());
       const g=ing&&String(ing.item).match(/approx\.\s*(\d+(?:\.\d+)?)\s*g\b/i);
@@ -391,6 +392,13 @@ function scaleInstructionQuantity(num,rawUnit,scale,unit,context='',pos=0,ingred
 }
 function scaleInstructionText(value,r,scale,unit,ingredientContext=''){return fixPlurals(scaleInstructionTextRaw(value,r,scale,unit,ingredientContext))}
 function scaleInstructionTextRaw(value,r,scale,unit,ingredientContext=''){
+  /* {{fixed:1 tbsp / 8 g}} = a typed amount that must never be scaled, converted or linked to an ingredient. */
+  const keep=[];
+  const masked=String(value??'').replace(/\{\{fixed:([^}]*)\}\}/g,(m,t)=>{keep.push(t);return `\uE000${String.fromCharCode(97+(keep.length-1)%26)}\uE001`;});
+  const out=scaleInstructionTextCore(masked,r,scale,unit,ingredientContext);
+  return keep.length?out.replace(/\uE000([a-z])\uE001/g,(m,c)=>keep[c.charCodeAt(0)-97]):out;
+}
+function scaleInstructionTextCore(value,r,scale,unit,ingredientContext=''){
   let text=String(value??'');
   if(r?.stepQuantityConversion){
     let usedQuantityTokens=false;
@@ -1274,6 +1282,7 @@ const cuisines=[...new Map(recipes.flatMap(r=>cuisineValues(r)).filter(Boolean).
 }
 function category(){const p=new URLSearchParams(location.search),v=p.get('value')||'';if(page==='source')listPage(cutieText(v)||'By Source',filterRecipes('source',v));if(page==='cuisine')listPage(cutieText(v)||'By Cuisine',filterRecipes('cuisine',v));if(page==='meal')listPage(cutieText(v)||'By Course',filterRecipes('course',v))}
 function all(){const q=new URLSearchParams(location.search).get('q')||'';listPage(q?`Recipes: ${q}`:'View All',q?filterRecipes('search',q):sortedAll());if(!q)setMeta('All Recipes','Every recipe from MIDNIGHT RECIPES: pies and bakes, comfort food all over the world, and the last-night cooking stories.')}
-async function init(){setupMenu();setupOverlay();try{const res=await fetch(root+'assets/js/image-manifest.json',{cache:'no-store'});if(res.ok)imageManifest=await res.json();}catch(e){imageManifest={}}if(page==='home')top();else if(page==='all')all();else if(page==='latest')listPage('Latest Recipes',recipes.filter(r=>!r.isUsuals));else if(page==='recipe')recipe();else if(['source','cuisine','meal'].includes(page))category();else if(page==='about')about();else if(page==='contact')contact();else if(page==='favorites')favorites();else if(page==='usuals')usuals();else if(page==='usual')usual()}
+async function init(){try{setupMenu();setupOverlay();try{const res=await fetch(root+'assets/js/image-manifest.json');if(res.ok)imageManifest=await res.json();}catch(e){imageManifest={}}if(page==='home')top();else if(page==='all')all();else if(page==='latest')listPage('Latest Recipes',recipes.filter(r=>!r.isUsuals));else if(page==='recipe')recipe();else if(['source','cuisine','meal'].includes(page))category();else if(page==='about')about();else if(page==='contact')contact();else if(page==='favorites')favorites();else if(page==='usuals')usuals();else if(page==='usual')usual()}finally{revealPage()}}
+function revealPage(){document.body.classList.add('mr-ready');const a=document.getElementById('app');if(a)a.removeAttribute('data-prerender')}
 init();
 })();
