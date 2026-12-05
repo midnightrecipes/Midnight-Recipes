@@ -454,7 +454,7 @@ Tonight, I wanted to create something a little different from a standard pumpkin
     ],
     steps:[
       {number:'01',title:'MAKE THE CRUST',clock:'11:48 PM',paragraphs:['Preheat your oven to 175°C / 350°F.','Start with one of our usual recipes - Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).'],stepNote:'**Midnight Shortcut:** Use a good-quality store-bought pie crust. Tonight is about the filling.'},
-      {number:'02',title:'INFUSE THE SPICES',clock:'12:05 AM',paragraphs:['Squeeze the orange juice and keep the orange peel strip aside for the spice infusion and syrup.','Pour {{qty:CALABAZA FILLING::10% Cream (Half & Half)}} 10% cream into a small saucepan.','Add {{qty:SPICE INFUSION::Cinnamon Stick}} cinnamon stick, {{qty:SPICE INFUSION::Whole Cloves}} whole cloves, {{qty:SPICE INFUSION::Star Anise}} star anise, and {{qty:SPICE INFUSION::Orange peel, 1 inch / 2-3 cm long}} of orange peel.','Warm gently over low heat for 10 mins. Do not let the 10% cream boil.','Turn off the heat and let the spices steep for another 10 .','Remove the cinnamon stick, cloves, star anise, and orange peel. Prolonged steeping can make the peel bitter.','While the infused 10% cream is still warm, whisk in {{qty:CALABAZA FILLING::Dark Brown Sugar}} dark brown sugar and {{qty:CALABAZA FILLING::Molasses}} molasses until completely dissolved.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-01.jpg','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-02.JPG','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-03.jpg']},
+      {number:'02',title:'INFUSE THE SPICES',clock:'12:05 AM',paragraphs:['Squeeze the orange juice and keep the orange peel strip aside for the spice infusion and syrup.','Pour {{qty:CALABAZA FILLING::10% Cream (Half & Half)}} 10% cream into a small saucepan.','Add {{qty:SPICE INFUSION::Cinnamon Stick}} cinnamon stick, {{qty:SPICE INFUSION::Whole Cloves}} whole cloves, {{qty:SPICE INFUSION::Star Anise}} star anise, and {{qty:SPICE INFUSION::Orange peel, 1 inch / 2-3 cm long}} of orange peel.','Warm gently over low heat for 10 mins. Do not let the 10% cream boil.','Turn off the heat and let the spices steep for another 10 mins.','Remove the cinnamon stick, cloves, star anise, and orange peel. Prolonged steeping can make the peel bitter.','While the infused 10% cream is still warm, whisk in {{qty:CALABAZA FILLING::Dark Brown Sugar}} dark brown sugar and {{qty:CALABAZA FILLING::Molasses}} molasses until completely dissolved.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-01.jpg','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-02.JPG','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-03.jpg']},
       {number:'03',title:'MAKE THE FILLING',clock:'12:18 AM',paragraphs:['In a large bowl, whisk together {{qty:CALABAZA FILLING::Pumpkin purée}} pumpkin purée, {{qty:CALABAZA FILLING::Eggs}} eggs, {{qty:CALABAZA FILLING::Orange Juice}} orange juice, and {{qty:CALABAZA FILLING::Salt}} salt.','Slowly pour in the warm spiced 10% cream mixture.','Whisk gently until everything is smooth and evenly combined.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-03-01.JPG','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-03-02.JPG']},
       {number:'04',title:'BAKE',clock:'12:22 AM',paragraphs:['Pour the pumpkin filling into the crust.','Bake for 40–50 mins.','The edges should be set while the center still has a slight wobble when the pie is gently shaken.','Remove from the oven.','Let the pie cool slightly until it is no longer hot, then refrigerate.','Don\'t worry if the center looks slightly soft when it first comes out. The custard will continue to set as it cools.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-04-01.JPG']},
       {number:'05',title:'FAKE THE PILONCILLO SYRUP',clock:'12:45 AM',paragraphs:['Add {{qty:THE PILONCILLO SYRUP::Dark Brown Sugar}} dark brown sugar, {{qty:THE PILONCILLO SYRUP::Molasses}} molasses, {{qty:THE PILONCILLO SYRUP::Orange Juice}} orange juice, {{qty:THE PILONCILLO SYRUP::Water}} water, {{qty:THE PILONCILLO SYRUP::Orange peel, 1 inch / 2–3 cm long}} of orange peel, and {{qty:THE PILONCILLO SYRUP::Salt}} salt to a small saucepan.','Bring to a gentle simmer over medium-low heat.','Cook for 3–5 mins, stirring occasionally, until the sugar has dissolved and the syrup has thickened slightly.','Remove the orange peel. Let the syrup cool slightly.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-05-01.JPG']},
@@ -650,7 +650,7 @@ What you get is a silky, creamy pie filled with naturally sweet roasted sweet po
     ],
     steps:[
       {number:'01',title:'COOK THE SWEET POTATO',clock:'11:35 PM',paragraphs:[
-        'For the best flavour, roast whole sweet potatoes at 175°C / 350°F for 45–60 , until completely soft.',
+        'For the best flavour, roast whole sweet potatoes at 175°C / 350°F for 45–60 mins, until completely soft.',
         'Midnight Shortcut — Microwave','Peel and cut the sweet potato into chunks. Place in a microwave-safe bowl with a small splash of water and cover.',
         'Midnight Shortcut — Boil','Peel and cut the sweet potato into chunks. Simmer in water for 15–20 mins, until fork-tender.'
       ],stepImages:[]},
@@ -682,7 +682,7 @@ What you get is a silky, creamy pie filled with naturally sweet roasted sweet po
       ['Recreating the Soup Flavour',`Fresh ginger is the signature. It gives the pie the warm, peppery character that defines Chinese Sweet Potato Ginger Dessert Soup (番薯姜糖水).
 Keep the spices simple. There is no nutmeg, cloves, cardamom, or vanilla. Cinnamon supports the ginger instead of turning this into a classic pumpkin-spice pie.
 Don\'t over-sweeten it. The sweet potato provides natural sweetness, while crystallized ginger adds a little sweetness and a pleasant spicy bite.`],
-      ['Moisture Control (This is CRUCIAL!)',`No time to roast? If you take the midnight shortcut and boil your sweet potato chunks, spread them out on a plate for 5  after draining to let the steam escape. Excess trapped water will weaken the custard structure and lead to a soggy pie base.`]
+      ['Moisture Control (This is CRUCIAL!)',`No time to roast? If you take the midnight shortcut and boil your sweet potato chunks, spread them out on a plate for 5 mins after draining to let the steam escape. Excess trapped water will weaken the custard structure and lead to a soggy pie base.`]
     ],
     finePrint:{
       'BEST EATEN':'Tomorrow, after chilling thoroughly, when the sweet potato, ginger, and cinnamon flavours have had time to come together.',
@@ -732,7 +732,7 @@ Don\'t over-sweeten it. The sweet potato provides natural sweetness, while cryst
         '**Midnight Shortcut:** Use a food processor. Pulse the flour, salt, and cold butter until coarse crumbs form. Add the water gradually and pulse just until the dough begins to come together. Avoid overmixing.'
       ]},
       {number:'02',title:'DIVIDE & CHILL',clock:'',paragraphs:[
-        'Divide the dough into two equal portions. Shape each portion into a flat disc, wrap tightly, and refrigerate for at least 30 , or until firm but still pliable.',
+        'Divide the dough into two equal portions. Shape each portion into a flat disc, wrap tightly, and refrigerate for at least 30 mins, or until firm but still pliable.',
         'For a single-crust pie, use one portion and freeze the other for later. For a double-crust pie, use one disc for the base and the other for the top.',
         'When ready to assemble, roll out the dough on a lightly floured surface. Transfer the bottom crust to a 23 cm / 9-inch pie dish, gently pressing it into the base and sides without stretching. Trim or crimp the edges as needed.',
         'If the dough feels too firm to roll, let it sit at room temperature for a few minutes. If it becomes soft or sticky, return it to the refrigerator before continuing.'
@@ -756,7 +756,7 @@ Don\'t over-sweeten it. The sweet potato provides natural sweetness, while cryst
         '**For pies with cooked or no-bake fillings** that will not go back into the oven.',
         'Preheat your oven to 175°C / 350°F, unless the filling recipe specifies otherwise.',
         'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake for about 15–20 mins, until the edges are set and the pastry no longer looks raw.',
-        'Carefully remove the parchment and weights. Prick the base several times with a fork, then return the crust to the oven for another 15–25 , checking regularly, until the base is dry and the pastry is evenly golden.',
+        'Carefully remove the parchment and weights. Prick the base several times with a fork, then return the crust to the oven for another 15–25 mins, checking regularly, until the base is dry and the pastry is evenly golden.',
         'The total baking time will vary depending on your oven and pie dish, so look for the finished texture and colour rather than relying on the clock alone. Cool completely before adding the filling.'
       ]}
     ],
@@ -880,10 +880,10 @@ It isn't a traditional Key Lime Pie, but it delivers all the creamy, tart, and s
       ],stepImages:['images/recipes/fun-key-lime-pie/step-02-01.JPG','images/recipes/fun-key-lime-pie/step-02-02.jpg','images/recipes/fun-key-lime-pie/step-02-03.jpg','images/recipes/fun-key-lime-pie/step-02-04.jpg']},
       {number:'03',title:'BAKE THE FILLING',clock:'11:40 PM',paragraphs:[
         'Pour the lime filling into the cooled graham cracker crust.',
-        'Bake at 175°C / 350°F for 10 .',
+        'Bake at 175°C / 350°F for 10 mins.',
         'The edges should be beginning to set while the center still has a gentle jiggle.',
         'Remove the pie from the oven and let it rest for 5-10 mins  while preparing the meringue.'
-      ],stepNote:'**Midnight Shortcut:** You can make the meringue before this step and bake the filling and meringue together for about 10 . Doing them separately is a little less risky and gives you more control.',stepImages:['images/recipes/fun-key-lime-pie/step-03-01.jpg','images/recipes/fun-key-lime-pie/step-03-02.jpg']},
+      ],stepNote:'**Midnight Shortcut:** You can make the meringue before this step and bake the filling and meringue together for about 10 mins. Doing them separately is a little less risky and gives you more control.',stepImages:['images/recipes/fun-key-lime-pie/step-03-01.jpg','images/recipes/fun-key-lime-pie/step-03-02.jpg']},
       {number:'04',title:'WHIP THE MERINGUE',clock:'11:50 PM',paragraphs:[
         'Place the {{qty:MERINGUE::Egg whites}} egg whites in a completely clean and dry bowl. Beat until foamy.',
         'Add {{qty:MERINGUE::Cream of tartar}} cream of tartar.',
@@ -1134,7 +1134,7 @@ And that's how this recipe came about. Sometimes, it's not the dish itself that 
         'Pat the {{qty:Chicken Thighs, Cut Into Bite-Sized Pieces}} chicken thighs dry and cut them into bite-sized pieces.',
         'Toss the chicken with the {{qty:CRISPY CHICKEN::Cornstarch}} cornstarch, {{qty:CRISPY CHICKEN::Salt}} salt, and {{qty:Black Pepper}} black pepper until evenly coated.',
         'Heat the {{qty:Neutral Oil, for Pan-Frying}} neutral oil in a large skillet over medium-high heat.',
-        'Arrange the chicken in a single layer. Cook for 3–4  per side until golden and crisp. Work in batches if needed.',
+        'Arrange the chicken in a single layer. Cook for 3–4 mins per side until golden and crisp. Work in batches if needed.',
         'Transfer the chicken to a plate, leaving about 1–2 teaspoons of oil in the skillet.'
       ],stepImages:['images/recipes/sweet-chili-peanut-chicken/step-01-01.jpg','images/recipes/sweet-chili-peanut-chicken/step-01-02.jpg','images/recipes/sweet-chili-peanut-chicken/step-01-03.jpg','images/recipes/sweet-chili-peanut-chicken/step-01-04.jpg']},
       {number:'02',title:'BUILD THE SAUCE',clock:'10:25 PM',paragraphs:[
@@ -1169,7 +1169,7 @@ And that's how this recipe came about. Sometimes, it's not the dish itself that 
       'FREEZER':'Freezing may reduce the coating’s crispness. If freezing, store the chicken and sauce separately.',
       'REHEAT':'Reheat in the oven or air fryer to restore some crispness. The microwave is convenient but will soften the coating.'
     },
-    tags:['Travel', 'Main Dishes', 'Thai', 'Chicken', 'Chicken Thighs', 'Peanut Butter', 'Peanuts', 'Sweet Chili', 'One-Pan', 'Quick Dinner', '25 '],
+    tags:['Travel', 'Main Dishes', 'Thai', 'Chicken', 'Chicken Thighs', 'Peanut Butter', 'Peanuts', 'Sweet Chili', 'One-Pan', 'Quick Dinner', '25 minutes'],
     mainIngredients:['Chicken Thighs', 'Peanut Butter', 'Peanuts', 'Rice Vinegar', 'Sambal Oelek', 'Garlic', 'Ginger'],
     usualsCategory:''
   },
@@ -1615,7 +1615,7 @@ details: [
         clock: '12:50 AM',
         paragraphs: [
           'Pour the filling into the warm crust.',
-          'Bake at 175°C / 350°F for 35–40 , until the edges are set but the center still has a slight wobble.'
+          'Bake at 175°C / 350°F for 35–40 mins, until the edges are set but the center still has a slight wobble.'
         ],
         stepImages: ['images/recipes/classic-pumpkin-pie/step-03-01.jpg']
       },
@@ -2050,7 +2050,7 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
         clock:'10:25 PM',
         paragraphs:[
           'Place the chopped dates and the diced apples in a heatproof bowl and sprinkle with {{qty:Baking Soda}} baking soda.',
-          'Pour over {{qty:Boiling Water}} boiling water and let stand for about 10 .',
+          'Pour over {{qty:Boiling Water}} boiling water and let stand for about 10 mins.',
           'Allow the mixture to cool slightly until warm.'
         ],
         stepImages:['images/recipes/lumberjack-cake/step-02-01.JPG','images/recipes/lumberjack-cake/step-02-02.JPG']
@@ -2078,7 +2078,7 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
         clock:'10:40 PM',
         paragraphs:[
           'Pour the batter into the prepared cake pan and smooth the surface.',
-          'Bake at 350°F / 175°C for approximately 35–45 , until the surface is set enough to support the topping.',
+          'Bake at 350°F / 175°C for approximately 35–45 mins, until the surface is set enough to support the topping.',
           'The cake should not necessarily be fully baked at this stage.'
         ],
         stepImages:['images/recipes/lumberjack-cake/step-04-01.JPG']
@@ -2140,7 +2140,7 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
       'MAKE AHEAD':'Yes. Bake a day ahead if desired. Allow the cake to cool completely before storing.',
       'STORAGE':'Store in an airtight container at room temperature for up to 2 days, or refrigerate for up to 5 days.',
       'FREEZER':'Freeze individual slices in an airtight container for up to 2 months. Thaw overnight in the refrigerator.',
-      'REHEAT':'Warm individual slices in a 300°F/150°C oven for 5–8  or microwave briefly until warmed through. Overheating can dry out the coconut topping.'
+      'REHEAT':'Warm individual slices in a 300°F/150°C oven for 5–8 mins or microwave briefly until warmed through. Overheating can dry out the coconut topping.'
     },
     tags:['Book', 'Baking', 'Desserts', 'Australian', 'New Zealand', 'Cake', 'Apple Cake', 'Date Cake', 'Coconut Cake', 'Apples', 'Dates', 'Coconut', 'Brown Sugar', 'Afternoon Tea'],
     mainIngredients:['Apples', 'Pitted Dates', 'Unsweetened Shredded Coconut', 'Butter', 'Brown Sugar', 'Flour'],
@@ -2284,7 +2284,7 @@ A familiar classic, made for a midnight kitchen...☆彡`,
         title:'SIMMER & MAKE IT YOURS',
         clock:'11:08 PM',
         paragraphs:[
-          'Simmer gently for 30 , stirring occasionally.',
+          'Simmer gently for 30 mins, stirring occasionally.',
           'Add {{qty:THE CHILI::Corn, fresh or frozen}} corn during the final 10–15 mins of cooking. Adding it later keeps some of its natural sweetness and texture.',
           'If the chili is still too loose, remove the lid and simmer for another 5-10 mins, until thick and spoonable.',
           'Taste and adjust if needed. Add more salt for seasoning, more cayenne for extra heat, more black pepper for a sharper finish, or more smoked paprika for extra smokiness.',
@@ -2426,7 +2426,7 @@ Try them with berries, jam, or honey and sour cream for a sweet breakfast, or go
         title: 'REST THE BATTER',
         clock: '11:36 PM',
         paragraphs: [
-          'Refrigerate the mixture for 20–30  so the flour absorbs moisture and makes shaping easier.'
+          'Refrigerate the mixture for 20–30 mins so the flour absorbs moisture and makes shaping easier.'
         ],
         stepNote: '**Midnight Shortcut:** If the batter still feels too soft to shape after chilling or if you\'re in a rush to get to bed, mix in extra flour 1 tbsp (about 8–10 g) at a time.',
         stepImages: ['images/recipes/syrniki-farmers-cheese-pancakes/step-02-01.jpg']
@@ -2457,7 +2457,7 @@ Try them with berries, jam, or honey and sour cream for a sweet breakfast, or go
     notes: [
       [
         'Easy Shaping & Best Texture',
-        'No matter which cheese you use, drain any excess liquid thoroughly before mixing so the batter stays workable without needing extra flour. Chilling the batter for 20–30  lets the flour hydrate and firm up, and generously dusting your hands and work surface with flour keeps the soft rounds from sticking while you shape them.'
+        'No matter which cheese you use, drain any excess liquid thoroughly before mixing so the batter stays workable without needing extra flour. Chilling the batter for 20–30 mins lets the flour hydrate and firm up, and generously dusting your hands and work surface with flour keeps the soft rounds from sticking while you shape them.'
       ]
     ],
     finePrint: {
@@ -2482,7 +2482,7 @@ Try them with berries, jam, or honey and sour cream for a sweet breakfast, or go
     categories: ['Main Dishes'],
     dateAdded: '2026-11-23',
     timeStamp: '12:32 AM',
-    description: 'Sichuan kung pao chicken with tender chicken thighs, Sichuan peppercorns (huajiao), red chilies, Chinese black vinegar, and peanuts. Ready in 25 .',
+    description: 'Sichuan kung pao chicken with tender chicken thighs, Sichuan peppercorns (huajiao), red chilies, Chinese black vinegar, and peanuts. Ready in 25 mins.',
     heroImage: 'images/recipes/sichuan-kung-pao-chicken/hero.jpg',
     recipeImage: 'images/recipes/sichuan-kung-pao-chicken/recipe.jpg',
     usCupFractions: true,
@@ -2602,7 +2602,7 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
         title: 'MARINATE & PREP',
         clock: '12:32 AM',
         paragraphs: [
-          'Place {{qty:THE CHICKEN::Chicken thighs, cut Into 2–3 cm pieces}}  diced chicken in a bowl. Add {{qty:THE CHICKEN::Soy sauce}} soy sauce, {{qty:THE CHICKEN::Shaoxing wine}} Shaoxing wine, and {{qty:THE CHICKEN::Cornstarch}} cornstarch in a bowl. Mix well until every piece is lightly coated. Let it marinate for 10 .',
+          'Place {{qty:THE CHICKEN::Chicken thighs, cut Into 2–3 cm pieces}}  diced chicken in a bowl. Add {{qty:THE CHICKEN::Soy sauce}} soy sauce, {{qty:THE CHICKEN::Shaoxing wine}} Shaoxing wine, and {{qty:THE CHICKEN::Cornstarch}} cornstarch in a bowl. Mix well until every piece is lightly coated. Let it marinate for 10 mins.',
           'Meanwhile, lightly crush {{qty:AROMATICS & SPICES::Sichuan peppercorns (Huajiao), lightly crushed}} Sichuan peppercorns and {{qty:AROMATICS & SPICES::Fresh red chilies, lightly crushed}} fresh red chilies. Remove the chili seeds if you prefer less heat.',
           'Mince {{qty:AROMATICS & SPICES::Garlic, minced}}  garlic and {{qty:AROMATICS & SPICES::Fresh Ginger, minced}} ginger, and cut {{qty:AROMATICS & SPICES::Scallion, cut into 1–2 cm pieces}}  scallion into 1–2 cm pieces.',
           'In a separate bowl, whisk together the {{qty:KUNG PAO SAUCE::Soy Sauce}}  soy sauce, {{qty:KUNG PAO SAUCE::Shaoxing wine}}  Shaoxing wine, {{qty:KUNG PAO SAUCE::Chinese Black Vinegar}}  Chinese black vinegar, {{qty:KUNG PAO SAUCE::Granulated Sugar}}  sugar, {{qty:KUNG PAO SAUCE::Water}}  water, and {{qty:KUNG PAO SAUCE::Cornstarch}}  cornstarch until smooth.',
@@ -2615,7 +2615,7 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
         clock: '12:47 AM',
         paragraphs: [
           'Heat oil in a wok or large skillet over medium-high heat.',
-          'Add the marinated chicken in a single layer. Sear for 3–4 , turning occasionally, until golden brown on the outside. Transfer to a plate.',
+          'Add the marinated chicken in a single layer. Sear for 3–4 mins, turning occasionally, until golden brown on the outside. Transfer to a plate.',
           'Reduce the heat to medium-low. Add {{qty:AROMATICS & SPICES::Sichuan peppercorns (Huajiao), lightly crushed}}  crushed Sichuan peppercorns, {{qty:AROMATICS & SPICES::Garlic, minced}} garlic, and {{qty:AROMATICS & SPICES::Fresh Ginger, minced}} ginger to the remaining oil.',
           'Stir-fry for 20–30 seconds until fragrant.',
           'Add the fresh red chilies and cook for another 15–20 seconds, allowing their aroma to infuse the oil without burning.'
@@ -2628,7 +2628,7 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
         paragraphs: [
           'Return the chicken to the skillet and increase the heat to medium-high.',
           'Give the Kung Pao sauce a quick stir to redistribute the cornstarch, then pour it into the pan.',
-          'Toss everything together for 1–2 , until the sauce thickens and coats the chicken in a glossy layer.',
+          'Toss everything together for 1–2 mins, until the sauce thickens and coats the chicken in a glossy layer.',
           'Add {{qty:AROMATICS & SPICES::Roasted peanuts}} roasted peanuts and {{qty:AROMATICS & SPICES::Scallion}}scallion. Toss for another 10–20 seconds, then remove from the heat immediately.'
         ]
       }
@@ -3180,7 +3180,7 @@ I hope you'll enjoy this little twist as much as I do!`,
         clock: '12:43 AM',
         paragraphs: [
           'Preheat the oven to 175°C / 350°F.',
-          'Spread {{qty:FILLING::Pecans, toasted, chopped}} (for the filling) + {{qty:TOPPING (optional)::Pecan halves, toasted}} (for the topping) pecans on a baking sheet and toast for 5-10 , until fragrant.',
+          'Spread {{qty:FILLING::Pecans, toasted, chopped}} (for the filling) + {{qty:TOPPING (optional)::Pecan halves, toasted}} (for the topping) pecans on a baking sheet and toast for 5-10 mins, until fragrant.',
           'Let cool completely. Roughly chop {{qty:FILLING::Pecans, toasted, chopped}} pecans and reserve the remaining {{qty:TOPPING (optional)::Pecan halves, toasted}} whole pecan halves for the topping.'
         ],
         stepImages: ['images/recipes/brown-butter-maple-pecan-pie/step-01-01.jpg']
@@ -3232,7 +3232,7 @@ I hope you'll enjoy this little twist as much as I do!`,
         paragraphs: [
           'Pour the filling into the blind-baked pie crust.',
           'Arrange the reserved pecan halves over the surface in a decorative pattern.',
-          'Bake at 175°C / 350°F for approximately 30–40 , until the edges are set and the centre still has a slight wobble.',
+          'Bake at 175°C / 350°F for approximately 30–40 mins, until the edges are set and the centre still has a slight wobble.',
           'If the crust edges and the pecans on top brown too quickly, cover them loosely with foil.'
         ],
         stepImages: [
