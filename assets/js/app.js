@@ -201,7 +201,41 @@ function addRecipeJsonLd(r){
 if(rating.count>0){data.aggregateRating={'@type':'AggregateRating',ratingValue:Number(rating.avg.toFixed(1)),ratingCount:rating.count};}
   const el=document.createElement('script');el.type='application/ld+json';el.id='recipe-jsonld';el.textContent=JSON.stringify(data);document.head.appendChild(el);
 }
-function relatedRecipes(r){if(r.isUsuals)return [];const lc=v=>String(v).toLowerCase();const cu=new Set(cuisineValues(r).map(lc)),co=new Set(courseValues(r).map(lc)),ic=new Set((r.mainIngredients||[]).map(lc));return recipes.filter(x=>x!==r&&!x.isUsuals).map(x=>{let n=0;if(cuisineValues(x).some(v=>cu.has(lc(v))))n+=2;if(courseValues(x).some(v=>co.has(lc(v))))n+=1;if((x.mainIngredients||[]).some(v=>ic.has(lc(v))))n+=1;if(x.source&&x.source===r.source)n+=1;return {x,n}}).filter(o=>o.n>0).sort((a,b)=>b.n-a.n||String(b.x.dateAdded||'').localeCompare(String(a.x.dateAdded||''))).slice(0,3).map(o=>o.x)}
+
+function relatedRecipes(r){
+  if(r.isUsuals)return [];
+  const lc=v=>String(v??'').trim().toLowerCase();
+  const cuisines=new Set(cuisineValues(r).map(lc).filter(Boolean));
+  const ingredients=new Set((r.mainIngredients||[]).map(lc).filter(Boolean));
+  const courses=new Set(courseValues(r).map(lc).filter(Boolean));
+  return recipes
+    .filter(x=>x!==r&&!x.isUsuals)
+    .map(x=>{
+      const xc=cuisineValues(x).map(lc).filter(Boolean);
+      const xi=(x.mainIngredients||[]).map(lc).filter(Boolean);
+      const xco=courseValues(x).map(lc).filter(Boolean);
+      const sameCuisine=xc.some(v=>cuisines.has(v));
+      const sameIngredient=xi.some(v=>ingredients.has(v));
+      const sameCourse=xco.some(v=>courses.has(v));
+      let score=0;
+      // 同じ国・Cuisine
+      if(sameCuisine)score+=4;
+      // 同じ主要材料
+      if(sameIngredient)score+=3;
+      // 国と材料の両方が一致
+      if(sameCuisine&&sameIngredient)score+=5;
+      // 同じCourseは補助的な判断材料
+      if(sameCourse)score+=1;
+      return {x,score};
+    })
+    .filter(o=>o.score>0)
+    .sort((a,b)=>
+      b.score-a.score||
+      String(b.x.dateAdded||'').localeCompare(String(a.x.dateAdded||''))
+    )
+    .slice(0,3)
+    .map(o=>o.x);
+}
 function recipe(){const slug=(document.body.dataset.slug||new URLSearchParams(location.search).get('slug')||'').trim();const r=slug?recipes.find(x=>String(x.slug||'').toLowerCase()===slug.toLowerCase()):null;if(!r){notFound(slug?'We could not find that recipe. It may have been moved or renamed.':'No recipe was selected.');return}setMeta(r.title,r.description);setCanonical(`${SITE_URL}/recipes/${encodeURIComponent(r.slug)}/`);{const heroPath=imageData(r).heroImage;setShareImage(heroPath?`${SITE_URL}/${heroPath}`:DEFAULT_SHARE_IMAGE,!!heroPath)}app.innerHTML=recipeHtml(r);bindRecipe(r);addRecipeJsonLd(r)}
 function favorites(){setMeta('Favorites','Recipes you have saved on this device.');setNoindex();const favs=getFavs();const list=sorted().filter(r=>favs.includes(r.slug));if(!list.length){app.innerHTML=`<div class="wrap"><section class="section"><h1 class="h2">${star()}Favorites</h1><p class="body-copy">No favorites yet. Tap “Favorite” on a recipe to keep it here.</p><p class="body-copy"><a href="${href('recipes/index.html')}">Browse all recipes</a></p></section></div>`;return}listPage('Favorites',list,'Saved on this device only.')}
 function photo(src,alt,cls='',optional=false,eager=false){

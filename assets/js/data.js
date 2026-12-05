@@ -1048,7 +1048,7 @@ If the internet was calling it the world’s best chicken soup, I just had to fi
 
   {
     slug:'sweet-chili-peanut-chicken',
-    title:'Crispy Sweet Chili Peanut Chicken (One-Pan Skillet)',
+    title:'Crispy Sweet Chili Peanut Chicken',
     source:'Travel',
     cuisine:'Thai',
     course:'Main Dishes',
@@ -1135,7 +1135,7 @@ And that's how this recipe came about. Sometimes, it's not the dish itself that 
         'Toss the chicken with the {{qty:CRISPY CHICKEN::Cornstarch}} cornstarch, {{qty:CRISPY CHICKEN::Salt}} salt, and {{qty:Black Pepper}} black pepper until evenly coated.',
         'Heat the {{qty:Neutral Oil, for Pan-Frying}} neutral oil in a large skillet over medium-high heat.',
         'Arrange the chicken in a single layer. Cook for 3–4 mins per side until golden and crisp. Work in batches if needed.',
-        'Transfer the chicken to a plate, leaving about 1–2 teaspoons of oil in the skillet.'
+        'Transfer the chicken to a plate, leaving some of the remaining oil in the skillet.'
       ],stepImages:['images/recipes/sweet-chili-peanut-chicken/step-01-01.jpg','images/recipes/sweet-chili-peanut-chicken/step-01-02.jpg','images/recipes/sweet-chili-peanut-chicken/step-01-03.jpg','images/recipes/sweet-chili-peanut-chicken/step-01-04.jpg']},
       {number:'02',title:'BUILD THE SAUCE',clock:'10:25 PM',paragraphs:[
         'Reduce the heat to medium-low.',
@@ -1169,7 +1169,7 @@ And that's how this recipe came about. Sometimes, it's not the dish itself that 
       'FREEZER':'Freezing may reduce the coating’s crispness. If freezing, store the chicken and sauce separately.',
       'REHEAT':'Reheat in the oven or air fryer to restore some crispness. The microwave is convenient but will soften the coating.'
     },
-    tags:['Travel', 'Main Dishes', 'Thai', 'Chicken', 'Chicken Thighs', 'Peanut Butter', 'Peanuts', 'Sweet Chili', 'One-Pan', 'Quick Dinner', '25 minutes'],
+    tags:['Travel', 'Main Dishes', 'Thai', 'Chicken', 'Chicken Thighs', 'Peanut Butter', 'Peanuts', 'Sweet Chili', 'One Pan', 'Quick Dinner', '25 minutes'],
     mainIngredients:['Chicken Thighs', 'Peanut Butter', 'Peanuts', 'Rice Vinegar', 'Sambal Oelek', 'Garlic', 'Ginger'],
     usualsCategory:''
   },
@@ -1535,10 +1535,11 @@ I may not know whether Midori would have chosen this one, but if cheesecake is y
     stepQuantityConversion: true,
     usCupFractions: true,
     fractionDenominator: 16,
-    story: `Pumpkin pie is *the* Canadian Thanksgiving classic, and I had my very first bite on Thanksgiving Monday back in October during my first year in Canada.
-    Safe to say, I was completely hooked! The smooth, silky pumpkin filling and that warm punch of cinnamon, cloves, and nutmeg were unlike anything I knew back home with Japanese Kabocha.
-    
-    After that, I went a little crazy trying pumpkin pie everywhere I could get my hands on. Fast forward through endless pie runs and tweaking ingredients, I’ve finally nailed my dream spice mix. I make it all the time now. Especially, baking it in the middle of a quiet autumn night hits differently.`,
+    story: `Pumpkin pie is *the* Canadian Thanksgiving classic, and I had my very first bite on Thanksgiving Monday during my first year in Canada. Safe to say, I was completely hooked! The smooth, silky pumpkin filling and that warm combination of cinnamon, cloves, and nutmeg were unlike anything I knew back home in Japan, where kabocha is much more familiar.
+
+After that first slice, I went a little crazy trying pumpkin pie everywhere I could get my hands on. Every bakery, every Thanksgiving gathering, every opportunity was another excuse to try one. I started paying closer attention to the filling, the texture, and especially the balance of spices.
+
+After countless pie runs and plenty of experimenting in my own kitchen, I finally landed on my dream spice mix. It's warm, fragrant, and just bold enough to let the pumpkin shine. I make this pie every autumn now, and baking one in the middle of a quiet night has become its own little tradition.`,
     ingredientFile: [
       {
         name: 'PUMPKIN PURÉE',
@@ -1815,10 +1816,10 @@ mainIngredients:['Eggs', 'Ground Pork', 'Tomato', 'Onion', 'Fish Sauce', 'Oyster
 usualsCategory: ''
 },
 {
-  slug:'cowboy-bbq-sauce', title:'Homemade Cowboy BBQ Sauce (Smoky, Tangy & Sweet)', source:'The Usuals', cuisine:'American', course:'Sides', courseDisplay:'Sides', categories:['Sides'], dish:'Cowboy BBQ Sauce',dateAdded:'2026-11-04', timeStamp:'11:58 PM',
+  slug:'cowboy-bbq-sauce', title:'Homemade Cowboy BBQ Sauce', source:'The Usuals', cuisine:'American', course:'Sides', courseDisplay:'Sides', categories:['Sides'], dish:'Cowboy BBQ Sauce',dateAdded:'2026-11-04', timeStamp:'11:58 PM',
   isUsuals:true,usualsCategory:'SAUCES & DRESSINGS', foundInIntro:'Recipes that use this sauce...', hideRecipeTags:true,stepQuantityConversion:true,
   description:'Quick 5-minute homemade BBQ sauce made with ketchup, apple cider vinegar, brown sugar, molasses, smoked paprika, and cumin—great for grilling and meal prep.',
-  usualIntro:`A go-to BBQ sauce we keep coming back to whenever we need a quick batch. Apple cider vinegar brings a bright tang, while brown sugar and molasses add a gentle sweetness. Smoked paprika and cumin give it a warm, smoky depth.
+  usualIntro:`A go-to smoky, tangy, and sweet BBQ sauce we keep coming back to whenever we need a quick batch. Apple cider vinegar brings a bright tang, while brown sugar and molasses add a gentle sweetness. Smoked paprika and cumin give it a warm, smoky depth.
   
 It works beautifully with grilled meats, burgers, sandwiches, fries, and just about anything that could use a little BBQ goodness.
 Keep a jar in the fridge, and you're always ready.`,
@@ -2357,7 +2358,7 @@ A familiar classic, made for a midnight kitchen...☆彡`,
   },
   {
     slug: 'syrniki-farmers-cheese-pancakes',
-    title: 'Syrniki (Eastern European Farmer\’s Cheese Pancakes)',
+    title: 'Syrniki (Farmer\’s Cheese Pancakes)',
     source: 'Internet Find',
     dish: 'Syrniki / Syrnyky / Tvorozhniki',
     cuisine: 'Eastern European', cuisineSecondary:'Russian', cuisines: ['Ukraine'],
@@ -2373,7 +2374,7 @@ A familiar classic, made for a midnight kitchen...☆彡`,
     stepQuantityConversion: true,
     story: `Cottage cheese has been gaining attention among health-conscious food lovers as a versatile, protein-rich ingredient. Across the internet, I came across countless creative ways to use it, from pancakes and baked goods to creamy desserts.
 
-Among those discoveries, I found Syrniki, traditional Eastern European cheese pancakes.
+Among those discoveries, I found Syrniki, traditional Eastern European farmer’s cheese pancakes.
 
 To my surprise, I discovered that the farmer’s cheese traditionally used to make Syrniki is actually quite easy to find at regular grocery stores here in Canada. Apparently, I had walked past it thousands of times without ever noticing it!
 
@@ -2664,7 +2665,7 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
   },
   {
     slug: 'tembleque',
-    title: 'Tembleque (Puerto Rican Vegan Coconut Pudding)',
+    title: 'Tembleque (Puerto Rican Coconut Pudding)',
     source: 'Family & Tradition',
     dish: 'Tembleque',
     cuisine: 'Puerto Rico',
@@ -2835,7 +2836,7 @@ If you're planning a Christmas party but don't have much time to prepare an elab
   },
   {
     slug: 'melktert',
-    title: 'Melktert (South African Custard Milk Tart with Cinnamon)',
+    title: 'Melktert (South African Custard Milk Tart)',
     source: 'Family & Tradition',
     dish: 'Melktert',
     cuisine: 'South African',
@@ -3032,7 +3033,7 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
   },
   {
     slug: 'brown-butter-maple-pecan-pie',
-    title: 'Brown Butter Maple Pecan Pie Without Corn Syrup',
+    title: 'Brown Butter Maple Pecan Pie',
     source: 'Midnight Experiment',
     sourceSecondary: 'Family & Tradition',
     dish: 'Pecan Pie Without Corn Syrup',
@@ -3293,8 +3294,7 @@ I hope you'll enjoy this little twist as much as I do!`,
     categories: ['Appetizers', 'Main Dishes'],
     dateAdded: '2026-12-02',
     timeStamp: '9:01 PM',
-    description: 'P.F. Chang’s-inspired chicken lettuce wraps with savoury minced chicken, shiitake mushrooms, crunchy water chestnuts, and a rich umami sauce, served in crisp romaine lettuce cups.',
-    heroImage: 'images/recipes/pf-changs-chicken-lettuce-wraps/hero.jpg',
+    description: 'P.F. Chang’s-inspired chicken lettuce wraps with savoury minced chicken, shiitake mushrooms, crunchy water chestnuts, and umami sauce in crisp romaine cups.',
     recipeImage: 'images/recipes/pf-changs-chicken-lettuce-wraps/recipe.jpg',
     usCupFractions: true,
     stepQuantityConversion: true,
