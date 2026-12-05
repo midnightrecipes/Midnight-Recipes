@@ -1239,7 +1239,7 @@ const cuisines=[...new Map(recipes.flatMap(r=>cuisineValues(r)).filter(Boolean).
   });
 }
 function category(){const p=new URLSearchParams(location.search),v=p.get('value')||'';if(page==='source')listPage(cutieText(v)||'By Source',filterRecipes('source',v));if(page==='cuisine')listPage(cutieText(v)||'By Cuisine',filterRecipes('cuisine',v));if(page==='meal')listPage(cutieText(v)||'By Course',filterRecipes('course',v))}
-function all(){const q=new URLSearchParams(location.search).get('q')||'';listPage(q?`Recipes: ${q}`:'View All',q?filterRecipes('search',q):sortedAll());if(!q)setMeta('All Recipes','Every recipe from MIDNIGHT RECIPES: pies and bakes, Thai and Japanese comfort food, and late-night cooking stories, newest first.')}
+function all(){const q=new URLSearchParams(location.search).get('q')||'';listPage(q?`Recipes: ${q}`:'View All',q?filterRecipes('search',q):sortedAll());if(!q)setMeta('All Recipes','Every recipe from MIDNIGHT RECIPES: pies and bakes, comfort food all over the world, and the last-night cooking stories.')}
 async function init(){setupMenu();setupOverlay();try{const res=await fetch(root+'assets/js/image-manifest.json',{cache:'no-store'});if(res.ok)imageManifest=await res.json();}catch(e){imageManifest={}}if(page==='home')top();else if(page==='all')all();else if(page==='latest')listPage('Latest Recipes',recipes.filter(r=>!r.isUsuals));else if(page==='recipe')recipe();else if(['source','cuisine','meal'].includes(page))category();else if(page==='about')about();else if(page==='contact')contact();else if(page==='favorites')favorites();else if(page==='usuals')usuals();else if(page==='usual')usual()}
 init();
 })();

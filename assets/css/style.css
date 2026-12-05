@@ -1736,3 +1736,9 @@ body[data-page="home"] .category-card .photo-frame{
   line-height: 1;
   cursor: pointer;
 }
+@media (max-width: 720px) {
+    .rname {
+        font-size: 30px;
+        line-height: 1.2;
+    }
+}
