@@ -378,7 +378,7 @@ I also used a blend of whole milk and whipping cream, even though a traditional 
       ],stepImages:['images/recipes/apple-creme-brulee/step-04-01.jpg']},
       {number:'05',title:'CRACK THE TOP',clock:'DAY',paragraphs:[
         'Blot any moisture from the surface.',
-        'Sprinkle {{qty:BRÛLÉE::Granulated sugar}} sugar evenly (approx. 2 tsp for each cocotte) over the six custards in a thin layer.',
+        'Sprinkle {{qty:BRÛLÉE::Granulated sugar}} sugar evenly (approx. {{fixed:2 tsp}} for each cocotte) over the six custards in a thin layer.',
         'Torch until deeply golden and glassy. Let stand for 2–3 mins.',
         'Crack the caramelized top with the back of a spoon, like *Amélie*.'
       ],stepImages:['images/recipes/apple-creme-brulee/step-05-01.jpg','images/recipes/apple-creme-brulee/step-05-02.jpg']}
@@ -1148,7 +1148,7 @@ And that's how this recipe came about. Sometimes, it's not the dish itself that 
       {number:'03',title:'COAT THE CHICKEN',clock:'10:29 PM',paragraphs:[
         'Return the crispy chicken to the skillet.',
         'Toss gently for 1–2 mins until the pieces are evenly coated.',
-        'If the sauce is too thick, add 1-2 tsp / 5–10 ml water and toss again. This is extra adjustment water, separate from the sauce water listed in the ingredients.',
+        'If the sauce is too thick, add {{fixed:1-2 tsp / 5–10 ml}} water and toss again. This is extra adjustment water, separate from the sauce water listed in the ingredients.',
         'Remove from the heat once the chicken is coated in the glossy sauce.'
       ],stepImages:['images/recipes/sweet-chili-peanut-chicken/step-03-01.jpg','images/recipes/sweet-chili-peanut-chicken/step-03-02.jpg']},
       {number:'04',title:'GARNISH & SERVE',clock:'Optional',paragraphs:[
@@ -2428,7 +2428,7 @@ Try them with berries, jam, or honey and sour cream for a sweet breakfast, or go
         paragraphs: [
           'Refrigerate the mixture for 20–30 mins so the flour absorbs moisture and makes shaping easier.'
         ],
-        stepNote: '**Midnight Shortcut:** If the batter still feels too soft to shape after chilling or if you\'re in a rush to get to bed, mix in 1 tbsp / 8 g of extra flour at a time.',
+        stepNote: '**Midnight Shortcut:** If the batter still feels too soft to shape after chilling or if you\'re in a rush to get to bed, mix in {{fixed:1 tbsp / 8 g}} of extra flour at a time.',
         stepImages: ['images/recipes/syrniki-farmers-cheese-pancakes/step-02-01.jpg']
       },
       {
@@ -2766,7 +2766,7 @@ If you're planning a Christmas party but don't have much time to prepare an elab
         title: 'MAKE THE MIXTURE',
         clock: '10:09 PM',
         paragraphs: [
-          'Set aside about 1/3 cup / 100 ml out of {{qty:Coconut milk, full-fat}} coconut milk. Add {{qty:Cornstarch}} cornstarch and whisk until completely smooth with no lumps.',
+          'Set aside about {{fixed:1/3 cup / 100 ml}} out of {{qty:Coconut milk, full-fat}} coconut milk. Add {{qty:Cornstarch}} cornstarch and whisk until completely smooth with no lumps.',
           'Add {{qty:Granulated Sugar}} sugar and {{qty:Salt}} salt to the cornstarch mixture and stir to combine. Pour in the remaining coconut milk and add {{qty:Cinnamon stick}}  cinnamon stick.'
         ],
         stepImages: [
