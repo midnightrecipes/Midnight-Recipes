@@ -2428,7 +2428,7 @@ Try them with berries, jam, or honey and sour cream for a sweet breakfast, or go
         paragraphs: [
           'Refrigerate the mixture for 20–30 mins so the flour absorbs moisture and makes shaping easier.'
         ],
-        stepNote: '**Midnight Shortcut:** If the batter still feels too soft to shape after chilling or if you\'re in a rush to get to bed, mix in extra flour 1 tbsp (about 8–10 g) at a time.',
+        stepNote: '**Midnight Shortcut:** If the batter still feels too soft to shape after chilling or if you\'re in a rush to get to bed, mix in 1 tbsp / 8 g of extra flour at a time.',
         stepImages: ['images/recipes/syrniki-farmers-cheese-pancakes/step-02-01.jpg']
       },
       {
