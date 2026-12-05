@@ -115,3 +115,7 @@ Run `python3 tools/optimize-images.py` (needs Pillow) before committing large ne
 Never edit files inside `recipes/<slug>/` by hand; they are overwritten. The builder covers ingredient cards (`ingredientFile`), a 2nd source and up to 3 cuisines. It does not cover ranges such as `minAmount`/`maxAmount`, `usesUsual` or "The Usuals" pages: add those to the recipe in `data.js` by hand afterwards.
 
 Safety net: if a recipe page has not been generated yet, `404.html` opens the live version (`recipes/recipe.html?slug=<slug>&live=1`) instead of showing "Page not found".
+
+## Typed amounts in recipe text
+
+Amounts written with `{{qty:GROUP::Item}}` follow the ingredient list (Metric/US switch, servings multiplier). An amount typed directly in a step (for example `1 tbsp / 8 g of extra flour`) is guessed to belong to a nearby ingredient and gets replaced by that ingredient's amount. To keep a typed amount exactly as written, wrap it: `{{fixed:1 tbsp / 8 g}}`. It never scales, converts or links. The Recipe Builder has "固定の分量" in the amount menu, and `{{fixed:…}}` also works in the step note field.
