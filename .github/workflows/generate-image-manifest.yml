@@ -45,11 +45,13 @@ jobs:
         run: node .github/scripts/generate-sitemap.js
 
       - name: Prerender recipe pages
-        run: node .github/scripts/prerender-recipes.js
+        run: |
+          node .github/scripts/prerender-recipes.js
+          node .github/scripts/prerender-pages.js
 
       - name: Commit generated files
         run: |
-          FILES="assets/js/image-manifest.json sitemap.xml robots.txt images/recipes recipes"
+          FILES="assets/js/image-manifest.json sitemap.xml robots.txt images/recipes recipes index.html pages"
           if [ -z "$(git status --porcelain -- $FILES)" ]; then
             echo "Generated files are already up to date."
             exit 0

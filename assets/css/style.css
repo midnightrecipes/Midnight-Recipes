@@ -1749,6 +1749,6 @@ body[data-page="home"] .category-card .photo-frame{
    2) the plain, unstyled text that recipe pages carry for search engines is hidden until the
       styled version replaces it (fail-safe: shows after 3 s; always visible without JavaScript) */
 @keyframes mr-reveal{to{visibility:visible}}
-.site-footer{visibility:hidden;animation:mr-reveal 0s 3s forwards}
-body.mr-ready .site-footer{visibility:visible;animation:none}
+body:not(.mr-ready) .js-footer,#app[data-prerender]~.site-footer{visibility:hidden;animation:mr-reveal 0s 3s forwards}
+body.mr-ready .js-footer,body.mr-ready #app[data-prerender]~.site-footer{visibility:visible;animation:none}
 #app[data-prerender]{visibility:hidden;animation:mr-reveal 0s 3s forwards}
