@@ -18,10 +18,11 @@ window.MIDNIGHT_RECIPES = [
     usCupFractions:true,
     scaleMinimums:{'salt|pinch':1},
     fixedStepPhotoCells:true,
-    storyQuote: '“I love that after a day when nothing is sure, you can come home and absolutely know that if you add egg yolks to chocolate and sugar and milk, it will get thick. It’s such a comfort.” — Julie & Julia (2009)',
     story:`This homemade chocolate cream pie features a rich, silky dark chocolate custard filling made with real chocolate, cocoa powder, and a hint of espresso, all nestled in a crisp graham cracker crust.
 
-Inspired by *Julie & Julia*, this pie is more than just a dessert. *Reine de Saba* (chocolate cake with sliced almonds) might be the most famous dessert from the film, but honestly, Julie’s whole emotional breakdown over making a chocolate cream pie is what totally spoke to me. No matter how messy or exhausting the day gets, the kitchen is always my favourite place to unwind.
+*Julie & Julia* (2009) reminded me of how comforting it can be to find certainty in the kitchen. Even on the most hectic days, there’s something reassuring about knowing that a few simple ingredients can come together to make something wonderful.
+
+This pie is more than just a dessert. *Reine de Saba* (chocolate cake with sliced almonds) might be the most famous dessert from the film, but honestly, Julie’s whole emotional breakdown over making a chocolate cream pie is what totally spoke to me. No matter how messy or exhausting the day gets, the kitchen is always my favourite place to unwind.
 
 It’s kind of funny, but the more tired I am, the more I actually want to bake late at night. There’s just something so comforting about tuning everything out and focusing on simple things—whisking milk, watching chocolate slowly melt, and just letting the night quiet down. Tonight, this pie was exactly what I needed. Rich, super chocolatey, and pure comfort in every bite.
 
@@ -1379,16 +1380,17 @@ The patty is soft and bouncy, with a golden crust on the outside and plenty of j
     timeStamp: '10:10 PM',
     heroImage: 'images/recipes/silky-cheesecake/hero.jpg',
     recipeImage: 'images/recipes/silky-cheesecake/recipe.jpg',
-    story: `In Haruki Murakami’s *Norwegian Wood*, there’s a scene where Midori throws away a strawberry shortcake and asks for something else instead: “Chocolate mousse or cheesecake?”
-It’s a rather unusual request, but somehow, that little moment stayed with me. And it made me think about cheesecake.
+    story: `In Haruki Murakami’s *Norwegian Wood*, there’s a memorable scene where Midori changes her mind about strawberry shortcake and considers having either chocolate mousse or cheesecake instead. That little moment somehow stayed with me, and it made me think about cheesecake.
+
+If I had been in her place, I think I would have chosen cheesecake. And that’s exactly what inspired me to make this one.
 
 For this recipe, I wanted to make a cheesecake that was rich and creamy, but not too dense or heavy. Something with a smooth, almost silky texture that you can enjoy one slice at a time — and that makes you want just one more bite.
+
 The cream cheese gives it its richness, while sour cream and a little lemon juice add a gentle tang that balances everything out. Baking it slowly in a water bath helps keep the texture soft and delicate.
+
 Once chilled, it holds its shape beautifully. But with each bite, it’s wonderfully creamy and almost melts in your mouth.
 
-*"To make it up to you, I'll go out and buy you something else. What would you like? Chocolate mousse? Cheesecake?"*
-
-I may not know whether Midori would have chosen this one, but if cheesecake is your answer, I hope you’ll give it a try tonight!`,
+I may not know whether Midori would have chosen this one, but how about you? If cheesecake is your answer, I hope you’ll give it a try tonight!`,
     ingredientFile: [
       {
         name: 'CREAM CHEESE',
@@ -1943,7 +1945,6 @@ Keep a jar in the fridge, and you're always ready.`,
     usCupFractions:true,
     stepQuantityConversion:true,
     showPan:true,
-    storyQuote:'Stop trying to just cut more trees, spend some time sharpening your axe: start working smarter, not longer.',
     story:`Have you ever heard of a cake called Lumberjack Cake? Made with apples, dates, and a rich coconut topping, it's a wonderfully comforting cake.
 
 Although the word *lumberjack* has its roots in the North American logging industry, Lumberjack Cake doesn't seem to be particularly well known in Canada. It's said to be more popular in Australia and New Zealand.
@@ -1952,13 +1953,12 @@ The word *lumberjack* also reminded me of a well-known book on personal developm
 In the book, Covey shares a story that illustrates the idea of "sharpening the saw."
 
 A lumberjack was working hard to cut down trees with a dull axe. A passerby noticed how hard he was struggling and suggested that he take a break to sharpen his axe. With a sharper blade, he could work more efficiently and get the job done faster.
-But the lumberjack replied, "I don't have time to sharpen my axe! I'm too busy cutting trees."
-He was so caught up in his work that he couldn't see the value of taking a little time to make the work itself easier.
+But the lumberjack was so focused on finishing the job that he couldn't see the value of stepping away, even briefly, to make his work easier.
 
 Covey uses this story to illustrate the importance of taking care of our greatest asset: ourselves.
 I think this lesson is especially relevant to our busy lives today. Technology has made so many things faster, easier, and more convenient. We can get more done than ever before, but does that necessarily mean we're any less tired? Perhaps we're simply finding more things to fill our time with.
 
-Maybe instead of constantly trying to do more, we should make time to look after our skills, routines, systems, and surroundings. Taking care of ourselves isn't time wasted; it may be what helps us live and work better in the long run.
+Sometimes, the best way to get more done is to step away from the work and give yourself time to recharge. Taking care of ourselves isn't time wasted; it may be what helps us live and work better in the long run.
 
 And perhaps this is where a comforting cake comes in!
 
