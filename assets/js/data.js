@@ -3330,10 +3330,7 @@ Let me know how close I got if you have tried their authentic menu!`,
         tag: 'FRESH UMAMI BOOST',
         details: [
           ['FLAVOUR', 'Woody, savoury aroma that blends seamlessly with ground chicken.'],
-          [
-            'TECHNIQUE',
-            'Cook off their moisture completely in the skillet before adding the chicken so the final glaze stays thick and glossy, and the mushroom flavour becomes concentrated.'
-          ],
+          ['TECHNIQUE','Cook off their moisture completely in the skillet before adding the chicken so the final glaze stays thick and glossy, and the mushroom flavour becomes concentrated.'],
           ['SUBSTITUTE', 'Rehydrated dried shiitake mushrooms, cremini mushrooms, or white button mushrooms.']
         ]
       },
@@ -3362,9 +3359,7 @@ Let me know how close I got if you have tried their authentic menu!`,
           ['FLAVOUR', 'Mild caramel sweetness with subtle molasses undertones that round out the salty soy and oyster sauces.'],
           ['WHY HERE', 'Adds body and depth to the glaze while keeping the sweetness balanced.'],
           ['BEST CHOICE', 'Pack lightly into the measuring spoon for accurate sweetness.'],
-          [
-            'SUBSTITUTE',
-            'Dark brown sugar can be used, though its stronger molasses flavour may make the sauce slightly heavier. If you have neither brown sugar nor molasses, simply use granulated sugar.'
+          ['SUBSTITUTE','Dark brown sugar can be used, though its stronger molasses flavour may make the sauce slightly heavier. If you have neither brown sugar nor molasses, simply use granulated sugar.'
           ]
         ]
       },
@@ -3437,16 +3432,14 @@ Let me know how close I got if you have tried their authentic menu!`,
       { group: 'TO SERVE' },
       { amount: 1, unit: 'head', imperialAmount: 1, imperialUnit: 'head', item: 'Romaine lettuce' }
     ],
-    stats: { prep: '17 mins', cook: '13 mins', total: '30 mins', serves: '4', quiet: '⭐⭐⭐⭐' },
+    stats: { prep: '7 mins', cook: '13 mins', total: '20 mins', serves: '4', quiet: '⭐⭐⭐⭐' },
     steps: [
-      {
-        number: '01',
+      {number: '01',
         title: 'PREP THE VEGETABLES',
         clock: '9:01 PM',
         paragraphs: [
           'Finely dice {{qty:CHICKEN FILLING::Shiitake mushrooms, finely diced}} mushrooms, {{qty:CHICKEN FILLING::Water chestnuts, drained and diced}} water chestnuts, and {{qty:CHICKEN FILLING::Yellow onion, finely diced}} onion into small, even pieces.',
-          'Mince {{qty:CHICKEN FILLING::Garlic, minced}} (for the filling) + {{qty:CHICKEN LETTUCE WRAP SAUCE::Garlic, minced}} (for the sauce) garlic and {{qty:CHICKEN FILLING::Fresh ginger, minced}} ginger, and thinly slice {{qty:CHICKEN FILLING::Green onions, sliced}} green onions.'
-        ],
+          'Mince {{qty:CHICKEN FILLING::Garlic, minced}} (for the filling) + {{qty:CHICKEN LETTUCE WRAP SAUCE::Garlic, minced}} (for the sauce) garlic and {{qty:CHICKEN FILLING::Fresh ginger, minced}} ginger, and thinly slice {{qty:CHICKEN FILLING::Green onions, sliced}} green onions.'],
         stepImages: ['images/recipes/pf-changs-chicken-lettuce-wraps/step-01-01.jpg']
       },
       {
@@ -3463,7 +3456,7 @@ Let me know how close I got if you have tried their authentic menu!`,
       {
         number: '03',
         title: 'SAUTÉ THE VEGETABLES',
-        clock: '9:18 PM',
+        clock: '9:10 PM',
         paragraphs: [
           'Heat {{qty:CHICKEN FILLING::Vegetable oil}} oil in a large skillet or wok over medium-high heat.',
           'Add onion and sauté for approximately 1 minute, then add garlic and ginger and cook for 30 seconds until fragrant.',
@@ -3480,7 +3473,7 @@ Let me know how close I got if you have tried their authentic menu!`,
       {
         number: '04',
         title: 'ADD THE CHICKEN',
-        clock: '9:23 PM',
+        clock: '9:16 PM',
         paragraphs: [
           'Push the vegetables to one side of the pan and add {{qty:CHICKEN FILLING::Ground Chicken}} ground chicken to the empty space.',
           'Break it apart with a spatula and cook, stirring frequently, until no longer pink and any released pan liquid has evaporated.'
@@ -3493,7 +3486,7 @@ Let me know how close I got if you have tried their authentic menu!`,
       {
         number: '05',
         title: 'ADD THE SAUCE',
-        clock: '9:27 PM',
+        clock: '9:20 PM',
         paragraphs: [
           'Give the prepared sauce a thorough stir to redistribute the cornstarch, then pour it directly into the pan.',
           'Toss continuously over medium to medium-high heat for 1–2 mins until the sauce thickens into a dark, glossy glaze that coats the chicken and vegetables evenly.',
@@ -3508,7 +3501,7 @@ Let me know how close I got if you have tried their authentic menu!`,
       {
         number: '06',
         title: 'WRAP IN ROMAINE LETTUCE AND SERVE',
-        clock: '9:30 PM',
+        clock: '9:23 PM',
         paragraphs: [
           'Carefully separate the leaves from {{qty:TO SERVE::Romaine lettuce}} romaine lettuce, wash under cold running water, and dry thoroughly.',
           'Trim any tough stem ends if necessary and refrigerate until crisp and ready to serve.',
