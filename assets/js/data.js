@@ -1050,7 +1050,7 @@ If the internet was calling it the world’s best chicken soup, I just had to fi
   {
     slug:'sweet-chili-peanut-chicken',
     title:'Crispy Sweet Chili Peanut Chicken',
-    source:'Travel',
+    source:'Memory',
     cuisine:'Thai',
     course:'Main Dishes',
     courseDisplay:'Main Dishes',
@@ -1170,7 +1170,7 @@ And that's how this recipe came about. Sometimes, it's not the dish itself that 
       'FREEZER':'Freezing may reduce the coating’s crispness. If freezing, store the chicken and sauce separately.',
       'REHEAT':'Reheat in the oven or air fryer to restore some crispness. The microwave is convenient but will soften the coating.'
     },
-    tags:['Travel', 'Main Dishes', 'Thai', 'Chicken', 'Chicken Thighs', 'Peanut Butter', 'Peanuts', 'Sweet Chili', 'One Pan', 'Quick Dinner', '25 minutes'],
+    tags:['Main Dishes', 'Thai', 'Chicken', 'Chicken Thighs', 'Peanut Butter', 'Peanuts', 'Sweet Chili', 'One Pan', 'Quick Dinner', '25 minutes'],
     mainIngredients:['Chicken Thighs', 'Peanut Butter', 'Peanuts', 'Rice Vinegar', 'Sambal Oelek', 'Garlic', 'Ginger'],
     usualsCategory:''
   },
