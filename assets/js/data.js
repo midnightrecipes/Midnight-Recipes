@@ -3748,7 +3748,7 @@ So, this is my take on **Japanese-style Bang Bang Chicken (Banbanji)**, a light,
           'Check that the thickest part of the chicken reaches an internal temperature of 74°C / 165°F. If it hasn\'t, continue cooking until it reaches that temperature.',
           'Let the chicken cool in the poaching liquid to help keep it moist. Reserve some of the liquid for the sesame sauce.'
         ],
-        stepNote: '★Important★ The chicken should be fully submerged in the water!',
+        stepNote: '**★Important★:** The chicken should be fully submerged in the water!',
         stepImages: [
           'images/recipes/japanese-tahini-chicken-salad-banbanji/step-01-01.jpg',
           'images/recipes/japanese-tahini-chicken-salad-banbanji/step-01-02.jpg'
@@ -3764,9 +3764,9 @@ So, this is my take on **Japanese-style Bang Bang Chicken (Banbanji)**, a light,
         clock: '9:38 PM',
         paragraphs: [
           'In a bowl, whisk together {{qty:Banbanji Sauce::Tahini}} tahini, {{qty:Banbanji Sauce::Soy sauce}} soy sauce, {{qty:Banbanji Sauce::Rice vinegar}} rice vinegar, {{qty:Banbanji Sauce::Granulated Sugar}} sugar, {{qty:Banbanji Sauce::Garlic, grated}} garlic, {{qty:Banbanji Sauce::Fresh ginger, grated}} ginger, {{qty:Banbanji Sauce::Chili oil}} chili oil and {{qty:Banbanji Sauce::Sesame oil}} sesame oil until smooth.',
-          'If the sauce is too thick, gradually whisk in 1 to 2 tablespoons of the reserved chicken poaching liquid until creamy and pourable. Taste and adjust the salt if needed.'
+          'Taste and adjust the salt if needed.'
         ],
-        stepNote: 'midnight fix: If the sauce is too thick, gradually add a little chicken poaching liquid until it reaches a creamy, pourable consistency.',
+        stepNote: '**Midnight Fix:** If the sauce is too thick, gradually add a little chicken poaching liquid until it reaches a creamy, pourable consistency.',
         stepImages: [
           'images/recipes/japanese-tahini-chicken-salad-banbanji/step-02-01.jpg',
           'images/recipes/japanese-tahini-chicken-salad-banbanji/step-02-02.jpg'
