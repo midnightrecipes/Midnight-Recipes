@@ -3562,6 +3562,286 @@ Let me know how close I got if you have tried their authentic menu!`,
       'romaine lettuce'
     ],
     usualsCategory: ''
+  },
+  {
+    slug: 'japanese-tahini-chicken-salad-banbanji',
+    title: 'Japanese Tahini Chicken Salad (Easy Banbanji)',
+    source: 'Memory',
+    dish: 'Japanese-style Bang Bang Chicken (Banbanji) with Sesame Sauce / 棒棒鶏',
+    cuisine: 'Japanese',
+    cuisineSecondary: 'Chinese',
+    course: 'Salads',
+    courseDisplay: 'Salads, Sides',
+    categories: ['Salads', 'Sides'],
+    dateAdded: '2026-12-06',
+    timeStamp: '9:32 PM',
+    description: 'Japanese-style Bang Bang Chicken (Banbanji) with tender chicken breast, crisp cucumber and creamy, nutty tahini sesame sauce. Inspired by a nostalgic Japanese convenience store favourite.',
+    heroImage: 'images/recipes/japanese-tahini-chicken-salad-banbanji/hero.jpg',
+    recipeImage: 'images/recipes/japanese-tahini-chicken-salad-banbanji/recipe.jpg',
+    usCupFractions: true,
+    stepQuantityConversion: true,
+    story: `When I lived in Japan, I sometimes worked night shifts. After a long shift, I’d be hungry on my way home in the morning, but I wanted something light, high-protein, and refreshing, and I was usually too tired to cook.
+
+So I often stopped at 7-Eleven, one of Japan’s iconic convenience stores (Convenience stores in Japan are amazing: they’re open 24/7 and seem to have everything). One of my all-time go-to options was **Japanese Banbanji**: tender shredded chicken with crisp cucumber and a rich, creamy sesame sauce. 
+
+It’s pronounced *ban-ban-jee*. And if you’re familiar with North American “Bang Bang Chicken,” you might be surprised: they’re quite different dishes. The version commonly found in North America is often crispy fried chicken coated in a sweet-and-spicy mayo-based sauce. Japanese-style **banbanji**, on the other hand, is a cold or room-temperature chicken salad made with juicy steamed or poached chicken breast, fresh vegetables, and a savoury roasted sesame dressing.
+
+Japanese banbanji has its roots in Sichuan-style bang bang chicken (*Bang Bang Ji*) from China. The name refers to the traditional method of using a wooden stick to tenderize and shred the cooked chicken. While Sichuan versions are known for their bold, numbing chili heat, the Japanese adaptation is often milder, with a creamy sesame-based sauce.
+
+Last week, I picked up some chicken breast because it was on sale. As I wondered what to make with it, I remembered the banbanji I used to grab after night shifts in Japan.
+
+Traditional Japanese-style sesame sauce often uses *neri goma* (Japanese roasted sesame paste). I use tahini instead because it’s easier to find in Toronto. Both are sesame pastes, but their flavour and texture can vary depending on how the sesame seeds are processed and roasted. Some tahini has a more pronounced, slightly bitter or earthy flavour, so taste yours before using it. In a savoury sauce, that flavour usually blends in with the other ingredients.
+
+In the ingredient notes below, I’ve also included my gentle residual-heat poaching method (plus a simple brine tip) to help your chicken breast stay ultra-moist and tender, never dry.
+
+So, this is my take on **Japanese-style Bang Bang Chicken (Banbanji)**, a light, sesame-rich chicken salad I remember from Japan, that makes a healthy meal or meal-prep side.`,
+    ingredientFile: [
+      {
+        name: 'CHICKEN BREAST',
+        tag: 'THE TENDER HERO',
+        details: [
+          [
+            'WHY HERE',
+            'Lean, high-protein, and tender, chicken breast works especially well in this light Japanese-style chicken salad.'
+          ],
+          ['BEST CHOICE', 'Boneless, skinless chicken breast.'],
+          [
+            'SUBSTITUTE',
+            'Chicken tenderloins or boneless, skinless chicken thighs. Thighs will be a little richer and juicier.'
+          ],
+          [
+            'STORAGE',
+            'For extra-moist chicken, soak it in a simple salt-and-sugar brine (4% salt and 2% sugar by weight of the water) before cooking. You can also freeze the raw chicken directly in the brine for easy meal prep.'
+          ]
+        ]
+      },
+      {
+        name: 'TAHINI',
+        tag: 'THE SESAME BASE',
+        details: [
+          ['FLAVOUR', 'Nutty, rich and slightly earthy, with a smooth sesame flavour.'],
+          [
+            'WHY HERE',
+            'An easy-to-find substitute for Japanese neri goma (sesame paste), helping create a creamy sesame sauce that\'s close to the flavour of traditional Japanese Banbanji.'
+          ],
+          [
+            'BEST CHOICE',
+            'Choose a smooth, unsweetened tahini made from hulled white sesame seeds. Look for a mild, less bitter flavour.'
+          ],
+          [
+            'SUBSTITUTE',
+            'Japanese neri goma or Chinese sesame paste. Unsweetened peanut butter can also work, but it will change the signature sesame flavour.'
+          ],
+          [
+            'STORAGE',
+            'Refrigerate after opening. Tahini may become thicker and firmer in the fridge, so let it sit at room temperature briefly before using. Stir well if the oil has separated.'
+          ]
+        ]
+      },
+      {
+        name: 'RICE VINEGAR',
+        tag: 'THE FLAVOUR BALANCER',
+        details: [
+          ['FLAVOUR', 'Clean, mild acidity.'],
+          ['WHY HERE', 'Balances the richness of the tahini and brightens the sesame sauce.'],
+          [
+            'BEST CHOICE',
+            'Use plain, unseasoned rice vinegar rather than seasoned rice vinegar, which often contains added sugar and salt.'
+          ],
+          [
+            'SUBSTITUTE',
+            'White vinegar or apple cider vinegar can work. Start with slightly less, then adjust to taste.'
+          ]
+        ]
+      },
+      {
+        name: 'CHILI OIL',
+        tag: 'THE HEAT',
+        details: [
+          ['FLAVOUR', 'A warm, savoury heat with a hint of toasted chili.'],
+          ['WHY HERE', 'Adds a gentle kick and balances the richness of the sesame sauce.'],
+          ['BEST CHOICE', 'Japanese rayu (ラー油), chili-infused sesame oil.'],
+          [
+            'SUBSTITUTE',
+            'Sichuan chili oil. Or chili crisp, which adds both heat and texture, so the finished sauce will be slightly different.'
+          ]
+        ]
+      },
+      {
+        name: 'SESAME OIL',
+        tag: 'THE SECOND SESAME BASE',
+        details: [
+          ['FLAVOUR', 'Rich, toasted and deeply nutty.'],
+          ['WHY HERE', 'Boosts the sesame flavour and adds another layer of aroma to the sauce.'],
+          [
+            'BEST CHOICE',
+            'KADOYA 100% Pure Roasted Sesame Oil, for its stronger aroma and deeper flavour.'
+          ],
+          [
+            'SUBSTITUTE',
+            'A little extra tahini if you are out, although it won\'t provide quite the same toasted aroma.'
+          ]
+        ]
+      },
+      {
+        name: 'CUCUMBER',
+        tag: 'THE FRESH CRUNCH',
+        details: [
+          ['WHY HERE', 'Provides freshness and crunch to balance the rich sesame sauce.'],
+          [
+            'BEST CHOICE',
+            'English cucumber, Japanese cucumber (kyuri) or Persian cucumber (thin-skinned and seedless).'
+          ],
+          [
+            'SUBSTITUTE',
+            'Julienne iceberg lettuce, shredded cabbage, or other crispy vegetables you like.'
+          ]
+        ]
+      },
+      {
+        name: 'CHILI CRISP',
+        tag: 'THE FINISHING TOUCH',
+        details: [
+          ['FLAVOUR', 'Savoury, crunchy, umami-rich and mildly spicy.'],
+          ['WHY HERE', 'Adds heat, texture, colour, and a toasted chili flavour as a garnish.'],
+          [
+            'BEST CHOICE',
+            'Lao Gan Ma Crispy Chili in Oil for maximum crunch and umami without overwhelming heat.'
+          ],
+          [
+            'SUBSTITUTE',
+            'Japanese rayu for a simpler chili finish, or another crispy chili oil of your choice.'
+          ]
+        ]
+      }
+    ],
+    ingredients: [
+      { amount: 454, unit: 'g', imperialAmount: 1, imperialUnit: 'lb', item: 'Chicken Breast, poached' },
+      { amount: 2, unit: 'L', imperialAmount: 8, imperialUnit: 'cup', item: 'Water' },
+      { amount: 10, unit: 'g', imperialAmount: 2, imperialUnit: 'tsp', item: 'Salt' },
+      { group: 'Banbanji Sauce' },
+      { amount: 60, unit: 'g', imperialAmount: 1/4, imperialUnit: 'cup', item: 'Tahini' },
+      { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Soy sauce' },
+      { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Rice vinegar' },
+      { amount: 12.5, unit: 'g', imperialAmount: 1, imperialUnit: 'tbsp', item: 'Granulated Sugar' },
+      { amount: 5, unit: 'g', imperialAmount: 1, imperialUnit: 'clove', item: 'Garlic, grated' },
+      { amount: 5, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Fresh ginger, grated' },
+      { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Chili oil' },
+      { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Sesame oil' },
+      { item: 'Chicken poaching liquid, to adjust' },
+      { item: 'Salt, for taste' },
+      { group: 'TO SERVE' },
+      { amount: 1/2, unit: '', imperialAmount: 1/2, imperialUnit: '', item: 'Cucumber, thinly sliced' },
+      { item: 'Chili crisp, for garnishing' },
+      { item: 'Sesame seeds, for garnishing' }
+    ],
+    stats: { prep: '15 mins', cook: '30 mins', total: '45 mins', serves: '2-3', quiet: '⭐⭐⭐⭐' },
+    steps: [
+      {
+        number: '01',
+        title: 'POACH THE CHICKEN',
+        clock: '9:32 PM',
+        paragraphs: [
+          'Take {{qty:Chicken Breast, poached}} chicken breast out of the fridge before cooking so it cooks evenly.',
+          'Bring the water and salt to a boil in a large pot. Add the chicken breast and bring the water back to a boil.',
+          'Once the water starts boiling again, turn off the heat completely. Cover with a lid and leave the chicken in the hot water for about 30 mins, without opening the lid.',
+          'Check that the thickest part of the chicken reaches an internal temperature of 74°C / 165°F. If it hasn\'t, continue cooking until it reaches that temperature.',
+          'Let the chicken cool in the poaching liquid to help keep it moist. Reserve some of the liquid for the sesame sauce.'
+        ],
+        stepNote: '★Important★ The chicken should be fully submerged in the water!',
+        stepImages: [
+          'images/recipes/japanese-tahini-chicken-salad-banbanji/step-01-01.jpg',
+          'images/recipes/japanese-tahini-chicken-salad-banbanji/step-01-02.jpg'
+        ],
+        stepImageAlts: [
+          'Placing raw chicken breast into a pot of salted boiling water for poaching',
+          'Poached chicken breast resting and cooling in poaching liquid to stay juicy.'
+        ]
+      },
+      {
+        number: '02',
+        title: 'WHISK THE BANBANJI SAUCE',
+        clock: '9:38 PM',
+        paragraphs: [
+          'In a bowl, whisk together {{qty:Banbanji Sauce::Tahini}} tahini, {{qty:Banbanji Sauce::Soy sauce}} soy sauce, {{qty:Banbanji Sauce::Rice vinegar}} rice vinegar, {{qty:Banbanji Sauce::Granulated Sugar}} sugar, {{qty:Banbanji Sauce::Garlic, grated}} garlic, {{qty:Banbanji Sauce::Fresh ginger, grated}} ginger, {{qty:Banbanji Sauce::Chili oil}} chili oil and {{qty:Banbanji Sauce::Sesame oil}} sesame oil until smooth.',
+          'If the sauce is too thick, gradually whisk in 1 to 2 tablespoons of the reserved chicken poaching liquid until creamy and pourable. Taste and adjust the salt if needed.'
+        ],
+        stepNote: 'midnight fix: If the sauce is too thick, gradually add a little chicken poaching liquid until it reaches a creamy, pourable consistency.',
+        stepImages: [
+          'images/recipes/japanese-tahini-chicken-salad-banbanji/step-02-01.jpg',
+          'images/recipes/japanese-tahini-chicken-salad-banbanji/step-02-02.jpg'
+        ],
+        stepImageAlts: [
+          'Tahini, soy sauce, rice vinegar, ginger, garlic, and sesame oil in a mixing bowl.',
+          'Whisking creamy Japanese tahini sesame dressing until smooth and glossy.'
+        ]
+      },
+      {
+        number: '03',
+        title: 'PREPARE THE CUCUMBER & SHRED THE CHICKEN',
+        clock: '10:02 PM',
+        paragraphs: [
+          'Thinly slice the cucumber.',
+          'Once the chicken is cool enough to handle, shred it by hand along the grain into long, thin strips. This gives the chicken its characteristic Banbanji texture and helps the sesame sauce cling to it.'
+        ],
+        stepImages: [
+          'images/recipes/japanese-tahini-chicken-salad-banbanji/step-03-01.jpg',
+          'images/recipes/japanese-tahini-chicken-salad-banbanji/step-03-02.jpg'
+        ],
+        stepImageAlts: [
+          'Thinly slicing fresh English cucumber on a cutting board for Banbanji salad.',
+          'Hand-shredding tender poached chicken breast along the grain into thin strips.'
+        ]
+      },
+      {
+        number: '04',
+        title: 'ASSEMBLE AND GARNISH',
+        clock: '10:06 PM',
+        paragraphs: [
+          'Arrange the sliced cucumber on a serving plate and top with the shredded chicken.',
+          'Spoon the Banbanji sauce generously over the chicken. Finish with chili crisp and toasted sesame seeds.'
+        ],
+        stepImages: ['images/recipes/japanese-tahini-chicken-salad-banbanji/step-04-01.jpg'],
+        stepImageAlts: [
+          'Japanese Tahini Chicken Salad (Banbanji) topped with sesame sauce, chili crisp, and sesame seeds'
+        ]
+      }
+    ],
+    notes: [
+      [
+        'Keep the Chicken Moist',
+        'Take the chicken out of the fridge shortly before cooking.\n\nUsing plenty of water is important. It helps maintain the temperature when the chicken is added and keeps enough heat in the pot for gentle residual-heat cooking. Make sure the chicken is fully submerged.\n\nI know you\'ll be tempted to lift the lid and check, but be patient! Keep the lid on so the heat stays trapped inside.\n\nLet the chicken cool in the poaching liquid rather than removing it immediately. This helps keep the meat moist and tender.'
+      ]
+    ],
+    finePrint: {
+      'BEST EATEN': 'Tonight. Freshly assembled on the same day while the cucumber is crisp.',
+      'MAKE AHEAD': 'Yes. Poach the chicken and whisk the tahini sesame dressing up to 3 days in advance. Slice the cucumber just before serving.',
+      STORAGE: 'Store the chicken and sesame sauce separately in airtight containers in the fridge for up to 3-4 days. Keep the chicken with a little poaching liquid to help it stay moist.',
+      FREEZER: 'Cooked chicken and the sauce can be frozen separately for up to 2 months. Thaw overnight in the refrigerator before using.',
+      REHEAT: 'This salad is best served cold or at room temperature. If you prefer warm chicken, gently reheat it with a little poaching liquid.'
+    },
+    tags: [
+      'Japanese Banbanji',
+      'Japanese Bang Bang Chicken',
+      'sesame chicken salad',
+      'tahini dressing',
+      'chicken breast salad',
+      'Japanese chicken salad',
+      'easy chicken recipe'
+    ],
+    mainIngredients: [
+      'Chicken breast',
+      'cucumber',
+      'tahini',
+      'soy sauce',
+      'rice vinegar',
+      'sesame oil',
+      'ginger',
+      'garlic',
+      'chili oil',
+      'sesame seeds'
+    ],
+    usualsCategory: ''
   }
 ];
 
