@@ -282,6 +282,27 @@
       ]
     }
   },
+  "japanese-tahini-chicken-salad-banbanji": {
+    "hero": "images/recipes/japanese-tahini-chicken-salad-banbanji/hero.jpg",
+    "recipe": "images/recipes/japanese-tahini-chicken-salad-banbanji/recipe.jpg",
+    "steps": {
+      "01": [
+        "images/recipes/japanese-tahini-chicken-salad-banbanji/step-01-01.jpg",
+        "images/recipes/japanese-tahini-chicken-salad-banbanji/step-01-02.jpg"
+      ],
+      "02": [
+        "images/recipes/japanese-tahini-chicken-salad-banbanji/step-02-01.jpg",
+        "images/recipes/japanese-tahini-chicken-salad-banbanji/step-02-02.jpg"
+      ],
+      "03": [
+        "images/recipes/japanese-tahini-chicken-salad-banbanji/step-03-01.jpg",
+        "images/recipes/japanese-tahini-chicken-salad-banbanji/step-03-02.jpg"
+      ],
+      "04": [
+        "images/recipes/japanese-tahini-chicken-salad-banbanji/step-04-01.jpg"
+      ]
+    }
+  },
   "khai-yat-sai": {
     "hero": "images/recipes/khai-yat-sai/hero.JPG",
     "recipe": "images/recipes/khai-yat-sai/recipe.jpg",
