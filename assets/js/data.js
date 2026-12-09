@@ -4015,11 +4015,10 @@ Here's my advice: try this recipe if you want to eat the dressing, not the veget
       name: 'WORCESTERSHIRE SAUCE',
       tag: 'THE SECRET DEPTH',
       details: [
-        [
-          'WHY HERE',
-          'Adds another layer of savoury, tangy flavour that complements the anchovy and Parmesan.'
-        ]
-      ]
+        
+          ['WHY HERE','Adds another layer of savoury, tangy flavour that complements the anchovy and Parmesan.'],
+          ['SUBSTITUTE','Use the same amount of tonkatsu sauce or A.1. steak sauce. Alternatively, use half the amount of extra soy sauce with a pinch of sugar.']
+               ]
     },
     {
       name: 'SOY SAUCE',
@@ -4065,12 +4064,12 @@ Here's my advice: try this recipe if you want to eat the dressing, not the veget
       title: 'MIX EVERYTHING!',
       clock: '',
       paragraphs: [
-        'Finely grate the garlic.',
-        'Add the mayonnaise, grated garlic, anchovy paste, olive oil, lemon juice, Worcestershire sauce, Dijon mustard, and soy sauce to a mixing bowl. Whisk until combined.',
-        'Add the grated Parmesan and mix until smooth and well combined.',
-        'Season with freshly ground black pepper to taste.'
+        'Finely grate {{qty:Too good Ceasar Dressing::Garlic, grated}} garlic cloves.',
+        'Add {{qty:Too good Ceasar Dressing::Mayonnaise}} mayonnaise, {{qty:Too good Ceasar Dressing::Garlic, grated}} garlic, {{qty:Too good Ceasar Dressing::Anchovy paste}} anchovy paste, {{qty:Too good Ceasar Dressing::Olive oil}} olive oil, {{qty:Too good Ceasar Dressing::Lemon juice}} lemon juice, {{qty:Too good Ceasar Dressing::Worcestershire sauce}} Worcestershire sauce, {{qty:Too good Ceasar Dressing::Dijon mustard}} Dijon mustard, {{qty:Too good Ceasar Dressing::Soy sauce}} soy sauce,  and olive oil to a mixing bowl.',
+        'Add {{qty:Too good Ceasar Dressing::Parmesan cheese, grated}} Parmesan cheese and mix everything together until smooth and well combined.',
+        'Season with {{qty:Too good Ceasar Dressing::Black pepper, to taste}} ground black pepper to taste.'
       ],
-      stepNote: 'For better control over the texture, mix the mayonnaise and liquid ingredients first. Add the Parmesan afterward so you can check the consistency and adjust it as needed.',
+      stepNote: '**Midnight Tip:** For better control over the texture, mix the mayonnaise and liquid ingredients first. Add the Parmesan afterward so you can check the consistency and adjust it as needed.',
       stepImages: [
         'images/recipes/homemade-caesar-dressing/step-01-01.jpg',
         'images/recipes/homemade-caesar-dressing/step-01-02.jpg',
@@ -4153,4 +4152,4 @@ window.MIDNIGHT_CUISINES = {
   'Oceania':['Australian','New Zealand']
 };
 
-window.MIDNIGHT_USUALS_CATEGORIES = ['SAUCES & DRESSINGS','BASES & CRUSTS','TOPPINGS & EXTRAS','SWEET STAPLES','FROZEN','MAYBE MORE…'];
+window.MIDNIGHT_USUALS_CATEGORIES = ['SAUCES & DRESSINGS','BASES & CRUSTS','SWEET STAPLES','MAYBE MORE…'];
