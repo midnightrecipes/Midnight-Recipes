@@ -3835,7 +3835,307 @@ So, this is my take on **Japanese-style Bang Bang Chicken (Banbanji)**, a light,
       'sesame seeds'
     ],
     usualsCategory: ''
-  }
+  },
+
+{
+  slug: 'homemade-caesar-dressing',
+  title: 'Homemade Caesar Dressing (TOO GOOD!)',
+  cuisine: 'American',
+  course: 'Salads',
+  courseDisplay: 'Salads',
+  categories: ['Salads'],
+  dish: 'Caesar Dressing',
+  dateAdded: '2026-12-08',
+  timeStamp: '11:21 PM',
+
+  isUsuals: true,
+  usualsCategory: 'SAUCES & DRESSINGS',
+
+  description: 'A rich, savoury, and garlicky homemade Caesar dressing made with mayonnaise, Parmesan, anchovy paste, garlic, and fresh lemon juice. Creamy, tangy, and full of flavour — so good, you might end up enjoying the dressing more than the salad.',
+
+  usualIntro: `Do You Actually Like Caesar Salad?
+
+I wasn't always a fan of Caesar salad. To me, it tasted like someone had dumped a whole lot of mayo over some green lettuce.
+
+That is, until I tried homemade Caesar dressing.
+
+A few years ago, when I was in college, we had food labs where we experimented with different recipes. One of them was Caesar Salad Supreme.
+
+I think it was my first time trying homemade Caesar dressing, and it was SO good. I absolutely devoured it. Honestly, I was almost tempted to steal the salad off my classmate's plate.
+
+It didn't taste like plain mayo at all. It was rich, savoury, garlicky, slightly citrusy, and just so well balanced.
+
+Ever since then, I've never bought bottled Caesar dressing. I always make my own.
+
+Salad is usually considered a healthy choice because you're eating lots of vegetables. But I'm not sure that applies here when the dressing is this good. You might end up enjoying the dressing more than the vegetables!
+
+Perfect for Caesar salads, sandwiches, wraps, or whenever you want something creamy and full of flavour.
+
+Here's my advice: try this recipe if you want to eat the dressing, not the vegetables.`,
+
+  heroImage: 'images/recipes/homemade-caesar-dressing/hero.jpg',
+  recipeImage: 'images/recipes/homemade-caesar-dressing/recipe.jpg',
+
+  usCupFractions: true,
+  stepQuantityConversion: true,
+
+  ingredientFile: [
+    {
+      name: 'MAYONNAISE',
+      tag: 'THE CREAMY BASE',
+      details: [
+        ['FLAVOUR', 'Creamy, rich, and mildly tangy.'],
+        [
+          'WHY HERE',
+          'Forms the base of the dressing, bringing everything together into a smooth and creamy consistency.'
+        ],
+        [
+          'BEST CHOICE',
+          'Use a plain, unflavoured mayonnaise.'
+        ],
+        [
+          'MIDNIGHT FIX',
+          'Japanese mayonnaise, such as Kewpie, is usually richer and more savoury than many North American brands. You may want to adjust the other ingredients to taste.'
+        ]
+      ]
+    },
+    {
+      name: 'PARMESAN CHEESE, GRATED',
+      tag: 'THE SAVOURY POWERHOUSE',
+      details: [
+        [
+          'FLAVOUR',
+          'Salty, nutty, savoury, and deeply umami.'
+        ],
+        [
+          'WHY HERE',
+          'Adds the classic savoury character that makes Caesar dressing so distinctive.'
+        ],
+        [
+          'MIDNIGHT FIX',
+          'If you like extra Parmesan on your salad, keep the dressing slightly lighter on the cheese.'
+        ]
+      ]
+    },
+    {
+      name: 'GARLIC',
+      tag: 'THE FLAVOUR BUILDER',
+      details: [
+        [
+          'FLAVOUR',
+          'Pungent, aromatic, and savoury.'
+        ],
+        [
+          'WHY HERE',
+          'Gives the dressing its characteristic garlicky kick and balances the richness of the mayonnaise and Parmesan.'
+        ],
+        [
+          'SUBSTITUTE',
+          'Use ¼ tsp garlic powder in place of 2 garlic cloves. The flavour will be milder and less sharp.'
+        ],
+        [
+          'MIDNIGHT FIX',
+          'If the raw garlic flavour is too strong, gently heat the grated garlic with a little water in the microwave or sauté it briefly in a pan. This will mellow its sharpness.'
+        ]
+      ]
+    },
+    {
+      name: 'ANCHOVY PASTE',
+      tag: 'THE UMAMI BOOSTER',
+      details: [
+        [
+          'FLAVOUR',
+          'Salty, savoury, and intensely umami.'
+        ],
+        [
+          'WHY HERE',
+          'Adds that deep, savoury flavour that makes Caesar dressing taste like Caesar dressing. You don’t need much to make a difference.'
+        ],
+        [
+          'BEST CHOICE',
+          'Anchovy paste is easy to mix into the dressing and distributes its flavour evenly.'
+        ],
+        [
+          'SUBSTITUTE',
+          'Use 2 small anchovy fillets in place of 1 tsp anchovy paste. Finely chop or mash the fillets into a paste before mixing.'
+        ]
+      ]
+    },
+    {
+      name: 'OLIVE OIL',
+      tag: 'THE FINISHING TOUCH',
+      details: [
+        [
+          'FLAVOUR',
+          'Fruity, smooth, and slightly peppery.'
+        ],
+        [
+          'WHY HERE',
+          'Adds a subtle olive oil aroma and rounds out the flavour without making the dressing too oily.'
+        ]
+      ]
+    },
+    {
+      name: 'LEMON JUICE',
+      tag: 'THE BRIGHTNESS',
+      details: [
+        [
+          'FLAVOUR',
+          'Fresh, sharp, and citrusy.'
+        ],
+        [
+          'WHY HERE',
+          'Cuts through the richness of the mayonnaise and Parmesan, giving the dressing a refreshing citrusy finish.'
+        ],
+        [
+          'BEST CHOICE',
+          'Freshly squeezed lemon juice gives the dressing a brighter flavour.'
+        ],
+        [
+          'SUBSTITUTE',
+          'Bottled lemon juice, lime juice, or a little vinegar can be used instead. The flavour will be slightly different.'
+        ]
+      ]
+    },
+    {
+      name: 'DIJON MUSTARD',
+      tag: 'THE FLAVOUR BALANCER',
+      details: [
+        [
+          'FLAVOUR',
+          'Tangy, sharp, and mildly spicy.'
+        ],
+        [
+          'WHY HERE',
+          'Adds a little sharpness and helps balance the creamy and savoury ingredients.'
+        ]
+      ]
+    },
+    {
+      name: 'WORCESTERSHIRE SAUCE',
+      tag: 'THE SECRET DEPTH',
+      details: [
+        [
+          'WHY HERE',
+          'Adds another layer of savoury, tangy flavour that complements the anchovy and Parmesan.'
+        ]
+      ]
+    },
+    {
+      name: 'SOY SAUCE',
+      tag: 'THE LITTLE ASIAN SECRET',
+      details: [
+        [
+          'FLAVOUR',
+          'Salty, savoury, and umami-rich.'
+        ],
+        [
+          'WHY HERE',
+          'Just a touch adds extra savoury depth without making the dressing taste like soy sauce.'
+        ]
+      ]
+    }
+  ],
+
+  ingredients: [
+    { amount: 160, unit: 'g', imperialAmount: 2/3, imperialUnit: 'cup', item: 'Mayonnaise' },
+    { amount: 35, unit: 'g', imperialAmount: 1/3, imperialUnit: 'cup', item: 'Parmesan cheese, grated' },
+    { amount: 6, unit: 'g', imperialAmount: 2, imperialUnit: 'cloves', item: 'Garlic, grated' },
+    { amount: 5, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Anchovy paste' },
+    { amount: 10, unit: 'ml', imperialAmount: 2, imperialUnit: 'tsp', item: 'Olive oil' },
+    { amount: 15, unit: 'ml', imperialAmount: 1, imperialUnit: 'tbsp', item: 'Lemon juice' },
+    { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Worcestershire sauce' },
+    { amount: 5, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Dijon mustard' },
+    { amount: 2.5, unit: 'g', imperialAmount: 1/2, imperialUnit: 'tsp', item: 'Soy sauce' },
+    { amount: 1, unit: 'g', imperialAmount: 1/2, imperialUnit: 'tsp', item: 'Black pepper, to taste' }
+  ],
+
+  stats: {
+    prep: '10 mins',
+    cook: '0 mins',
+    chill: '30 mins (optional)',
+    total: '10 mins',
+    serves: 'About 1 cup',
+    quiet: '⭐⭐⭐⭐⭐'
+  },
+
+  steps: [
+    {
+      number: '01',
+      title: 'MIX EVERYTHING!',
+      clock: '',
+      paragraphs: [
+        'Finely grate the garlic.',
+        'Add the mayonnaise, grated garlic, anchovy paste, olive oil, lemon juice, Worcestershire sauce, Dijon mustard, and soy sauce to a mixing bowl. Whisk until combined.',
+        'Add the grated Parmesan and mix until smooth and well combined.',
+        'Season with freshly ground black pepper to taste.'
+      ],
+      stepNote: 'For better control over the texture, mix the mayonnaise and liquid ingredients first. Add the Parmesan afterward so you can check the consistency and adjust it as needed.',
+      stepImages: [
+        'images/recipes/homemade-caesar-dressing/step-01-01.jpg',
+        'images/recipes/homemade-caesar-dressing/step-01-02.jpg',
+        'images/recipes/homemade-caesar-dressing/step-01-03.jpg',
+        'images/recipes/homemade-caesar-dressing/step-01-04.jpg'
+      ],
+      stepImageAlts: [
+        'Preparing the Caesar dressing ingredients',
+        'Mixing the mayonnaise, garlic, lemon juice, anchovy paste, olive oil, Worcestershire sauce, Dijon mustard, and soy sauce',
+        'Adding finely grated Parmesan cheese',
+        'Whisking the dressing until smooth and well combined'
+      ]
+    },
+    {
+      number: '02',
+      title: 'SEASON & CHILL',
+      clock: '',
+      paragraphs: [
+        'Taste the dressing and adjust the seasoning to your liking.',
+        '**For a richer dressing:** Add 5g / 1 tbsp of the Parmesan.',
+        '**For more tang:** Add 5 ml / 1 tsp of the lemon juice.',
+        '**For more umami:** Add a little more anchovy paste.',
+        '**For a thinner consistency:** Add water, 1 tsp at a time, until you reach your preferred texture.',
+        'Cover and refrigerate for 30 minutes to allow the flavours to come together.',
+        'Stir before serving.'
+      ],
+      stepImages: [
+        'images/recipes/homemade-caesar-dressing/step-02-01.jpg'
+      ],
+      stepImageAlts: [
+        'Rich, savoury, and garlicky homemade Caesar dressing'
+      ]
+    }
+  ],
+
+  notes: [
+  ],
+
+  finePrint: {
+    'BEST EATEN': 'Tonight. Chilled, after the flavours have had time to come together.',
+    'MAKE AHEAD': 'Yes. Prepare ahead and refrigerate before serving.',
+    'STORAGE': 'Keep the dressing covered in an airtight container in the refrigerator.',
+    'FREEZER': 'Not recommended.',
+    'REHEAT': 'Not applicable. Serve chilled.'
+  },
+
+  tags: [
+    'The Usuals',
+    'Sauces & Dressings',
+    'Caesar Dressing',
+    'Homemade Dressing',
+    'Mayonnaise',
+    'Parmesan',
+    'Anchovy'
+  ],
+
+  mainIngredients: [
+    'Mayonnaise',
+    'Garlic',
+    'Lemon Juice',
+    'Parmesan Cheese',
+    'Anchovy Paste'
+  ]
+}
+
 ];
 
 window.MIDNIGHT_SOURCES = ['Restaurant','Grocery Store Find','Movie & TV','Book','Travel','Family & Tradition','Memory','Internet Find','Midnight Experiment'];
