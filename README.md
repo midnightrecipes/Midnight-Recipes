@@ -48,7 +48,7 @@ The site can use the generated image manifest and also attempts conventional ima
 
 ## Navigation and discovery
 
-The main navigation is **RECIPES / ABOUT / CONTACT**. The Recipes menu includes **View All, By Source, By Course, By Cuisine, and The Usuals**. Source values include Restaurant, Grocery Store Find, Movie & TV, Book, Travel, Family & Tradition, Memory, Internet Find, and Midnight Experiment.
+The main navigation is **RECIPES / ABOUT / CONTACT**. The Recipes menu includes **View All, By Source, By Course, By Cuisine, and The Usuals**. Source values include Restaurant, Grocery Store Find, Movie & TV, Book, Family & Tradition, Memory, Internet Find, and Midnight Experiment.
 
 Search checks recipe titles, descriptions, sources, cuisines, courses, tags, and ingredient-related metadata. List pages support sorting by popularity, latest, oldest, and alphabetical order. Popularity uses available review statistics.
 

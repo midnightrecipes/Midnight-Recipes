@@ -4138,7 +4138,7 @@ Here's my advice: try this recipe if you want to eat the dressing, not the veget
 
 ];
 
-window.MIDNIGHT_SOURCES = ['Restaurant','Grocery Store Find','Movie & TV','Book','Travel','Family & Tradition','Memory','Internet Find','Midnight Experiment'];
+window.MIDNIGHT_SOURCES = ['Restaurant','Grocery Store Find','Movie & TV','Book','Family & Tradition','Memory','Internet Find','Midnight Experiment'];
 window.MIDNIGHT_COURSES = ['Breakfast & Brunch','Appetizers','Snacks','Soups','Salads','Main Dishes','Sides','Baking','Desserts'];
 window.MIDNIGHT_CUISINES = {
   'Asia':['Japanese','Chinese','Korean','Taiwan'],
