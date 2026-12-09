@@ -282,6 +282,21 @@
       ]
     }
   },
+  "homemade-caesar-dressing": {
+    "hero": "images/recipes/homemade-caesar-dressing/hero.jpg",
+    "recipe": "images/recipes/homemade-caesar-dressing/recipe.jpg",
+    "steps": {
+      "01": [
+        "images/recipes/homemade-caesar-dressing/step-01-01.jpg",
+        "images/recipes/homemade-caesar-dressing/step-01-02.jpg",
+        "images/recipes/homemade-caesar-dressing/step-01-03.jpg",
+        "images/recipes/homemade-caesar-dressing/step-01-04.jpg"
+      ],
+      "02": [
+        "images/recipes/homemade-caesar-dressing/step-02-01.jpg"
+      ]
+    }
+  },
   "japanese-tahini-chicken-salad-banbanji": {
     "hero": "images/recipes/japanese-tahini-chicken-salad-banbanji/hero.jpg",
     "recipe": "images/recipes/japanese-tahini-chicken-salad-banbanji/recipe.jpg",
