@@ -4064,10 +4064,10 @@ Here's my advice: try this recipe if you want to eat the dressing, not the veget
       title: 'MIX EVERYTHING!',
       clock: '',
       paragraphs: [
-        'Finely grate {{qty:Too good Ceasar Dressing::Garlic, grated}} garlic cloves.',
-        'Add {{qty:Too good Ceasar Dressing::Mayonnaise}} mayonnaise, {{qty:Too good Ceasar Dressing::Garlic, grated}} garlic, {{qty:Too good Ceasar Dressing::Anchovy paste}} anchovy paste, {{qty:Too good Ceasar Dressing::Olive oil}} olive oil, {{qty:Too good Ceasar Dressing::Lemon juice}} lemon juice, {{qty:Too good Ceasar Dressing::Worcestershire sauce}} Worcestershire sauce, {{qty:Too good Ceasar Dressing::Dijon mustard}} Dijon mustard, {{qty:Too good Ceasar Dressing::Soy sauce}} soy sauce,  and olive oil to a mixing bowl.',
-        'Add {{qty:Too good Ceasar Dressing::Parmesan cheese, grated}} Parmesan cheese and mix everything together until smooth and well combined.',
-        'Season with {{qty:Too good Ceasar Dressing::Black pepper, to taste}} ground black pepper to taste.'
+        'Finely grate {{qty:Garlic, grated}} garlic cloves.',
+        'Add {{qty:Mayonnaise}} mayonnaise, {{qty:Garlic, grated}} garlic, {{qty:Anchovy paste}} anchovy paste, {{qty:Olive oil}} olive oil, {{qty:Lemon juice}} lemon juice, {{qty:Worcestershire sauce}} Worcestershire sauce, {{qty:Dijon mustard}} Dijon mustard, {{qty:Soy sauce}} soy sauce,  and olive oil to a mixing bowl.',
+        'Add {{qty:Parmesan cheese, grated}} Parmesan cheese and mix everything together until smooth and well combined.',
+        'Season with {{qty:Black pepper, to taste}} ground black pepper to taste.'
       ],
       stepNote: '**Midnight Tip:** For better control over the texture, mix the mayonnaise and liquid ingredients first. Add the Parmesan afterward so you can check the consistency and adjust it as needed.',
       stepImages: [
