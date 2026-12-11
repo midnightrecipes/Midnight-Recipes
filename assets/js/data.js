@@ -4267,8 +4267,8 @@ window.MIDNIGHT_USUALS_CATEGORIES = ['SAUCES & DRESSINGS','BASES & CRUSTS','SWEE
    Rule of thumb for singular / plural: a food you count one at a time is singular (Egg, Onion, Lime);
    a food that always comes in numbers is plural (Peanuts, Mushrooms, Kidney Beans). */
 window.MIDNIGHT_INGREDIENT_RULES = {
-  hide: ['water', 'salt', 'black pepper'],
-  strip: ['unsalted', 'salted', 'cold', 'fresh', 'unsweetened', 'sweetened', 'all-purpose', 'all purpose'],
+  hide: ['sugar','sesame seeds','water', 'salt', 'black pepper','Cornstarch','flour'],
+  strip: ['shreded','unsalted', 'salted', 'cold', 'fresh', 'unsweetened', 'sweetened', 'all-purpose', 'all purpose'],
   alias: {
     'red chilies': 'Red Chili',
     'red chili': 'Red Chili',
@@ -4281,6 +4281,7 @@ window.MIDNIGHT_INGREDIENT_RULES = {
     'whole milk': 'Milk',
     'yellow onion': 'Onion',
     'onions': 'Onion',
+    'red bell pepper': 'Bell Pepper',
     'roasted peanuts': 'Peanuts',
     'peanut': 'Peanuts',
     'eggs': 'Egg',
@@ -4296,14 +4297,15 @@ window.MIDNIGHT_INGREDIENT_RULES = {
     'banana': 'Banana',
     'limes': 'Lime',
     'lime': 'Lime',
+    'lemon juice': 'Lemon',
     'sweet potatoes': 'Sweet Potato',
     'sweet potato': 'Sweet Potato',
     'tomatoes': 'Tomato',
     'oranges': 'Orange',
     'cucumbers': 'Cucumber',
     'chicken breast': 'Chicken Breast',
-    'chicken breasts': 'Chicken Breast',
-    'chicken thigh': 'Chicken Thigh',
+    'chicken breasts': 'Chicken Breasts',
+    'chicken thigh': 'Chicken Thighs',   
     'pecan': 'Pecans',
     'mushroom': 'Mushrooms',
     'shiitake mushroom': 'Shiitake Mushrooms',
@@ -4315,6 +4317,7 @@ window.MIDNIGHT_INGREDIENT_RULES = {
     'sichuan peppercorn': 'Sichuan Peppercorns',
     'pitted dates': 'Dates',
     'date': 'Dates',
-    'dates': 'Dates'
+    'dates': 'Dates',
+    'Anchovy Paste': 'Anchovy'    
   }
 };
