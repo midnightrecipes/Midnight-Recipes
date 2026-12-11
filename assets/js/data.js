@@ -1094,6 +1094,7 @@ If the internet was calling it the world’s best chicken soup, I just had to fi
   {
     slug:'sweet-chili-peanut-chicken',
     title:'Crispy Sweet Chili Peanut Chicken',
+    seoTitle:'Sweet Chili Peanut Chicken',
     source:'Memory',
     cuisine:'Thai',
     course:'Main Dishes',
@@ -1882,7 +1883,7 @@ mainIngredients:['Eggs', 'Ground Pork', 'Tomato', 'Onion', 'Fish Sauce', 'Oyster
 usualsCategory: ''
 },
 {
-  slug:'cowboy-bbq-sauce', title:'Homemade Cowboy BBQ Sauce', source:'The Usuals', cuisine:'American', course:'Sides', courseDisplay:'Sides', categories:['Sides'], dish:'Cowboy BBQ Sauce',dateAdded:'2026-11-04', timeStamp:'11:58 PM',
+  slug:'cowboy-bbq-sauce', title:'Homemade Cowboy BBQ Sauce', seoTitle:'Cowboy BBQ Sauce', source:'The Usuals', cuisine:'American', course:'Sides', courseDisplay:'Sides', categories:['Sides'], dish:'Cowboy BBQ Sauce',dateAdded:'2026-11-04', timeStamp:'11:58 PM',
   isUsuals:true,usualsCategory:'SAUCES & DRESSINGS', foundInIntro:'Recipes that use this sauce...', hideRecipeTags:true,stepQuantityConversion:true,
   description:'Quick 5-minute homemade BBQ sauce made with ketchup, apple cider vinegar, brown sugar, molasses, smoked paprika, and cumin—great for grilling and meal prep.',
   usualIntro:`A go-to smoky, tangy, and sweet BBQ sauce we keep coming back to whenever we need a quick batch. Apple cider vinegar brings a bright tang, while brown sugar and molasses add a gentle sweetness. Smoked paprika and cumin give it a warm, smoky depth.
@@ -2434,6 +2435,7 @@ A familiar classic, made for a midnight kitchen...☆彡`,
   {
     slug: 'syrniki-farmers-cheese-pancakes',
     title: 'Syrniki (Farmer\’s Cheese Pancakes)',
+    seoTitle: 'Farmer\'s Cheese Pancakes)',
     source: 'Internet Find',
     dish: 'Syrniki / Syrnyky / Tvorozhniki',
     cuisine: 'Eastern European', cuisineSecondary:'Russian', cuisines: ['Ukraine'],
@@ -2748,6 +2750,7 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
   {
     slug: 'tembleque',
     title: 'Tembleque (Puerto Rican Coconut Pudding)',
+    seoTitle: 'Puerto Rican Coconut Pudding',
     source: 'Family & Tradition',
     dish: 'Tembleque',
     cuisine: 'Puerto Rico',
@@ -2922,7 +2925,8 @@ If you're planning a Christmas party but don't have much time to prepare an elab
   },
   {
     slug: 'melktert',
-    title: 'Melktert (South African Custard Milk Tart)',
+    title: 'Melktert (South African Milk Tart)',
+    seoTitle: 'South African Milk Tart',
     source: 'Family & Tradition',
     dish: 'Melktert',
     cuisine: 'South African',
@@ -3126,6 +3130,7 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
   {
     slug: 'brown-butter-maple-pecan-pie',
     title: 'Brown Butter Maple Pecan Pie',
+    seoTitle: 'Pecan Pie without Corn Syrup',
     source: 'Midnight Experiment',
     sourceSecondary: 'Family & Tradition',
     dish: 'Pecan Pie Without Corn Syrup',
