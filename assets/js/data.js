@@ -75,7 +75,7 @@ The real secret here... Just use a dark chocolate that you’d happily eat strai
       {group:'CHOCOLATE FILLING'},
       {amount:150,unit:'g',imperialAmount:1,imperialUnit:'cup',item:'Dark chocolate, chopped'},
       {amount:2,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Espresso powder'},
-      {amount:24,unit:'g',imperialAmount:3,imperialUnit:'tbsp',item:'Unsweetened cocoa powder'},
+      {amount:22,unit:'g',imperialAmount:4,imperialUnit:'tbsp',item:'Unsweetened cocoa powder'},
       {amount:72,unit:'g',imperialAmount:4,imperialUnit:'large',item:'Egg yolks'},
       {amount:75,unit:'g',imperialAmount:6,imperialUnit:'tbsp',item:'Granulated sugar'},
       {amount:32,unit:'g',imperialAmount:4,imperialUnit:'tbsp',item:'Cornstarch'},
@@ -103,24 +103,28 @@ The real secret here... Just use a dark chocolate that you’d happily eat strai
     'Mixing butter and crushed crackers',
     'Pressing the crumb mixture into a pie dish'
   ]},
-      {number:'02',title:'MAKE IT GLOSSY',clock:'12:20 AM',paragraphs:[
+      {number:'02',
+        stepImageAlts: ['Sugar, cornstarch, cocoa powder and espresso powder in a saucepan before whisking', 'Whisking the dry ingredients together in a saucepan', 'Milk poured over the dry mixture in the saucepan, not yet whisked smooth', 'Chocolate mixture whisked smooth in the saucepan'],title:'MAKE IT GLOSSY',clock:'12:20 AM',paragraphs:[
         'In a saucepan, whisk {{qty:CHOCOLATE FILLING::Granulated sugar}} sugar, {{qty:CHOCOLATE FILLING::Cornstarch}} cornstarch, {{qty:CHOCOLATE FILLING::Unsweetened cocoa powder}} cocoa powder, {{qty:CHOCOLATE FILLING::Espresso powder}} espresso powder, and {{qty:CHOCOLATE FILLING::Salt}} salt.',
         'Slowly pour in {{qty:CHOCOLATE FILLING::Whole milk}} whole milk, whisking thoroughly until completely smooth before turning on the heat.',
         'Cook over medium heat, whisking constantly until the mixture bubbles and thickens into a pudding-like consistency.',
         'Remove the pan from the heat.'
       ],stepImages:['images/recipes/chocolate-cream-comfort-pie/step-02-01.jpg','images/recipes/chocolate-cream-comfort-pie/step-02-02.jpg','images/recipes/chocolate-cream-comfort-pie/step-02-03.jpg','images/recipes/chocolate-cream-comfort-pie/step-02-04.jpg']},
-      {number:'03',title:'MAKE IT SILKY',clock:'12:28 AM',paragraphs:[
+      {number:'03',
+        stepImageAlts: ['Egg yolks in a glass bowl with a spoonful of hot chocolate cream poured in', 'Whisking hot chocolate cream into the egg yolks to warm them gently', 'Chopped dark chocolate and a pat of butter on top of the chocolate custard', 'Smooth, glossy chocolate filling in the saucepan'],title:'MAKE IT SILKY',clock:'12:28 AM',paragraphs:[
         'In a separate bowl, whisk {{qty:Egg yolks}} egg yolks.',
         'Slowly whisk half of the hot chocolate cream into the yolks to warm them up, then pour the yolk mixture back into the pan.',
         'Return to low heat for 1 min, whisking constantly until thick and glossy.',
         'Remove from heat, then stir in {{qty:CHOCOLATE FILLING::Dark chocolate, chopped}} chopped dark chocolate and {{qty:CHOCOLATE FILLING::Unsalted butter}} butter until fully melted and smooth.'
       ],stepImages:['images/recipes/chocolate-cream-comfort-pie/step-03-01.jpg','images/recipes/chocolate-cream-comfort-pie/step-03-02.jpg','images/recipes/chocolate-cream-comfort-pie/step-03-03.jpg','images/recipes/chocolate-cream-comfort-pie/step-03-04.jpg']},
-      {number:'04',title:'POUR & WAIT',clock:'12:35 AM',paragraphs:[
+      {number:'04',
+        stepImageAlts: ['Pouring warm chocolate filling into a graham cracker pie crust', 'Chocolate filling smoothed level in the graham cracker crust'],title:'POUR & WAIT',clock:'12:35 AM',paragraphs:[
         'Pour the warm chocolate filling into your chilled pie crust.',
         'Tap the pie dish gently on the counter 2–3 times to level the surface and release trapped air bubbles.',
         'Refrigerate for at least 4 hours. Overnight works best.'
       ],stepImages:['images/recipes/chocolate-cream-comfort-pie/step-04-01.jpg','images/recipes/chocolate-cream-comfort-pie/step-04-02.jpg']},
-      {number:'05',title:'WHIP IT LATE',clock:'Optional',paragraphs:[
+      {number:'05',
+        stepImageAlts: ['Whipped cream in a glass bowl', 'Finished chocolate cream pie topped with whipped cream and chocolate shavings'],title:'WHIP IT LATE',clock:'Optional',paragraphs:[
         'Whip {{qty:TOPPING (optional)::35% whipping cream}} cold 35% whipping cream to soft peaks.',
         'Gradually add {{qty:TOPPING (optional)::Granulated sugar}} granulated sugar and whip until medium-firm peaks form.',
         'Dollop generously over the chilled pie and finish with cocoa powder, cacao nibs, or flaky sea salt.'
@@ -236,31 +240,36 @@ ingredients:[
     ],
     stats:{prep:'10 mins',cook:'20 mins',total:'30 mins',serves:'4',quiet:'⭐⭐⭐☆☆'},
     steps:[
-      {number:'01',title:'BUILD THE CHILI-GARLIC OIL',clock:'11:14 PM',paragraphs:[
+      {number:'01',
+        stepImageAlts: ['Four fresh red chilies on a wooden cutting board', 'Finely minced red chilies and garlic on a cutting board', 'Minced garlic and chilies gently cooking in oil in a frying pan'],title:'BUILD THE CHILI-GARLIC OIL',clock:'11:14 PM',paragraphs:[
         'Add {{qty:sesame oil}} sesame oil, minced {{qty:garlic}}, and {{qty:fresh red chilies}} finely minced fresh red chilies to a cold frying pan.',
         'Turn the heat to low and gently cook for 1–2 mins.',
         'Keep the garlic pale. You want the oil infused with garlic and chili, not burnt garlic.'
       ],stepImages:['images/recipes/addictive-spicy-taiwan-ground-pork/step-01-01.JPG','images/recipes/addictive-spicy-taiwan-ground-pork/step-01-02.JPG','images/recipes/addictive-spicy-taiwan-ground-pork/step-01-03.JPG']},
-      {number:'02',title:'COOK THE PORK',clock:'11:17 PM',paragraphs:[
+      {number:'02',
+        stepImageAlts: ['Ground pork breaking apart and browning in the pan', 'Chili bean paste added to the browned ground pork'],title:'COOK THE PORK',clock:'11:17 PM',paragraphs:[
         'Increase the heat to medium-high and add {{qty:ground pork (regular)}} ground pork.',
         'Let the pork sit against the pan briefly so it develops some browned edges.',
         'Break it apart and continue cooking until deeply browned and the pork fat has rendered.',
         'Push the pork toward one side of the pan. Add {{qty:doubanjiang}} doubanjiang to the exposed oil.',
         'Fry the doubanjiang for 30–45 seconds, then mix it thoroughly into the pork.',
       ],stepImages:['images/recipes/addictive-spicy-taiwan-ground-pork/step-02-01.JPG','images/recipes/addictive-spicy-taiwan-ground-pork/step-02-02.JPG']},
-      {number:'03',title:'BRAISE & REDUCE',clock:'11:22 PM',paragraphs:[
+      {number:'03',
+        stepImageAlts: ['Ground pork simmering in a bubbling, reddish sauce', 'Braised ground pork with the sauce reduced to a thick, sticky glaze'],title:'BRAISE & REDUCE',clock:'11:22 PM',paragraphs:[
         'Add {{qty:Shaoxing wine}} Shaoxing wine and let it bubble for about 30 seconds.',
         'Add {{qty:soy sauce}} soy sauce, {{qty:oyster sauce}} oyster sauce, {{qty:gochujang}} gochujang, {{qty:Granulated Sugar}} sugar, {{qty:chicken bouillon powder}} chicken bouillon powder, and {{qty:water}} water.',
         'Stir everything together and bring to a simmer. Reduce the heat to low and simmer uncovered for 10–15 mins.',
         'Do not completely dry out the mince.',
         'The finished meat should be deeply coloured, glossy and intensely savoury, with a small amount of concentrated sauce and pork fat still coating the pan.'
       ],stepImages:['images/recipes/addictive-spicy-taiwan-ground-pork/step-03-01.JPG','images/recipes/addictive-spicy-taiwan-ground-pork/step-03-02.JPG']},
-      {number:'04',title:'FINISH WITH GARLIC CHIVES',clock:'11:34 PM',paragraphs:[
+      {number:'04',
+        stepImageAlts: ['Garlic chives scattered over the cooked ground pork', 'Garlic chives tossed through the pork until just wilted'],title:'FINISH WITH GARLIC CHIVES',clock:'11:34 PM',paragraphs:[
         'Add {{qty:garlic chives or green onion}} garlic chives.',
         'Toss over medium heat for 30–45 seconds.',
         'Turn off the heat. Add {{qty:sesame oil, for finishing}} sesame oil.',
       ],stepImages:['images/recipes/addictive-spicy-taiwan-ground-pork/step-04-01.JPG','images/recipes/addictive-spicy-taiwan-ground-pork/step-04-02.JPG']},
-      {number:'05',title:'BRING IT HOME',clock:'11:37 PM',paragraphs:[
+      {number:'05',
+        stepImageAlts: ['Taiwan-style ground pork over white rice with a soft-boiled egg, served in a gold-rimmed bowl'],title:'BRING IT HOME',clock:'11:37 PM',paragraphs:[
         'Spoon hot steamed white rice into a shallow bowl.',
         'Pile the Taiwan mince generously over the rice. Make sure some of the concentrated sauce drips down into the rice.',
         'Top with a soft-boiled egg with a runny yolk.'
@@ -349,7 +358,8 @@ I also used a blend of whole milk and whipping cream, even though a traditional 
     ],
     stats:{prep:'20 mins',cook:'35 mins',chill:'2 hrs+',total:'2 hrs 55 mins+',serves:'6',quiet:'⭐⭐⭐⭐⭐'},
     steps:[
-      {number:'01',title:'PREHEAT & SOFTEN THE APPLES',clock:'11:20 PM',paragraphs:[
+      {number:'01',
+        stepImageAlts: ['Diced apples on a wooden cutting board', 'A pat of butter melting in a frying pan', 'Diced apples with brown sugar and cinnamon in the pan before cooking', 'Diced apples cooked soft and glossy in the pan, stirred with a wooden spatula'],title:'PREHEAT & SOFTEN THE APPLES',clock:'11:20 PM',paragraphs:[
         'Preheat your oven to 140°C / 285°F.',
         'Melt {{qty:unsalted butter}} butter over medium heat.',
         'Add {{qty:apples}} apples, {{qty:brown sugar}} brown sugar, {{qty:lemon juice}} lemon juice, {{qty:Ground Cinnamon}} cinnamon, and a pinch of salt.',
@@ -357,7 +367,8 @@ I also used a blend of whole milk and whipping cream, even though a traditional 
         'If there is excess liquid, cook for another 1–2 mins until glossy but not wet.',
         'Cool slightly.'
       ],stepImages:['images/recipes/apple-creme-brulee/step-01-01.jpg','images/recipes/apple-creme-brulee/step-01-02.jpg','images/recipes/apple-creme-brulee/step-01-03.jpg','images/recipes/apple-creme-brulee/step-01-04.jpg']},
-      {number:'02',title:'MAKE THE CUSTARD',clock:'11:32 PM',paragraphs:[
+      {number:'02',
+        stepImageAlts: ['Egg yolks and sugar in a glass bowl', 'Milk and cream heating in a saucepan', 'Smooth pale custard mixture in a glass bowl', 'Custard being strained through a fine-mesh sieve into a bowl'],title:'MAKE THE CUSTARD',clock:'11:32 PM',paragraphs:[
         'Heat {{qty:whole milk}} whole milk and {{qty:35% whipping cream}} 35% whipping cream over medium-low heat until hot and steaming, but do not boil.',
         'Whisk {{qty:Egg yolks}} egg yolks, {{qty:APPLE MIXTURE::Granulated sugar}} sugar, and a pinch of salt gently. Avoid creating too much foam.',
         'Slowly add the hot dairy while whisking.',
@@ -365,11 +376,13 @@ I also used a blend of whole milk and whipping cream, even though a traditional 
         'Strain through a fine-mesh sieve.',
         'Let the custard rest for 5-10 mins , then skim off any foam.'
       ],stepImages:['images/recipes/apple-creme-brulee/step-02-01.jpg','images/recipes/apple-creme-brulee/step-02-02.JPG','images/recipes/apple-creme-brulee/step-02-03.jpg','images/recipes/apple-creme-brulee/step-02-04.jpg']},
-      {number:'03',title:'FILL',clock:'11:42 PM',paragraphs:[
+      {number:'03',
+        stepImageAlts: ['Six small white cocottes filled with cooked diced apples'],title:'FILL',clock:'11:42 PM',paragraphs:[
         'Divide the apples among mini cocottes.',
         'Pour the custard over the apples, almost to the top.'
       ],stepImages:['images/recipes/apple-creme-brulee/step-03-01.JPG']},
-      {number:'04',title:'WATER BATH & BAKE',clock:'11:45 PM',paragraphs:[
+      {number:'04',
+        stepImageAlts: ['Custard poured over the apples in six cocottes, set in a baking pan for a water bath'],title:'WATER BATH & BAKE',clock:'11:45 PM',paragraphs:[
         'Place the cocottes in a deep baking dish.',
         'Add hot water until it reaches halfway up the sides of the cocottes.',
         'Bake at 140°C / 285°F for 30–35 mins.',
@@ -377,7 +390,8 @@ I also used a blend of whole milk and whipping cream, even though a traditional 
         'Carefully remove the cocottes from the water bath.',
         'Cool, then refrigerate for at least 2 hours, preferably overnight.'
       ],stepImages:['images/recipes/apple-creme-brulee/step-04-01.jpg']},
-      {number:'05',title:'CRACK THE TOP',clock:'DAY',paragraphs:[
+      {number:'05',
+        stepImageAlts: ['Six baked custards sprinkled with sugar, one being cracked with a spoon to test the set', 'Torching the sugar on top of the custards until caramelized', 'Spoon breaking through the caramelized sugar crust of an apple crème brûlée'],title:'CRACK THE TOP',clock:'DAY',paragraphs:[
         'Blot any moisture from the surface.',
         'Sprinkle {{qty:BRÛLÉE::Granulated sugar}} sugar evenly (approx. {{fixed:2 tsp}} for each cocotte) over the six custards in a thin layer.',
         'Torch until deeply golden and glassy. Let stand for 2–3 mins.',
@@ -455,11 +469,16 @@ Tonight, I wanted to create something a little different from a standard pumpkin
     ],
     steps:[
       {number:'01',title:'MAKE THE CRUST',clock:'11:48 PM',paragraphs:['Preheat your oven to 175°C / 350°F.','Start with one of our usual recipes - Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).'],stepNote:'**Midnight Shortcut:** Use a good-quality store-bought pie crust. Tonight is about the filling.'},
-      {number:'02',title:'INFUSE THE SPICES',clock:'12:05 AM',paragraphs:['Squeeze the orange juice and keep the orange peel strip aside for the spice infusion and syrup.','Pour {{qty:CALABAZA FILLING::10% Cream (Half & Half)}} 10% cream into a small saucepan.','Add {{qty:SPICE INFUSION::Cinnamon Stick}} cinnamon stick, {{qty:SPICE INFUSION::Whole Cloves}} whole cloves, {{qty:SPICE INFUSION::Star Anise}} star anise, and {{qty:SPICE INFUSION::Orange peel, 1 inch / 2-3 cm long}} of orange peel.','Warm gently over low heat for 10 mins. Do not let the 10% cream boil.','Turn off the heat and let the spices steep for another 10 mins.','Remove the cinnamon stick, cloves, star anise, and orange peel. Prolonged steeping can make the peel bitter.','While the infused 10% cream is still warm, whisk in {{qty:CALABAZA FILLING::Dark Brown Sugar}} dark brown sugar and {{qty:CALABAZA FILLING::Molasses}} molasses until completely dissolved.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-01.jpg','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-02.JPG','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-03.jpg']},
-      {number:'03',title:'MAKE THE FILLING',clock:'12:18 AM',paragraphs:['In a large bowl, whisk together {{qty:CALABAZA FILLING::Pumpkin purée}} pumpkin purée, {{qty:CALABAZA FILLING::Eggs}} eggs, {{qty:CALABAZA FILLING::Orange Juice}} orange juice, and {{qty:CALABAZA FILLING::Salt}} salt.','Slowly pour in the warm spiced 10% cream mixture.','Whisk gently until everything is smooth and evenly combined.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-03-01.JPG','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-03-02.JPG']},
-      {number:'04',title:'BAKE',clock:'12:22 AM',paragraphs:['Pour the pumpkin filling into the crust.','Bake for 40–50 mins.','The edges should be set while the center still has a slight wobble when the pie is gently shaken.','Remove from the oven.','Let the pie cool slightly until it is no longer hot, then refrigerate.','Don\'t worry if the center looks slightly soft when it first comes out. The custard will continue to set as it cools.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-04-01.JPG']},
-      {number:'05',title:'FAKE THE PILONCILLO SYRUP',clock:'12:45 AM',paragraphs:['Add {{qty:THE PILONCILLO SYRUP::Dark Brown Sugar}} dark brown sugar, {{qty:THE PILONCILLO SYRUP::Molasses}} molasses, {{qty:THE PILONCILLO SYRUP::Orange Juice}} orange juice, {{qty:THE PILONCILLO SYRUP::Water}} water, {{qty:THE PILONCILLO SYRUP::Orange peel, 1 inch / 2–3 cm long}} of orange peel, and {{qty:THE PILONCILLO SYRUP::Salt}} salt to a small saucepan.','Bring to a gentle simmer over medium-low heat.','Cook for 3–5 mins, stirring occasionally, until the sugar has dissolved and the syrup has thickened slightly.','Remove the orange peel. Let the syrup cool slightly.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-05-01.JPG']},
-      {number:'06',title:'FINISH',clock:'NEXT DAY',paragraphs:['Once the pie is no longer hot, refrigerate for at least 4 hours, preferably overnight.','Before serving, spoon a thin layer of the piloncillo syrup over the surface. For the glossiest finish, warm the syrup slightly and drizzle it over the pie just before serving.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-06-01.jpg','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-06-02.jpg']}
+      {number:'02',
+        stepImageAlts: ['Orange peel strip, star anise, cloves and a cinnamon stick laid out on a white surface', 'Cream with cloves, cinnamon stick and orange peel in a saucepan', 'Warm spiced cream infusion in a saucepan, ready to strain'],title:'INFUSE THE SPICES',clock:'12:05 AM',paragraphs:['Squeeze the orange juice and keep the orange peel strip aside for the spice infusion and syrup.','Pour {{qty:CALABAZA FILLING::10% Cream (Half & Half)}} 10% cream into a small saucepan.','Add {{qty:SPICE INFUSION::Cinnamon Stick}} cinnamon stick, {{qty:SPICE INFUSION::Whole Cloves}} whole cloves, {{qty:SPICE INFUSION::Star Anise}} star anise, and {{qty:SPICE INFUSION::Orange peel, 1 inch / 2-3 cm long}} of orange peel.','Warm gently over low heat for 10 mins. Do not let the 10% cream boil.','Turn off the heat and let the spices steep for another 10 mins.','Remove the cinnamon stick, cloves, star anise, and orange peel. Prolonged steeping can make the peel bitter.','While the infused 10% cream is still warm, whisk in {{qty:CALABAZA FILLING::Dark Brown Sugar}} dark brown sugar and {{qty:CALABAZA FILLING::Molasses}} molasses until completely dissolved.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-01.jpg','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-02.JPG','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-03.jpg']},
+      {number:'03',
+        stepImageAlts: ['Pumpkin purée and two egg yolks in a glass bowl before whisking', 'Pumpkin filling whisked smooth in a glass bowl'],title:'MAKE THE FILLING',clock:'12:18 AM',paragraphs:['In a large bowl, whisk together {{qty:CALABAZA FILLING::Pumpkin purée}} pumpkin purée, {{qty:CALABAZA FILLING::Eggs}} eggs, {{qty:CALABAZA FILLING::Orange Juice}} orange juice, and {{qty:CALABAZA FILLING::Salt}} salt.','Slowly pour in the warm spiced 10% cream mixture.','Whisk gently until everything is smooth and evenly combined.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-03-01.JPG','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-03-02.JPG']},
+      {number:'04',
+        stepImageAlts: ['Pumpkin filling poured into an unbaked pie crust'],title:'BAKE',clock:'12:22 AM',paragraphs:['Pour the pumpkin filling into the crust.','Bake for 40–50 mins.','The edges should be set while the center still has a slight wobble when the pie is gently shaken.','Remove from the oven.','Let the pie cool slightly until it is no longer hot, then refrigerate.','Don\'t worry if the center looks slightly soft when it first comes out. The custard will continue to set as it cools.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-04-01.JPG']},
+      {number:'05',
+        stepImageAlts: ['Piloncillo-style syrup of dark sugar, molasses and orange peel in a saucepan'],title:'FAKE THE PILONCILLO SYRUP',clock:'12:45 AM',paragraphs:['Add {{qty:THE PILONCILLO SYRUP::Dark Brown Sugar}} dark brown sugar, {{qty:THE PILONCILLO SYRUP::Molasses}} molasses, {{qty:THE PILONCILLO SYRUP::Orange Juice}} orange juice, {{qty:THE PILONCILLO SYRUP::Water}} water, {{qty:THE PILONCILLO SYRUP::Orange peel, 1 inch / 2–3 cm long}} of orange peel, and {{qty:THE PILONCILLO SYRUP::Salt}} salt to a small saucepan.','Bring to a gentle simmer over medium-low heat.','Cook for 3–5 mins, stirring occasionally, until the sugar has dissolved and the syrup has thickened slightly.','Remove the orange peel. Let the syrup cool slightly.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-05-01.JPG']},
+      {number:'06',
+        stepImageAlts: ['Baked and chilled pumpkin pie glazed with a thin layer of dark syrup', 'Finished pie decorated with five pumpkin seeds around the edge'],title:'FINISH',clock:'NEXT DAY',paragraphs:['Once the pie is no longer hot, refrigerate for at least 4 hours, preferably overnight.','Before serving, spoon a thin layer of the piloncillo syrup over the surface. For the glossiest finish, warm the syrup slightly and drizzle it over the pie just before serving.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-06-01.jpg','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-06-02.jpg']}
     ],
     notes:[
       ['The Art of Steeping (Why Whole Spices Matter)','Instead of dumping ground "pumpkin pie spice" into the bowl, I steep whole cinnamon, star anise, cloves, and orange peel in warm 10% cream over low heat. Fat is an incredible flavour carrier. By letting the spices sit in the warm dairy for 20 mins, you get a clean, silky custard infused with a soft, rounded botanical aroma without any grittiness.'],
@@ -537,13 +556,15 @@ ingredientFile:[
       {amount:180,unit:'ml',imperialAmount:0.75,imperialUnit:'cup',item:'35% whipping cream'}, {amount:38,unit:'g',imperialAmount:3,imperialUnit:'tbsp',item:'Granulated sugar'}, {unit:'',item:'Cinnamon, for finishing',hideIngredientInfo:true}, {unit:'',item:'Sliced Banana, for finishing',hideIngredientInfo:true}
     ],
     steps:[
-      {number:'01',title:'TURN IT UP & MAKE IT JAMMY',clock:'2:55 AM',paragraphs:[
+      {number:'01',
+        stepImageAlts: ['Three very ripe, spotted bananas on a white surface', 'Mashed bananas in a nonstick skillet before cooking down', 'Mashed bananas cooked down into a darker, jammy paste, stirred with a wooden spoon'],title:'TURN IT UP & MAKE IT JAMMY',clock:'2:55 AM',paragraphs:[
         'Preheat your oven to 175°C / 350°F.',
         'Cook {{qty:VERY ripe bananas, mashed}} very ripe mashed bananas in a nonstick skillet over medium-low heat for 8–12 mins, stirring often.',
         'Keep cooking until the moisture cooks off and the banana turns thick, glossy, and jammy.',
         'No sugar. No butter. Just banana. Set aside.'
       ],stepImages:[]},
-      {number:'02',title:'FAKE THE BISCOFF',clock:'3:08 AM',paragraphs:[
+      {number:'02',
+        stepImageAlts: ['Crushed biscuit crumbs with melted butter and spice in a glass bowl', 'Buttery crumb mixture spread loosely in a pie dish', 'Crumb mixture pressed firmly into an even pie crust'],title:'FAKE THE BISCOFF',clock:'3:08 AM',paragraphs:[
         'Crush {{qty:Plain biscuits, finely crushed}} plain biscuits finely.',
         '**Food Processor (Fastest):** Pulse for about 30 seconds.',
         '**Quiet Mode:** Seal in a zip-top bag and roll with a rolling pin—perfect for late-night baking.',
@@ -551,32 +572,37 @@ ingredientFile:[
         'Press firmly into a 9 inch / 23 cm pie dish.',
         'Bake for 8-10 mins , then let cool.'
       ],stepNote:'**Midnight Shortcut:** Skip the oven entirely! Just press the crust into the dish and freeze it while making the filling. It won\'t be quite as toasted, but it sets super fast.',stepImages:[]},
-      {number:'03',title:'MAKE IT THICK',clock:'3:20 AM',paragraphs:[
+      {number:'03',
+        stepImageAlts: ['Sugar, cornstarch and salt in a saucepan', 'Whisking milk into the dry mixture until it thickens in the saucepan'],title:'MAKE IT THICK',clock:'3:20 AM',paragraphs:[
         'Whisk {{qty:FILLING::granulated sugar}} sugar, {{qty:cornstarch}} cornstarch, and {{qty:FILLING::salt}} salt in a saucepan.',
         'Gradually whisk in {{qty:Whole milk}} whole milk until smooth.',
         'Cook over medium heat, whisking constantly, until the custard becomes very thick and starts to bubble.',
         'Keep whisking and cook for another 1–2 mins after it starts bubbling.',
         'The whisk should leave a clear trail, and the custard should slowly fill it back in.'
       ],stepImages:[]},
-      {number:'04',title:'WARM THE EGGS',clock:'3:25 AM',paragraphs:[
+      {number:'04',
+        stepImageAlts: ['Three egg yolks in a glass bowl', 'Hot custard being poured slowly into the egg yolks', 'Egg yolks and custard whisked together until smooth in a glass bowl', 'Custard returned to the saucepan and whisked until thick'],title:'WARM THE EGGS',clock:'3:25 AM',paragraphs:[
         'Whisk {{qty:egg yolks}} egg yolks in a bowl.',
         'Slowly add the hot custard, a little at a time, whisking constantly.',
         'Pour everything back into the saucepan.',
         'Return to low heat and cook for 1 min, whisking constantly, until thick and glossy.',
         'Remove from the heat.'
       ],stepImages:[]},
-      {number:'05',title:'BLEND THE BANANA IN',clock:'3:30 AM',paragraphs:[
+      {number:'05',
+        stepImageAlts: ['Cooked banana and vanilla added to the warm custard in the saucepan', 'Banana custard blended smooth in a blender jar'],title:'BLEND THE BANANA IN',clock:'3:30 AM',paragraphs:[
         'Add the concentrated banana and {{qty:vanilla extract}} vanilla extract to the warm custard.',
         'Blend until completely smooth and silky.',
         '**Quiet Mode:** Want a little texture? Skip the food processor and stir it in by hand.'
       ],stepImages:[]},
-      {number:'06',title:'HIDE THE BANANAS & NOW WE WAIT',clock:'3:35 AM',paragraphs:[
+      {number:'06',
+        stepImageAlts: ['Four banana halves cut lengthwise on a wooden cutting board', 'Banana halves arranged in a ring around the edge of the crumb crust', 'Smooth banana custard filling spread over the bananas in the pie crust'],title:'HIDE THE BANANAS & NOW WE WAIT',clock:'3:35 AM',paragraphs:[
         'Peel {{qty:firm ripe bananas, cut in half lengthwise}} firm-ripe bananas and cut each one in half lengthwise.',
         'Arrange the banana halves along the outer edge of the cooled crust, flat-side down.',
         'Pour the banana cream over the top and smooth the surface.',
         'Refrigerate for at least 4 hours. Overnight is even better!'
       ],stepImages:[]},
-      {number:'07',title:'TOP IT OFF',clock:'NEXT DAY',paragraphs:[
+      {number:'07',
+        stepImageAlts: ['Whipped cream in a glass bowl', 'Finished banana cream pie ringed with whipped cream dollops and banana slices'],title:'TOP IT OFF',clock:'NEXT DAY',paragraphs:[
         'Whip {{qty:TOPPING (Optional)::35% whipping cream}} cold heavy cream to soft peaks. Add {{qty:TOPPING (Optional)::Granulated sugar}} sugar and whip to medium-firm peaks.',
         'Dollop over the chilled pie and finish with cinnamon and sliced banana, if you like.'
       ],stepImages:[]}
@@ -650,7 +676,8 @@ What you get is a silky, creamy pie filled with naturally sweet roasted sweet po
       {unit:'',item:'Crystallized ginger, finely chopped, for finishing'}, {unit:'',item:'Ground cinnamon, for dusting'}
     ],
     steps:[
-      {number:'01',title:'COOK THE SWEET POTATO',clock:'11:35 PM',paragraphs:[
+      {number:'01',
+        stepImageAlts: ['One whole sweet potato on a dark baking tray before roasting', 'Roasted sweet potato with its skin peeled away on a dark tray'],title:'COOK THE SWEET POTATO',clock:'11:35 PM',paragraphs:[
         'For the best flavour, roast whole sweet potatoes at 175°C / 350°F for 45–60 mins, until completely soft.',
         'Midnight Shortcut — Microwave','Peel and cut the sweet potato into chunks. Place in a microwave-safe bowl with a small splash of water and cover.',
         'Midnight Shortcut — Boil','Peel and cut the sweet potato into chunks. Simmer in water for 15–20 mins, until fork-tender.'
@@ -659,21 +686,24 @@ What you get is a silky, creamy pie filled with naturally sweet roasted sweet po
         'While the sweet potatoes are roasting… start making Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).',
         'Midnight Shortcut','Use a good-quality store-bought pie crust. Tonight is about the filling.'
       ],stepImages:[]},
-      {number:'03',title:'BLEND THE FILLING',clock:'12:25 AM',paragraphs:[
+      {number:'03',
+        stepImageAlts: ['Mashed sweet potato in a glass bowl', 'Sweet potato, eggs, cream, grated ginger and spices in a glass bowl before whisking', 'Sweet potato filling whisked smooth in a glass bowl'],title:'BLEND THE FILLING',clock:'12:25 AM',paragraphs:[
         'Once the sweet potato is cooked and cool enough to handle, measure {{qty:Cooked Sweet Potato Flesh}}.',
         'Finely grate {{qty:Fresh Ginger, Finely Grated}} ginger.',
         'Combine {{qty:Cooked Sweet Potato Flesh}} sweet potato, {{qty:10% Cream (Half & Half)}} 10% cream, {{qty:FILLING::Granulated Sugar}} Granulated Sugar, {{qty:eggs}} eggs, {{qty:Fresh Ginger, Finely Grated}} fresh ginger, {{qty:Ground Cinnamon}} ground cinnamon, and {{qty:Salt}} salt.',
         '**Food Processor (Fastest):** Blend the sweet potato and all remaining filling ingredients and blend briefly until silky.',
         '**Quiet Mode:** Mash the sweet potato thoroughly, add all remaining filling ingredients, and blend directly in the bowl with a hand blender until completely smooth.'
       ],stepImages:[]},
-      {number:'04',title:'BAKE',clock:'12:30 AM',paragraphs:[
+      {number:'04',
+        stepImageAlts: ['Sweet potato filling poured into an unbaked pie crust', 'Baked sweet potato pie with a set, slightly cracked surface'],title:'BAKE',clock:'12:30 AM',paragraphs:[
         'Pour the filling into the crust.',
         'Bake at 175°C / 350°F for 40–50 mins.',
         'The edges should be set and the centre should still have a slight wobble.',
         'Remove from the oven and cool completely at room temperature.',
         'The filling will continue to set as it cools.'
       ],stepImages:[]},
-      {number:'05',title:'CHILL & FINISH',clock:'1:20 AM',paragraphs:[
+      {number:'05',
+        stepImageAlts: ['Finished sweet potato ginger pie topped with a piece of candied ginger and small ginger bits'],title:'CHILL & FINISH',clock:'1:20 AM',paragraphs:[
         'Let the pie cool completely before refrigerating. Once cooled, refrigerate for at least 2 hours, preferably overnight.',
         'Just before serving, sprinkle the pie with finely chopped crystallized ginger and a light dusting of cinnamon.',
         'Slice and serve chilled.'
@@ -727,24 +757,28 @@ Don\'t over-sweeten it. The sweet potato provides natural sweetness, while cryst
     ],
     stats:{prep:'20 mins',cook:'20–45 mins depending on finish',total:'40–65 mins depending on finish',serves:'Enough for one 9 inch / 23 cm double-crust pie, or two single-crust pies.',pan:'9 inch / 23 cm pie dish',quiet:'⭐⭐⭐⭐☆'},
     steps:[
-      {number:'01',title:'MAKE THE DOUGH',clock:'',paragraphs:[
+      {number:'01',
+        stepImageAlts: ['Flour with cubes of cold butter in a glass bowl', 'Butter worked into the flour until it resembles coarse crumbs', 'Shaggy pie dough coming together in a glass bowl'],title:'MAKE THE DOUGH',clock:'',paragraphs:[
         'Mix {{qty:All-purpose flour}} flour and {{qty:salt}} salt in a large bowl. Add {{qty:Cold unsalted butter, cubed}} cold, cubed butter and work it into the flour until the mixture resembles coarse crumbs, with some small pieces of butter still visible.',
         'Start with {{qty:Cold water}} cold water, adding it gradually while mixing gently. Add more, a little at a time, only until the dough holds together when pressed. It should not feel wet or sticky.',
         '**Midnight Shortcut:** Use a food processor. Pulse the flour, salt, and cold butter until coarse crumbs form. Add the water gradually and pulse just until the dough begins to come together. Avoid overmixing.'
       ]},
-      {number:'02',title:'DIVIDE & CHILL',clock:'',paragraphs:[
+      {number:'02',
+        stepImageAlts: ['Pie dough block cut into two equal pieces', 'Two rounds of pie dough side by side', 'A disc of pie dough dusted with flour', 'Pie dough rolled out flat with a wooden rolling pin'],title:'DIVIDE & CHILL',clock:'',paragraphs:[
         'Divide the dough into two equal portions. Shape each portion into a flat disc, wrap tightly, and refrigerate for at least 30 mins, or until firm but still pliable.',
         'For a single-crust pie, use one portion and freeze the other for later. For a double-crust pie, use one disc for the base and the other for the top.',
         'When ready to assemble, roll out the dough on a lightly floured surface. Transfer the bottom crust to a 23 cm / 9-inch pie dish, gently pressing it into the base and sides without stretching. Trim or crimp the edges as needed.',
         'If the dough feels too firm to roll, let it sit at room temperature for a few minutes. If it becomes soft or sticky, return it to the refrigerator before continuing.'
       ]},
-      {number:'',title:'OPTION A — NO PRE-BAKING',clock:'',paragraphs:[
+      {number:'',
+        stepImageAlts: ['Unbaked pie crust fitted into a pie dish with a crimped edge', 'Strips of pie dough cut for a lattice top', 'Lattice pie crust woven over dark cherry filling', 'Lattice-topped cherry pie with small pieces of butter, ready to bake'],title:'OPTION A — NO PRE-BAKING',clock:'',paragraphs:[
         '**For pies that bake with their filling**, such as Sweet Cherry Pie.',
         'Add the filling to the unbaked crust and bake according to the individual pie recipe.',
         'For a double-crust pie, roll out the second portion, cover the filling, and gently press the top and bottom edges together to seal. Trim any excess dough, crimp the edges, and cut a few vents in the top crust to let steam escape.',
         'Follow the temperature and baking time specified in the individual pie recipe. Fruit pies often need a longer bake so the filling cooks through and the bottom crust has time to bake properly.'
       ]},
-      {number:'',title:'OPTION B — PARTIAL BLIND-BAKE',clock:'',paragraphs:[
+      {number:'',
+        stepImageAlts: ['Unbaked pie crust pricked with a fork in a glass pie dish', 'Partially blind-baked pie crust, pale golden and set'],title:'OPTION B — PARTIAL BLIND-BAKE',clock:'',paragraphs:[
         '**For pies that need a head start**, such as Classic Pumpkin Pie and Sweet Potato Ginger Pie.',
         'Preheat your oven to 175°C / 350°F, unless the individual pie recipe specifies otherwise.',
         'Line the chilled crust with parchment paper, pressing it gently into the base and sides. Fill with pie weights or dried beans, distributing them evenly to support the sides as well as the base.',
@@ -753,7 +787,8 @@ Don\'t over-sweeten it. The sweet potato provides natural sweetness, while cryst
         'Let the crust cool slightly, then add the filling and continue baking according to the individual pie recipe.',
         '**Midnight Compromise — No Pie Weights?:** Pricking the base with a fork before baking can help steam escape, but it is less reliable than weights for preventing the sides from shrinking or slumping. If you skip the weights, keep a close eye on the crust as it bakes.'
       ]},
-      {number:'',title:'OPTION C — FULL BLIND-BAKE',clock:'',paragraphs:[
+      {number:'',
+        stepImageAlts: ['Unbaked pie crust pricked all over with a fork before blind-baking', 'Fully blind-baked pie crust, deep golden brown'],title:'OPTION C — FULL BLIND-BAKE',clock:'',paragraphs:[
         '**For pies with cooked or no-bake fillings** that will not go back into the oven.',
         'Preheat your oven to 175°C / 350°F, unless the filling recipe specifies otherwise.',
         'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake for about 15–20 mins, until the edges are set and the pastry no longer looks raw.',
@@ -864,7 +899,8 @@ It isn't a traditional Key Lime Pie, but it delivers all the creamy, tart, and s
     ],
     stats:{prep:'20 mins',cook:'30 mins',chill:'4 hrs+',total:'4 hrs 50 mins+',serves:'6-8',pan:'9 inch / 23 cm pie dish',quiet:'⭐☆☆☆☆'},
     steps:[
-      {number:'01',title:'CRUSH IT DOWN',clock:'11:20 PM',paragraphs:[
+      {number:'01',
+        stepImageAlts: ['Graham crackers being crushed in a zip-top bag with a rolling pin', 'Graham cracker crumbs mixed with melted butter in a glass bowl', 'Graham cracker crumbs pressed into a pie dish to form the crust'],title:'CRUSH IT DOWN',clock:'11:20 PM',paragraphs:[
         'Preheat your oven to 175°C / 350°F.',
         'Crush {{qty:GRAHAM CRACKER CRUST::Graham crackers, finely crushed}} graham crackers finely.',
         '**Food Processor (Fastest):** Pulse for about 30 seconds.',
@@ -873,30 +909,35 @@ It isn't a traditional Key Lime Pie, but it delivers all the creamy, tart, and s
         'Press the crumb mixture firmly into a 9 inch / 23 cm pie dish using the flat bottom of a cup.',
         'Bake for 8-10 mins . Let it cool.'
       ],stepNote:'**Midnight Shortcut:** Skip baking and freeze the crust while you make the filling.',stepImages:['images/recipes/fun-key-lime-pie/step-01-01.jpg','images/recipes/fun-key-lime-pie/step-01-02.jpg','images/recipes/fun-key-lime-pie/step-01-03.jpg']},
-      {number:'02',title:'MIX THE LIME FILLING',clock:'11:32 PM',paragraphs:[
+      {number:'02',
+        stepImageAlts: ['Fresh lime zest on a metal grater with a whole lime', 'Squeezed lime halves and a citrus press next to a cup of fresh lime juice', 'Egg yolks, condensed milk and lime zest in a glass bowl before mixing', 'Lime filling whisked smooth and pale yellow in a glass bowl'],title:'MIX THE LIME FILLING',clock:'11:32 PM',paragraphs:[
         'Finely grate {{qty:LIME FILLING::Lime zest, finely grated}} zest from the limes, then squeeze enough limes to obtain {{qty:LIME FILLING::Fresh lime juice}} fresh lime juice.',
         'Separate the eggs, placing the {{qty:LIME FILLING::Egg yolks}} egg yolks in a mixing bowl and reserving the {{qty:MERINGUE::Egg whites}} egg whites for the meringue.',
         'Add the {{qty:LIME FILLING::Sweetened condensed milk}} sweetened condensed milk, {{qty:Lime Filling::Sour Cream}} sour cream, lime zest, and lime juice to the egg yolks.',
         'Whisk everything together until completely smooth.'
       ],stepImages:['images/recipes/fun-key-lime-pie/step-02-01.JPG','images/recipes/fun-key-lime-pie/step-02-02.jpg','images/recipes/fun-key-lime-pie/step-02-03.jpg','images/recipes/fun-key-lime-pie/step-02-04.jpg']},
-      {number:'03',title:'BAKE THE FILLING',clock:'11:40 PM',paragraphs:[
+      {number:'03',
+        stepImageAlts: ['Pale lime filling poured into the graham cracker crust', 'Lime filling after a short bake, set at the edges with a slightly firmer surface'],title:'BAKE THE FILLING',clock:'11:40 PM',paragraphs:[
         'Pour the lime filling into the cooled graham cracker crust.',
         'Bake at 175°C / 350°F for 10 mins.',
         'The edges should be beginning to set while the center still has a gentle jiggle.',
         'Remove the pie from the oven and let it rest for 5-10 mins  while preparing the meringue.'
       ],stepNote:'**Midnight Shortcut:** You can make the meringue before this step and bake the filling and meringue together for about 10 mins. Doing them separately is a little less risky and gives you more control.',stepImages:['images/recipes/fun-key-lime-pie/step-03-01.jpg','images/recipes/fun-key-lime-pie/step-03-02.jpg']},
-      {number:'04',title:'WHIP THE MERINGUE',clock:'11:50 PM',paragraphs:[
+      {number:'04',
+        stepImageAlts: ['Egg whites being whipped with a hand mixer in a glass bowl', 'Glossy white meringue with soft peaks in a glass bowl'],title:'WHIP THE MERINGUE',clock:'11:50 PM',paragraphs:[
         'Place the {{qty:MERINGUE::Egg whites}} egg whites in a completely clean and dry bowl. Beat until foamy.',
         'Add {{qty:MERINGUE::Cream of tartar}} cream of tartar.',
         'Gradually add the {{qty:Meringue::Granulated sugar}} granulated sugar, a little at a time, while continuing to beat.',
         'Continue beating until the meringue is glossy and holds stiff peaks.'
       ],stepImages:['images/recipes/fun-key-lime-pie/step-04-01.jpg','images/recipes/fun-key-lime-pie/step-04-02.jpg']},
-      {number:'05',title:'MAKE THE PEAKS',clock:'11:55 PM',paragraphs:[
+      {number:'05',
+        stepImageAlts: ['Meringue being spooned over the lime filling with a spoon', 'Meringue spread to the edge of the crust in swoops and peaks'],title:'MAKE THE PEAKS',clock:'11:55 PM',paragraphs:[
         'Spoon the meringue over the **warm** lime filling.',
         'Spread the meringue all the way to the edge of the crust, making sure it completely touches and seals against the filling and crust edge. Leaving zero gaps is crucial to prevent the meringue from shrinking or weeping liquid later.',
         'Gently touch the back of a spoon to the meringue and pull straight up to build rustic, airy peaks.',
       ],stepImages:['images/recipes/fun-key-lime-pie/step-05-01.jpg','images/recipes/fun-key-lime-pie/step-05-02.jpg']},
-      {number:'06',title:'BROWN THE MERINGUE & CHILL',clock:'12:00 AM',paragraphs:[
+      {number:'06',
+        stepImageAlts: ['Baked key lime pie with a lightly golden meringue topping'],title:'BROWN THE MERINGUE & CHILL',clock:'12:00 AM',paragraphs:[
         'Return the pie to the 175°C / 350°F oven for 5-10 mins , until the peaks are lightly golden.',
         'Watch closely near the end because the tips can brown quickly.',
         'Refrigerate for at least 4 hours before slicing.'
@@ -1009,21 +1050,24 @@ If the internet was calling it the world’s best chicken soup, I just had to fi
     ],
     stats:{prep:'10 mins',cook:'20 mins',total:'30 mins',serves:'2–3',quiet:'⭐⭐⭐⭐☆'},
     steps:[
-      {number:'01',title:'BUILD THE AROMATIC BROTH',clock:'11:21 PM',paragraphs:[
+      {number:'01',
+        stepImageAlts: ['Makrut lime leaves, red chilies, galangal, sliced onion and mushrooms on a wooden cutting board', 'Aromatics, onion, galangal and red chilies simmering in broth in a saucepan'],title:'BUILD THE AROMATIC BROTH',clock:'11:21 PM',paragraphs:[
         'If using dried {{qty:Makrut Lime Leaves, Rehydrated if Dried}} makrut lime leaves, soak them in hot water for 5-10 mins . Drain and gently tear them.',
         'Thinly slice {{qty:Galangal, Thinly Sliced}} galangal. Remove the tough outer layers from {{qty:Lemongrass, Bruised and Cut Into Pieces}} lemongrass stalks, bruise them with the back of a knife, and cut them into 5–6 cm pieces.',
         'If using minced lemongrass instead, measure 1½ tbsp.',
         'Add {{qty:Water or Chicken Stock}} water or chicken stock, galangal, lemongrass, makrut lime leaves, {{qty:Onion, Sliced}} onion, {{qty:Garlic, Lightly Crushed}} garlic, and {{qty:Fresh Chilies, Lightly Crushed}} fresh chilies to a saucepan.',
         'Bring to a gentle simmer over medium heat and cook for 5-10 mins , until the broth smells deeply aromatic.'
       ],stepImages:['images/recipes/tom-kha-gai/step-01-01.jpg','images/recipes/tom-kha-gai/step-01-02.jpg']},
-      {number:'02',title:'COOK THE CHICKEN & COCONUT',clock:'11:33 PM',paragraphs:[
+      {number:'02',
+        stepImageAlts: ['Raw chicken thigh pieces added to the broth with mushrooms', 'Chicken simmered until just cooked through in the aromatic broth', 'Creamy coconut milk broth with mushrooms, chicken and a red chili'],title:'COOK THE CHICKEN & COCONUT',clock:'11:33 PM',paragraphs:[
         'Cut {{qty:Chicken thighs, boneless, skinless}} chicken thighs into bite-sized pieces.',
         'Add the chicken thighs to the aromatic broth and simmer until just cooked through.',
         'Add {{qty:Mushrooms}} mushrooms and cook for another 2–3 mins.',
         'Pour in {{qty:Coconut Milk}} coconut milk. Reduce the heat to low and warm gently.',
         'Do not let the coconut milk boil aggressively. This prevents the coconut milk emulsion from splitting.'
       ],stepImages:['images/recipes/tom-kha-gai/step-02-01.jpg','images/recipes/tom-kha-gai/step-02-02.jpg','images/recipes/tom-kha-gai/step-02-03.jpg']},
-      {number:'03',title:'SEASON & FINISH',clock:'11:41 PM',paragraphs:[
+      {number:'03',
+        stepImageAlts: ['Tom kha gai in the pot topped with fresh cilantro', 'Bowl of tom kha gai with chicken, cilantro, makrut lime leaves, red chilies and a lime wedge'],title:'SEASON & FINISH',clock:'11:41 PM',paragraphs:[
         'Stir in {{qty:Fish Sauce}} fish sauce and {{qty:Palm Sugar or Granulated Sugar}} palm sugar or granulated sugar. Turn off the heat.',
         'Add {{qty:Fresh Lime Juice}} fresh lime juice.',
         'Taste and adjust with a little more fish sauce for saltiness, lime juice for acidity, or sugar if the flavours feel too sharp.',
@@ -1131,14 +1175,16 @@ And that's how this recipe came about. Sometimes, it's not the dish itself that 
     ],
     stats:{prep:'10 mins',cook:'15 mins',total:'25 mins',serves:'2',quiet:'⭐⭐⭐☆☆'},
     steps:[
-      {number:'01',title:'CRISP THE CHICKEN',clock:'10:15 PM',paragraphs:[
+      {number:'01',
+        stepImageAlts: ['Raw chicken thigh pieces with cornstarch, salt and pepper in a glass bowl', 'Chicken pieces evenly coated in cornstarch in a glass bowl', 'Cornstarch-coated chicken pieces laid out in a nonstick skillet before frying', 'Chicken pieces fried golden and crispy in the skillet'],title:'CRISP THE CHICKEN',clock:'10:15 PM',paragraphs:[
         'Pat the {{qty:Chicken Thighs, Cut Into Bite-Sized Pieces}} chicken thighs dry and cut them into bite-sized pieces.',
         'Toss the chicken with the {{qty:CRISPY CHICKEN::Cornstarch}} cornstarch, {{qty:CRISPY CHICKEN::Salt}} salt, and {{qty:Black Pepper}} black pepper until evenly coated.',
         'Heat the {{qty:Neutral Oil, for Pan-Frying}} neutral oil in a large skillet over medium-high heat.',
         'Arrange the chicken in a single layer. Cook for 3–4 mins per side until golden and crisp. Work in batches if needed.',
         'Transfer the chicken to a plate, leaving some of the remaining oil in the skillet.'
       ],stepImages:['images/recipes/sweet-chili-peanut-chicken/step-01-01.jpg','images/recipes/sweet-chili-peanut-chicken/step-01-02.jpg','images/recipes/sweet-chili-peanut-chicken/step-01-03.jpg','images/recipes/sweet-chili-peanut-chicken/step-01-04.jpg']},
-      {number:'02',title:'BUILD THE SAUCE',clock:'10:25 PM',paragraphs:[
+      {number:'02',
+        stepImageAlts: ['Minced garlic, ginger and sambal oelek sizzling in an empty skillet', 'Thick, glossy peanut sweet chili sauce in the skillet'],title:'BUILD THE SAUCE',clock:'10:25 PM',paragraphs:[
         'Reduce the heat to medium-low.',
         'Add the {{qty:Sambal Oelek}} sambal oelek, {{qty:Garlic, Finely Grated}} garlic, and {{qty:Fresh Ginger, Finely Grated}} fresh ginger to the skillet. Sauté for 20–30 seconds, stirring gently. Do not let the garlic burn.',
         'Add the {{qty:100% Peanut Butter}} peanut butter, {{qty:Water}} water, {{qty:Rice Vinegar}} rice vinegar, {{qty:Granulated Sugar}} granulated sugar, {{qty:Soy Sauce}} soy sauce, and {{qty:SWEET CHILI PEANUT SAUCE::Salt, or to taste}} salt.',
@@ -1146,13 +1192,15 @@ And that's how this recipe came about. Sometimes, it's not the dish itself that 
         'Stir in the {{qty:Sesame Oil}} sesame oil.',
         'Taste and adjust the seasoning. Add a little more salt only if needed. If the sauce is too thick, add water a teaspoon at a time.'
       ],stepImages:['images/recipes/sweet-chili-peanut-chicken/step-02-01.jpg','images/recipes/sweet-chili-peanut-chicken/step-02-02.jpg']},
-      {number:'03',title:'COAT THE CHICKEN',clock:'10:29 PM',paragraphs:[
+      {number:'03',
+        stepImageAlts: ['Crispy chicken returned to the skillet and being tossed in the sauce', 'Chicken pieces fully coated in a glossy peanut sauce in the skillet'],title:'COAT THE CHICKEN',clock:'10:29 PM',paragraphs:[
         'Return the crispy chicken to the skillet.',
         'Toss gently for 1–2 mins until the pieces are evenly coated.',
         'If the sauce is too thick, add {{fixed:1-2 tsp / 5–10 ml}} water and toss again. This is extra adjustment water, separate from the sauce water listed in the ingredients.',
         'Remove from the heat once the chicken is coated in the glossy sauce.'
       ],stepImages:['images/recipes/sweet-chili-peanut-chicken/step-03-01.jpg','images/recipes/sweet-chili-peanut-chicken/step-03-02.jpg']},
-      {number:'04',title:'GARNISH & SERVE',clock:'Optional',paragraphs:[
+      {number:'04',
+        stepImageAlts: ['Sweet chili peanut chicken on a white plate with crushed peanuts, cilantro and a lime wedge'],title:'GARNISH & SERVE',clock:'Optional',paragraphs:[
         'Sprinkle with roughly crushed roasted peanuts and chopped cilantro.',
         'Serve with lime wedges for squeezing over the chicken just before eating.'
       ],stepImages:[]}
@@ -1293,6 +1341,7 @@ The patty is soft and bouncy, with a golden crust on the outside and plenty of j
   steps: [
     {
       number: '01',
+        stepImageAlts: ['Ground beef in a glass mixing bowl', 'Ground beef and pork mixed into a sticky, cohesive mass in the bowl', 'Meat mixture with egg, minced onion and breadcrumbs added in the bowl', 'Hamburg steak mixture fully combined in a glass bowl'],
       title: 'KNEAD & MIX',
       clock: '1:15 AM',
       paragraphs: [
@@ -1308,6 +1357,7 @@ The patty is soft and bouncy, with a golden crust on the outside and plenty of j
     },
     {
       number: '02',
+        stepImageAlts: ['Four shaped hamburg steak patties on a wooden cutting board', 'Four patties seared brown on one side in a skillet'],
       title: 'SHAPE & SEAR',
       clock: '1:23 AM',
       paragraphs: [
@@ -1321,6 +1371,7 @@ The patty is soft and bouncy, with a golden crust on the outside and plenty of j
     },
     {
       number: '03',
+        stepImageAlts: ['Patties steaming under a glass lid in the skillet'],
       title: 'STEAM & REST',
       clock: '1:30 AM',
       paragraphs: [
@@ -1333,6 +1384,7 @@ The patty is soft and bouncy, with a golden crust on the outside and plenty of j
     },
     {
       number: '04',
+        stepImageAlts: ['Glossy brown ketchup and Worcestershire sauce simmering in the skillet', 'Hamburg steak with brown sauce and a side of green lettuce on a white plate'],
       title: 'MAKE THE “DEMI-GLACE” SAUCE',
       clock: '1:37 AM',
       paragraphs: [
@@ -1370,7 +1422,7 @@ The patty is soft and bouncy, with a golden crust on the outside and plenty of j
     description: 'Smooth, silky baked cheesecake made with cream cheese, sour cream, and whipping cream in a water bath—inspired by Haruki Murakami’s Norwegian Wood.',
     source: 'Book',
     original: 'Norwegian Wood (1987) by Haruki Murakami',
-    dish: 'Baked Cheesecake (Water-Bath Cream Cheese & Sour Cream)',
+    dish: 'Baked Cheesecake',
     cuisine: 'American',
     course: 'Baking',
     courseDisplay: 'Baking, Desserts',
@@ -1454,6 +1506,7 @@ I may not know whether Midori would have chosen this one, but how about you? If 
       },
       {
         number: '02',
+        stepImageAlts: ['Cream cheese whisked smooth in a glass bowl', 'Sour cream and whipping cream added to the cream cheese in the bowl', 'Smooth, creamy cheesecake base whisked in a glass bowl'],
         title: 'BUILD THE CREAMY BASE',
         clock: '10:15 PM',
         paragraphs: [
@@ -1464,6 +1517,7 @@ I may not know whether Midori would have chosen this one, but how about you? If 
       },
       {
         number: '03',
+        stepImageAlts: ['Beaten egg being whisked into the creamy base', 'Cornstarch sifted over the cheesecake batter in the bowl', 'Silky batter with a few drops of vanilla extract being whisked in', 'Cheesecake batter poured into a parchment-lined loaf pan'],
         title: 'FINISH WITH A SILKY BATTER',
         clock: '10:20 PM',
         paragraphs: [
@@ -1477,6 +1531,7 @@ I may not know whether Midori would have chosen this one, but how about you? If 
       },
       {
         number: '04',
+        stepImageAlts: ['Loaf pan of cheesecake set in a larger tray for the water bath'],
         title: 'LET THE WATER BATH DO THE WORK',
         clock: '10:30 PM',
         paragraphs: [
@@ -1488,6 +1543,7 @@ I may not know whether Midori would have chosen this one, but how about you? If 
       },
       {
         number: '05',
+        stepImageAlts: ['Baked cheesecake turned out onto parchment, golden on the surface', 'Cheesecake sliced on a slate board, showing a soft, creamy inside, with a knife beside it'],
         title: 'GIVE IT THE NIGHT',
         clock: '11:15 PM',
         paragraphs: [
@@ -1605,6 +1661,7 @@ details: [
       },
       {
         number: '02',
+        stepImageAlts: ['Eggs, brown sugar, spices and milk in a glass bowl before mixing in the pumpkin', 'Pumpkin filling stirred smooth with a spatula in a glass bowl'],
         title: 'MAKE THE FILLING',
         clock: '12:35 AM',
         paragraphs: [
@@ -1614,6 +1671,7 @@ details: [
       },
       {
         number: '03',
+        stepImageAlts: ['Pumpkin filling poured into an unbaked pie crust'],
         title: 'POUR & BAKE',
         clock: '12:50 AM',
         paragraphs: [
@@ -1624,6 +1682,7 @@ details: [
       },
       {
         number: '04',
+        stepImageAlts: ['Baked and chilled pumpkin pie with a smooth, set surface'],
         title: 'COOL & CHILL',
         clock: '1:30 AM',
         paragraphs: [
@@ -1725,6 +1784,7 @@ ingredients: [
   steps: [
     {
       number: 1,
+        stepImageAlts: ['Chopped garlic, onion and diced tomato on a wooden cutting board', 'Chopped onion and garlic cooking in a frying pan', 'Ground pork added to the onion and garlic in the pan'],
       title: 'COOK THE FILLING',
       clock: '12:04 AM',
       stepImages: [
@@ -1740,6 +1800,7 @@ ingredients: [
     },
     {
       number: 2,
+        stepImageAlts: ['Fish sauce and oyster sauce poured over the cooked ground pork', 'Diced tomato added on top of the seasoned pork in the pan', 'Pork and tomato filling cooked down until thick and dry'],
       title: 'SEASON & REDUCE',
       clock: '12:08 AM',
       stepImages: [
@@ -1755,6 +1816,7 @@ ingredients: [
     },
     {
       number: 3,
+        stepImageAlts: ['A thin, pale yellow omelette cooking in a nonstick frying pan'],
       title: 'MAKE THE OMELETTE',
       clock: '12:13 AM',
       stepImages: [
@@ -1772,6 +1834,7 @@ ingredients: [
     },
     {
       number: 4,
+        stepImageAlts: ['Pork filling spooned into the centre of the omelette with the bottom edge folded up', 'Omelette sides folded in over the filling, forming an envelope', 'Fully folded square omelette parcel in the pan, pressed with a wooden spatula'],
       title: 'FILL & FOLD',
       clock: '12:17 AM',
       stepImages: [
@@ -1786,6 +1849,7 @@ ingredients: [
     },
     {
       number: 5,
+        stepImageAlts: ['A white serving plate placed upside down over the frying pan', 'Pan and plate flipped to turn the omelette parcel onto the plate', 'Folded omelette on a plate with an X cut across the top', 'Finished khai yat sai opened to reveal the pork filling, topped with cilantro'],
       title: 'FLIP & REVEAL',
       clock: '12:18 AM',
       stepImages: [
@@ -1887,7 +1951,8 @@ Keep a jar in the fridge, and you're always ready.`,
   stats:{prep:'5 mins',cook:'5 mins',total:'10 mins',serves:'About 1 cup',quiet:'⭐⭐⭐⭐☆'},
 
   steps:[
-    {number:'01',title:'EVERYTHING IN!',clock:'',paragraphs:[
+    {number:'01',
+        stepImageAlts: ['Ketchup, molasses, spices and seasonings added to a small saucepan before stirring', 'BBQ sauce simmered until dark, glossy and slightly thickened in the saucepan', 'Finished cowboy BBQ sauce in a small glass bowl'],title:'EVERYTHING IN!',clock:'',paragraphs:[
         'Add {{qty:Ketchup}} ketchup, {{qty:Apple Cider Vinegar}} apple cider vinegar, {{qty:Water}} water, {{qty:Brown sugar}} brown sugar, {{qty:Molasses}} molasses, {{qty:Worcestershire sauce}} Worcestershire sauce, {{qty:Mustard powder}} mustard powder, {{qty:Ground cumin}} ground cumin, {{qty:Garlic powder}} garlic powder, {{qty:Onion powder}} onion powder, {{qty:Smoked paprika}} smoked paprika, {{qty:Black pepper}} black pepper, and {{qty:Salt}} salt to a small saucepan.',
         'Bring to a gentle simmer over low to medium-low heat.',
         'Simmer for 5-10 , stirring occasionally, until slightly thickened.',
@@ -2047,6 +2112,7 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
       },
       {
         number:'02',
+        stepImageAlts: ['Diced apples and chopped dates in a glass bowl before soaking', 'Apples and dates mixed together after soaking in hot water'],
         title:'SOAK THE LOGS',
         clock:'10:25 PM',
         paragraphs:[
@@ -2058,6 +2124,7 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
       },
       {
         number:'03',
+        stepImageAlts: ['Butter and sugar creamed together in a glass bowl with a whisk', 'Egg added to the creamed butter and sugar', 'Soaked apple and date mixture added to the batter in the bowl', 'Flour being folded into the apple and date batter with a spatula'],
         title:'BUILD THE CAMP',
         clock:'10:30 PM',
         paragraphs:[
@@ -2075,6 +2142,7 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
       },
       {
         number:'04',
+        stepImageAlts: ['Thick batter spread in a parchment-lined square cake pan'],
         title:'SHARPEN THE SAW',
         clock:'10:40 PM',
         paragraphs:[
@@ -2086,6 +2154,7 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
       },
       {
         number:'05',
+        stepImageAlts: ['Butter, brown sugar, shredded coconut and milk in a small saucepan', 'Melted coconut topping mixture in the saucepan'],
         title:'GATHER THE WOOD SHAVINGS',
         clock:'10:45 PM',
         paragraphs:[
@@ -2097,6 +2166,7 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
       },
       {
         number:'06',
+        stepImageAlts: ['Partially baked cake, pale golden, in the pan before the topping goes on', 'Coconut topping spread evenly over the partially baked cake', 'Baked lumberjack cake with a deep golden, toasted coconut topping'],
         title:'CROWN THE FOREST FLOOR',
         clock:'11:15 PM',
         paragraphs:[
@@ -2114,6 +2184,7 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
       },
       {
         number:'07',
+        stepImageAlts: ['Cooled lumberjack cake cut into squares, still on its parchment'],
         title:'REST BY THE FIRE',
         clock:'11:35 PM',
         paragraphs:[
@@ -2241,6 +2312,7 @@ A familiar classic, made for a midnight kitchen...☆彡`,
     steps:[
       {
         number:'01',
+        stepImageAlts: ['Diced red bell pepper, corn, celery, onion and garlic on a wooden cutting board', 'Chili seasoning blend of mixed spices in a white bowl'],
         title:'PREP THE VEGETABLES',
         clock:'10:45 PM',
         paragraphs:[
@@ -2253,6 +2325,7 @@ A familiar classic, made for a midnight kitchen...☆彡`,
       },
       {
         number:'02',
+        stepImageAlts: ['Raw ground beef in a red Dutch oven', 'Browned ground beef with diced onion, celery and red pepper in the pot'],
         title:'BROWN THE BEEF',
         clock:'10:55 PM',
         paragraphs:[
@@ -2267,6 +2340,7 @@ A familiar classic, made for a midnight kitchen...☆彡`,
       },
       {
         number:'03',
+        stepImageAlts: ['Chili spices sprinkled over the browned beef and vegetables in the pot', 'Kidney beans stirred into a rich red tomato chili base'],
         title:'BUILD THE FLAVOUR',
         clock:'10:58 PM',
         paragraphs:[
@@ -2282,6 +2356,7 @@ A familiar classic, made for a midnight kitchen...☆彡`,
       },
       {
         number:'04',
+        stepImageAlts: ['Corn added on top of the simmering chili in the Dutch oven', 'Finished beef chili with beans and corn in the red Dutch oven'],
         title:'SIMMER & MAKE IT YOURS',
         clock:'11:08 PM',
         paragraphs:[
@@ -2410,6 +2485,7 @@ Try them with berries, jam, or honey and sour cream for a sweet breakfast, or go
     steps: [
       {
         number: '01',
+        stepImageAlts: ['Crumbled farmer\'s cheese in a glass bowl', 'Eggs, sugar and flour added on top of the cheese in the bowl', 'Syrniki batter mixed into a crumbly, slightly textured dough'],
         title: 'MIX THE BATTER',
         clock: '11:26 PM',
         paragraphs: [
@@ -2424,6 +2500,7 @@ Try them with berries, jam, or honey and sour cream for a sweet breakfast, or go
       },
       {
         number: '02',
+        stepImageAlts: ['Eight floured rounds of syrniki dough resting on a wooden cutting board'],
         title: 'REST THE BATTER',
         clock: '11:36 PM',
         paragraphs: [
@@ -2434,6 +2511,7 @@ Try them with berries, jam, or honey and sour cream for a sweet breakfast, or go
       },
       {
         number: '03',
+        stepImageAlts: ['Four syrniki rounds frying in butter in a nonstick pan', 'Syrniki flipped to show golden-brown fried sides in the pan'],
         title: 'SHAPE & PAN-FRY',
         clock: '11:56 PM',
         paragraphs: [
@@ -2447,6 +2525,7 @@ Try them with berries, jam, or honey and sour cream for a sweet breakfast, or go
       },
       {
         number: '04',
+        stepImageAlts: ['Golden syrniki on a blue-and-white plate with sour cream and fresh berries'],
         title: 'SERVE & ENJOY!',
         clock: '12:06 AM',
         paragraphs: [
@@ -2600,6 +2679,7 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
     steps: [
       {
         number: '01',
+        stepImageAlts: ['Diced chicken with soy sauce and Shaoxing wine in a glass bowl, just added', 'Chicken pieces marinated and lightly coated in a glass bowl', 'Dark Kung Pao sauce in a glass bowl'],
         title: 'MARINATE & PREP',
         clock: '12:32 AM',
         paragraphs: [
@@ -2612,6 +2692,7 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
       },
       {
         number: '02',
+        stepImageAlts: ['Marinated chicken pieces laid in a single layer in a nonstick skillet', 'Chicken seared golden on the edges in the skillet', 'Dried red chilies, Sichuan peppercorns, garlic and ginger blooming in oil in an empty skillet'],
         title: 'SEAR THE CHICKEN & BLOOM THE SPICES',
         clock: '12:47 AM',
         paragraphs: [
@@ -2624,6 +2705,7 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
       },
       {
         number: '03',
+        stepImageAlts: ['Seared chicken returned to the skillet with Kung Pao sauce bubbling around it', 'Kung Pao chicken glazed in sauce with peanuts and chopped scallion greens in the skillet'],
         title: 'TOSS & FINISH',
         clock: '12:57 AM',
         paragraphs: [
@@ -2764,6 +2846,7 @@ If you're planning a Christmas party but don't have much time to prepare an elab
     steps: [
       {
         number: '01',
+        stepImageAlts: ['Cornstarch dissolved in a small amount of coconut milk in a saucepan', 'Coconut milk whisked smooth with the cornstarch in the saucepan', 'Sugar added to the coconut milk mixture in the saucepan', 'A cinnamon stick resting in the coconut milk mixture in the saucepan'],
         title: 'MAKE THE MIXTURE',
         clock: '10:09 PM',
         paragraphs: [
@@ -2779,6 +2862,7 @@ If you're planning a Christmas party but don't have much time to prepare an elab
       },
       {
         number: '02',
+        stepImageAlts: ['Coconut mixture heating and being stirred with a wooden spoon, starting to thicken', 'Thick, smooth coconut pudding mixture in the saucepan'],
         title: ' COOK UNTIL THICKENED',
         clock: '10:14 PM',
         paragraphs: [
@@ -2788,6 +2872,7 @@ If you're planning a Christmas party but don't have much time to prepare an elab
       },
       {
         number: '03',
+        stepImageAlts: ['Warm tembleque mixture divided among six muffin tin cups', 'Muffin tin of tembleque covered with plastic wrap to chill'],
         title: 'ADD THE VANILLA & FILL THE MOLD',
         clock: '10:19 PM',
         paragraphs: [
@@ -2806,6 +2891,7 @@ If you're planning a Christmas party but don't have much time to prepare an elab
       },
       {
         number: '05',
+        stepImageAlts: ['Unmolded tembleque on a blue striped plate, dusted with cinnamon and shredded coconut'],
         title: 'GARNISH & SERVE',
         clock: 'NEXT DAY',
         paragraphs: ['Unmold and dust with ground cinnamon and sprinkle with shredded coconut before serving.'],
@@ -2932,6 +3018,7 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
     steps: [
       {
         number: '01',
+        stepImageAlts: ['Flour, icing sugar and cubes of cold butter in a glass bowl', 'Butter rubbed into the flour with an egg yolk added to the crumbs', 'Shortcrust pastry crumbs coming together in a glass bowl', 'Soft pastry dough shaped into a disc'],
         title: 'MAKE THE DOUGH',
         clock: '10:52 PM',
         paragraphs: [
@@ -2952,6 +3039,7 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
       },
       {
         number: '02',
+        stepImageAlts: ['Pastry dough rolled out thin with a wooden rolling pin', 'Unbaked pastry shell pricked with a fork in the pie dish', 'Blind-baked pastry shell, golden brown with fork holes across the base'],
         title: 'BLIND-BAKE THE CRUST',
         clock: '11:37 PM',
         paragraphs: [
@@ -2968,6 +3056,7 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
       },
       {
         number: '03',
+        stepImageAlts: ['Flour and cornstarch in a glass bowl', 'Egg yolk being whisked into the flour mixture', 'Smooth, pale yellow paste of egg and flour in a glass bowl'],
         title: 'PREPARE THE CUSTARD BASE',
         clock: '11:47 PM',
         paragraphs: [
@@ -2983,6 +3072,7 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
       },
       {
         number: '04',
+        stepImageAlts: ['Warm milk poured slowly into the egg and flour mixture while whisking', 'Milk custard whisked smooth in a saucepan', 'Vanilla added to the thickening custard in the saucepan', 'Thick, glossy custard whisked in the saucepan'],
         title: 'COOK THE CUSTARD',
         clock: '11:57 PM',
         paragraphs: [
@@ -2996,6 +3086,7 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
       },
       {
         number: '05',
+        stepImageAlts: ['Warm custard poured into the baked pastry shell'],
         title: 'FILL THE TART & CHILL',
         clock: '12:05 AM',
         paragraphs: [
@@ -3008,6 +3099,7 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
       },
       {
         number: '06',
+        stepImageAlts: ['Finished melktert with a golden pastry crust, dusted with ground cinnamon'],
         title: 'DUST WITH CINNAMON',
         clock: 'NEXT DAY',
         paragraphs: ['Dust lightly and evenly with ground cinnamon, and serve chilled.'],
@@ -3177,6 +3269,7 @@ I hope you'll enjoy this little twist as much as I do!`,
     steps: [
       {
         number: '01',
+        stepImageAlts: ['Pecan halves spread on a dark baking sheet before toasting'],
         title: 'TOAST THE PECANS',
         clock: '12:43 AM',
         paragraphs: [
@@ -3197,6 +3290,7 @@ I hope you'll enjoy this little twist as much as I do!`,
       },
       {
         number: '03',
+        stepImageAlts: ['A block of butter melting in a small saucepan', 'Butter browned to a deep golden color with toasted milk solids in the saucepan'],
         title: 'BROWN THE BUTTER',
         clock: '1:15 AM',
         paragraphs: [
@@ -3212,6 +3306,7 @@ I hope you'll enjoy this little twist as much as I do!`,
       },
       {
         number: '04',
+        stepImageAlts: ['Eggs, brown sugar and cornstarch in a glass bowl before whisking', 'Brown sugar and egg mixture whisked smooth with brown butter poured in', 'Maple syrup and brown butter whisked into the filling', 'Chopped pecans stirred into the glossy maple filling in the bowl'],
         title: 'PREPARE THE FILLING',
         clock: '1:20 AM',
         paragraphs: [
@@ -3228,6 +3323,7 @@ I hope you'll enjoy this little twist as much as I do!`,
       },
       {
         number: '05',
+        stepImageAlts: ['Pecan filling poured into a blind-baked pie crust', 'A hand arranging pecan halves in a circular pattern over the pie filling'],
         title: 'ASSEMBLE & BAKE',
         clock: '1:25 AM',
         paragraphs: [
@@ -3243,6 +3339,7 @@ I hope you'll enjoy this little twist as much as I do!`,
       },
       {
         number: '06',
+        stepImageAlts: ['Baked brown butter maple pecan pie covered in glossy pecan halves'],
         title: 'COOL AND SET',
         clock: '1:55 AM',
         paragraphs: [
@@ -3435,6 +3532,7 @@ Let me know how close I got if you have tried their authentic menu!`,
     stats: { prep: '7 mins', cook: '13 mins', total: '20 mins', serves: '4', quiet: '⭐⭐⭐⭐' },
     steps: [
       {number: '01',
+        stepImageAlts: ['Diced water chestnuts, mushrooms, onion, garlic and scallion in separate piles on a wooden cutting board'],
         title: 'PREP THE VEGETABLES',
         clock: '9:01 PM',
         paragraphs: [
@@ -3444,6 +3542,7 @@ Let me know how close I got if you have tried their authentic menu!`,
       },
       {
         number: '02',
+        stepImageAlts: ['Dark stir-fry sauce whisked in a white bowl with a green whisk'],
         title: 'PREP THE SAUCE',
         clock: '9:06 PM',
         paragraphs: [
@@ -3455,6 +3554,7 @@ Let me know how close I got if you have tried their authentic menu!`,
       },
       {
         number: '03',
+        stepImageAlts: ['Diced onion sautéing in a nonstick skillet', 'Onion with garlic, ginger and mushrooms browning in the skillet', 'Sautéed vegetables with water chestnuts cooked down in the skillet'],
         title: 'SAUTÉ THE VEGETABLES',
         clock: '9:10 PM',
         paragraphs: [
@@ -3472,6 +3572,7 @@ Let me know how close I got if you have tried their authentic menu!`,
       },
       {
         number: '04',
+        stepImageAlts: ['Raw ground chicken added next to the vegetables in the pan', 'Ground chicken broken up and cooking with the vegetables in the pan'],
         title: 'ADD THE CHICKEN',
         clock: '9:16 PM',
         paragraphs: [
@@ -3485,6 +3586,7 @@ Let me know how close I got if you have tried their authentic menu!`,
       },
       {
         number: '05',
+        stepImageAlts: ['Chicken and vegetables glazed with the sauce in the skillet', 'Finished lettuce wrap filling with scallion greens stirred in'],
         title: 'ADD THE SAUCE',
         clock: '9:20 PM',
         paragraphs: [
@@ -3500,6 +3602,7 @@ Let me know how close I got if you have tried their authentic menu!`,
       },
       {
         number: '06',
+        stepImageAlts: ['Chicken filling on a white plate next to crisp romaine lettuce leaves'],
         title: 'WRAP IN ROMAINE LETTUCE AND SERVE',
         clock: '9:23 PM',
         paragraphs: [
@@ -4153,3 +4256,65 @@ window.MIDNIGHT_CUISINES = {
 };
 
 window.MIDNIGHT_USUALS_CATEGORIES = ['SAUCES & DRESSINGS','BASES & CRUSTS','SWEET STAPLES','MAYBE MORE…'];
+
+/* ---------------------------------------------------------------------------------------------
+   Ingredient filter rules (used by the search filter and "related recipes").
+   The filter reads each recipe's mainIngredients and cleans them up with these rules:
+   - hide:   never shown as a filter option
+   - strip:  words removed from the FRONT of a name   (Unsalted Butter -> Butter, Sweetened Condensed Milk -> Condensed Milk)
+   - alias:  exact name (lower case, after strip) -> the label shown in the filter
+   Capitalisation is unified automatically, so "oyster sauce" and "Oyster Sauce" are one option.
+   Rule of thumb for singular / plural: a food you count one at a time is singular (Egg, Onion, Lime);
+   a food that always comes in numbers is plural (Peanuts, Mushrooms, Kidney Beans). */
+window.MIDNIGHT_INGREDIENT_RULES = {
+  hide: ['water', 'salt', 'black pepper'],
+  strip: ['unsalted', 'salted', 'cold', 'fresh', 'unsweetened', 'sweetened', 'all-purpose', 'all purpose'],
+  alias: {
+    'red chilies': 'Red Chili',
+    'red chili': 'Red Chili',
+    'red chillies': 'Red Chili',
+    'dark brown sugar': 'Brown Sugar',
+    'light brown sugar': 'Brown Sugar',
+    'cinnamon stick': 'Cinnamon',
+    'cinnamon sticks': 'Cinnamon',
+    'ground cinnamon': 'Cinnamon',
+    'whole milk': 'Milk',
+    'yellow onion': 'Onion',
+    'onions': 'Onion',
+    'roasted peanuts': 'Peanuts',
+    'peanut': 'Peanuts',
+    'eggs': 'Egg',
+    'egg': 'Egg',
+    'egg yolks': 'Egg',
+    'egg yolk': 'Egg',
+    'tvorog': 'Cottage Cheese',
+    'twarog': 'Cottage Cheese',
+    'pressed cottage cheese': 'Cottage Cheese',
+    'apples': 'Apple',
+    'apple': 'Apple',
+    'bananas': 'Banana',
+    'banana': 'Banana',
+    'limes': 'Lime',
+    'lime': 'Lime',
+    'sweet potatoes': 'Sweet Potato',
+    'sweet potato': 'Sweet Potato',
+    'tomatoes': 'Tomato',
+    'oranges': 'Orange',
+    'cucumbers': 'Cucumber',
+    'chicken breast': 'Chicken Breast',
+    'chicken breasts': 'Chicken Breast',
+    'chicken thigh': 'Chicken Thigh',
+    'pecan': 'Pecans',
+    'mushroom': 'Mushrooms',
+    'shiitake mushroom': 'Shiitake Mushrooms',
+    'kidney bean': 'Kidney Beans',
+    'graham cracker': 'Graham Crackers',
+    'breadcrumb': 'Breadcrumbs',
+    'sesame seed': 'Sesame Seeds',
+    'water chestnut': 'Water Chestnuts',
+    'sichuan peppercorn': 'Sichuan Peppercorns',
+    'pitted dates': 'Dates',
+    'date': 'Dates',
+    'dates': 'Dates'
+  }
+};

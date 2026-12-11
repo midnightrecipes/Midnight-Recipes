@@ -9,11 +9,12 @@ textarea{min-height:96px;overflow:hidden;resize:vertical;line-height:1.55}.th{di
 <h1>Recipe Builder</h1><p><small>手順: ① data.js を読み込む → ② 入力と写真 → ③ 赤い✖がゼロになったら「アップロード用ZIP」→ 展開して GitHub に上書きアップロード。</small></p>
 <fieldset><legend>① 現在の data.js</legend><input type="file" id="f_data" accept=".js"><small id="dstat"></small></fieldset>
 <fieldset><legend>② 基本情報</legend><div class="row"><div class="w"><label>タイトル (title)</label><input id="title"></div><div class="w"><label>スラッグ (slug / 半角英数とハイフン。写真フォルダ名にもなる)</label><input id="slug"></div></div>
-<div class="row"><div><label>きっかけ (source)</label><select id="source"></select></div><div><label>2つ目のきっかけ (任意)</label><select id="sourceSecondary"></select></div><div><label>元ネタ (original)</label><input id="original" placeholder="Wendy’s"></div><div><label>元ネタURL (任意)</label><input id="originalUrl"></div><div><label>料理名 (dish)</label><input id="dish"></div></div>
+<div class="row"><div class="w"><label>SEOタイトル seoTitle (任意。空なら title を使います。検索結果の<title>用) <span id="c_title"></span></label><input id="seoTitle" placeholder="例: Silky Cheesecake Recipe (Loaf Pan, Make-Ahead)"></div></div>
+<div class="row"><div><label>きっかけ (source)</label><select id="source"></select></div><div><label>2つ目のきっかけ (任意)</label><select id="sourceSecondary"></select></div><div><label>元ネタ (original)</label><input id="original" placeholder="Wendy’s"></div><div><label>元ネタURL (任意)</label><input id="originalUrl"></div><div><label>料理名 (dish = 元のレシピ名。サイト内検索とGoogle向けの別名に使われます)</label><input id="dish"></div></div>
 <div class="row"><div><label>料理の国 (cuisine)</label><select id="cuisine"></select></div><div><label>2つ目の国 (任意)</label><select id="cuisineSecondary"></select></div><div><label>3つ目の国 (任意)</label><select id="cuisineTertiary"></select></div><div><label>追加日</label><input type="date" id="dateAdded"></div><div><label>投稿時刻 (最初の手順の時刻)</label><input type="time" id="ts"></div></div>
 <label>コース (categories / 最初のものが course)</label><div class="chk" id="cats"></div>
-<label>説明 (description / 検索結果に出る1〜2文)</label><textarea id="description" style="min-height:110px"></textarea>
-<label>ストーリー (story / 空行で段落、*斜体*)</label><textarea id="story" style="min-height:240px"></textarea>
+<label>説明 (description / 検索結果に出る1〜2文) <span id="c_desc"></span></label><textarea id="description" style="min-height:110px"></textarea>
+<label>ストーリー (story / 空行で段落、*斜体*) <span id="c_story"></span></label><textarea id="story" style="min-height:240px"></textarea>
 <div class="row"><div><label>準備 prep</label><input id="prep" placeholder="15 mins"></div><div><label>調理 cook</label><input id="cook" placeholder="50 mins"></div><div><label>寝かせ chill (任意)</label><input id="chill" placeholder="2 hrs"></div><div><label>合計 total</label><input id="total" placeholder="1 hr 5 mins"></div><div><label>人数 serves</label><input id="serves" placeholder="5-6"></div><div><label>型 pan (任意)</label><input id="pan"></div><div><label>静かさ ⭐</label><select id="quiet"><option>5<option>4<option>3<option>2<option>1</select></div></div></fieldset>
 <fieldset><legend>③ 材料</legend><small>手順の中の分量は「分量を挿入」で入れるので、材料名(item)は手順に出る名前そのままに。分数は 1/3、1 1/2 のように書けます。メートル法・US の両方を入れてください。</small><div id="ings"></div><button data-add="g">＋ グループ見出し</button> <button data-add="i">＋ 材料</button></fieldset>
 <fieldset><legend>③b 材料の解説カード (ingredient file / 任意)</legend><small>材料の横の ⓘ から開くカードです。カード名は材料名と同じか、材料名に含まれる名前に(例: GRAHAM CRACKERS)。各行は「ラベル | 本文」の形で、1行に1項目。</small><div id="spot"></div><button data-add="c">＋ カード</button><datalist id="dl"></datalist><datalist id="um"></datalist><datalist id="ui"></datalist></fieldset>
@@ -21,7 +22,7 @@ textarea{min-height:96px;overflow:hidden;resize:vertical;line-height:1.55}.th{di
 <fieldset><legend>⑤ メモ・保存方法・タグ</legend><div id="notes"></div><button data-add="n">＋ メモ (タイトル＋本文)</button>
 <label>FINE PRINT (5項目すべて必須)</label><div id="fine"></div><label>タグ (カンマ区切り)</label><input id="tags"><label>主な材料 mainIngredients (カンマ区切り。検索と関連レシピに使われる)</label><input id="main"></fieldset>
 <fieldset><legend>⑥ メイン写真</legend><div class="row"><div><label>hero (縦長 2:3 が理想。カード用)</label><input type="file" id="p_hero" accept="image/*"><small id="s_hero"></small></div><div><label>recipe (正方形に近いもの)</label><input type="file" id="p_recipe" accept="image/*"><small id="s_recipe"></small></div></div></fieldset>
-<fieldset><legend>チェック結果</legend><div id="out"></div></fieldset>
+<fieldset><legend>チェック結果</legend><div id="cnt" style="margin-bottom:8px"></div><div id="out"></div></fieldset>
 <div id="bar"><span id="sum"></span><button id="b_snip">コードをコピー</button><button id="b_data">data.js をダウンロード</button><button id="b_zip">アップロード用ZIP</button><button id="b_photos">最適化した写真だけ保存</button><button id="b_clear">新規</button></div>
 <script id="core">
 const q=s=>"'"+String(s).replace(/\\/g,'\\\\').replace(/'/g,"\\'").replace(/\n/g,'\\n')+"'";
@@ -51,7 +52,7 @@ function build(S){const ings=[];S.ings.forEach(i=>{if(i.g!==undefined){if(i.g.tr
   paragraphs:s.text.split('\n').map(x=>x.trim()).filter(Boolean)};if(s.note&&s.note.trim())o.stepNote=s.note.trim();
   if(s.n){o.stepImages=Array.from({length:s.n},(_,j)=>dir+'/step-'+n+'-'+String(j+1).padStart(2,'0')+'.jpg');const al=Array.from({length:s.n},(_,j)=>((s.alts||[])[j]||'').trim());if(al.some(Boolean))o.stepImageAlts=al}return o});
  const st={prep:S.prep,cook:S.cook};if(S.chill)st.chill=S.chill;st.total=S.total;st.serves=S.serves;if(S.pan)st.pan=S.pan;st.quiet='⭐'.repeat(+S.quiet||5);
- const cats=S.cats,r={slug:S.slug,title:S.title,source:S.source};if(S.sourceSecondary)r.sourceSecondary=S.sourceSecondary;
+ const cats=S.cats,r={slug:S.slug,title:S.title};if(S.seoTitle&&S.seoTitle.trim()&&S.seoTitle.trim()!==S.title)r.seoTitle=S.seoTitle.trim();r.source=S.source;if(S.sourceSecondary)r.sourceSecondary=S.sourceSecondary;
  if(S.original)r.original=S.original;if(S.originalUrl)r.originalUrl=S.originalUrl;if(S.dish)r.dish=S.dish;r.cuisine=S.cuisine;if(S.cuisineSecondary)r.cuisineSecondary=S.cuisineSecondary;if(S.cuisineTertiary)r.cuisineTertiary=S.cuisineTertiary;
  r.course=cats[0]||'';r.courseDisplay=cats.join(', ');r.categories=cats;r.dateAdded=S.dateAdded;r.timeStamp=t12(S.ts);r.description=S.description.trim();
  r.heroImage=dir+'/hero.jpg';r.recipeImage=dir+'/recipe.jpg';r.usCupFractions=true;r.stepQuantityConversion=true;r.story=S.story.trim();
@@ -66,6 +67,11 @@ function d1(a,b){if(a===b)return false;const la=a.length,lb=b.length;if(Math.abs
 function typos(S,vocab){const txt=[S.title,S.description,S.story,S.notes.map(n=>n.join(' ')).join(' '),S.steps.map(s=>s.title+' '+s.text+' '+s.note).join(' '),S.ings.map(i=>i.item||i.g||'').join(' '),(S.spot||[]).map(c=>c.name+' '+c.tag+' '+c.d).join(' ')].join(' ').replace(/\{\{[^}]*\}\}/g,' ').toLowerCase().replace(/’/g,"'");
  const out=[],seen=new Set();for(const w of txt.match(/[a-zà-ÿ']{5,}/g)||[]){if(seen.has(w)||vocab.has(w))continue;seen.add(w);
   for(const[c,n]of vocab)if(n>=2&&c.length>=5&&!c.startsWith(w)&&!w.startsWith(c)&&d1(w,c)){out.push('スペル? 「'+w+'」→「'+c+'」かも');break}}return out.slice(0,15)}
+const REC={desc:[120,160],story:[1000,2000],total:[5000,8000],title:[0,60]};
+function counts(S){const L=s=>String(s||'').replace(/\{\{[^}]*\}\}/g,' ').replace(/\*+/g,'').replace(/\s+/g,' ').trim().length;
+ const steps=S.steps.reduce((a,s)=>a+L(s.title)+L(s.text)+L(s.note),0),notes=S.notes.reduce((a,n)=>a+L(n[0])+L(n[1]),0),spot=(S.spot||[]).reduce((a,c)=>a+L(c.name)+L(c.tag)+L(String(c.d||'').split('\n').filter(x=>x.split('|')[1]&&x.split('|')[1].trim()).join(' ')),0),fine=Object.values(S.fine||{}).reduce((a,x)=>a+L(x),0);
+ const tt=((S.seoTitle&&S.seoTitle.trim())||S.title||'')+' | MIDNIGHT RECIPES';
+ return{desc:L(S.description),story:L(S.story),steps,notes,spot,fine,total:L(S.description)+L(S.story)+steps+notes+spot+fine,title:tt.length}}
 function check(S,ctx){const E=[],W=[],e=m=>E.push(m),w=m=>W.push(m),r=build(S);
  if(!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(S.slug))e('スラッグは半角小文字・数字・ハイフンのみ(大文字・スペース・_は不可)');
  if((ctx.slugs||[]).includes(S.slug))e('このスラッグは既に使われています: '+S.slug);
@@ -95,6 +101,7 @@ function check(S,ctx){const E=[],W=[],e=m=>E.push(m),w=m=>W.push(m),r=build(S);
  ['prep','cook','chill','total'].forEach(k=>{if(S[k]&&!/(min|hr|hour)/i.test(S[k]))e(k+' に単位が必要です(例: 15 mins / 1 hr 5 mins)。単位がないとGoogleに時間が伝わりません')});
  const sum=dur(S.prep)+dur(S.cook)+dur(S.chill),tot=dur(S.total);if(sum&&tot&&Math.abs(sum-tot)>5)w('時間: prep+cook+chill ≈ '+sum+'分 ですが total は '+tot+'分');
  if(!r.timeStamp)e('投稿時刻を入れてください');
+ {const c=counts(S);if(c.desc&&(c.desc<110||c.desc>165))w('description は '+c.desc+'字です(推奨 120〜160字。長いと検索結果で途中が切れます)');if(c.story&&c.story<800)w('story が短めです('+c.story+'字。推奨 1,000〜2,000字)');if(c.total<4500)w('全体の文字数が少なめです('+c.total.toLocaleString()+'字。推奨 5,000〜8,000字)');if(c.title>60)w('検索結果のタイトル(title | MIDNIGHT RECIPES)が '+c.title+'字で、60字を超えています。seoTitle を短く設定してください')}
  const groups=new Set(r.ingredients.filter(i=>i.group).map(i=>i.group.toLowerCase())),names=new Set(items.map(i=>i.item.toLowerCase()));
  r.steps.forEach(s=>{if(s.clock&&!/^(\d{1,2}:\d{2} (AM|PM)|optional|next day|day)$/i.test(s.clock))w('手順'+s.number+': 時刻の形式 "'+s.clock+'"(例 10:45 PM / Optional)');
   if(!s.paragraphs.length)e('手順'+s.number+'が空です');
@@ -116,11 +123,11 @@ function zip(files){const E=new TextEncoder(),parts=[],cd=[];let off=0;const w16
 function moveIng(a,i,dir){const g=x=>x.g!==undefined;let s=i,e=i+1;if(g(a[i]))while(e<a.length&&!g(a[e]))e++;
  if(dir<0){if(s===0)return a;let p=s-1;if(g(a[i]))while(p>0&&!g(a[p]))p--;a.splice(p,0,...a.splice(s,e-s))}
  else{if(e>=a.length)return a;let n=e+1;if(g(a[i]))while(n<a.length&&!g(a[n]))n++;const b=a.splice(s,e-s);a.splice(n-b.length,0,...b)}return a}
-if(typeof module!=='undefined')module.exports={ser,build,check,insertRecipe,zip,amt,t12,slugify,moveIng,typos};
+if(typeof module!=='undefined')module.exports={ser,build,check,insertRecipe,zip,amt,t12,slugify,moveIng,typos,counts,REC};
 </script>
 <script>
 const $=id=>document.getElementById(id),W=window,DKEY='mrb-draft';
-const blank=()=>({title:'',slug:'',source:'',sourceSecondary:'',original:'',originalUrl:'',dish:'',cuisine:'',cuisineSecondary:'',cuisineTertiary:'',dateAdded:new Date().toISOString().slice(0,10),ts:'',cats:[],description:'',story:'',prep:'',cook:'',chill:'',total:'',serves:'',pan:'',quiet:'5',
+const blank=()=>({title:'',seoTitle:'',slug:'',source:'',sourceSecondary:'',original:'',originalUrl:'',dish:'',cuisine:'',cuisineSecondary:'',cuisineTertiary:'',dateAdded:new Date().toISOString().slice(0,10),ts:'',cats:[],description:'',story:'',prep:'',cook:'',chill:'',total:'',serves:'',pan:'',quiet:'5',
  ings:[{g:'THE RECIPE'},{item:'',ma:'',mu:'g',ia:'',iu:'cup'}],steps:[{title:'',clock:'',text:'',note:'',n:0}],notes:[['','']],spot:[],fine:{},tags:'',main:''});
 let S,res,ph={hero:null,recipe:null,steps:[]},dataText='',ctx={slugs:[],sources:null,cuisines:null};
 try{S=Object.assign(blank(),JSON.parse(localStorage.getItem(DKEY)||'{}'))}catch(e){S=blank()}
@@ -137,7 +144,7 @@ function lists(L){const R=L.MIDNIGHT_RECIPES||[],vc=new Map(),mu=new Set(),iu=ne
  $('dstat').textContent=' '+ctx.slugs.length+'件のレシピを確認済み';run()}
 if(W.MIDNIGHT_RECIPES)lists(W);else $('dstat').textContent=' ← ここで data.js を選んでください(tools/ フォルダ内で開くと自動で読み込まれます)';
 $('f_data').onchange=async e=>{const f=e.target.files[0];if(!f)return;dataText=await f.text();const L={};try{new Function('window',dataText)(L)}catch(x){$('dstat').textContent=' 読み込みエラー: '+x.message;return}lists(L)};
-['title','slug','original','originalUrl','dish','dateAdded','ts','description','story','prep','cook','chill','total','serves','pan','quiet','tags','main'].forEach(k=>{const el=$(k);el.value=S[k];el.oninput=()=>{S[k]=el.value;if(k==='title'&&!S._slugTouched){S.slug=slugify(S.title);$('slug').value=S.slug}if(k==='slug')S._slugTouched=1;if(k==='ts')S.steps[0]&&!S.steps[0].clock&&(S.steps[0].clock=t12(S.ts),draw());run()}});
+['title','seoTitle','slug','original','originalUrl','dish','dateAdded','ts','description','story','prep','cook','chill','total','serves','pan','quiet','tags','main'].forEach(k=>{const el=$(k);el.value=S[k];el.oninput=()=>{S[k]=el.value;if(k==='title'&&!S._slugTouched){S.slug=slugify(S.title);$('slug').value=S.slug}if(k==='slug')S._slugTouched=1;if(k==='ts')S.steps[0]&&!S.steps[0].clock&&(S.steps[0].clock=t12(S.ts),draw());run()}});
 ['source','sourceSecondary','cuisine','cuisineSecondary','cuisineTertiary'].forEach(k=>$(k).onchange=e=>{S[k]=e.target.value;run()});
 $('cats').onchange=()=>{S.cats=[...document.querySelectorAll('#cats input:checked')].map(x=>x.value);run()};
 const UN=['g','ml','tsp','tbsp','pinch','','large'],IU=['cup','tbsp','tsp','lb','oz','large','medium','small','clove','pinch',''];
@@ -177,7 +184,10 @@ async function shrink(file,max){const b=await createImageBitmap(file,{imageOrien
 function fx(){document.querySelectorAll('textarea,input').forEach(e=>{if(e.type==='file'||e.type==='checkbox'||e.type==='date'||e.type==='time')return;
  const off=['slug','originalUrl','prep','cook','chill','total','serves','pan','tags','main'].includes(e.id)||/\b(ma|ia|mu|iu|clock|nl)\b/.test(e.className);
  e.spellcheck=!off;if(!off)e.lang='en-CA';if(e.tagName==='TEXTAREA'){e.style.height='auto';e.style.height=(e.scrollHeight+6)+'px'}})}
-function run(){fx();S.quiet=$('quiet').value;save();res=check(S,Object.assign({},ctx,{hero:ph.hero&&[ph.hero.w,ph.hero.h],recipe:ph.recipe}));
+function badge(n,[lo,hi],unit){const ok=n>=lo&&n<=hi;return '<b style="color:'+(ok?'#0a6b2a':'#8a5a00')+'">'+n.toLocaleString()+unit+'</b> <small>/ 推奨 '+(lo?lo.toLocaleString()+'〜':'最大 ')+hi.toLocaleString()+unit+'</small>'}
+function cnt(){const c=counts(S);$('c_desc').innerHTML='— '+badge(c.desc,REC.desc,'字');$('c_story').innerHTML='— '+badge(c.story,REC.story,'字');$('c_title').innerHTML='— 検索結果の表示: '+badge(c.title,REC.title,'字');
+ $('cnt').innerHTML='<b>文字数</b>　全体 '+badge(c.total,REC.total,'字')+' <small>(説明 '+c.desc+' + ストーリー '+c.story+' + 手順 '+c.steps+' + メモ '+c.notes+' + 材料カード '+c.spot+' + 保存方法 '+c.fine+')</small><br><small>※推奨はGoogleの基準ではなく、このサイトの既存レシピの中央付近(説明約150字、ストーリー約1,200字、全体約6,300字)に基づく目安です。</small>'}
+function run(){fx();cnt();S.quiet=$('quiet').value;save();res=check(S,Object.assign({},ctx,{hero:ph.hero&&[ph.hero.w,ph.hero.h],recipe:ph.recipe}));
  S.steps.forEach((s,k)=>{if(s.n>(ph.steps[k]||[]).length)res.W.push('手順'+(k+1)+'の写真は再選択が必要です(画面を開き直すと写真は消えます)')});
  $('out').innerHTML=(res.E.length?'<ul class="E">'+res.E.map(x=>'<li>✖ '+x+'</li>').join('')+'</ul>':'')+(res.W.length?'<ul class="W">'+res.W.map(x=>'<li>• '+x+'</li>').join('')+'</ul>':'')+(!res.E.length&&!res.W.length?'✔ 問題なし':'');
  $('sum').textContent=res.E.length?'✖ 要修正 '+res.E.length+' 件':'✔ 公開できます'+(res.W.length?'(注意 '+res.W.length+' 件)':'');['b_snip','b_data','b_zip'].forEach(id=>$(id).disabled=!!res.E.length||(id==='b_data'&&!dataText));$('b_photos').disabled=!(S.slug&&(ph.hero||ph.recipe||ph.steps.some(a=>a&&a.length)))}

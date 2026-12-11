@@ -119,3 +119,9 @@ Safety net: if a recipe page has not been generated yet, `404.html` opens the li
 ## Typed amounts in recipe text
 
 Amounts written with `{{qty:GROUP::Item}}` follow the ingredient list (Metric/US switch, servings multiplier). An amount typed directly in a step (for example `1 tbsp / 8 g of extra flour`) is guessed to belong to a nearby ingredient and gets replaced by that ingredient's amount. To keep a typed amount exactly as written, wrap it: `{{fixed:1 tbsp / 8 g}}`. It never scales, converts or links. The Recipe Builder has "固定の分量" in the amount menu, and `{{fixed:…}}` also works in the step note field.
+
+## Search filter, ingredient rules, titles
+
+- The search overlay has multi-select INGREDIENT and CUISINE filters. Ingredients can match ALL or ANY of the selected items; cuisines match ANY. The ingredient list is built from each recipe's `mainIngredients`, cleaned by `window.MIDNIGHT_INGREDIENT_RULES` at the end of `assets/js/data.js` (`hide`, `strip`, `alias`). Move lines from `suggested` into `alias` to merge more names. Nothing else needs editing when you add a recipe.
+- `title` is the name shown on the site. `dish` is the original/common name of the dish: it is searched on the site and sent to Google as the recipe's alternate name. `seoTitle` is optional: only set it when `title | MIDNIGHT RECIPES` would be longer than about 60 characters or lacks the words people search for. The Recipe Builder shows the resulting length.
+- Photo ALT texts live in `stepImageAlts` (one text per step photo, in photo order). The Recipe Builder has an ALT field under every step photo.

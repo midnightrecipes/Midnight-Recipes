@@ -54,7 +54,7 @@ function pageFor(r) {
   const slug = r.slug, url = `${SITE}/recipes/${slug}/`;
   const hero = (manifest[slug] && manifest[slug].hero) || r.heroImage || '';
   const heroUrl = hero ? `${SITE}/${hero}` : `${SITE}/images/og-default.jpg`;
-  const title = `${r.title} | ${NAME}`;
+  const title = `${r.seoTitle || r.title} | ${NAME}`;
   const desc = (r.description || `${r.title} from ${NAME}.`).replace(/\s+/g, ' ').trim();
   const st = r.stats || {};
 

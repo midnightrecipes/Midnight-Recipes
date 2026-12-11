@@ -197,23 +197,41 @@ function addRecipeJsonLd(r){
   }).filter(Boolean);
   if(!ing.length||!steps.length)return;
   const st=r.stats||{};
-  const data={'@context':'https://schema.org','@type':'Recipe',name:r.title,description:r.description||undefined,url:`${SITE_URL}/recipes/${encodeURIComponent(r.slug)}/`,image:[abs((imageManifest[String(r.slug||'').toLowerCase()]||{}).recipe||r.recipeImage),abs(imageData(r).heroImage)].filter(Boolean),datePublished:schemaDate(r.dateAdded),author:{'@type':'Person',name:'Mitsuka',url:`${SITE_URL}/pages/about.html`},recipeCategory:r.course||undefined,recipeCuisine:r.cuisine||undefined,prepTime:isoDuration(st.prep)||undefined,cookTime:isoDuration(st.cook)||undefined,totalTime:isoDuration(st.total)||undefined,recipeYield:st.serves!==undefined?String(st.serves):undefined,recipeIngredient:ing,recipeInstructions:steps};
+  const data={'@context':'https://schema.org','@type':'Recipe',name:r.title,alternateName:(r.dish&&String(r.dish).trim()&&r.dish!==r.title)?String(r.dish).trim():undefined,description:r.description||undefined,url:`${SITE_URL}/recipes/${encodeURIComponent(r.slug)}/`,image:[abs((imageManifest[String(r.slug||'').toLowerCase()]||{}).recipe||r.recipeImage),abs(imageData(r).heroImage)].filter(Boolean),datePublished:schemaDate(r.dateAdded),author:{'@type':'Person',name:'Mitsuka',url:`${SITE_URL}/pages/about.html`},recipeCategory:r.course||undefined,recipeCuisine:r.cuisine||undefined,prepTime:isoDuration(st.prep)||undefined,cookTime:isoDuration(st.cook)||undefined,totalTime:isoDuration(st.total)||undefined,recipeYield:st.serves!==undefined?String(st.serves):undefined,recipeIngredient:ing,recipeInstructions:steps};
   const rating=reviewStats(r);
 if(rating.count>0){data.aggregateRating={'@type':'AggregateRating',ratingValue:Number(rating.avg.toFixed(1)),ratingCount:rating.count};}
   const el=document.createElement('script');el.type='application/ld+json';el.id='recipe-jsonld';el.textContent=JSON.stringify(data);document.head.appendChild(el);
 }
 
+/* ---- ingredient cleanup for the search filter (rules live in data.js: MIDNIGHT_INGREDIENT_RULES) ---- */
+const INGREDIENT_RULES=window.MIDNIGHT_INGREDIENT_RULES||{};
+function ingredientLabel(raw){
+  let s=String(raw||'').replace(/\([^)]*\)/g,' ').replace(/\s+/g,' ').trim().toLowerCase();
+  const strip=(INGREDIENT_RULES.strip||[]).map(x=>String(x).toLowerCase());
+  for(let moved=true;moved;){moved=false;for(const w of strip){if(s.startsWith(w+' ')){s=s.slice(w.length+1);moved=true}}}
+  if(!s||(INGREDIENT_RULES.hide||[]).includes(s))return '';
+  const alias=INGREDIENT_RULES.alias||{};
+  if(alias[s])return alias[s];
+  return s.replace(/(^|[\s-])([a-zà-ÿ])/g,(m,p,c)=>p+c.toUpperCase()).replace(/\b(Of|And|Or|De|La)\b/g,x=>x.toLowerCase());
+}
+function ingredientLabels(r){return [...new Set((Array.isArray(r.mainIngredients)?r.mainIngredients:[]).map(ingredientLabel).filter(Boolean))]}
+function searchFilterHit(r,f){
+  const lc=v=>String(v).toLowerCase(),have=new Set(ingredientLabels(r).map(lc)),cu=new Set(cuisineValues(r).map(lc));
+  return (!f.q||searchMatches(r,f.q))&&(!f.time||recipeFitsQuickFilter(r))
+    &&(!f.ings.length||(f.mode==='any'?f.ings.some(i=>have.has(lc(i))):f.ings.every(i=>have.has(lc(i)))))
+    &&(!f.cuis.length||f.cuis.some(c=>cu.has(lc(c))));
+}
 function relatedRecipes(r){
   if(r.isUsuals)return [];
   const lc=v=>String(v??'').trim().toLowerCase();
   const cuisines=new Set(cuisineValues(r).map(lc).filter(Boolean));
-  const ingredients=new Set((r.mainIngredients||[]).map(lc).filter(Boolean));
+  const ingredients=new Set(ingredientLabels(r).map(lc).filter(Boolean));
   const courses=new Set(courseValues(r).map(lc).filter(Boolean));
   return recipes
     .filter(x=>x!==r&&!x.isUsuals)
     .map(x=>{
       const xc=cuisineValues(x).map(lc).filter(Boolean);
-      const xi=(x.mainIngredients||[]).map(lc).filter(Boolean);
+      const xi=ingredientLabels(x).map(lc).filter(Boolean);
       const xco=courseValues(x).map(lc).filter(Boolean);
       const sameCuisine=xc.some(v=>cuisines.has(v));
       const sameIngredient=xi.some(v=>ingredients.has(v));
@@ -237,7 +255,7 @@ function relatedRecipes(r){
     .slice(0,3)
     .map(o=>o.x);
 }
-function recipe(){const slug=(document.body.dataset.slug||new URLSearchParams(location.search).get('slug')||'').trim();const r=slug?recipes.find(x=>String(x.slug||'').toLowerCase()===slug.toLowerCase()):null;if(!r){notFound(slug?'We could not find that recipe. It may have been moved or renamed.':'No recipe was selected.');return}setMeta(r.title,r.description);setCanonical(`${SITE_URL}/recipes/${encodeURIComponent(r.slug)}/`);{const heroPath=imageData(r).heroImage;setShareImage(heroPath?`${SITE_URL}/${heroPath}`:DEFAULT_SHARE_IMAGE,!!heroPath)}app.innerHTML=recipeHtml(r);bindRecipe(r);addRecipeJsonLd(r)}
+function recipe(){const slug=(document.body.dataset.slug||new URLSearchParams(location.search).get('slug')||'').trim();const r=slug?recipes.find(x=>String(x.slug||'').toLowerCase()===slug.toLowerCase()):null;if(!r){notFound(slug?'We could not find that recipe. It may have been moved or renamed.':'No recipe was selected.');return}setMeta(r.seoTitle||r.title,r.description);setCanonical(`${SITE_URL}/recipes/${encodeURIComponent(r.slug)}/`);{const heroPath=imageData(r).heroImage;setShareImage(heroPath?`${SITE_URL}/${heroPath}`:DEFAULT_SHARE_IMAGE,!!heroPath)}app.innerHTML=recipeHtml(r);bindRecipe(r);addRecipeJsonLd(r)}
 function favorites(){setMeta('Favorites','Recipes you have saved on this device.');setNoindex();const favs=getFavs();const list=sorted().filter(r=>favs.includes(r.slug));if(!list.length){app.innerHTML=`<div class="wrap"><section class="section"><h1 class="h2">${star()}Favorites</h1><p class="body-copy">No favorites yet. Tap “Favorite” on a recipe to keep it here.</p><p class="body-copy"><a href="${href('recipes/index.html')}">Browse all recipes</a></p></section></div>`;return}listPage('Favorites',list,'Saved on this device only.')}
 function photo(src,alt,cls='',optional=false,eager=false){
   if(!src)return '';
@@ -1201,84 +1219,68 @@ function setupOverlay(){
     location.href=href(target);
   }));
 
- const ingredients=[...new Map(recipes.flatMap(r=>Array.isArray(r.mainIngredients)?r.mainIngredients:[]).filter(Boolean).map(v=>[String(v).trim().toLowerCase(),String(v).trim()])).values()].sort((a,b)=>a.localeCompare(b));
-
-const cuisines=[...new Map(recipes.flatMap(r=>cuisineValues(r)).filter(Boolean).map(v=>[String(v).trim().toLowerCase(),String(v).trim()])).values()].sort((a,b)=>a.localeCompare(b));
+ /* styles for the multi-select filters (kept here so no CSS file needs editing) */
+  if(!document.getElementById('mr-filter-css')){const st=document.createElement('style');st.id='mr-filter-css';st.textContent=`/* --- search filters (multi-select) --- */
+.search-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:14px 0 18px;align-items:start}
+.sf-field{display:grid;gap:5px;font-size:13px}
+.sf-select,.msel-find,.msel-mode select{width:100%;min-width:0;padding:9px 10px;border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--ink);font:inherit;box-sizing:border-box}
+.msel{border:1px solid var(--line);border-radius:4px;background:var(--paper);font-size:13px}
+.msel>summary{cursor:pointer;padding:9px 10px;list-style:none;font-weight:600}
+.msel>summary::after{content:' ▾'}
+.msel[open]{grid-column:span 2}
+.msel-body{padding:0 10px 10px;display:grid;gap:8px}
+.msel-list{max-height:240px;overflow:auto;display:grid;gap:4px;columns:2 150px;display:block}
+.msel-list label{display:block;padding:2px 0;break-inside:avoid}
+.msel-list label[hidden]{display:none}
+.sf-clear{justify-self:start;padding:5px 0;border:0;background:none;color:inherit;text-decoration:underline;cursor:pointer;font:inherit;font-size:13px}
+.sf-count{font-size:13px;margin:0 0 10px}`;document.head.appendChild(st)}
+  const tally=(rows)=>{const m=new Map();rows.forEach(list=>new Set(list.map(v=>String(v).trim()).filter(Boolean).map(v=>v.toLowerCase())).forEach(k=>{const label=list.map(v=>String(v).trim()).find(v=>v.toLowerCase()===k);const o=m.get(k)||{label,n:0};o.n++;m.set(k,o)}));return [...m.values()].sort((x,y)=>x.label.localeCompare(y.label))};
+  const ingredients=tally(recipes.map(ingredientLabels)),cuisines=tally(recipes.map(cuisineValues));
   const panel=document.createElement('div');
   panel.className='search-filters';
-  panel.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0 18px;';
-
   const makeSelect=(label,id,options)=>{
-    const wrap=document.createElement('label');
-    wrap.style.cssText='display:grid;gap:5px;font-size:13px;';
-    const caption=document.createElement('span');
-    caption.textContent=label;
-
-    const select=document.createElement('select');
-    select.id=id;
-    select.style.cssText='width:100%;min-width:0;padding:9px 10px;border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--ink);font:inherit;';
-
-    const initial=document.createElement('option');
-    initial.value='';
-    initial.textContent='Any';
-    select.appendChild(initial);
-
-    options.forEach(value=>{
-      const option=document.createElement('option');
-      option.value=value;
-      option.textContent=value;
-      select.appendChild(option);
-    });
-
-    wrap.append(caption,select);
-    panel.appendChild(wrap);
-    return select;
+    const wrap=document.createElement('label');wrap.className='sf-field';
+    const caption=document.createElement('span');caption.textContent=label;
+    const select=document.createElement('select');select.id=id;select.className='sf-select';
+    const initial=document.createElement('option');initial.value='';initial.textContent='Any';select.appendChild(initial);
+    options.forEach(value=>{const option=document.createElement('option');option.value=value;option.textContent=value;select.appendChild(option)});
+    wrap.append(caption,select);panel.appendChild(wrap);return select;
   };
-
+  /* multi-select: a drop-down with check boxes and a small "find in list" box */
+  const makeMulti=(label,id,options,extra)=>{
+    const box=document.createElement('details');box.className='msel';box.id=id;
+    const sum=document.createElement('summary');sum.textContent=label;
+    const body=document.createElement('div');body.className='msel-body';
+    const find=document.createElement('input');find.type='search';find.className='msel-find';find.placeholder='Find in list…';find.setAttribute('aria-label','Find in '+label);
+    const list=document.createElement('div');list.className='msel-list';
+    const rows=options.map(o=>{const row=document.createElement('label');const cb=document.createElement('input');cb.type='checkbox';cb.value=o.label;row.append(cb,document.createTextNode(' '+o.label+' ('+o.n+')'));list.appendChild(row);return {row,cb,label:o.label}});
+    const get=()=>rows.filter(x=>x.cb.checked).map(x=>x.label);
+    const refresh=()=>{const n=get().length;sum.textContent=label+(n?' ('+n+')':'')};
+    find.addEventListener('input',()=>{const q=find.value.trim().toLowerCase();rows.forEach(x=>{x.row.hidden=!!q&&!x.label.toLowerCase().includes(q)})});
+    list.addEventListener('change',()=>{refresh();updateResults()});
+    body.append(find);if(extra)body.append(extra);body.append(list);box.append(sum,body);panel.appendChild(box);
+    return {get,clear(){rows.forEach(x=>{x.cb.checked=false});find.value='';rows.forEach(x=>{x.row.hidden=false});refresh()}};
+  };
   const timeFilter=makeSelect('COOKING TIME','searchTimeFilter',['30 mins or less']);
-  const ingredientFilter=makeSelect('INGREDIENT','searchIngredientFilter',ingredients);
-  const cuisineFilter=makeSelect('CUISINE','searchCuisineFilter',cuisines);
-
-  const clear=document.createElement('button');
-  clear.type='button';
-  clear.textContent='Clear filters';
-  clear.style.cssText='justify-self:start;padding:5px 0;border:0;background:none;color:inherit;text-decoration:underline;cursor:pointer;font:inherit;font-size:13px;';
-
+  const modeWrap=document.createElement('label');modeWrap.className='msel-mode';
+  const mode=document.createElement('select');mode.id='searchIngredientMode';
+  [['all','Recipes with ALL selected'],['any','Recipes with ANY selected']].forEach(([v,t])=>{const o=document.createElement('option');o.value=v;o.textContent=t;mode.appendChild(o)});
+  modeWrap.append(mode);
+  const ingredientFilter=makeMulti('INGREDIENT','searchIngredientFilter',ingredients,modeWrap);
+  const cuisineFilter=makeMulti('CUISINE','searchCuisineFilter',cuisines);
+  const clear=document.createElement('button');clear.type='button';clear.className='sf-clear';clear.textContent='Clear filters';
   panel.appendChild(clear);
   results.parentNode.insertBefore(panel,results);
-
-  const updateResults=()=>{
-    const q=input.value.trim().toLowerCase();
-    const time=timeFilter.value;
-    const ingredient=ingredientFilter.value.toLowerCase();
-    const cuisine=cuisineFilter.value.toLowerCase();
-
-    const filtering=!!(q||time||ingredient||cuisine);
-
-    const hits=filtering?recipes.filter(r=>
-      (!q||searchMatches(r,q))&&
-      (!time||recipeFitsQuickFilter(r))&&
-      (!ingredient||(r.mainIngredients||[]).some(x=>String(x).toLowerCase()===ingredient))&&
-      (!cuisine||cuisineValues(r).some(x=>String(x).toLowerCase()===cuisine))
-    ):[];
-
-    results.innerHTML=filtering?cards(hits):'';
-  };
-
+  function updateResults(){
+    const f={q:input.value.trim().toLowerCase(),time:timeFilter.value,ings:ingredientFilter.get(),cuis:cuisineFilter.get(),mode:mode.value};
+    const filtering=!!(f.q||f.time||f.ings.length||f.cuis.length);
+    const hits=filtering?recipes.filter(r=>searchFilterHit(r,f)):[];
+    results.innerHTML=filtering?`<p class="sf-count">${hits.length} recipe${hits.length===1?'':'s'}</p>${hits.length?cards(hits):''}`:'';
+  }
   input.addEventListener('input',updateResults);
-
-  [timeFilter,ingredientFilter,cuisineFilter].forEach(select=>
-    select.addEventListener('change',updateResults)
-  );
-
-  clear.addEventListener('click',()=>{
-    input.value='';
-    timeFilter.value='';
-    ingredientFilter.value='';
-    cuisineFilter.value='';
-    updateResults();
-    input.focus();
-  });
+  timeFilter.addEventListener('change',updateResults);
+  mode.addEventListener('change',updateResults);
+  clear.addEventListener('click',()=>{input.value='';timeFilter.value='';mode.value='all';ingredientFilter.clear();cuisineFilter.clear();updateResults();input.focus()});
 }
 function category(){const p=new URLSearchParams(location.search),v=p.get('value')||'';if(page==='source')listPage(cutieText(v)||'By Source',filterRecipes('source',v));if(page==='cuisine')listPage(cutieText(v)||'By Cuisine',filterRecipes('cuisine',v));if(page==='meal')listPage(cutieText(v)||'By Course',filterRecipes('course',v))}
 function all(){const q=new URLSearchParams(location.search).get('q')||'';listPage(q?`Recipes: ${q}`:'View All',q?filterRecipes('search',q):sortedAll());if(!q)setMeta('All Recipes','Every recipe from MIDNIGHT RECIPES: pies and bakes, comfort food all over the world, and the last-night cooking stories.')}
