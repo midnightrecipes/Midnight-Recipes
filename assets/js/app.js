@@ -217,9 +217,9 @@ function ingredientLabel(raw){
 function ingredientLabels(r){return [...new Set((Array.isArray(r.mainIngredients)?r.mainIngredients:[]).map(ingredientLabel).filter(Boolean))]}
 function searchFilterHit(r,f){
   const lc=v=>String(v).toLowerCase(),have=new Set(ingredientLabels(r).map(lc)),cu=new Set(cuisineValues(r).map(lc));
-  return (!f.q||searchMatches(r,f.q))&&(!f.time||recipeFitsQuickFilter(r))
-    &&(!f.ings.length||(f.mode==='any'?f.ings.some(i=>have.has(lc(i))):f.ings.every(i=>have.has(lc(i)))))
-    &&(!f.cuis.length||f.cuis.some(c=>cu.has(lc(c))));
+return (!f.q||searchMatches(r,f.q))
+  &&(!f.ings.length||(f.mode==='any'?f.ings.some(i=>have.has(lc(i))):f.ings.every(i=>have.has(lc(i)))))
+  &&(!f.cuis.length||f.cuis.some(c=>cu.has(lc(c))));
 }
 function relatedRecipes(r){
   if(r.isUsuals)return [];
@@ -1261,7 +1261,7 @@ function setupOverlay(){
     body.append(find);if(extra)body.append(extra);body.append(list);box.append(sum,body);panel.appendChild(box);
     return {get,clear(){rows.forEach(x=>{x.cb.checked=false});find.value='';rows.forEach(x=>{x.row.hidden=false});refresh()}};
   };
-  const timeFilter=makeSelect('COOKING TIME','searchTimeFilter',['30 mins or less']);
+  
   const modeWrap=document.createElement('label');modeWrap.className='msel-mode';
   const mode=document.createElement('select');mode.id='searchIngredientMode';
   [['all','Recipes with ALL selected'],['any','Recipes with ANY selected']].forEach(([v,t])=>{const o=document.createElement('option');o.value=v;o.textContent=t;mode.appendChild(o)});
@@ -1272,16 +1272,14 @@ function setupOverlay(){
   panel.appendChild(clear);
   results.parentNode.insertBefore(panel,results);
   function updateResults(){
-    const f={q:input.value.trim().toLowerCase(),time:timeFilter.value,ings:ingredientFilter.get(),cuis:cuisineFilter.get(),mode:mode.value};
-    const filtering=!!(f.q||f.time||f.ings.length||f.cuis.length);
+    const f={q:input.value.trim().toLowerCase(),ings:ingredientFilter.get(),cuis:cuisineFilter.get(),mode:mode.value};
+const filtering=!!(f.q||f.ings.length||f.cuis.length);
     const hits=filtering?recipes.filter(r=>searchFilterHit(r,f)):[];
     results.innerHTML=filtering?`<p class="sf-count">${hits.length} recipe${hits.length===1?'':'s'}</p>${hits.length?cards(hits):''}`:'';
   }
   input.addEventListener('input',updateResults);
-  timeFilter.addEventListener('change',updateResults);
   mode.addEventListener('change',updateResults);
-  clear.addEventListener('click',()=>{input.value='';timeFilter.value='';mode.value='all';ingredientFilter.clear();cuisineFilter.clear();updateResults();input.focus()});
-}
+  clear.addEventListener('click',()=>{input.value='';mode.value='all';ingredientFilter.clear();cuisineFilter.clear();updateResults();input.focus()});
 function category(){const p=new URLSearchParams(location.search),v=p.get('value')||'';if(page==='source')listPage(cutieText(v)||'By Source',filterRecipes('source',v));if(page==='cuisine')listPage(cutieText(v)||'By Cuisine',filterRecipes('cuisine',v));if(page==='meal')listPage(cutieText(v)||'By Course',filterRecipes('course',v))}
 function all(){const q=new URLSearchParams(location.search).get('q')||'';listPage(q?`Recipes: ${q}`:'View All',q?filterRecipes('search',q):sortedAll());if(!q)setMeta('All Recipes','Every recipe from MIDNIGHT RECIPES: pies and bakes, comfort food all over the world, and the last-night cooking stories.')}
 async function init(){try{setupMenu();setupOverlay();try{const res=await fetch(root+'assets/js/image-manifest.json');if(res.ok)imageManifest=await res.json();}catch(e){imageManifest={}}if(page==='home')top();else if(page==='all')all();else if(page==='latest')listPage('Latest Recipes',recipes.filter(r=>!r.isUsuals));else if(page==='recipe')recipe();else if(['source','cuisine','meal'].includes(page))category();else if(page==='about')about();else if(page==='contact')contact();else if(page==='favorites')favorites();else if(page==='usuals')usuals();else if(page==='usual')usual()}finally{revealPage()}}
