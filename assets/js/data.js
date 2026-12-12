@@ -294,9 +294,10 @@ ingredients:[
   {
     slug:'apple-creme-brulee',
     title:'Apple Crème Brûlée',
+    seoTitle:'Spiced Apple Crème Brûlée',
     source:'Movie & TV',
     original:'Amélie (2001)',
-    dish:'Crème Brûlée',
+    dish:'Crème Brûlée with Spiced Apples',
     cuisine:'French',
     course:'Desserts',
     categories:['Desserts'],
@@ -311,13 +312,29 @@ ingredients:[
     stepQuantityConversion:true,
     story:`What is the first thing that comes to mind when you hear crème brûlée?
 
-For me, it is the movie Amélie. She is a little awkward, but she knows exactly what she likes and dislikes, and she is so good at finding joy in the smallest things—plunging her hand into a sack of grain, skipping stones across a canal, and, of course, cracking the caramelized top of a crème brûlée with the back of a teaspoon.
+For me, it's the movie *Amélie*. She's so cut but a little awkward, wonderfully imaginative, and knows exactly what she likes and dislikes. More than anything, she's someone who finds happiness in the smallest, simplest things. Plunging her hand into a sack of grain, skipping stones across a canal, dipping her fingers into water, and, of course, cracking the caramelized top of a crème brûlée with the back of a teaspoon.
+That little scene has always stayed with me. There's something so satisfying about the sound of a spoon breaking through that thin, glass-like layer of caramel, revealing the soft custard underneath. It's such a simple pleasure, but somehow it feels special every single time.
+It reminds me that happiness doesn't always have to come from something big or extraordinary. Sometimes, it's just about slowing down and appreciating the little things we might otherwise overlook. A favourite dessert, a quiet evening, or that first satisfying crack of caramel.
 
-Like her, I believe we should all find simple things that bring us joy. Tonight, I wanted to recreate that quiet, quirky kind of magic, but with a cozy midnight twist. Instead of a standard custard, I tucked a layer of tender, cinnamon-spiced apples right at the bottom of the ramekin—a sweet, unexpected surprise meant to bring a smile to whoever eats it after a long day.
+So, one night, I felt like making crème brûlée. But, as usual, I wanted to give a classic recipe my own little twist.
+Instead of serving a traditional vanilla custard on its own, I tucked a layer of tender, cinnamon-spiced apples at the bottom of each ramekin. They're gently cooked until soft but not mushy, with just enough cinnamon to bring out their natural sweetness. Hidden underneath the custard, they make a lovely little surprise when you dig your spoon all the way to the bottom.
+The combination also reminds me a little of apple pie and vanilla custard, two comforting flavours that are hard to go wrong with. The apples bring a gentle tartness and a fruity sweetness, while the cinnamon adds a cosy warmth. It's a small change, but it gives the dessert a completely different personality.
 
-I also used a blend of whole milk and whipping cream, even though a traditional crème brûlée relies entirely on heavy cream. The milk creates a lighter, silky texture with a clean aftertaste that pairs beautifully with the crisp sourness of the apples—making you feel just a little less guilty about enjoying a late-night treat! 
+I also decided to experiment with the custard itself. Traditional crème brûlée is usually made with heavy cream, egg yolks, sugar, and vanilla. For this version, I use a combination of 35% whipping cream and whole milk instead of relying entirely on cream.
+Why? Because I wanted something rich and silky, but not too heavy. The milk softens the richness of the cream and gives the custard a delicate texture with a clean finish. It also lets the vanilla and cinnamon-spiced apples shine without making the whole dessert feel overly rich. With the fruit layer underneath, I think this lighter balance works particularly well.
 
-(And of course, don’t forget to crack the top before taking your first bite!)`,
+One little lesson I learned the hard way: the first time I made crème brûlée, I completely forgot that I didn't own a kitchen torch. Somehow, I thought a tiny lighter would do the job. Let me tell you, trying to caramelize the sugar with that little thing took forever! After that experience, I finally bought a proper kitchen torch, and now the whole process takes just a few seconds.
+So, before you start, make sure you actually have a kitchen torch ready. You don't want to find yourself in the same situation as I did. After all, that beautifully crackable caramelized top is the whole point of crème brûlée!
+
+And then comes the best part: the caramelized top, of course!
+A little sugar, a kitchen torch, and just a few moments are all you need to create that thin, crisp layer of caramel. Let it cool until it hardens, then take the back of a teaspoon and give it a gentle tap. That little crack is practically the whole reason to make crème brûlée!
+Beneath the crisp caramel is a smooth vanilla custard, followed by a layer of soft, fragrant apples. Every spoonful brings together the contrast of crunchy and creamy, rich and refreshing, sweet and slightly tart.
+
+It's not quite the classic French crème brûlée, and that's perfectly fine. I like the idea of taking something familiar and making it a little more personal.
+Maybe that's what I love most about this dessert. It's inspired by a movie about finding joy in everyday moments, and it gives me one more little reason to enjoy a quiet night in.
+
+So, get comfortable, stretch out on the sofa, put on your favourite film, and make yourself something good. And whatever you do, don't forget to crack the top before taking your first bite!
+`,
     ingredientFile:[
   {
     name:'APPLE',
@@ -329,14 +346,33 @@ I also used a blend of whole milk and whipping cream, even though a traditional 
       ['Cooking Secret','Sautéing the apples beforehand does more than soften them—it also evaporates excess moisture. Adding raw apples directly to the custard can release water during baking and interfere with the silky texture of the set cream.']
     ]
   },
-  {
-    name:'WHOLE MILK + 35% WHIPPING CREAM',
-    tag:'THE CREAMY BALANCE',
-    details:[
-      ['The 4:1 Ratio','While many classic French recipes rely exclusively on heavy cream, this version uses a carefully balanced 4:1 ratio of 35% whipping cream to whole milk.'],
-      ['Why Add Milk?','The spiced apples already contribute moisture and fruit acidity, so a custard made entirely with cream can feel overly heavy. Whole milk keeps the custard silky and lighter, allowing the vanilla and apple flavours to shine without weighing it down.']
+ 
+{
+  name: 'WHOLE MILK + 35% WHIPPING CREAM',
+  tag: 'THE CREAMY BALANCE',
+  details: [
+    [
+      'THE 3:1 RATIO',
+      'This recipe uses a 3:1 ratio of 35% whipping cream to whole milk. That means 75% cream and 25% milk, giving you a rich custard that is still lighter than one made entirely with heavy cream.'
+    ],
+    [
+      'WHY ADD MILK?',
+      'Whole milk softens the richness of the cream and gives the custard a delicate, silky texture with a clean finish. It also allows the vanilla flavour to come through without making the dessert feel too heavy.'
+    ],
+    [
+      'WHY IT WORKS WITH APPLES',
+      'The cinnamon-spiced apple layer adds natural sweetness, fruitiness, and a little acidity. A custard made entirely with cream could make the overall dessert feel overly rich. The addition of milk creates a gentler balance, allowing the apples and vanilla custard to complement each other.'
+    ],
+    [
+      'CAN I USE ALL CREAM?',
+      'Yes! For a richer, more traditional crème brûlée texture, replace the whole milk with additional 35% whipping cream. The result will be more indulgent and creamy, although slightly heavier.'
+    ],
+    [
+      'CAN I MAKE IT LIGHTER?',
+      'You can also try a 2:1 ratio of cream to whole milk for a lighter custard. Keep in mind that changing the dairy ratio can affect the richness and setting of the custard, so make sure to bake gently and avoid overbaking.'
     ]
-  }
+  ]
+}
 ],
     ingredients:[
       {group:'APPLE MIXTURE'},
@@ -627,15 +663,17 @@ ingredientFile:[
     slug:'sweet-potato-ginger-pie', title:'Sweet Potato Ginger Pie', description:'Creamy sweet potato ginger pie inspired by Chinese sweet potato ginger soup, balancing roasted sweet potato with fresh grated ginger and cinnamon.', source:'Midnight Experiment', dish:'Sweet Potato Ginger Pie with Spiced Sweet Potato Custard Pie',original:'', cuisine:'Chinese', cuisineSecondary:'American',
     course:'Baking', courseDisplay:'Baking, Desserts', categories:['Baking','Desserts'], dateAdded:'2026-09-27', timeStamp:'11:35 PM',
     heroImage:'images/recipes/sweet-potato-ginger-pie/hero.jpg', recipeImage:'images/recipes/sweet-potato-ginger-pie/recipe.jpg', usesUsual:'building-block-pie-crust', usCupFractions:true, forceCupUnits:true, stepQuantityConversion:true,
-    story:`This pie is inspired by a traditional Chinese Sweet Potato Ginger Dessert Soup (番薯姜糖水), a simple, soothing sweet soup made by simmering sweet potatoes with fresh ginger and sugar in water.
+    story:`This pie is inspired by a traditional Chinese dessert soup called Sweet Potato Ginger Soup (番薯姜糖水). It's a simple, comforting sweet soup made by simmering sweet potatoes with fresh ginger and sugar in water. Nothing fancy, just a few everyday ingredients that come together beautifully.
 
-I love how naturally sweet potato and ginger complement each other, the earthy sweetness of the sweet potato balanced by the warm, peppery kick of fresh ginger. I thought that combination would work beautifully in a pie, and I was right!
+I've always loved how well sweet potato and ginger go together. The earthy, natural sweetness of sweet potato balances the warm, peppery kick of fresh ginger. When I came across this combination, I thought, why not turn it into a pie? And it works even better than I imagined!
 
-On a cold night, or after a long, exhausting day, this pie calls for real, freshly grated ginger rather than standard ground ginger. Fresh ginger brings a bright, comforting heat that truly warms you up from the inside and helps you unwind.
+Rather than simply swapping pumpkin for sweet potato in a classic pumpkin pie recipe, I wanted to give this pie its own personality. I wanted something a little warmer and more fragrant, with fresh ginger playing a starring role instead of sitting quietly in the background.
 
-Instead of simply swapping pumpkin for sweet potato in a classic pumpkin pie recipe, I wanted a warmer, punchier dessert where fresh ginger could take center stage.
+That's why I use freshly grated ginger rather than ground ginger. Fresh ginger has a brighter, livelier flavour and a gentle heat that spreads through every bite. It's especially lovely on a cold evening or after a long, exhausting day when all you want is something comforting.
 
-What you get is a silky, creamy pie filled with naturally sweet roasted sweet potato, a touch of cinnamon warmth, and that unmistakable, gentle kick of fresh ginger.`,
+The result is a silky, creamy filling made with naturally sweet roasted sweet potatoes, a little cinnamon for warmth, and plenty of fresh ginger to give it that distinctive, warming kick. It's familiar and comforting, but with a little twist that makes it feel different from your usual sweet potato pie.
+
+A slice of this pie is almost like enjoying that traditional ginger and sweet potato soup in a completely different form. And I think that's what makes it so special.`,
     ingredientFile:[
   {
     name:'SWEET POTATOES',
@@ -671,7 +709,7 @@ What you get is a silky, creamy pie filled with naturally sweet roasted sweet po
     ingredients:[
       {group:'PIE CRUST',usualSlug:'building-block-pie-crust',usualLabel:'Building Block Pie Crust'},
       {group:'FILLING'},
-      {amount:400,unit:'g',imperialAmount:1.6,imperialUnit:'cup',item:'Cooked sweet potato flesh'}, {amount:90,unit:'ml',imperialAmount:6,imperialUnit:'tbsp',item:'10% cream (Half & Half)'}, {amount:70,unit:'g',imperialAmount:0.33,imperialUnit:'cup',item:'Granulated sugar'}, {amount:114,unit:'g',imperialAmount:2,imperialUnit:'large',item:'Eggs'}, {amount:6,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Fresh ginger, finely grated'}, {amount:2,unit:'g',imperialAmount:0.75,imperialUnit:'tsp',item:'Ground cinnamon'}, {amount:3,unit:'g',imperialAmount:0.5,imperialUnit:'tsp',item:'Salt'},
+      {amount:400,unit:'g',imperialAmount:1.6,imperialUnit:'cup',item:'Sweet potato, cooked, mashed'}, {amount:90,unit:'ml',imperialAmount:6,imperialUnit:'tbsp',item:'10% cream (Half & Half)'}, {amount:70,unit:'g',imperialAmount:0.33,imperialUnit:'cup',item:'Granulated sugar'}, {amount:114,unit:'g',imperialAmount:2,imperialUnit:'large',item:'Eggs'}, {amount:6,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Fresh ginger, finely grated'}, {amount:2,unit:'g',imperialAmount:0.75,imperialUnit:'tsp',item:'Ground cinnamon'}, {amount:3,unit:'g',imperialAmount:0.5,imperialUnit:'tsp',item:'Salt'},
       {group:'TOPPING (optional)'},
       {unit:'',item:'Crystallized ginger, finely chopped, for finishing'}, {unit:'',item:'Ground cinnamon, for dusting'}
     ],
@@ -688,12 +726,11 @@ What you get is a silky, creamy pie filled with naturally sweet roasted sweet po
       ],stepImages:[]},
       {number:'03',
         stepImageAlts: ['Mashed sweet potato in a glass bowl', 'Sweet potato, eggs, cream, grated ginger and spices in a glass bowl before whisking', 'Sweet potato filling whisked smooth in a glass bowl'],title:'BLEND THE FILLING',clock:'12:25 AM',paragraphs:[
-        'Once the sweet potato is cooked and cool enough to handle, measure {{qty:Cooked Sweet Potato Flesh}}.',
+        'Once the sweet potato is cooked and cool enough to handle, measure {{qty:Sweet Potato, Cooked, Mashed}} and mash it thoroughly.',
         'Finely grate {{qty:Fresh Ginger, Finely Grated}} ginger.',
-        'Combine {{qty:Cooked Sweet Potato Flesh}} sweet potato, {{qty:10% Cream (Half & Half)}} 10% cream, {{qty:FILLING::Granulated Sugar}} Granulated Sugar, {{qty:eggs}} eggs, {{qty:Fresh Ginger, Finely Grated}} fresh ginger, {{qty:Ground Cinnamon}} ground cinnamon, and {{qty:Salt}} salt.',
+        'Combine {{qty:Sweet Potato, Cooked, Mashed}} sweet potato, {{qty:10% Cream (Half & Half)}} 10% cream, {{qty:FILLING::Granulated Sugar}} Granulated Sugar, {{qty:eggs}} eggs, {{qty:Fresh Ginger, Finely Grated}} fresh ginger, {{qty:Ground Cinnamon}} ground cinnamon, and {{qty:Salt}} salt.',
+        'Blend until completely smooth.',
         '**Food Processor (Fastest):** Blend the sweet potato and all remaining filling ingredients and blend briefly until silky.',
-        '**Quiet Mode:** Mash the sweet potato thoroughly, add all remaining filling ingredients, and blend directly in the bowl with a hand blender until completely smooth.'
-      ],stepImages:[]},
       {number:'04',
         stepImageAlts: ['Sweet potato filling poured into an unbaked pie crust', 'Baked sweet potato pie with a set, slightly cracked surface'],title:'BAKE',clock:'12:30 AM',paragraphs:[
         'Pour the filling into the crust.',
@@ -722,7 +759,7 @@ Don\'t over-sweeten it. The sweet potato provides natural sweetness, while cryst
       'FREEZER':'Freeze the fully cooled pie, wrapped tightly and placed in a freezer-safe container, for up to 1 month for best quality. Thaw overnight in the refrigerator. The filling may soften slightly after thawing.',
       'REHEAT':'Gently warm individual slices in a low oven if you prefer the pie warm.'
     },
-    tag:['Midnight Experiment', 'Baking', 'Desserts', 'Chinese', 'American', 'Sweet Potato', 'Fresh Ginger', 'Ginger', 'Pie', 'Cinnamon', 'Make Ahead'],mainIngredients:['Sweet Potatoes', 'Fresh Ginger', '10% Cream', 'Cinnamon', 'Eggs']
+    tags:['Midnight Experiment', 'Baking', 'Desserts', 'Chinese', 'American', 'Sweet Potato', 'Fresh Ginger', 'Ginger', 'Pie', 'Cinnamon', 'Make Ahead'],mainIngredients:['Sweet Potatoes', 'Fresh Ginger', '10% Cream', 'Cinnamon', 'Eggs']
   },
   {
     slug:'building-block-pie-crust', title:'Building Block Pie Crust', source:'The Usuals', cuisine:'American', course:'Baking', courseDisplay:'Baking', categories:['Baking'], dish:'Homemade Pie Crust (3 Ways: No-Bake, Partial & Full Blind-Bake)',dateAdded:'2026-09-27', timeStamp:'',
@@ -1095,6 +1132,7 @@ If the internet was calling it the world’s best chicken soup, I just had to fi
     slug:'sweet-chili-peanut-chicken',
     title:'Crispy Sweet Chili Peanut Chicken',
     seoTitle:'Sweet Chili Peanut Chicken',
+    dish:'Crispy Chicken with Sweet Chili Peanut Sauce',
     source:'Memory',
     cuisine:'Thai',
     course:'Main Dishes',
@@ -1594,11 +1632,21 @@ I may not know whether Midori would have chosen this one, but how about you? If 
     stepQuantityConversion: true,
     usCupFractions: true,
     fractionDenominator: 16,
-    story: `Pumpkin pie is *the* Canadian Thanksgiving classic, and I had my very first bite on Thanksgiving Monday during my first year in Canada. Safe to say, I was completely hooked! The smooth, silky pumpkin filling and that warm combination of cinnamon, cloves, and nutmeg were unlike anything I knew back home in Japan, where kabocha is much more familiar.
+    story: `Pumpkin pie is *the* Canadian Thanksgiving classic, and I had my very first bite on Thanksgiving Monday during my first year in Canada. Safe to say, I was completely hooked! The smooth, silky filling and that warm combination of cinnamon, cloves, and nutmeg were unlike anything I had ever tasted back home in Japan, where kabocha is much more familiar.
 
-After that first slice, I went a little crazy trying pumpkin pie everywhere I could get my hands on. Every bakery, every Thanksgiving gathering, every opportunity was another excuse to try one. I started paying closer attention to the filling, the texture, and especially the balance of spices.
+In Japan, when we talk about pumpkin, we're usually thinking of kabocha, the dark green-skinned squash with deep orange flesh. So discovering this bright orange pumpkin and seeing it turned into a dessert was something entirely new to me. To be honest, if I were simply choosing one to eat as a vegetable, I'd probably still pick Japanese kabocha. It's naturally sweet, rich, and wonderfully creamy. But when it comes to pumpkin pie, I have to admit that the orange pumpkin is the one for the job!
 
-After countless pie runs and plenty of experimenting in my own kitchen, I finally landed on my dream spice mix. It's warm, fragrant, and just bold enough to let the pumpkin shine. I make this pie every autumn now, and baking one in the middle of a quiet night has become its own little tradition.`,
+I think what makes it work so well is its relatively mild flavour. It has just enough pumpkin character without overpowering the spices, allowing cinnamon, cloves, and nutmeg to shine while still giving the filling its lovely colour and silky texture. It's almost like a blank canvas for all those warm autumn spices.
+
+After that first slice, I went a little crazy trying pumpkin pie everywhere I could get my hands on. Every bakery, every Thanksgiving gathering, every opportunity was another excuse to try one. I started paying closer attention to the filling, the texture, and especially the balance of spices. Some were heavily spiced, others were sweeter, and some had a firmer texture than I liked.
+
+After countless pie tastings and plenty of experimenting in my own kitchen, I finally landed on my dream spice mix. It's warm, fragrant, and just bold enough to complement the pumpkin without taking over.
+
+My favourite part is the filling itself. I love it when it's baked just right: smooth, silky, and almost custard-like. I prefer not to overbake it, because that delicate, creamy texture is exactly what makes a good pumpkin pie so irresistible to me.
+
+And although pumpkin pie is often associated with autumn and Thanksgiving, I definitely don't save mine for just one season. Canned pumpkin is a pantry staple in my kitchen, so I can make one whenever the craving strikes. Why wait until Thanksgiving when you can have pumpkin pie in the middle of spring, summer, or even on a random Tuesday night?
+
+After all, some recipes are just too good to be seasonal.`,
     ingredientFile: [
       {
         name: 'PUMPKIN PURÉE',
@@ -1731,11 +1779,16 @@ details: [
   fractionDenominator: 16,
   story: `Many food cultures have their own version of an egg-wrapped dish. Japan has omurice, China has dan jiao, and Italy has involtini di frittata. Thailand has Khai Yat Sai (ไข่ยัดไส้), a traditional Thai stuffed omelette filled with savoury ground pork and vegetables.
 
-For this version, I cook ground pork with garlic, onion and tomato, then season it with fish sauce and oyster sauce. The savoury filling is wrapped in a thin, soft omelette and finished with fresh cilantro and crushed peanuts.
+For this version, I cook ground pork with garlic, onion, and tomato, then season everything with fish sauce and oyster sauce. The savoury filling is wrapped in a thin, soft omelette and finished with fresh cilantro and crushed peanuts.
 
-When you cut into it, the thin omelette yields to a fragrant, savoury filling of ground pork and vegetables, all tied together by the umami of fish sauce and oyster sauce. It hits every note at once: savoury, slightly sweet, tangy and satisfyingly juicy!
+One thing I particularly love about this dish is how it looks. When I shared this recipe with a few people I know, it was probably the dish that caught their attention the most. I even got compliments like "artistic" and "delicious-looking"! I mean, we all know that we eat with our eyes first. If food looks good, it must taste good too, right?
 
-It's simple, satisfying, and a lovely reminder that a little creativity with everyday ingredients can make something special.`,
+Of course, that's not always the case. Some of the most delicious home-cooked meals, including the kind of dishes grandma might make, aren't necessarily the prettiest. Sometimes they're just a whole lot of brown on a plate! But there's something special about a dish that looks as lovely as it tastes.
+
+And this one really delivers on both. When you cut into it, the thin omelette gives way to a fragrant, savoury filling of ground pork and vegetables. The fish sauce and oyster sauce bring a lovely depth of umami, while the tomato adds a little tanginess. Every bite is savoury, slightly sweet, juicy, and full of flavour.
+
+It's simple, satisfying, and a lovely reminder that a little creativity with everyday ingredients can turn something familiar into a dish that feels a little more special.
+`,
   ingredientFile: [
     {
       name: 'FISH SAUCE',
@@ -2417,8 +2470,7 @@ A familiar classic, made for a midnight kitchen...☆彡`,
       'FREEZER':'Freeze in an airtight container for up to 3 months. Thaw overnight in the refrigerator before reheating.',
       'REHEAT':'Stovetop over medium-low heat or microwave until hot throughout. Add a splash of water or beef broth if the chili has thickened too much.'
     },
-    tags:[
-      'Wendy\'s ',
+    tags:['Wendy\'s ',
       'Beef Chili',
       'Comfort Food',
       'One-Pot',
@@ -2435,7 +2487,7 @@ A familiar classic, made for a midnight kitchen...☆彡`,
   {
     slug: 'syrniki-farmers-cheese-pancakes',
     title: 'Syrniki (Farmer\’s Cheese Pancakes)',
-    seoTitle: 'Farmer\'s Cheese Pancakes)',
+    seoTitle: 'Farmer\'s Cheese Pancakes',
     source: 'Internet Find',
     dish: 'Syrniki / Syrnyky / Tvorozhniki',
     cuisine: 'Eastern European', cuisineSecondary:'Russian', cuisines: ['Ukraine'],
@@ -2449,27 +2501,39 @@ A familiar classic, made for a midnight kitchen...☆彡`,
     recipeImage: 'images/recipes/syrniki-farmers-cheese-pancakes/recipe.jpg',
     usCupFractions: true,
     stepQuantityConversion: true,
-    story: `Cottage cheese has been gaining attention among health-conscious food lovers as a versatile, protein-rich ingredient. Across the internet, I came across countless creative ways to use it, from pancakes and baked goods to creamy desserts.
+    story: `Cottage cheese has been getting a lot of attention lately, especially among people looking for easy ways to add more protein to their meals. I've seen it everywhere online, from pancakes and cheesecakes to creamy pasta sauces and even ice cream. It's one of those ingredients that seems to have endless possibilities.
 
-Among those discoveries, I found Syrniki, traditional Eastern European farmer’s cheese pancakes.
+While browsing through recipes, I came across Syrniki, traditional Eastern European farmer’s cheese pancakes. At first glance, they looked a little like regular pancakes, but something about their texture caught my attention. They were thicker, smaller, and had a lovely golden exterior with a soft, almost cheesecake-like centre. I immediately wanted to try making them.
 
-To my surprise, I discovered that the farmer’s cheese traditionally used to make Syrniki is actually quite easy to find at regular grocery stores here in Canada. Apparently, I had walked past it thousands of times without ever noticing it!
+One thing I didn't expect was how easy it would be to find the traditional cheese here in Canada. The farmer's cheese used for Syrniki, usually called twarog or tvorog, is actually available at regular grocery stores like No Frills, Loblaws, Walmart, and Metro, and Costco in Canada. Apparently, I had walked past it thousands of times without ever noticing it! It was one of those funny little discoveries that makes exploring recipes from other food cultures so enjoyable.
 
-That’s one of the things I love about trying new recipes: you often discover ingredients that have been right in front of you all along.
+That's something I really love about cooking dishes from around the world. Sometimes you don't need to visit a specialty shop or order unusual ingredients online. You just need to know what to look for. An ingredient that has been sitting on a grocery store shelf all along can suddenly become the starting point for an entirely new favourite recipe.
 
-For my version, I wanted to keep the pancakes rich in cheese flavour and extra creamy, so I used less flour. The result is a wonderfully moist, tender center that pairs beautifully with both sweet and savoury toppings.
+Syrniki are traditionally associated with several Eastern European food cultures, including Ukrainian, Russian, and Belarusian cooking. They are commonly enjoyed for breakfast or as a sweet snack, often served with sour cream, jam, honey, or fresh fruit. Although they look like pancakes, their main ingredient is farmer's cheese rather than flour. That's what gives them their distinctive flavour and texture.
 
-Try them with berries, jam, or honey and sour cream for a sweet breakfast, or go savoury with garlic and dill mayonnaise. They are going well with anything you like!`,
+For my version, I wanted the cheese itself to be the star. I used pressed cottage cheese and kept the amount of flour relatively low. Some recipes use more flour to make the mixture firmer and easier to handle, but I prefer a softer, creamier centre with plenty of cheese flavour. The mixture is a little delicate to work with, but I think the result is worth it.
+
+The trick is to let the batter rest in the refrigerator before shaping. This gives the flour time to absorb some of the moisture and makes the mixture easier to handle without adding too much extra flour. I also like to leave a little texture in the cheese rather than blending everything until completely smooth. It gives the finished pancakes a lovely homemade feel.
+
+Once pan-fried in butter, the outside becomes beautifully golden while the inside stays soft and tender. They're not quite like American pancakes, and they're not exactly like cheesecake either. Somewhere in between, with their own little personality!
+
+Another thing I love about Syrniki is how versatile they are. For a sweet breakfast, serve them with fresh berries, fruit preserves, honey, or a generous spoonful of sour cream. If you're more in the mood for something savoury, try garlic and dill mayonnaise instead. The mild, slightly tangy cheese flavour works surprisingly well with both.
+
+I originally found this recipe while looking for creative ways to use cottage cheese, but Syrniki turned out to be much more than just another internet food trend. They're a lovely example of how a few simple ingredients can create something comforting and satisfying.
+
+If you've never tried farmer's cheese pancakes before, this is a great place to start. And if you already have a favourite way of eating Syrniki, I'd love to hear about your favourite toppings!`,
     ingredientFile: [
       {
         name: 'PRESSED COTTAGE CHEESE (TWAROG / TVOROG)',
         tag: 'THE FARMER’S CHEESE FOUNDATION',
         details: [
-          ['FLAVOUR', 'Mild, clean, and gently tangy with a rich milky finish and dense, dry curds.'],
+          ['FLAVOUR', 'Mild, clean, and gently tangy with a rich milky finish and dense, dry curds. It has a much more concentrated cheese flavour than regular cottage cheese because much of the excess whey has been removed.'],
+          ['TEXTURE', 'Firm, dense, and crumbly rather than wet or creamy. When broken up with a fork, it should form small curds that hold together without releasing much liquid.'],
           ['BEST CHOICE', 'MC Dairy Pressed Cottage Cheese (Twarog), widely available at Canadian grocery stores such as No Frills, Loblaws, Walmart, and Metro.'],
+          ['WHERE TO FIND', 'Check the refrigerated dairy section. Look for pressed cottage cheese, farmer’s cheese, twarog, or tvorog. These names can vary between grocery stores and manufacturers, so check the texture and moisture level rather than relying on the name alone.'],
           ['WHY HERE', 'Because it is pressed and low in excess moisture, it holds together with minimal flour—keeping the Syrniki creamy and tender inside rather than dense or bready.'],
           ['FAT CONTENT & TEXTURE', 'MC Dairy Twarog contains about 0.8% milk fat. Moisture content and protein structure affect shaping far more than fat percentage: higher-fat varieties create a richer mouthfeel, while any excess liquid will make the batter too soft to hold its shape.'],
-          ['SUBSTITUTE', 'Regular cottage cheese (around 1% milk fat or fat-free for a similar profile, though higher-fat works too) or ricotta cheese. Both must be drained thoroughly before mixing, and may yield a slightly softer, grainier texture.']
+          ['SUBSTITUTE', 'Regular cottage cheese can work, including 1% milk fat or fat-free varieties. Drain it thoroughly through a fine-mesh sieve or cheesecloth before using. It may produce a slightly softer and less uniform batter because of its higher moisture content. Ricotta cheese is possible substitute, but it is usually softer and creamier than traditional twarog. Drain it thoroughly before mixing. The finished pancakes may have a slightly different, more delicate texture and may need a little additional flour to hold their shape.']
         ]
       }
     ],
@@ -2491,9 +2555,10 @@ Try them with berries, jam, or honey and sour cream for a sweet breakfast, or go
         title: 'MIX THE BATTER',
         clock: '11:26 PM',
         paragraphs: [
-          'Break up {{qty:Pressed cottage cheese (Twarog/Tvorog)}} cheese gently with a fork. Add {{qty:Eggs}} eggs, {{qty:Granulated sugar}} sugar, {{qty:Salt}} salt, and {{qty:Vanilla extract}} vanilla extract, and mix until combined while leaving a little texture.',
+          'Break up {{qty:Pressed cottage cheese (Twarog/Tvorog)}} cheese gently with a fork,  leaving some small curds for texture. You do not need to make it completely smooth. Add {{qty:Eggs}} eggs, {{qty:Granulated sugar}} sugar, {{qty:Salt}} salt, and {{qty:Vanilla extract}} vanilla extract. Mix gently until everything is evenly combined. The mixture should look moist and slightly textured.',
           'Add {{qty:All-purpose flour}} flour and mix just until incorporated. Avoid overmixing.'
         ],
+        stepNote: '**★Important★** The batter will be soft and slightly sticky. This is intentional! Resist the temptation to add lots of extra flour at this stage.',
         stepImages: [
           'images/recipes/syrniki-farmers-cheese-pancakes/step-01-01.jpg',
           'images/recipes/syrniki-farmers-cheese-pancakes/step-01-02.jpg',
@@ -2502,23 +2567,23 @@ Try them with berries, jam, or honey and sour cream for a sweet breakfast, or go
       },
       {
         number: '02',
-        stepImageAlts: ['Eight floured rounds of syrniki dough resting on a wooden cutting board'],
+        stepImageAlts: ['Floured rounds of syrniki dough resting on a wooden cutting board'],
         title: 'REST THE BATTER',
         clock: '11:36 PM',
         paragraphs: [
-          'Refrigerate the mixture for 20–30 mins so the flour absorbs moisture and makes shaping easier.'
+          'Cover and refrigerate the mixture for about 20 mins so the flour absorbs moisture and makes shaping easier.'
         ],
-        stepNote: '**Midnight Shortcut:** If the batter still feels too soft to shape after chilling or if you\'re in a rush to get to bed, mix in {{fixed:1 tbsp / 8 g}} of extra flour at a time.',
+        stepNote: '**Midnight Shortcut:** If the batter still feels too soft to shape after chilling or if you\'re in a rush to get to bed, mix in {{fixed:1 tbsp / 8 g}} of extra flour at a time. But try not to add more flour than necessary. Remember, the less flour you use, the more the farmer’s cheese can shine through in the finished pancakes.',
         stepImages: ['images/recipes/syrniki-farmers-cheese-pancakes/step-02-01.jpg']
       },
       {
         number: '03',
-        stepImageAlts: ['Four syrniki rounds frying in butter in a nonstick pan', 'Syrniki flipped to show golden-brown fried sides in the pan'],
+        stepImageAlts: ['Syrniki rounds frying in butter in a nonstick pan', 'Syrniki flipped to show golden-brown fried sides in the pan'],
         title: 'SHAPE & PAN-FRY',
         clock: '11:56 PM',
         paragraphs: [
           'Lightly flour your hands and work surface with flour, divide into about 8 portions, and shape into rounds roughly 6–7 cm wide and 1–2 cm thick.',
-          'Melt butter in a non-stick skillet over medium-low heat and cook for about 3–4 mins per side until golden brown and cooked through.'
+          'Melt a little butter in a non-stick skillet over medium-low heat and cook for about 3–4 mins per side until golden brown and cooked through.'
         ],
         stepImages: [
           'images/recipes/syrniki-farmers-cheese-pancakes/step-03-01.jpg',
@@ -2531,20 +2596,29 @@ Try them with berries, jam, or honey and sour cream for a sweet breakfast, or go
         title: 'SERVE & ENJOY!',
         clock: '12:06 AM',
         paragraphs: [
-          'Serve warm with sour cream, berries, jam, or honey, or pair with garlic and dill mayonnaise.'
+        'Serve the Syrniki warm, preferably straight from the pan while the outside is still lightly crisp and the centre is soft and creamy.',
+        'For a classic sweet serving, add a spoonful of sour cream, fresh berries, fruit jam, or honey. You can also dust them lightly with icing sugar or add a little lemon zest for a fresh finish.',
+        'Feeling like something savoury instead? Try garlic and dill mayonnaise, or serve them with fresh herbs and a little extra sour cream. Their mild, tangy cheese flavour works surprisingly well with savoury toppings, too.',
+        'There is no single right way to enjoy them. Mix and match your favourite toppings and make them your own!'
         ],
         stepImages: ['images/recipes/syrniki-farmers-cheese-pancakes/step-04-01.jpg']
       }
     ],
     notes: [
-      [
-        'Easy Shaping & Best Texture',
-        'No matter which cheese you use, drain any excess liquid thoroughly before mixing so the batter stays workable without needing extra flour. Chilling the batter for 20–30 mins lets the flour hydrate and firm up, and generously dusting your hands and work surface with flour keeps the soft rounds from sticking while you shape them.'
-      ]
+      ['Easy Shaping & Best Texture',
+        'The moisture level of your cheese makes the biggest difference when shaping Syrniki. If you use regular cottage cheese or ricotta, drain it thoroughly before mixing. Chilling the batter for 20 minutes allows the flour to hydrate and makes the mixture easier to handle. Lightly flour your hands and work surface, but avoid adding too much flour directly to the batter. A soft mixture gives you a creamier finished centre.'],
+      ['Why Use Less Flour?',
+      'Unlike regular pancakes, Syrniki are meant to be cheese-forward. Flour is mainly there to bind the ingredients and help the pancakes hold their shape. Using too much flour can make them dense, bready, and less creamy. The pressed farmer’s cheese already provides much of the structure, so you only need enough flour to bring everything together.'],
+      ['Do Not Overmix',
+      'Mix the ingredients only until combined. You can leave small curds in the cheese rather than trying to achieve a perfectly smooth mixture. Overworking the batter is unnecessary and can make it harder to judge how much flour you really need.'],
+        [
+      'Sweet or Savoury?',
+      'Syrniki are wonderfully versatile. Their gentle tanginess works with sweet ingredients such as berries, honey, jam, and sour cream, but they can also be enjoyed with garlic, dill, and mayonnaise. You can even reduce the sugar slightly if you prefer a more savoury serving.'
+    ]   
     ],
     finePrint: {
       'BEST EATEN': 'Tonight. Warm, right after pan-frying.',
-      'MAKE AHEAD': 'Yes. Chill the mixed batter for up to 24 hours before shaping and frying.',
+      'MAKE A HEAD': 'Yes. Chill the mixed batter for up to 24 hours before shaping and frying.',
       STORAGE: 'Store leftovers in an airtight container in the fridge for up to 3 days.',
       FREEZER: 'Freeze cooked and cooled Syrniki in a single layer, then transfer to a zip-top bag for up to 2 months.',
       REHEAT: 'Reheat in a skillet over low heat or in an air fryer until warmed through and lightly crisp.'
@@ -2569,15 +2643,31 @@ Try them with berries, jam, or honey and sour cream for a sweet breakfast, or go
     recipeImage: 'images/recipes/sichuan-kung-pao-chicken/recipe.jpg',
     usCupFractions: true,
     stepQuantityConversion: true,
-    story: `The word huajiao always takes me right back to a random detective show I watched as a child with my grandpa.
+    story: `The word *huajiao* always reminds me of a detective show I watched with my grandpa when I was a kid.
 
-In one episode, the killer used an insane amount of numbing Sichuan pepper to numb the victim's tongue, hiding the bitter taste of poison so so the victim would finish the meal. I don't remember the actual plot anymore, but the idea that a spice could be that powerful stuck with me.
+I don't remember the name of the show, but I remember spending nights with my grandpa in a little room separate from the rest of the family. It felt like our own little secret hideout. I wasn't really there for the TV (to be honest, I wasn't a fan of his choice of shows at all, haha). I just loved having that time with him, just the two of us.
 
-Years later, and it turns out a little bit of that numbing sensation isn't lethal at all. It's just incredibly addictive.
+But I still remember one episode. The killer used a crazy amount of Sichuan peppercorns to numb the victim's tongue and hide the bitter taste of poison. The victim couldn't taste the poison and ended up finishing the whole meal!
 
-Tonight, I'm leaning into that craving and making Kung Pao Chicken with plenty of Sichuan peppercorns (huajiao), fresh red chilies, and crunchy roasted peanuts.　
+I honestly don't remember what happened next, but that strange idea stuck with me. Who knew a spice could do something like that?
 
-No poison this time. Just a dangerously good late-night dinner. I hope it won't kill you..`,
+Now, years later, I actually love that numbing feeling. Sichuan peppercorns have a citrusy, slightly woody aroma. When you eat them, they leave a little tingling sensation on your tongue. It's quite different from the heat you get from chili peppers. At first, it feels a little strange, but once you get used to it, it's hard to stop!
+
+That's one of the reasons I love Kung Pao Chicken.
+
+For this version, I'm using juicy chicken thighs, fresh red chilies, Sichuan peppercorns, and roasted peanuts. I coat the chicken lightly in cornstarch before cooking. It helps keep the chicken tender and gives the outside a nice texture, while helping the sauce stick to every piece. And honestly, I prefer this to deep-frying. I love fried food, but I really don't love the mess afterwards!
+
+The sauce is a mix of soy sauce, Shaoxing wine, Chinese black vinegar, a little sugar, and water. It's savoury with a touch of sweetness and a nice tang from the vinegar. I personally love that little bit of sourness. It keeps the sauce from feeling too heavy, especially with the chicken and peanuts.
+
+When you take a bite, you get a little bit of everything. The chicken is tender, the sauce is rich and savoury, and the fresh chilies bring a nice kick of heat. Then come the Sichuan peppercorns. Their citrusy aroma comes through, followed by that familiar tingling feeling on your tongue. It's not just about making the dish spicy. It's the combination of chili heat and that numbing sensation that makes every bite so interesting.
+
+And don't forget the peanuts! I love the little crunch they add. They're slightly sweet and nutty, and go so well with the savoury sauce. Make sure to add them right at the end so they stay crunchy.
+
+This dish has a little bit of everything I enjoy: a savoury sauce, a touch of sweetness, a nice sour kick, fresh chili heat, and that lovely Sichuan pepper tingle. It's full of flavour without being complicated to make.
+
+No deep-frying, no fancy techniques, and just one pan. Perfect for a late-night craving.
+
+No poison this time. Just a dangerously good late-night dinner. I hope it won't kill you!`,
     ingredientFile: [
       {
         name: 'SICHUAN PEPPERCORNS (HUAJIAO)',
@@ -2597,7 +2687,7 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
           ],
           [
             'Substitute',
-            'There is no true substitute for the numbing effect (sorry !). Black pepper with a little citrus zest can provide some of the peppery and aromatic notes, but will not recreate the characteristic má sensation.'
+            'There is no true substitute for the numbing effect (sorry!). Black pepper with a little citrus zest can provide some of the peppery and aromatic notes, but will not recreate the characteristic má sensation.'
           ],
           [
             'When to Add',
@@ -2610,20 +2700,16 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
         tag: 'THE FRESH HEAT',
         details: [
           ['Flavour', 'Fresh, bright chili heat with a slightly fruity aroma.'],
-          [
-            'Best Choice',
+          ['Best Choice',
             'Use fresh red chilies, lightly crushed or sliced. Remove the seeds if you prefer a milder result.'
           ],
-          [
-            'Why Here',
+          ['Why Here',
             'Fresh red chilies provide the heat and aromatic contrast that complements the numbing sensation of Sichuan peppercorns.'
           ],
-          [
-            'Substitute',
+          ['Substitute',
             'Dried chili flakes can be used instead. Start with ½ teaspoon and adjust to taste, as the heat level varies between brands.'
           ],
-          [
-            'Midnight Fix', 'Remove the seeds for a milder result, or leave them in for extra heat. Briefly stir-fry the chilies with the aromatics to release their fragrance without burning them.'
+          ['Midnight Fix', 'Remove the seeds for a milder result, or leave them in for extra heat. Briefly stir-fry the chilies with the aromatics to release their fragrance without burning them.'
           ]
         ]
       },
@@ -2643,12 +2729,10 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
         tag: 'THE CRUNCHY FINISH',
         details: [
           ['Flavour', 'Toasty, earthy, rich, and naturally sweet.'],
-          [
-            'Best Choice',
+          ['Best Choice',
             'Use roasted peanuts, either salted or unsalted. Unsalted peanuts give you better control over the seasoning.'
           ],
-          [
-            'Why Here',
+          ['Why Here',
             'Peanuts are a traditional ingredient in Kung Pao Chicken, adding texture and a nutty contrast to the savoury sauce.'
           ],
           ['Substitute', 'Cashews can be used, but peanuts give the dish its more characteristic flavour.']
@@ -2767,12 +2851,13 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
     story: `It's the holiday season!
 
 Tembleque is one of Puerto Rico's beloved traditional holiday desserts, especially enjoyed during Christmas and New Year's celebrations. Puerto Rico is a vibrant island in the northeastern Caribbean, part of the Greater Antilles.
-
 The name "tembleque" comes from the Spanish verb "temblar," meaning "to tremble" or "to shake." Once chilled and unmolded, this coconut pudding gently wobbles when you move the plate. That's exactly what makes it so special!
-
 Interestingly, tembleque has a long history as a holiday treat. It was already mentioned in an 18th-century account of Puerto Rican Christmas celebrations, where it appeared among the foods served during festive visits between families.
 
-What I love about this dessert is how simple it is to make. Just mix the ingredients, cook until thickened, pour into molds, and let the refrigerator do the rest! Its creamy coconut flavour and delicate, jiggly texture make it a wonderful addition to any holiday table.
+When developing my version, one of the things I had to figure out was the amount of cornstarch. My first attempt used 5 tablespoons, which gave the pudding a fairly firm, chewy texture. I actually enjoyed it that way, but it wasn't quite what I had in mind. I wanted something a little softer, with a texture that would gently melt away in your mouth while still holding its shape when unmolded.
+So, I reduced the cornstarch to 4 tablespoons. And I'm happy with the result! The pudding is still firm enough to come out of its mould, but the texture is softer and silkier, letting the rich coconut flavour really shine. It's a small adjustment, but it makes a noticeable difference.
+
+This dessert is how simple it is to make. Just mix the ingredients, cook until thickened, pour into molds, and let the refrigerator do the rest! Its creamy coconut flavour and delicate, jiggly texture make it a wonderful addition to any holiday table.
 
 If you're planning a Christmas party but don't have much time to prepare an elaborate dessert, this easy make-ahead recipe is perfect. You can make it the day before and simply unmold and garnish it when you're ready to serve!`,
     ingredientFile: [
@@ -2781,12 +2866,10 @@ If you're planning a Christmas party but don't have much time to prepare an elab
         tag: 'THE CREAMY BASE',
         details: [
           ['Flavour', 'Rich, creamy, and naturally sweet with a distinctive coconut aroma.'],
-          [
-            'Best Choice',
+          ['Best Choice',
             'Use full-fat canned coconut milk for the richest flavour and creamiest texture. Shake the can well before measuring.'
           ],
-          [
-            'Why Here',
+          ['Why Here',
             'Coconut milk is the star of the dish, giving tembleque its signature tropical richness and velvety base.'
           ],
           ['Substitute', 'Light coconut milk can be used, but the pudding will be less rich and creamy.']
@@ -2798,8 +2881,7 @@ If you're planning a Christmas party but don't have much time to prepare an elab
         details: [
           ['Best Choice', 'Regular cornstarch is ideal for a smooth, delicate pudding.'],
           ['Why Here', 'Thickens the coconut milk and helps the pudding hold its shape when unmolded.'],
-          [
-            'Substitute',
+          ['Substitute',
             'Tapioca starch can be used in the same amount by weight. It creates a glossier, slightly more elastic and chewy texture.'
           ]
         ]
@@ -2810,12 +2892,10 @@ If you're planning a Christmas party but don't have much time to prepare an elab
         details: [
           ['Flavour', 'Warm, woody, and gently sweet.'],
           ['Best Choice', 'Use one whole cinnamon stick to slowly infuse the coconut milk.'],
-          [
-            'Why Here',
+          ['Why Here',
             'Adds a subtle cinnamon aroma that complements the coconut and gives the pudding a festive touch.'
           ],
-          [
-            'Substitute',
+          ['Substitute',
             'A small pinch of ground cinnamon can be used, although it may leave visible specks in the pudding.'
           ]
         ]
@@ -2826,8 +2906,7 @@ If you're planning a Christmas party but don't have much time to prepare an elab
         details: [
           ['Flavour', 'Warm, sweet, and slightly spicy.'],
           ['Best Choice', 'Finely ground cinnamon for an even dusting.'],
-          [
-            'Why Here',
+          ['Why Here',
             'A classic finishing touch that adds aroma and contrast to the white coconut pudding.'
           ],
           ['Substitute', 'Freshly grated cinnamon can also be used.']
@@ -3400,13 +3479,17 @@ I hope you'll enjoy this little twist as much as I do!`,
     recipeImage: 'images/recipes/pf-changs-chicken-lettuce-wraps/recipe.jpg',
     usCupFractions: true,
     stepQuantityConversion: true,
-    story: `One day, I was watching my favourite YouTuber's vlog visiting N.Y.C. During her trip, she visited P.F. Chang's several times. She shared their Chicken Lettuce Wraps with her friend the first time, and it was so good that the second time, she ordered it all for herself!
+    story: `One day, I was watching my favourite YouTuber's vlog about her trip to N.Y.C. During her stay, she visited P.F. Chang's several times. The first time, she ordered their famous Chicken Lettuce Wraps to share with her friend. Apparently, they were so good that when she went back again, she ordered a whole serving just for herself! That definitely caught my attention.
 
-It looked so delicious and I really wanted to try it, but there is no P.F. Chang's in Toronto. So I had to make it myself.
+The wraps looked so delicious, and I immediately wanted to try them. There was just one problem: there is no P.F. Chang's in Toronto. So, naturally, I decided to make my own version at home.
 
-I don't know if my recipe is an exact copycat of their Chicken Lettuce Wraps, but I really enjoyed my version. It is refreshing and light when wrapped in crisp romaine lettuce. Mushroom bouillon and chopped shiitake add deep umami flavour, while water chestnuts and romaine lettuce bring a great crunch and crispy texture.
+I can't say this recipe is an exact copycat of P.F. Chang's Chicken Lettuce Wraps, but I can tell you that I really enjoyed making and eating them. They're light, fresh, and full of flavour, especially when you spoon the warm chicken mixture into crisp, cool romaine lettuce leaves.
 
-Let me know how close I got if you have tried their authentic menu!`,
+What I particularly love about this recipe is the combination of textures and flavours. The chicken filling is savoury and packed with umami from mushroom bouillon and finely chopped shiitake mushrooms. Water chestnuts add little pops of crunch, which make every bite more interesting. Wrapped in fresh romaine lettuce, the whole thing feels surprisingly refreshing and not too heavy.
+
+I also love how easy they are to put together. You don't need anything fancy, and they're fun to eat, too. Just spoon the filling into a lettuce leaf, wrap it up, and take a bite!
+
+Now, I'm curious to know how close my version is to the original. If you've ever tried P.F. Chang's Chicken Lettuce Wraps, let me know what you think! I'd love to hear how they compare.`,
     ingredientFile: [
       {
         name: 'MUSHROOM BOUILLON CUBE',
@@ -3639,8 +3722,7 @@ Let me know how close I got if you have tried their authentic menu!`,
       FREEZER: 'Freeze cooked filling for up to 2 months. Thaw overnight in the refrigerator.',
       REHEAT: 'Reheat filling in a skillet over medium heat with a splash of water for 2–3 mins until hot.'
     },
-    tags: [
-      'Restaurant inspired',
+    tags: ['Restaurant inspired',
       'main dishes',
       'appetizers',
       'chicken',
@@ -3667,6 +3749,7 @@ Let me know how close I got if you have tried their authentic menu!`,
   {
     slug: 'japanese-tahini-chicken-salad-banbanji',
     title: 'Japanese Tahini Chicken Salad (Easy Banbanji)',
+    seoTitle: 'Tahini Chicken Salad (Easy Banbanji) Recipe',
     source: 'Memory',
     dish: 'Japanese-style Bang Bang Chicken (Banbanji) with Sesame Sauce / 棒棒鶏',
     cuisine: 'Japanese',
@@ -3676,7 +3759,7 @@ Let me know how close I got if you have tried their authentic menu!`,
     categories: ['Salads', 'Sides'],
     dateAdded: '2026-12-06',
     timeStamp: '9:32 PM',
-    description: 'Japanese-style Bang Bang Chicken (Banbanji) with tender chicken breast, crisp cucumber and creamy, nutty tahini sesame sauce. Inspired by a nostalgic Japanese convenience store favourite.',
+    description: 'Japanese-style Bang Bang Chicken (Banbanji) with tender chicken breast, crisp cucumber and creamy, nutty tahini sesame sauce.',
     heroImage: 'images/recipes/japanese-tahini-chicken-salad-banbanji/hero.jpg',
     recipeImage: 'images/recipes/japanese-tahini-chicken-salad-banbanji/recipe.jpg',
     usCupFractions: true,
@@ -3819,7 +3902,7 @@ So, this is my take on **Japanese-style Bang Bang Chicken (Banbanji)**, a light,
     ingredients: [
       { amount: 454, unit: 'g', imperialAmount: 1, imperialUnit: 'lb', item: 'Chicken Breast, poached' },
       { amount: 2, unit: 'L', imperialAmount: 8, imperialUnit: 'cup', item: 'Water' },
-      { amount: 10, unit: 'g', imperialAmount: 2, imperialUnit: 'tsp', item: 'Salt' },
+      { amount: 12, unit: 'g', imperialAmount: 2, imperialUnit: 'tsp', item: 'Salt' },
       { group: 'Banbanji Sauce' },
       { amount: 60, unit: 'g', imperialAmount: 1/4, imperialUnit: 'cup', item: 'Tahini' },
       { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Soy sauce' },
@@ -3921,8 +4004,7 @@ So, this is my take on **Japanese-style Bang Bang Chicken (Banbanji)**, a light,
       FREEZER: 'Cooked chicken and the sauce can be frozen separately for up to 2 months. Thaw overnight in the refrigerator before using.',
       REHEAT: 'This salad is best served cold or at room temperature. If you prefer warm chicken, gently reheat it with a little poaching liquid.'
     },
-    tags: [
-      'Japanese Banbanji',
+    tags: ['Japanese Banbanji',
       'Japanese Bang Bang Chicken',
       'sesame chicken salad',
       'tahini dressing',
@@ -4153,7 +4235,7 @@ Here's my advice: try this recipe if you want to eat the dressing, not the veget
     { amount: 15, unit: 'ml', imperialAmount: 1, imperialUnit: 'tbsp', item: 'Lemon juice' },
     { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Worcestershire sauce' },
     { amount: 5, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Dijon mustard' },
-    { amount: 2.5, unit: 'g', imperialAmount: 1/2, imperialUnit: 'tsp', item: 'Soy sauce' },
+    { amount: 2.5, unit: 'ml', imperialAmount: 1/2, imperialUnit: 'tsp', item: 'Soy sauce' },
     { amount: 1, unit: 'g', imperialAmount: 1/2, imperialUnit: 'tsp', item: 'Black pepper, to taste' }
   ],
 
@@ -4197,11 +4279,11 @@ Here's my advice: try this recipe if you want to eat the dressing, not the veget
       clock: '',
       paragraphs: [
         'Taste the dressing and adjust the seasoning to your liking.',
-        '**For a richer dressing:** Add 5g / 1 tbsp of the Parmesan.',
-        '**For more tang:** Add 5 ml / 1 tsp of the lemon juice.',
+        '**For a richer dressing:** Add {{fixed:5g}} / {{fixed:1 tbsp}} of the Parmesan.',
+        '**For more tang:** Add {{fixed:5 ml}} / {{fixed:1 tsp}} of the lemon juice.',
         '**For more umami:** Add a little more anchovy paste.',
-        '**For a thinner consistency:** Add water, 1 tsp at a time, until you reach your preferred texture.',
-        'Cover and refrigerate for 30 minutes to allow the flavours to come together.',
+        '**For a thinner consistency:** Add water, {{fixed:1 tsp}} at a time, until you reach your preferred texture.',
+        'Cover and refrigerate for 30 mins to allow the flavours to come together.',
         'Stir before serving.'
       ],
       stepImages: [
@@ -4224,8 +4306,7 @@ Here's my advice: try this recipe if you want to eat the dressing, not the veget
     'REHEAT': 'Not applicable. Serve chilled.'
   },
 
-  tags: [
-    'The Usuals',
+  tags: ['The Usuals',
     'Sauces & Dressings',
     'Caesar Dressing',
     'Homemade Dressing',
