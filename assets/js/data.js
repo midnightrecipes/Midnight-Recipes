@@ -87,15 +87,15 @@ The real secret here... Just use a dark chocolate that you’d happily eat strai
       {amount:38,unit:'g',imperialAmount:3,imperialUnit:'tbsp',item:'Granulated sugar'},
       {unit:'',item:'Cocoa powder, cacao nibs, or flaky sea salt, for finishing'}
     ],
-    stats:{prep:'15 mins',cook:'15 mins',chill:'4 hrs',total:'4 hrs 30 min',serves:'6-8',pan:'9 inch / 23 cm pie dish',quiet:'⭐⭐⭐☆☆'},
+    stats:{prep:'15 mins',cook:'15 mins',chill:'4 hrs',total:'4 hrs 30 min',serves:'6-8',pan:'9 inch/23 cm pie dish',quiet:'⭐⭐⭐☆☆'},
     steps:[
       {number:'01',title:'CRUSH IT DOWN',clock:'11:20 PM',paragraphs:[
-        'Preheat your oven to 175°C / 350°F.',
+        'Preheat your oven to 175°C/350°F.',
         'Crush {{qty:GRAHAM CRACKER CRUST::Graham crackers, finely crushed}} graham crackers finely.',
         '**Food Processor (Fastest):** Pulse for about 30 seconds.',
         '**Quiet Mode:** Seal in a zip-top bag and roll with a rolling pin—perfect for late-night baking.',
         'Add {{qty:GRAHAM CRACKER CRUST::Unsalted butter, melted}} melted butter to the crushed graham crackers and mix until the crumbs are evenly coated.',
-        'Press the crumb mixture firmly into a 9 inch / 23 cm pie dish using the flat bottom of a cup.',
+        'Press the crumb mixture firmly into a 9 inch/23 cm pie dish using the flat bottom of a cup.',
         'Bake for 8–10 mins. Let it cool.'
       ],stepNote:'**Midnight Shortcut:** Skip baking and freeze the crust while you make the filling.',stepImages:['images/recipes/chocolate-cream-comfort-pie/step-01-01.jpg','images/recipes/chocolate-cream-comfort-pie/step-01-02.jpg','images/recipes/chocolate-cream-comfort-pie/step-01-03.jpg'],
       stepImageAlts: [
@@ -213,7 +213,7 @@ Tonight, I’m taking that iconic flavour and making the ground pork the star, s
     tag:'THE FRESH FINISH',
     details:[
       ['Flavour','Garlic chives add a fresh, sharp, garlicky flavour, a little crunch, and a vivid green finish that lifts the rich pork mince.'],
-      ['When to Add','Cut the chives into 2 inch / 5 cm pieces and add them near the end. Toss for about 30–45 seconds—just long enough to soften them slightly while keeping their colour and fresh aroma.'],
+      ['When to Add','Cut the chives into 2 inch/5 cm pieces and add them near the end. Toss for about 30–45 seconds—just long enough to soften them slightly while keeping their colour and fresh aroma.'],
       ['Substitute','Green onions (scallions) are an easy substitute. They are milder and less garlicky.'],
     ]
   }
@@ -232,7 +232,7 @@ ingredients:[
       {amount:4,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Granulated sugar'},
       {amount:5,unit:'ml',imperialAmount:1,imperialUnit:'tsp',item:'Chicken bouillon powder'},
       {amount:180,unit:'ml',imperialAmount:0.75,imperialUnit:'cup',item:'Water'},
-      {amount:55,unit:'g',imperialAmount:1,imperialUnit:'small bunch',item:'Garlic chives or green onion, cut into 2 inch / 5 cm pieces'},
+      {amount:55,unit:'g',imperialAmount:1,imperialUnit:'small bunch',item:'Garlic chives or green onion, cut into 2 inch/5 cm pieces'},
       {amount:5,unit:'ml',imperialAmount:1,imperialUnit:'tsp',item:'Sesame oil, for finishing'},
       {group:'TO SERVE'},
       {unit:'',item:'Steamed rice'},
@@ -376,7 +376,7 @@ So, get comfortable, stretch out on the sofa, put on your favourite film, and ma
 ],
     ingredients:[
       {group:'APPLE MIXTURE'},
-      {amount:300,unit:'g',imperialAmount:1.5,imperialUnit:'cup',item:'Apples, peeled, cored, and cut into 1/2 inch / 1 cm cubes'},
+      {amount:300,unit:'g',imperialAmount:1.5,imperialUnit:'cup',item:'Apples, peeled, cored, and cut into 1/2 inch/1 cm cubes'},
       {amount:14,unit:'g',imperialAmount:1,imperialUnit:'tbsp',item:'Unsalted butter'},
       {amount:20,unit:'g',imperialAmount:1.5,imperialUnit:'tbsp',item:'Brown sugar'},
       {amount:15,unit:'ml',imperialAmount:1,imperialUnit:'tbsp',item:'Lemon juice'},
@@ -492,27 +492,27 @@ Tonight, I wanted to create something a little different from a standard pumpkin
         ['The Magic of Orange Peel', 'Steeping a strip of fresh orange peel introduces bright citrus oils to the dairy. It cuts through the heavy pumpkin and rich eggs, leaving a fresh, fragrant finish that defines Calabaza en Tacha. Just be careful not to over-steep, as it can turn bitter.']]
     }
   ],
-    stats:{prep:'25 mins',cook:'55–65 mins',chill:'4 hrs+',total:'5 hrs 20 mins+',serves:'6-8',pan:'9 inch / 23 cm pie dish',quiet:'⭐⭐⭐⭐☆'},
+    stats:{prep:'25 mins',cook:'55–65 mins',chill:'4 hrs+',total:'5 hrs 20 mins+',serves:'6-8',pan:'9 inch/23 cm pie dish',quiet:'⭐⭐⭐⭐☆'},
    ingredients:[
       {group:'PIE CRUST',usualSlug:'building-block-pie-crust',usualLabel:'Building Block Pie Crust'},
       {group:'CALABAZA FILLING'},
       {amount:400,unit:'g',imperialAmount:1.6,imperialUnit:'cup',item:'Pumpkin purée'}, {amount:2,unit:'large',imperialAmount:2,imperialUnit:'large',item:'Eggs'}, {amount:180,unit:'ml',imperialAmount:0.75,imperialUnit:'cup',item:'10% cream (Half & Half)'},
       {amount:55,unit:'g',imperialAmount:0.25,imperialUnit:'cup',item:'Dark brown sugar'}, {amount:10,unit:'ml',imperialAmount:2,imperialUnit:'tsp',item:'Molasses'}, {amount:15,unit:'ml',imperialAmount:1,imperialUnit:'tbsp',item:'Orange juice'}, {amount:1.5,unit:'g',imperialAmount:0.25,imperialUnit:'tsp',item:'Salt'},
       {group:'SPICE INFUSION'},
-      {amount:0.5,unit:'',imperialAmount:0.5,imperialUnit:'',item:'Cinnamon stick'}, {amount:2,unit:'',imperialAmount:2,imperialUnit:'',item:'Whole cloves'}, {amount:1,unit:'',imperialAmount:1,imperialUnit:'',item:'Star anise'}, {amount:1,unit:'strip',imperialAmount:1,imperialUnit:'strip',item:'Orange peel, 1 inch / 2-3 cm long'},
+      {amount:0.5,unit:'',imperialAmount:0.5,imperialUnit:'',item:'Cinnamon stick'}, {amount:2,unit:'',imperialAmount:2,imperialUnit:'',item:'Whole cloves'}, {amount:1,unit:'',imperialAmount:1,imperialUnit:'',item:'Star anise'}, {amount:1,unit:'strip',imperialAmount:1,imperialUnit:'strip',item:'Orange peel, 1 inch/2-3 cm long'},
       {group:'THE PILONCILLO SYRUP'},
-      {amount:38,unit:'g',imperialAmount:3,imperialUnit:'tbsp',item:'Dark brown sugar'}, {amount:5,unit:'ml',imperialAmount:1,imperialUnit:'tsp',item:'Molasses'}, {amount:30,unit:'ml',imperialAmount:2,imperialUnit:'tbsp',item:'Orange juice'}, {amount:15,unit:'ml',imperialAmount:1,imperialUnit:'tbsp',item:'Water'}, {amount:1,unit:'strip',imperialAmount:1,imperialUnit:'strip',item:'Orange peel, 1 inch / 2–3 cm long'}, {amount:1,unit:'pinch',imperialAmount:1,imperialUnit:'pinch',item:'Salt'}
+      {amount:38,unit:'g',imperialAmount:3,imperialUnit:'tbsp',item:'Dark brown sugar'}, {amount:5,unit:'ml',imperialAmount:1,imperialUnit:'tsp',item:'Molasses'}, {amount:30,unit:'ml',imperialAmount:2,imperialUnit:'tbsp',item:'Orange juice'}, {amount:15,unit:'ml',imperialAmount:1,imperialUnit:'tbsp',item:'Water'}, {amount:1,unit:'strip',imperialAmount:1,imperialUnit:'strip',item:'Orange peel, 1 inch/2–3 cm long'}, {amount:1,unit:'pinch',imperialAmount:1,imperialUnit:'pinch',item:'Salt'}
     ],
     steps:[
-      {number:'01',title:'MAKE THE CRUST',clock:'11:48 PM',paragraphs:['Preheat your oven to 175°C / 350°F.','Start with one of our usual recipes - Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).'],stepNote:'**Midnight Shortcut:** Use a good-quality store-bought pie crust. Tonight is about the filling.'},
+      {number:'01',title:'MAKE THE CRUST',clock:'11:48 PM',paragraphs:['Preheat your oven to 175°C/350°F.','Start with one of our usual recipes - Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE). Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 350°F/175°C for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, bake for 15 minutes without weights.)','Let cool slightly before adding the filling.'],stepNote:'**Midnight Shortcut:** Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.'},
       {number:'02',
-        stepImageAlts: ['Orange peel strip, star anise, cloves and a cinnamon stick laid out on a white surface', 'Cream with cloves, cinnamon stick and orange peel in a saucepan', 'Warm spiced cream infusion in a saucepan, ready to strain'],title:'INFUSE THE SPICES',clock:'12:05 AM',paragraphs:['Squeeze the orange juice and keep the orange peel strip aside for the spice infusion and syrup.','Pour {{qty:CALABAZA FILLING::10% Cream (Half & Half)}} 10% cream into a small saucepan.','Add {{qty:SPICE INFUSION::Cinnamon Stick}} cinnamon stick, {{qty:SPICE INFUSION::Whole Cloves}} whole cloves, {{qty:SPICE INFUSION::Star Anise}} star anise, and {{qty:SPICE INFUSION::Orange peel, 1 inch / 2-3 cm long}} of orange peel.','Warm gently over low heat for 10 mins. Do not let the 10% cream boil.','Turn off the heat and let the spices steep for another 10 mins.','Remove the cinnamon stick, cloves, star anise, and orange peel. Prolonged steeping can make the peel bitter.','While the infused 10% cream is still warm, whisk in {{qty:CALABAZA FILLING::Dark Brown Sugar}} dark brown sugar and {{qty:CALABAZA FILLING::Molasses}} molasses until completely dissolved.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-01.jpg','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-02.JPG','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-03.jpg']},
+        stepImageAlts: ['Orange peel strip, star anise, cloves and a cinnamon stick laid out on a white surface', 'Cream with cloves, cinnamon stick and orange peel in a saucepan', 'Warm spiced cream infusion in a saucepan, ready to strain'],title:'INFUSE THE SPICES',clock:'12:05 AM',paragraphs:['Squeeze the orange juice and keep the orange peel strip aside for the spice infusion and syrup.','Pour {{qty:CALABAZA FILLING::10% Cream (Half & Half)}} 10% cream into a small saucepan.','Add {{qty:SPICE INFUSION::Cinnamon Stick}} cinnamon stick, {{qty:SPICE INFUSION::Whole Cloves}} whole cloves, {{qty:SPICE INFUSION::Star Anise}} star anise, and {{qty:SPICE INFUSION::Orange peel, 1 inch/2-3 cm long}} of orange peel.','Warm gently over low heat for 10 mins. Do not let the 10% cream boil.','Turn off the heat and let the spices steep for another 10 mins.','Remove the cinnamon stick, cloves, star anise, and orange peel. Prolonged steeping can make the peel bitter.','While the infused 10% cream is still warm, whisk in {{qty:CALABAZA FILLING::Dark Brown Sugar}} dark brown sugar and {{qty:CALABAZA FILLING::Molasses}} molasses until completely dissolved.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-01.jpg','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-02.JPG','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-03.jpg']},
       {number:'03',
         stepImageAlts: ['Pumpkin purée and two egg yolks in a glass bowl before whisking', 'Pumpkin filling whisked smooth in a glass bowl'],title:'MAKE THE FILLING',clock:'12:18 AM',paragraphs:['In a large bowl, whisk together {{qty:CALABAZA FILLING::Pumpkin purée}} pumpkin purée, {{qty:CALABAZA FILLING::Eggs}} eggs, {{qty:CALABAZA FILLING::Orange Juice}} orange juice, and {{qty:CALABAZA FILLING::Salt}} salt.','Slowly pour in the warm spiced 10% cream mixture.','Whisk gently until everything is smooth and evenly combined.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-03-01.JPG','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-03-02.JPG']},
       {number:'04',
         stepImageAlts: ['Pumpkin filling poured into an unbaked pie crust'],title:'BAKE',clock:'12:22 AM',paragraphs:['Pour the pumpkin filling into the crust.','Bake for 40–50 mins.','The edges should be set while the center still has a slight wobble when the pie is gently shaken.','Remove from the oven.','Let the pie cool slightly until it is no longer hot, then refrigerate.','Don\'t worry if the center looks slightly soft when it first comes out. The custard will continue to set as it cools.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-04-01.JPG']},
       {number:'05',
-        stepImageAlts: ['Piloncillo-style syrup of dark sugar, molasses and orange peel in a saucepan'],title:'FAKE THE PILONCILLO SYRUP',clock:'12:45 AM',paragraphs:['Add {{qty:THE PILONCILLO SYRUP::Dark Brown Sugar}} dark brown sugar, {{qty:THE PILONCILLO SYRUP::Molasses}} molasses, {{qty:THE PILONCILLO SYRUP::Orange Juice}} orange juice, {{qty:THE PILONCILLO SYRUP::Water}} water, {{qty:THE PILONCILLO SYRUP::Orange peel, 1 inch / 2–3 cm long}} of orange peel, and {{qty:THE PILONCILLO SYRUP::Salt}} salt to a small saucepan.','Bring to a gentle simmer over medium-low heat.','Cook for 3–5 mins, stirring occasionally, until the sugar has dissolved and the syrup has thickened slightly.','Remove the orange peel. Let the syrup cool slightly.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-05-01.JPG']},
+        stepImageAlts: ['Piloncillo-style syrup of dark sugar, molasses and orange peel in a saucepan'],title:'FAKE THE PILONCILLO SYRUP',clock:'12:45 AM',paragraphs:['Add {{qty:THE PILONCILLO SYRUP::Dark Brown Sugar}} dark brown sugar, {{qty:THE PILONCILLO SYRUP::Molasses}} molasses, {{qty:THE PILONCILLO SYRUP::Orange Juice}} orange juice, {{qty:THE PILONCILLO SYRUP::Water}} water, {{qty:THE PILONCILLO SYRUP::Orange peel, 1 inch/2–3 cm long}} of orange peel, and {{qty:THE PILONCILLO SYRUP::Salt}} salt to a small saucepan.','Bring to a gentle simmer over medium-low heat.','Cook for 3–5 mins, stirring occasionally, until the sugar has dissolved and the syrup has thickened slightly.','Remove the orange peel. Let the syrup cool slightly.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-05-01.JPG']},
       {number:'06',
         stepImageAlts: ['Baked and chilled pumpkin pie glazed with a thin layer of dark syrup', 'Finished pie decorated with five pumpkin seeds around the edge'],title:'FINISH',clock:'NEXT DAY',paragraphs:['Once the pie is no longer hot, refrigerate for at least 4 hours, preferably overnight.','Before serving, spoon a thin layer of the piloncillo syrup over the surface. For the glossiest finish, warm the syrup slightly and drizzle it over the pie just before serving.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-06-01.jpg','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-06-02.jpg']}
     ],
@@ -582,7 +582,7 @@ ingredientFile:[
     ]
   }
 ],
-    stats:{prep:'20 mins',cook:'30 mins',chill:'3 hrs+',total:'3 hrs 50 mins+',serves:'6-8',pan:'9 inch / 23 cm pie dish',quiet:'⭐⭐⭐☆☆'}, showPan:true, showChill:true,
+    stats:{prep:'20 mins',cook:'30 mins',chill:'3 hrs+',total:'3 hrs 50 mins+',serves:'6-8',pan:'9 inch/23 cm pie dish',quiet:'⭐⭐⭐☆☆'}, showPan:true, showChill:true,
     ingredients:[
       {group:'CRUST'},
       {amount:200,unit:'g',imperialAmount:1.6,imperialUnit:'cup',item:'Plain biscuits, finely crushed'}, {amount:2,unit:'g',imperialAmount:0.5,imperialUnit:'tsp',item:'Ground cinnamon'}, {amount:1,unit:'g',imperialAmount:0.25,imperialUnit:'tsp',item:'Ground ginger'}, {amount:1,unit:'pinch',imperialAmount:1,imperialUnit:'pinch',item:'Ground nutmeg'}, {amount:1.5,unit:'g',imperialAmount:0.25,imperialUnit:'tsp',item:'Salt'}, {amount:80,unit:'g',imperialAmount:0.35,imperialUnit:'cup',item:'Unsalted butter, melted'},
@@ -594,7 +594,7 @@ ingredientFile:[
     steps:[
       {number:'01',
         stepImageAlts: ['Three very ripe, spotted bananas on a white surface', 'Mashed bananas in a nonstick skillet before cooking down', 'Mashed bananas cooked down into a darker, jammy paste, stirred with a wooden spoon'],title:'TURN IT UP & MAKE IT JAMMY',clock:'2:55 AM',paragraphs:[
-        'Preheat your oven to 175°C / 350°F.',
+        'Preheat your oven to 175°C/350°F.',
         'Cook {{qty:VERY ripe bananas, mashed}} very ripe mashed bananas in a nonstick skillet over medium-low heat for 8–12 mins, stirring often.',
         'Keep cooking until the moisture cooks off and the banana turns thick, glossy, and jammy.',
         'No sugar. No butter. Just banana. Set aside.'
@@ -605,7 +605,7 @@ ingredientFile:[
         '**Food Processor (Fastest):** Pulse for about 30 seconds.',
         '**Quiet Mode:** Seal in a zip-top bag and roll with a rolling pin—perfect for late-night baking.',
         'Mix with {{qty:Ground cinnamon}} cinnamon, {{qty:Ground ginger}} ginger, {{qty:Ground nutmeg}} nutmeg, {{qty:Salt}} salt, and {{qty:Unsalted butter, melted}} melted butter.',
-        'Press firmly into a 9 inch / 23 cm pie dish.',
+        'Press firmly into a 9 inch/23 cm pie dish.',
         'Bake for 8-10 mins , then let cool.'
       ],stepNote:'**Midnight Shortcut:** Skip the oven entirely! Just press the crust into the dish and freeze it while making the filling. It won\'t be quite as toasted, but it sets super fast.',stepImages:[]},
       {number:'03',
@@ -716,13 +716,13 @@ A slice of this pie is almost like enjoying that traditional ginger and sweet po
     steps:[
       {number:'01',
         stepImageAlts: ['One whole sweet potato on a dark baking tray before roasting', 'Roasted sweet potato with its skin peeled away on a dark tray'],title:'COOK THE SWEET POTATO',clock:'11:35 PM',paragraphs:[
-        'For the best flavour, roast whole sweet potatoes at 175°C / 350°F for 45–60 mins, until completely soft.',
+        'For the best flavour, roast whole sweet potatoes at 175°C/350°F for 45–60 mins, until completely soft.',
         'Midnight Shortcut — Microwave','Peel and cut the sweet potato into chunks. Place in a microwave-safe bowl with a small splash of water and cover.',
         'Midnight Shortcut — Boil','Peel and cut the sweet potato into chunks. Simmer in water for 15–20 mins, until fork-tender.'
       ],stepImages:[]},
       {number:'02',title:'MAKE THE CRUST',clock:'11:45 PM',paragraphs:[
-        'While the sweet potatoes are roasting… start making Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).',
-        'Midnight Shortcut','Use a good-quality store-bought pie crust. Tonight is about the filling.'
+        'While the sweet potatoes are roasting… start making Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE). Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 350°F/175°C for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, bake for 15 minutes without weights.)', 'Let cool slightly before adding the filling.',
+        'Midnight Shortcut','Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.'
       ],stepImages:[]},
       {number:'03',
         stepImageAlts: ['Mashed sweet potato in a glass bowl', 'Sweet potato, eggs, cream, grated ginger and spices in a glass bowl before whisking', 'Sweet potato filling whisked smooth in a glass bowl'],title:'BLEND THE FILLING',clock:'12:25 AM',paragraphs:[
@@ -734,7 +734,7 @@ A slice of this pie is almost like enjoying that traditional ginger and sweet po
       {number:'04',
         stepImageAlts: ['Sweet potato filling poured into an unbaked pie crust', 'Baked sweet potato pie with a set, slightly cracked surface'],title:'BAKE',clock:'12:30 AM',paragraphs:[
         'Pour the filling into the crust.',
-        'Bake at 175°C / 350°F for 40–50 mins.',
+        'Bake at 175°C/350°F for 40–50 mins.',
         'The edges should be set and the centre should still have a slight wobble.',
         'Remove from the oven and cool completely at room temperature.',
         'The filling will continue to set as it cools.'
@@ -792,7 +792,7 @@ Don\'t over-sweeten it. The sweet potato provides natural sweetness, while cryst
       {amount:6,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Salt'},
       {minAmount:80,maxAmount:100,unit:'ml',imperialMinAmount:5,imperialMaxAmount:7,imperialMinUnit:'tbsp',imperialMaxUnit:'tbsp',item:'Cold water'}
     ],
-    stats:{prep:'20 mins',cook:'20–45 mins depending on finish',total:'40–65 mins depending on finish',serves:'Enough for one 9 inch / 23 cm double-crust pie, or two single-crust pies.',pan:'9 inch / 23 cm pie dish',quiet:'⭐⭐⭐⭐☆'},
+    stats:{prep:'20 mins',cook:'20–45 mins depending on finish',total:'40–65 mins depending on finish',serves:'Enough for one 9 inch/23 cm double-crust pie, or two single-crust pies.',pan:'9 inch/23 cm pie dish',quiet:'⭐⭐⭐⭐☆'},
     steps:[
       {number:'01',
         stepImageAlts: ['Flour with cubes of cold butter in a glass bowl', 'Butter worked into the flour until it resembles coarse crumbs', 'Shaggy pie dough coming together in a glass bowl'],title:'MAKE THE DOUGH',clock:'',paragraphs:[
@@ -809,25 +809,24 @@ Don\'t over-sweeten it. The sweet potato provides natural sweetness, while cryst
       ]},
       {number:'',
         stepImageAlts: ['Unbaked pie crust fitted into a pie dish with a crimped edge', 'Strips of pie dough cut for a lattice top', 'Lattice pie crust woven over dark cherry filling', 'Lattice-topped cherry pie with small pieces of butter, ready to bake'],title:'OPTION A — NO PRE-BAKING',clock:'',paragraphs:[
-        '**For pies that bake with their filling**, such as Sweet Cherry Pie.',
+        '**For pies that bake with their filling**',
         'Add the filling to the unbaked crust and bake according to the individual pie recipe.',
         'For a double-crust pie, roll out the second portion, cover the filling, and gently press the top and bottom edges together to seal. Trim any excess dough, crimp the edges, and cut a few vents in the top crust to let steam escape.',
         'Follow the temperature and baking time specified in the individual pie recipe. Fruit pies often need a longer bake so the filling cooks through and the bottom crust has time to bake properly.'
       ]},
       {number:'',
         stepImageAlts: ['Unbaked pie crust pricked with a fork in a glass pie dish', 'Partially blind-baked pie crust, pale golden and set'],title:'OPTION B — PARTIAL BLIND-BAKE',clock:'',paragraphs:[
-        '**For pies that need a head start**, such as Classic Pumpkin Pie and Sweet Potato Ginger Pie.',
-        'Preheat your oven to 175°C / 350°F, unless the individual pie recipe specifies otherwise.',
-        'Line the chilled crust with parchment paper, pressing it gently into the base and sides. Fill with pie weights or dried beans, distributing them evenly to support the sides as well as the base.',
-        'Bake for about 15–20 mins, until the edges are set and the pastry no longer looks raw. Carefully remove the parchment and weights.',
-        'Prick the base several times with a fork, then return the crust to the oven for another 5-10 mins . The base should look dry and set, but it does not need to be fully browned.',
+        '**For pies that need a head start**',
+        'Preheat your oven to 175°C/350°F, unless the individual pie recipe specifies otherwise.',
+        'Prick the base several times with a fork.','Line the chilled crust with parchment paper, pressing it gently into the base and sides. Fill with pie weights or dried beans, distributing them evenly to support the sides as well as the base.',
+        'Bake for about 10 mins, until the edges are set and the pastry no longer looks raw. Carefully remove the parchment and weights. Return the crust to the oven for another 5 mins. The base should look dry and set, but it does not need to be fully browned.',
         'Let the crust cool slightly, then add the filling and continue baking according to the individual pie recipe.',
-        '**Midnight Compromise — No Pie Weights?:** Pricking the base with a fork before baking can help steam escape, but it is less reliable than weights for preventing the sides from shrinking or slumping. If you skip the weights, keep a close eye on the crust as it bakes.'
+        '**Midnight Compromise — No Pie Weights?:** Pricking the base with a fork before baking can help steam escape, but it is less reliable than weights for preventing the sides from shrinking or slumping. If you skip the weights, bake for 15 mins but keep a close eye on the crust as it bakes.'
       ]},
       {number:'',
         stepImageAlts: ['Unbaked pie crust pricked all over with a fork before blind-baking', 'Fully blind-baked pie crust, deep golden brown'],title:'OPTION C — FULL BLIND-BAKE',clock:'',paragraphs:[
-        '**For pies with cooked or no-bake fillings** that will not go back into the oven.',
-        'Preheat your oven to 175°C / 350°F, unless the filling recipe specifies otherwise.',
+        '**For pies with cooked or no-bake fillings**',
+        'Preheat your oven to 175°C/350°F, unless the filling recipe specifies otherwise.',
         'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake for about 15–20 mins, until the edges are set and the pastry no longer looks raw.',
         'Carefully remove the parchment and weights. Prick the base several times with a fork, then return the crust to the oven for another 15–25 mins, checking regularly, until the base is dry and the pastry is evenly golden.',
         'The total baking time will vary depending on your oven and pie dish, so look for the finished texture and colour rather than relying on the clock alone. Cool completely before adding the filling.'
@@ -934,16 +933,16 @@ It isn't a traditional Key Lime Pie, but it delivers all the creamy, tart, and s
       {amount:50,unit:'g',imperialAmount:0.25,imperialUnit:'cup',item:'Granulated sugar'},
       {amount:0.5,unit:'g',imperialAmount:0.125,imperialUnit:'tsp',item:'Cream of tartar'}
     ],
-    stats:{prep:'20 mins',cook:'30 mins',chill:'4 hrs+',total:'4 hrs 50 mins+',serves:'6-8',pan:'9 inch / 23 cm pie dish',quiet:'⭐☆☆☆☆'},
+    stats:{prep:'20 mins',cook:'30 mins',chill:'4 hrs+',total:'4 hrs 50 mins+',serves:'6-8',pan:'9 inch/23 cm pie dish',quiet:'⭐☆☆☆☆'},
     steps:[
       {number:'01',
         stepImageAlts: ['Graham crackers being crushed in a zip-top bag with a rolling pin', 'Graham cracker crumbs mixed with melted butter in a glass bowl', 'Graham cracker crumbs pressed into a pie dish to form the crust'],title:'CRUSH IT DOWN',clock:'11:20 PM',paragraphs:[
-        'Preheat your oven to 175°C / 350°F.',
+        'Preheat your oven to 175°C/350°F.',
         'Crush {{qty:GRAHAM CRACKER CRUST::Graham crackers, finely crushed}} graham crackers finely.',
         '**Food Processor (Fastest):** Pulse for about 30 seconds.',
         '**Quiet Mode:** Seal in a zip-top bag and roll with a rolling pin—perfect for late-night baking.',
         'Add {{qty:GRAHAM CRACKER CRUST::Unsalted butter, melted}} melted butter to the crushed graham crackers and mix until the crumbs are evenly coated.',
-        'Press the crumb mixture firmly into a 9 inch / 23 cm pie dish using the flat bottom of a cup.',
+        'Press the crumb mixture firmly into a 9 inch/23 cm pie dish using the flat bottom of a cup.',
         'Bake for 8-10 mins . Let it cool.'
       ],stepNote:'**Midnight Shortcut:** Skip baking and freeze the crust while you make the filling.',stepImages:['images/recipes/fun-key-lime-pie/step-01-01.jpg','images/recipes/fun-key-lime-pie/step-01-02.jpg','images/recipes/fun-key-lime-pie/step-01-03.jpg']},
       {number:'02',
@@ -956,7 +955,7 @@ It isn't a traditional Key Lime Pie, but it delivers all the creamy, tart, and s
       {number:'03',
         stepImageAlts: ['Pale lime filling poured into the graham cracker crust', 'Lime filling after a short bake, set at the edges with a slightly firmer surface'],title:'BAKE THE FILLING',clock:'11:40 PM',paragraphs:[
         'Pour the lime filling into the cooled graham cracker crust.',
-        'Bake at 175°C / 350°F for 10 mins.',
+        'Bake at 175°C/350°F for 10 mins.',
         'The edges should be beginning to set while the center still has a gentle jiggle.',
         'Remove the pie from the oven and let it rest for 5-10 mins  while preparing the meringue.'
       ],stepNote:'**Midnight Shortcut:** You can make the meringue before this step and bake the filling and meringue together for about 10 mins. Doing them separately is a little less risky and gives you more control.',stepImages:['images/recipes/fun-key-lime-pie/step-03-01.jpg','images/recipes/fun-key-lime-pie/step-03-02.jpg']},
@@ -975,7 +974,7 @@ It isn't a traditional Key Lime Pie, but it delivers all the creamy, tart, and s
       ],stepImages:['images/recipes/fun-key-lime-pie/step-05-01.jpg','images/recipes/fun-key-lime-pie/step-05-02.jpg']},
       {number:'06',
         stepImageAlts: ['Baked key lime pie with a lightly golden meringue topping'],title:'BROWN THE MERINGUE & CHILL',clock:'12:00 AM',paragraphs:[
-        'Return the pie to the 175°C / 350°F oven for 5-10 mins , until the peaks are lightly golden.',
+        'Return the pie to the 175°C/350°F oven for 5-10 mins , until the peaks are lightly golden.',
         'Watch closely near the end because the tips can brown quickly.',
         'Refrigerate for at least 4 hours before slicing.'
       ],stepImages:['images/recipes/fun-key-lime-pie/step-06-01.jpg']}
@@ -1526,7 +1525,7 @@ I may not know whether Midori would have chosen this one, but how about you? If 
       { amount: 10, unit: 'ml', imperialAmount: 2, imperialUnit: 'tsp', item: 'Lemon juice' },
       { amount: 2.5, unit: 'ml', imperialAmount: 0.5, imperialUnit: 'tsp', item: 'Vanilla extract' }
     ],
-    stats: { prep: '20 mins', cook: '45–50 mins', chill: '8 hrs+', total: '9 hrs 5 mins+', serves: '6-8', pan: '7 inch / 18 cm loaf pan', quiet: '⭐⭐⭐⭐⭐' },
+    stats: { prep: '20 mins', cook: '45–50 mins', chill: '8 hrs+', total: '9 hrs 5 mins+', serves: '6-8', pan: '7 inch/18 cm loaf pan', quiet: '⭐⭐⭐⭐⭐' },
     showPan: true,
     showChill: true,
     stepQuantityConversion: true,
@@ -1538,7 +1537,7 @@ I may not know whether Midori would have chosen this one, but how about you? If 
         clock: '10:10 PM',
         paragraphs: [
           'Bring {{qty:Cream cheese}} cream cheese, {{qty:Sour Cream}} sour cream, and {{qty:Eggs}} eggs close to room temperature.',
-          'Preheat your oven to 150°C / 300°F. Line a 7 inch / 18 cm loaf pan with parchment paper.',
+          'Preheat your oven to 150°C/300°F. Line a 7 inch/18 cm loaf pan with parchment paper.',
           'Beat the eggs in a separate bowl and set aside.'
         ],
         stepImages: []
@@ -1575,7 +1574,7 @@ I may not know whether Midori would have chosen this one, but how about you? If 
         clock: '10:30 PM',
         paragraphs: [
           'Place the loaf pan inside a larger, deep oven-safe tray. Carefully pour hot water into the outer tray to create a water bath.',
-          'Bake at 150°C / 300°F for approximately 45–50 mins, checking for doneness from around 45 mins. The edges should be set while the center still jiggles slightly when the pan is gently moved.',
+          'Bake at 150°C/300°F for approximately 45–50 mins, checking for doneness from around 45 mins. The edges should be set while the center still jiggles slightly when the pan is gently moved.',
           'While the cheesecake bakes, you can go take a shower. Let the oven do the work for a while.'
         ],
         stepImages: ['images/recipes/silky-cheesecake/step-04-01.jpg']
@@ -1695,17 +1694,16 @@ details: [
       { amount: 0.5, unit: 'g', imperialAmount: 0.125, imperialUnit: 'tsp', item: 'Ground cloves' },
       { amount: 1.5, unit: 'g', imperialAmount: 0.25, imperialUnit: 'tsp', item: 'Salt' }
     ],
-    stats: { prep: '20 mins', cook: '35–45 mins', chill: '2 hrs', total: '2 hrs 55 mins+', serves: '6-8', pan: '9 inch / 23 cm pie dish', quiet: '⭐⭐⭐⭐☆' },
+    stats: { prep: '20 mins', cook: '35–45 mins', chill: '2 hrs', total: '2 hrs 55 mins+', serves: '6-8', pan: '9 inch/23 cm pie dish', quiet: '⭐⭐⭐⭐☆' },
     steps: [
       {
         number: '01',
         title: 'MAKE THE CRUST',
         clock: '12:15 AM',
         paragraphs: [
-          'Preheat your oven to 175°C / 350°F.',
-          'Start with one of our usual recipes — Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).'
+          'Preheat your oven to 175°C/350°F.','Start with one of our usual recipes — Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE). Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 350°F/175°C for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, bake for 15 minutes without weights.)', 'Let cool slightly before adding the filling.',
         ],
-        stepNote: '**Midnight Shortcut:** Use a good-quality store-bought pie crust. Tonight is about the filling.',
+        stepNote: '**Midnight Shortcut:** Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.',
         stepImages: []
       },
       {
@@ -1725,7 +1723,7 @@ details: [
         clock: '12:50 AM',
         paragraphs: [
           'Pour the filling into the warm crust.',
-          'Bake at 175°C / 350°F for 35–40 mins, until the edges are set but the center still has a slight wobble.'
+          'Bake at 175°C/350°F for 35–40 mins, until the edges are set but the center still has a slight wobble.'
         ],
         stepImages: ['images/recipes/classic-pumpkin-pie/step-03-01.jpg']
       },
@@ -1748,7 +1746,7 @@ details: [
       'BEST EATEN': 'Tomorrow, after chilling thoroughly. The filling becomes smoother and more fully set after chilling.',
       'MAKE AHEAD': 'Yes. Ideal to bake the night before.',
       'STORAGE': 'Keep covered and refrigerated for up to 4 days.',
-      'REHEAT': 'Best chilled or at room temperature. For a warm slice, heat at 160°C / 325°F for 5-10 mins .',
+      'REHEAT': 'Best chilled or at room temperature. For a warm slice, heat at 160°C/325°F for 5-10 mins .',
       'FREEZER': 'Freeze tightly wrapped individual slices for up to 1 month.'
     },
     tags: ['Family & Tradition', 'Baking', 'Desserts', 'Canadian', 'American', 'Thanksgiving', 'Fall', 'Pumpkin', 'Pumpkin Pie', 'Pie', 'Cinnamon', 'Pumpkin Pie Spice', 'Make Ahead'],
@@ -1832,7 +1830,7 @@ ingredients: [
     {item: 'Peanuts, crushed, for garnish',}
   ],
   stats: {
-    prep:'15 mins',cook:'20 mins',total:'35 mins',serves:'4',pan:'8 inch / 20 cm frying pan',quiet:'⭐⭐⭐⭐⭐'
+    prep:'15 mins',cook:'20 mins',total:'35 mins',serves:'4',pan:'8 inch/20 cm frying pan',quiet:'⭐⭐⭐⭐⭐'
   },
 
   steps: [
@@ -1877,14 +1875,14 @@ ingredients: [
         'images/recipes/khai-yat-sai/step-03-01.jpg'
       ],
       paragraphs: [
-        'This recipe makes {{divide:Omelette::Large Eggs/2}} individual omelettes. Cook them one at a time, using 2 eggs for each omelette in an 8 inch / 20 cm frying pane.',
+        'This recipe makes {{divide:Omelette::Large Eggs/2}} individual omelettes. Cook them one at a time, using 2 eggs for each omelette in an 8 inch/20 cm frying pane.',
         'Beat {{qty:Omelette::Eggs}} eggs in a bowl. Add {{qty:Omelette::Water (optional)}} water if you prefer a slightly softer texture.',
-        'Lightly grease an 8 inch / 20 cm non-stick frying pan with oil. Heat over medium-low heat.',
+        'Lightly grease an 8 inch/20 cm non-stick frying pan with oil. Heat over medium-low heat.',
         'Pour in the eggs and gently swirl the pan to create a thin, even layer.',
         'Cook until the bottom is set and the surface is just beginning to set but still soft. Turn off the heat. Avoid browning the egg.',
         'Repeat with the remaining eggs to make the omelettes in the same way.',
         '**Easy Pan Guide˚‧︵‿☆**',
-'1 egg → 6 inch / 15–16 cm pan\n2 eggs → 8 inch / 20 cm pan\n3 eggs → 9 inch / 23 cm pan\n4 eggs → 9½ inch / 24 cm pan']
+'1 egg → 6 inch/15–16 cm pan\n2 eggs → 8 inch/20 cm pan\n3 eggs → 9 inch/23 cm pan\n4 eggs → 9½ inch/24 cm pan']
     },
     {
       number: 4,
@@ -1897,7 +1895,7 @@ ingredients: [
         'images/recipes/khai-yat-sai/step-04-03.jpg'
       ],
       paragraphs: [
-        'Divide the pork filling into {{divide:Omelette::Large Eggs/2}} equal portions. Place one portion in the centre of each omelette, leaving approximately 2 inches / 5 cm of space around the edges.',
+        'Divide the pork filling into {{divide:Omelette::Large Eggs/2}} equal portions. Place one portion in the centre of each omelette, leaving approximately 2 inches/5 cm of space around the edges.',
         'Fold the top and bottom edges towards the centre, then fold in the left and right sides to create a neat square parcel.'
       ]
     },
@@ -2150,7 +2148,7 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
       chill:'1 hr+',
       total:'2 hrs 20 mins+',
       serves:'8-16',
-      pan:'8 inch / 20 cm square baking pan',
+      pan:'8 inch/20 cm square baking pan',
       quiet:'⭐⭐⭐⭐☆'
     },
     steps:[
@@ -2159,7 +2157,7 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
         title:'GET STARTED',
         clock:'10:20 PM',
         paragraphs:[
-          'Preheat your oven to 350°F / 175°C. Line an 8 inch / 20 cm square baking pan with parchment paper.',
+          'Preheat your oven to 350°F / 175°C. Line an 8 inch/20 cm square baking pan with parchment paper.',
           'Peel and core {{qty:Apples, Peeled and Cored}} apples, then cut them into small 5–8 mm cubes.',
           'Finely chop {{qty:Pitted Dates, Chopped}} pitted dates.'
         ]
@@ -2857,7 +2855,7 @@ Interestingly, tembleque has a long history as a holiday treat. It was already m
 When developing my version, one of the things I had to figure out was the amount of cornstarch. My first attempt used 5 tablespoons, which gave the pudding a fairly firm, chewy texture. I actually enjoyed it that way, but it wasn't quite what I had in mind. I wanted something a little softer, with a texture that would gently melt away in your mouth while still holding its shape when unmolded.
 So, I reduced the cornstarch to 4 tablespoons. And I'm happy with the result! The pudding is still firm enough to come out of its mould, but the texture is softer and silkier, letting the rich coconut flavour really shine. It's a small adjustment, but it makes a noticeable difference.
 
-This dessert is how simple it is to make. Just mix the ingredients, cook until thickened, pour into molds, and let the refrigerator do the rest! Its creamy coconut flavour and delicate, jiggly texture make it a wonderful addition to any holiday table.
+This dessert is so simple to make. Just mix the ingredients, cook until thickened, pour into molds, and let the refrigerator do the rest! Its creamy coconut flavour and delicate, jiggly texture make it a wonderful addition to any holiday table.
 
 If you're planning a Christmas party but don't have much time to prepare an elaborate dessert, this easy make-ahead recipe is perfect. You can make it the day before and simply unmold and garnish it when you're ready to serve!`,
     ingredientFile: [
@@ -3105,7 +3103,7 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
         title: 'MAKE THE DOUGH',
         clock: '10:52 PM',
         paragraphs: [
-          'Preheat the oven to 175°C / 350°F.',
+          'Preheat the oven to 175°C/350°F.',
           'Combine {{qty:SWEET CRUST::All-purpose flour}} all-purpose flour, {{qty:SWEET CRUST::Icing sugar}} icing sugar, and {{qty:SWEET CRUST::Salt}} salt in a large bowl.',
           'Cut {{qty:SWEET CRUST::Unsalted butter, cold}}  cold butter into small cubes and work it into the flour mixture until it resembles coarse crumbs.',
           'Add {{qty:SWEET CRUST::Egg yolk}}  egg yolk and {{qty:SWEET CRUST::Cold water}} cold water. Mix until the dough starts to come together.',
@@ -3357,7 +3355,7 @@ I hope you'll enjoy this little twist as much as I do!`,
         title: 'TOAST THE PECANS',
         clock: '12:43 AM',
         paragraphs: [
-          'Preheat the oven to 175°C / 350°F.',
+          'Preheat the oven to 175°C/350°F.',
           'Spread {{qty:FILLING::Pecans, toasted, chopped}} (for the filling) + {{qty:TOPPING (optional)::Pecan halves, toasted}} (for the topping) pecans on a baking sheet and toast for 5-10 mins, until fragrant.',
           'Let cool completely. Roughly chop {{qty:FILLING::Pecans, toasted, chopped}} pecans and reserve the remaining {{qty:TOPPING (optional)::Pecan halves, toasted}} whole pecan halves for the topping.'
         ],
@@ -3368,9 +3366,10 @@ I hope you'll enjoy this little twist as much as I do!`,
         title: 'MAKE THE CRUST',
         clock: '12:45 AM',
         paragraphs: [
-          'While the pecans are roasting… start making Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).'
+          'While the pecans are roasting… start making Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE). Line the chilled pie crust with parchment paper and fill with pie weights or dried beans. Blind-bake for 15 mins, then remove the weights and bake for another 5-10 mins until the crust is lightly golden.',
+          'Let the crust cool completely before filling.'
         ],
-        stepNote: '**Midnight Shortcut:**  Use a good-quality store-bought pie crust. Tonight is about the filling.'
+        stepNote: '**Midnight Shortcut:**  Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.'
       },
       {
         number: '03',
@@ -3413,7 +3412,7 @@ I hope you'll enjoy this little twist as much as I do!`,
         paragraphs: [
           'Pour the filling into the blind-baked pie crust.',
           'Arrange the reserved pecan halves over the surface in a decorative pattern.',
-          'Bake at 175°C / 350°F for approximately 30–40 mins, until the edges are set and the centre still has a slight wobble.',
+          'Bake at 175°C/350°F for approximately 30–40 mins, until the edges are set and the centre still has a slight wobble.',
           'If the crust edges and the pecans on top brown too quickly, cover them loosely with foil.'
         ],
         stepImages: [
@@ -3456,7 +3455,7 @@ I hope you'll enjoy this little twist as much as I do!`,
       'MAKE AHEAD': 'Yes.',
       STORAGE: 'Cover and refrigerate for up to 4 days.',
       FREEZER: 'Freeze tightly wrapped slices for up to 2 months. Thaw overnight in the refrigerator.',
-      REHEAT: 'Warm individual slices in a 150°C / 300°F oven for about 8-10 mins .'
+      REHEAT: 'Warm individual slices in a 150°C/300°F oven for about 8-10 mins .'
     },
     tags:['Midnight Experiment', 'Family & Tradition', 'Baking', 'Desserts', 'American', 'Canadian', 'Pecan Pie', 'Maple Pecan Pie', 'No Corn Syrup', 'Corn Syrup Free', 'Brown Butter', 'Maple Syrup', 'Pecans', 'Thanksgiving', 'Christmas', 'Holiday Staples'],
     mainIngredients:['Pecans', 'Maple Syrup', 'Unsalted Butter', 'Light Brown Sugar', 'Eggs', 'Cornstarch'],
@@ -4090,7 +4089,7 @@ Here's my advice: try this recipe if you want to eat the dressing, not the veget
       ]
     },
     {
-      name: 'PARMESAN CHEESE, GRATED',
+      name: 'PARMESAN CHEESE',
       tag: 'THE SAVOURY POWERHOUSE',
       details: [
         [
