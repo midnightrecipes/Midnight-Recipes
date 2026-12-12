@@ -504,7 +504,7 @@ Tonight, I wanted to create something a little different from a standard pumpkin
       {amount:38,unit:'g',imperialAmount:3,imperialUnit:'tbsp',item:'Dark brown sugar'}, {amount:5,unit:'ml',imperialAmount:1,imperialUnit:'tsp',item:'Molasses'}, {amount:30,unit:'ml',imperialAmount:2,imperialUnit:'tbsp',item:'Orange juice'}, {amount:15,unit:'ml',imperialAmount:1,imperialUnit:'tbsp',item:'Water'}, {amount:1,unit:'strip',imperialAmount:1,imperialUnit:'strip',item:'Orange peel, 1 inch/2–3 cm long'}, {amount:1,unit:'pinch',imperialAmount:1,imperialUnit:'pinch',item:'Salt'}
     ],
     steps:[
-      {number:'01',title:'MAKE THE CRUST',clock:'11:48 PM',paragraphs:['Preheat your oven to 175°C/350°F.','Start with one of our usual recipes - Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE). Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 350°F/175°C for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, bake for 15 minutes without weights.)','Let cool slightly before adding the filling.'],stepNote:'**Midnight Shortcut:** Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.'},
+      {number:'01',title:'MAKE THE CRUST',clock:'11:48 PM',paragraphs:['Preheat your oven to 175°C/350°F.','Start with one of our usual recipes - Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).', 'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 350°F/175°C for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, bake for 15 minutes without weights.)','Let cool slightly before adding the filling.'],stepNote:'**Midnight Shortcut:** Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.'},
       {number:'02',
         stepImageAlts: ['Orange peel strip, star anise, cloves and a cinnamon stick laid out on a white surface', 'Cream with cloves, cinnamon stick and orange peel in a saucepan', 'Warm spiced cream infusion in a saucepan, ready to strain'],title:'INFUSE THE SPICES',clock:'12:05 AM',paragraphs:['Squeeze the orange juice and keep the orange peel strip aside for the spice infusion and syrup.','Pour {{qty:CALABAZA FILLING::10% Cream (Half & Half)}} 10% cream into a small saucepan.','Add {{qty:SPICE INFUSION::Cinnamon Stick}} cinnamon stick, {{qty:SPICE INFUSION::Whole Cloves}} whole cloves, {{qty:SPICE INFUSION::Star Anise}} star anise, and {{qty:SPICE INFUSION::Orange peel, 1 inch/2-3 cm long}} of orange peel.','Warm gently over low heat for 10 mins. Do not let the 10% cream boil.','Turn off the heat and let the spices steep for another 10 mins.','Remove the cinnamon stick, cloves, star anise, and orange peel. Prolonged steeping can make the peel bitter.','While the infused 10% cream is still warm, whisk in {{qty:CALABAZA FILLING::Dark Brown Sugar}} dark brown sugar and {{qty:CALABAZA FILLING::Molasses}} molasses until completely dissolved.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-01.jpg','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-02.JPG','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-03.jpg']},
       {number:'03',
@@ -721,7 +721,7 @@ A slice of this pie is almost like enjoying that traditional ginger and sweet po
         'Midnight Shortcut — Boil','Peel and cut the sweet potato into chunks. Simmer in water for 15–20 mins, until fork-tender.'
       ],stepImages:[]},
       {number:'02',title:'MAKE THE CRUST',clock:'11:45 PM',paragraphs:[
-        'While the sweet potatoes are roasting… start making Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE). Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 350°F/175°C for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, bake for 15 minutes without weights.)', 'Let cool slightly before adding the filling.',
+        'While the sweet potatoes are roasting… start making Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).', 'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 350°F/175°C for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, bake for 15 minutes without weights.)', 'Let cool slightly before adding the filling.',
         'Midnight Shortcut','Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.'
       ],stepImages:[]},
       {number:'03',
@@ -1701,7 +1701,7 @@ details: [
         title: 'MAKE THE CRUST',
         clock: '12:15 AM',
         paragraphs: [
-          'Preheat your oven to 175°C/350°F.','Start with one of our usual recipes — Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE). Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 350°F/175°C for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, bake for 15 minutes without weights.)', 'Let cool slightly before adding the filling.',
+          'Preheat your oven to 175°C/350°F.','Start with one of our usual recipes — Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).', 'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 350°F/175°C for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, bake for 15 minutes without weights.)', 'Let cool slightly before adding the filling.',
         ],
         stepNote: '**Midnight Shortcut:** Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.',
         stepImages: []
@@ -2556,7 +2556,7 @@ If you've never tried farmer's cheese pancakes before, this is a great place to 
           'Break up {{qty:Pressed cottage cheese (Twarog/Tvorog)}} cheese gently with a fork,  leaving some small curds for texture. You do not need to make it completely smooth. Add {{qty:Eggs}} eggs, {{qty:Granulated sugar}} sugar, {{qty:Salt}} salt, and {{qty:Vanilla extract}} vanilla extract. Mix gently until everything is evenly combined. The mixture should look moist and slightly textured.',
           'Add {{qty:All-purpose flour}} flour and mix just until incorporated. Avoid overmixing.'
         ],
-        stepNote: '**★Important★** The batter will be soft and slightly sticky. This is intentional! Resist the temptation to add lots of extra flour at this stage.',
+        stepNote: '★ The batter will be soft and slightly sticky. This is intentional! Resist the temptation to add lots of extra flour at this stage.',
         stepImages: [
           'images/recipes/syrniki-farmers-cheese-pancakes/step-01-01.jpg',
           'images/recipes/syrniki-farmers-cheese-pancakes/step-01-02.jpg',
@@ -3366,7 +3366,7 @@ I hope you'll enjoy this little twist as much as I do!`,
         title: 'MAKE THE CRUST',
         clock: '12:45 AM',
         paragraphs: [
-          'While the pecans are roasting… start making Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE). Line the chilled pie crust with parchment paper and fill with pie weights or dried beans. Blind-bake for 15 mins, then remove the weights and bake for another 5-10 mins until the crust is lightly golden.',
+          'While the pecans are roasting… start making Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).','Line the chilled pie crust with parchment paper and fill with pie weights or dried beans. Blind-bake for 10 mins, then remove the weights and bake for another 5 mins until the crust is lightly golden.','(Alternatively, bake for 15 minutes without weights.)',
           'Let the crust cool completely before filling.'
         ],
         stepNote: '**Midnight Shortcut:**  Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.'
@@ -3381,7 +3381,7 @@ I hope you'll enjoy this little twist as much as I do!`,
           'Melt, stirring occasionally, until the butter foams and the milk solids turn golden brown. It should smell nutty and toasted.',
           'Immediately remove from the heat and let cool.'
         ],
-        stepNote: 'Watch carefully once the butter begins to brown, as the milk solids can burn quickly.',
+        stepNote: '★ Watch carefully once the butter begins to brown, as the milk solids can burn quickly.',
         stepImages: [
           'images/recipes/brown-butter-maple-pecan-pie/step-03-01.jpg',
           'images/recipes/brown-butter-maple-pecan-pie/step-03-02.jpg'
@@ -3395,7 +3395,7 @@ I hope you'll enjoy this little twist as much as I do!`,
         paragraphs: [
           'In a large mixing bowl, whisk {{qty:FILLING::Eggs}} eggs, and then add {{qty:FILLING::Light brown sugar}} brown sugar and {{qty:FILLING::Cornstarch}} cornstarch. Whisk gently until evenly combined and no dry pockets remain.',
           'Gradually whisk in {{qty:FILLING::Maple syrup}} maple syrup, followed by cooled brown butter. Add {{qty:FILLING::Vanilla extract}} vanilla extract and {{qty:FILLING::Salt}} salt, mixing gently until smooth.',
-          'Stir in the chopped pecans with a spatula until evenly distributed.'
+          'Stir in {{qty:FILLING::Pecans, toasted, chopped}} chopped pecans with a spatula until evenly distributed.'
         ],
         stepImages: [
           'images/recipes/brown-butter-maple-pecan-pie/step-04-01.jpg',
@@ -3931,7 +3931,7 @@ So, this is my take on **Japanese-style Bang Bang Chicken (Banbanji)**, a light,
           'Check that the thickest part of the chicken reaches an internal temperature of 74°C / 165°F. If it hasn\'t, continue cooking until it reaches that temperature.',
           'Let the chicken cool in the poaching liquid to help keep it moist. Reserve some of the liquid for the sesame sauce.'
         ],
-        stepNote: '**★Important★:** The chicken should be fully submerged in the water!',
+        stepNote: '★ The chicken should be fully submerged in the water!',
         stepImages: [
           'images/recipes/japanese-tahini-chicken-salad-banbanji/step-01-01.jpg',
           'images/recipes/japanese-tahini-chicken-salad-banbanji/step-01-02.jpg'
@@ -4372,6 +4372,7 @@ window.MIDNIGHT_INGREDIENT_RULES = {
     'egg': 'Egg',
     'egg yolks': 'Egg',
     'egg yolk': 'Egg',
+    'light soy sauce': 'Soy Sauce',
     'tvorog': 'Cottage Cheese',
     'twarog': 'Cottage Cheese',
     'pressed cottage cheese': 'Cottage Cheese',
@@ -4385,6 +4386,7 @@ window.MIDNIGHT_INGREDIENT_RULES = {
     'sweet potatoes': 'Sweet Potato',
     'sweet potato': 'Sweet Potato',
     'tomatoes': 'Tomato',
+    'crushed tomatoes': 'Tomato',
     'oranges': 'Orange',
     'cucumbers': 'Cucumber',
     'chicken breast': 'Chicken Breast',
@@ -4402,6 +4404,6 @@ window.MIDNIGHT_INGREDIENT_RULES = {
     'pitted dates': 'Dates',
     'date': 'Dates',
     'dates': 'Dates',
-    'anchovy Paste': 'Anchovy'    
+    'anchovy paste': 'Anchovy'    
   }
 };
