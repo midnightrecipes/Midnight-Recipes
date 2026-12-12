@@ -730,7 +730,7 @@ A slice of this pie is almost like enjoying that traditional ginger and sweet po
         'Finely grate {{qty:Fresh Ginger, Finely Grated}} ginger.',
         'Combine {{qty:Sweet Potato, Cooked, Mashed}} sweet potato, {{qty:10% Cream (Half & Half)}} 10% cream, {{qty:FILLING::Granulated Sugar}} Granulated Sugar, {{qty:eggs}} eggs, {{qty:Fresh Ginger, Finely Grated}} fresh ginger, {{qty:Ground Cinnamon}} ground cinnamon, and {{qty:Salt}} salt.',
         'Blend until completely smooth.',
-        '**Food Processor (Fastest):** Blend the sweet potato and all remaining filling ingredients and blend briefly until silky.',
+        '**Food Processor (Fastest):** Blend the sweet potato and all remaining filling ingredients and blend briefly until silky.']},
       {number:'04',
         stepImageAlts: ['Sweet potato filling poured into an unbaked pie crust', 'Baked sweet potato pie with a set, slightly cracked surface'],title:'BAKE',clock:'12:30 AM',paragraphs:[
         'Pour the filling into the crust.',
@@ -4322,8 +4322,7 @@ Here's my advice: try this recipe if you want to eat the dressing, not the veget
     'Parmesan Cheese',
     'Anchovy Paste'
   ]
-}
-
+},
 ];
 
 window.MIDNIGHT_SOURCES = ['Restaurant','Grocery Store Find','Movie & TV','Book','Family & Tradition','Memory','Internet Find','Midnight Experiment'];
@@ -4354,7 +4353,7 @@ window.MIDNIGHT_USUALS_CATEGORIES = ['SAUCES & DRESSINGS','BASES & CRUSTS','SWEE
    a food that always comes in numbers is plural (Peanuts, Mushrooms, Kidney Beans). */
 window.MIDNIGHT_INGREDIENT_RULES = {
   hide: ['sugar','sesame seeds','water', 'salt', 'black pepper','Cornstarch','flour'],
-  strip: ['shreded','unsalted', 'salted', 'cold', 'fresh', 'unsweetened', 'sweetened', 'all-purpose', 'all purpose'],
+  strip: ['shredded','unsalted', 'salted', 'cold', 'fresh', 'unsweetened', 'sweetened', 'all-purpose', 'all purpose'],
   alias: {
     'red chilies': 'Red Chili',
     'red chili': 'Red Chili',
@@ -4404,6 +4403,6 @@ window.MIDNIGHT_INGREDIENT_RULES = {
     'pitted dates': 'Dates',
     'date': 'Dates',
     'dates': 'Dates',
-    'Anchovy Paste': 'Anchovy'    
+    'anchovy Paste': 'Anchovy'    
   }
 };
