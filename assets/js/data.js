@@ -4380,7 +4380,7 @@ This pie is made from what you have☆彡`,
           ],
           [
             'SUBSTITUTE',
-            'Use the sweetener you already have at home and make this pie your own!\n★Brown sugar: Adds a mild molasses flavour and may create a deeper colour and slightly different texture.\n★Honey: Adds floral notes and a distinct sweetness. Since honey is liquid, it can affect the filling\'s moisture and texture.\n★Maple syrup: Adds a warm maple flavour. Like honey, it adds liquid, so the filling may need adjustments to maintain its consistency. Granulated sugar is the most straightforward choice for this recipe, but don\'t be afraid to experiment with your favourite sweetener. The flavour and texture may vary.'
+            'Use the sweetener you already have at home and make this pie your own!\n★Brown sugar: Adds a mild molasses flavour and may create a deeper colour and slightly different texture.\n★Honey: Adds floral notes and a distinct sweetness. Since honey is liquid, it can affect the filling\'s moisture and texture.\n★Maple syrup: Adds a warm maple flavour. Like honey, it adds liquid, so the filling may need adjustments to maintain its consistency.\nGranulated sugar is the most straightforward choice for this recipe, but don\'t be afraid to experiment with your favourite sweetener. The flavour and texture may vary.'
           ]
         ]
       },
