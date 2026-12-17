@@ -4496,13 +4496,19 @@ This pie is made from what you have☆彡`,
         title: 'MIX THE FILLING',
         clock: '10:43 PM',
         paragraphs: [
-          'Melt the butter and let it cool completely to room temperature. Do not add it while hot.',
-          'In a mixing bowl, combine the sugar, all-purpose flour, and salt.',
+          'Melt {{qty:CHESS FILLING::Unsalted butter, melted and COOLED}} butter and let it cool completely to room temperature.',
+
+          'In a mixing bowl, combine {{qty:CHESS FILLING::Granulated sugar}} sugar, {{qty:CHESS FILLING::All-purpose flour}} all-purpose flour, and {{qty:CHESS FILLING::Salt}} salt.',
           'Whisk until evenly distributed and no flour lumps remain.',
-          'Gradually incorporate the eggs into the dry ingredients, mixing until smooth.',
-          'Slowly add the cooled melted butter to the egg mixture, stirring gently until incorporated.',
-          'Add the milk in several additions, mixing gently between each addition.',
-          'Stir in the vinegar and vanilla extract.',
+
+          'Gradually incorporate {{qty:CHESS FILLING::Eggs}} eggs into the dry ingredients, mixing until smooth.',
+
+          'Slowly add {{qty:CHESS FILLING::Unsalted butter, melted and COOLED}} cooled melted butter to the egg mixture, stirring gently until incorporated.',
+
+          'Add {{qty:CHESS FILLING::Milk}} milk in several additions, mixing gently between each addition.',
+
+          'Stir in {{qty:CHESS FILLING::White vinegar}} vinegar and {{qty:CHESS FILLING::Vanilla extract}} vanilla extract.',
+
           'Let it stand briefly and remove any visible surface bubbles.'
         ],
         stepImages: [
