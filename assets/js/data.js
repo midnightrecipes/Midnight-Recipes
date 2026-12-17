@@ -504,7 +504,11 @@ Tonight, I wanted to create something a little different from a standard pumpkin
       {amount:38,unit:'g',imperialAmount:3,imperialUnit:'tbsp',item:'Dark brown sugar'}, {amount:5,unit:'ml',imperialAmount:1,imperialUnit:'tsp',item:'Molasses'}, {amount:30,unit:'ml',imperialAmount:2,imperialUnit:'tbsp',item:'Orange juice'}, {amount:15,unit:'ml',imperialAmount:1,imperialUnit:'tbsp',item:'Water'}, {amount:1,unit:'strip',imperialAmount:1,imperialUnit:'strip',item:'Orange peel, 1 inch/2–3 cm long'}, {amount:1,unit:'pinch',imperialAmount:1,imperialUnit:'pinch',item:'Salt'}
     ],
     steps:[
-      {number:'01',title:'MAKE THE CRUST',clock:'11:48 PM',paragraphs:['Preheat your oven to 175°C/350°F.','Start with one of our usual recipes - Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).', 'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 350°F/175°C for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, bake for 15 minutes without weights.)','Let cool slightly before adding the filling.'],stepNote:'**Midnight Shortcut:** Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.'},
+      {number:'01',
+      stepImageAlts: ['Unbaked pie crust pricked with a fork in a glass pie dish', 'Partially blind-baked pie crust, pale golden and set'],
+      title:'MAKE THE CRUST',clock:'11:48 PM',paragraphs:['Preheat your oven to 175°C/350°F.','Start with one of our usual recipes - Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).', 'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 350°F/175°C for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, prick the base with a fork and bake for 15 minutes without weights.)','Let cool slightly before adding the filling.'],stepNote:'**Midnight Shortcut:** Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.',
+      stepImages:['images/recipes/building-pie-crust/step-04-01.jpg','images/recipes/building-pie-crust/step-04-02.jpg']
+      },
       {number:'02',
         stepImageAlts: ['Orange peel strip, star anise, cloves and a cinnamon stick laid out on a white surface', 'Cream with cloves, cinnamon stick and orange peel in a saucepan', 'Warm spiced cream infusion in a saucepan, ready to strain'],title:'INFUSE THE SPICES',clock:'12:05 AM',paragraphs:['Squeeze the orange juice and keep the orange peel strip aside for the spice infusion and syrup.','Pour {{qty:CALABAZA FILLING::10% Cream (Half & Half)}} 10% cream into a small saucepan.','Add {{qty:SPICE INFUSION::Cinnamon Stick}} cinnamon stick, {{qty:SPICE INFUSION::Whole Cloves}} whole cloves, {{qty:SPICE INFUSION::Star Anise}} star anise, and {{qty:SPICE INFUSION::Orange peel, 1 inch/2-3 cm long}} of orange peel.','Warm gently over low heat for 10 mins. Do not let the 10% cream boil.','Turn off the heat and let the spices steep for another 10 mins.','Remove the cinnamon stick, cloves, star anise, and orange peel. Prolonged steeping can make the peel bitter.','While the infused 10% cream is still warm, whisk in {{qty:CALABAZA FILLING::Dark Brown Sugar}} dark brown sugar and {{qty:CALABAZA FILLING::Molasses}} molasses until completely dissolved.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-01.jpg','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-02.JPG','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-03.jpg']},
       {number:'03',
@@ -720,10 +724,11 @@ A slice of this pie is almost like enjoying that traditional ginger and sweet po
         'Midnight Shortcut — Microwave','Peel and cut the sweet potato into chunks. Place in a microwave-safe bowl with a small splash of water and cover.',
         'Midnight Shortcut — Boil','Peel and cut the sweet potato into chunks. Simmer in water for 15–20 mins, until fork-tender.'
       ],stepImages:[]},
-      {number:'02',title:'MAKE THE CRUST',clock:'11:45 PM',paragraphs:[
-        'While the sweet potatoes are roasting… start making Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).', 'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 350°F/175°C for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, bake for 15 minutes without weights.)', 'Let cool slightly before adding the filling.',
+      {number:'02',
+        stepImageAlts: ['Unbaked pie crust pricked with a fork in a glass pie dish', 'Partially blind-baked pie crust, pale golden and set'],title:'MAKE THE CRUST',clock:'11:45 PM',paragraphs:[
+        'While the sweet potatoes are roasting… start making Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).', 'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 350°F/175°C for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, prick the base with a fork and bake for 15 minutes without weights.)', 'Let cool slightly before adding the filling.',
         'Midnight Shortcut','Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.'
-      ],stepImages:[]},
+      ],stepImages:['images/recipes/building-block-pie-crust/step-04-01.jpg','images/recipes/building-block-pie-crust/step-04-02.jpg']},
       {number:'03',
         stepImageAlts: ['Mashed sweet potato in a glass bowl', 'Sweet potato, eggs, cream, grated ginger and spices in a glass bowl before whisking', 'Sweet potato filling whisked smooth in a glass bowl'],title:'BLEND THE FILLING',clock:'12:25 AM',paragraphs:[
         'Once the sweet potato is cooked and cool enough to handle, measure {{qty:Sweet Potato, Cooked, Mashed}} and mash it thoroughly.',
@@ -1698,13 +1703,13 @@ details: [
     steps: [
       {
         number: '01',
-        title: 'MAKE THE CRUST',
-        clock: '12:15 AM',
+        stepImageAlts: ['Unbaked pie crust pricked with a fork in a glass pie dish', 'Partially blind-baked pie crust, pale golden and set'],
+        title: 'MAKE THE CRUST',clock: '12:15 AM',
         paragraphs: [
-          'Preheat your oven to 175°C/350°F.','Start with one of our usual recipes — Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).', 'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 350°F/175°C for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, bake for 15 minutes without weights.)', 'Let cool slightly before adding the filling.',
+          'Preheat your oven to 175°C/350°F.','Start with one of our usual recipes — Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).', 'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 350°F/175°C for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, prick the base with a fork and bake for 15 minutes without weights.)', 'Let cool slightly before adding the filling.',
         ],
         stepNote: '**Midnight Shortcut:** Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.',
-        stepImages: []
+        stepImages:['images/recipes/building-pie-crust/step-04-01.jpg','images/recipes/building-pie-crust/step-04-02.jpg']
       },
       {
         number: '02',
@@ -3363,14 +3368,15 @@ I hope you'll enjoy this little twist as much as I do!`,
       },
       {
         number: '02',
-        title: 'MAKE THE CRUST',
+        stepImageAlts: ['Unbaked pie crust pricked with a fork in a glass pie dish', 'Partially blind-baked pie crust, pale golden and set'],title: 'MAKE THE CRUST',
         clock: '12:45 AM',
         paragraphs: [
-          'While the pecans are roasting… start making Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).','Line the chilled pie crust with parchment paper and fill with pie weights or dried beans. Blind-bake for 10 mins, then remove the weights and bake for another 5 mins until the crust is lightly golden.','(Alternatively, bake for 15 minutes without weights.)',
+          'While the pecans are roasting… start making Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).','Line the chilled pie crust with parchment paper and fill with pie weights or dried beans. Blind-bake for 10 mins, then remove the weights and bake for another 5 mins until the crust is lightly golden.','(Alternatively, prick the base with a fork and bake for 15 minutes without weights.)',
           'Let the crust cool completely before filling.'
         ],
-        stepNote: '**Midnight Shortcut:**  Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.'
-      },
+        
+        stepNote: '**Midnight Shortcut:** Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.',
+        stepImages:['images/recipes/building-block-pie-crust/step-04-01.jpg','images/recipes/building-block-pie-crust/step-04-02.jpg']},
       {
         number: '03',
         stepImageAlts: ['A block of butter melting in a small saucepan', 'Butter browned to a deep golden color with toasted milk solids in the saucepan'],
@@ -4472,6 +4478,7 @@ This pie is made from what you have☆彡`,
     steps: [
       {
         number: '01',
+        stepImageAlts: ['Pie dough rolled out flat with a wooden rolling pin','Unbaked pie crust pricked with a fork in a glass pie dish', 'Unbaked pie crust fitted into a pie dish with a crimped edge'],
         title: 'MAKE THE CRUST',
         clock: '10:28 PM',
         paragraphs: [
@@ -4481,7 +4488,8 @@ This pie is made from what you have☆彡`,
           'Trim and shape the edges as desired.',
           'Refrigerate the prepared crust.'
         ],
-        stepNote: 'Midnight Shortcut: Use a good-quality store-bought pie crust. Tonight is about the filling.'
+        stepNote: 'Midnight Shortcut: Use a good-quality store-bought pie crust. Tonight is about the filling.',
+        stepImages: ['images/recipes/building-block-pie-crust/step-02-04.jpg', 'images/recipes/building-block-pie-crust/step-03-01.jpg']
       },
       {
         number: '02',
