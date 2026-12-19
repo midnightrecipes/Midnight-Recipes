@@ -707,7 +707,7 @@ What if we just stopped treating the banana like an afterthought and made the ba
           'Add {{qty:FILLING::Egg yolks}} egg yolks and whisk until smooth and completely lump-free.',
           'Meanwhile, heat {{qty:FILLING::Whole milk}} milk in a saucepan over medium heat until steaming, with small bubbles forming around the edges. Do not boil.'
         ],
-        stepImages: ['images\recipes\melktert\step-03-01.jpg', 'images\recipes\melktert\step-03-02.jpg', 'images\recipes\melktert\step-03-03.jpg', 'images\recipes\apple-creme-brulee\step-02-02.JPG']
+        stepImages: ['images\recipes\banana-banana-cream-pie\step-04-01.jpg', 'images\recipes\banana-banana-cream-pie\step-04-02.jpg', 'images\recipes\banana-banana-cream-pie\step-04-03.jpg', 'images\recipes\banana-banana-cream-pie\step-04-04.jpg']
       },
       {
         number: '05',
@@ -724,7 +724,7 @@ What if we just stopped treating the banana like an afterthought and made the ba
           'Once the custard thickens and large bubbles appear, continue cooking for another minute while whisking.',
           'Remove from the heat.'
         ],
-        stepImages: ['images\recipes\melktert\step-04-01.jpg', 'images\recipes\melktert\step-04-02.jpg', 'images\recipes\melktert\step-04-04.jpg']
+        stepImages: ['images\recipes\banana-banana-cream-pie\step-05-01.jpg', 'images\recipes\banana-banana-cream-pie\step-05-02.jpg', 'images\recipes\banana-banana-cream-pie\step-05-03.jpg']
       },
       {
         number: '06',
