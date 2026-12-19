@@ -552,6 +552,19 @@
       ]
     }
   },
+  "strawberry-and-arugula-salad": {
+    "hero": "images/recipes/strawberry-and-arugula-salad/hero.jpg",
+    "recipe": "images/recipes/strawberry-and-arugula-salad/recipe.jpg",
+    "steps": {
+      "01": [
+        "images/recipes/strawberry-and-arugula-salad/step-01-01.jpg",
+        "images/recipes/strawberry-and-arugula-salad/step-01-02.jpg"
+      ],
+      "02": [
+        "images/recipes/strawberry-and-arugula-salad/step-02-01.jpg"
+      ]
+    }
+  },
   "sweet-chili-peanut-chicken": {
     "hero": "images/recipes/sweet-chili-peanut-chicken/hero.jpg",
     "recipe": "images/recipes/sweet-chili-peanut-chicken/recipe.jpg",
