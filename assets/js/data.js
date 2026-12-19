@@ -2621,7 +2621,7 @@ If you've never tried farmer's cheese pancakes before, this is a great place to 
     ],
     finePrint: {
       'BEST EATEN': 'Tonight. Warm, right after pan-frying.',
-      'MAKE A HEAD': 'Yes. Chill the mixed batter for up to 24 hours before shaping and frying.',
+      'MAKE AHEAD': 'Yes. Chill the mixed batter for up to 24 hours before shaping and frying.',
       STORAGE: 'Store leftovers in an airtight container in the fridge for up to 3 days.',
       FREEZER: 'Freeze cooked and cooled Syrniki in a single layer, then transfer to a zip-top bag for up to 2 months.',
       REHEAT: 'Reheat in a skillet over low heat or in an air fryer until warmed through and lightly crisp.'
@@ -4246,7 +4246,7 @@ Here's my advice: try this recipe if you want to eat the dressing, not the veget
 
   stats: {
     prep: '10 mins',
-    cook: '',
+    cook: '0 min',
     chill: '30 mins (optional)',
     total: '10 mins',
     serves: 'About 1 cup',
@@ -4756,7 +4756,7 @@ Sweet strawberries (red), peppery greens (green), creamy feta (white), and crunc
       { amount: 60, unit: 'g', imperialAmount: 0.333, imperialUnit: 'cup', item: 'Feta cheese, crumbled' },
       { amount: 50, unit: 'g', imperialAmount: 1/2, imperialUnit: 'cup', item: 'Pecans, roasted, chopped' }
     ],
-    stats: { prep: '10 mins', cook: '', total: '10 mins', serves: '4', quiet: '⭐⭐⭐⭐⭐' },
+    stats: { prep: '10 mins', cook: '0 min', total: '10 mins', serves: '4', quiet: '⭐⭐⭐⭐⭐' },
     steps: [
       {
         number: '01',
