@@ -10,24 +10,14 @@ const depth=Number(document.body.dataset.depth||0), root=depth?'../'.repeat(dept
 let imageManifest={};
 function imageData(r){const slug=String(r?.slug||'').toLowerCase();const auto=imageManifest[slug]||{};const base=slug?`images/recipes/${slug}/`:'';return {heroImage:auto.hero||r.heroImage||(base?base+'hero.jpg':''),recipeImage:auto.recipe||r.recipeImage||(base?base+'recipe.jpg':''),steps:auto.steps||{}}}
 function resolvedStepImages(s,r,index){
-  const manual=Array.isArray(s?.stepImages)
-    ? s.stepImages.filter(Boolean)
-    : [];
-
-  if(manual.length)return manual;
-
-  const legacy=Array.isArray(s?.stepPhotos)
-    ? s.stepPhotos.filter(Boolean)
-    : [];
-
-  if(legacy.length)return legacy;
-
-  const stepNo=String(s?.number||index+1)
-    .replace(/\D/g,'')||String(index+1);
-
+  const stepNo=String(s?.number||index+1).replace(/\D/g,'')||String(index+1);
   const auto=imageData(r).steps?.[stepNo.padStart(2,'0')];
 
-  return Array.isArray(auto)?auto.filter(Boolean):[];
+  if(Array.isArray(auto)&&auto.length)return auto.filter(Boolean);
+
+  return Array.isArray(s?.stepImages)
+    ? s.stepImages.filter(Boolean)
+    : [];
 }
 const page=document.body.dataset.page, app=document.getElementById('app');
 const SITE_NAME='MIDNIGHT RECIPES';
