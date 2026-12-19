@@ -4246,7 +4246,7 @@ Here's my advice: try this recipe if you want to eat the dressing, not the veget
 
   stats: {
     prep: '10 mins',
-    cook: '0 mins',
+    cook: '',
     chill: '30 mins (optional)',
     total: '10 mins',
     serves: 'About 1 cup',
@@ -4579,6 +4579,233 @@ This pie is made from what you have☆彡`,
     ],
     mainIngredients: ['eggs', 'granulated sugar', 'unsalted butter', 'milk', 'flour', 'white vinegar'],
     usualsCategory: ''
+  },
+  {
+    slug: 'strawberry-and-arugula-salad',
+    title: 'Strawberry and Arugula Salad with  Honey Ginger Dressing',
+    seoTitle: 'Strawberry Arugula Salad',
+    source: 'Family & Tradition',
+    cuisine: 'Japanese',
+    course: 'Salads',
+    courseDisplay: 'Salads',
+    categories: ['Salads'],
+    dateAdded: '2026-12-18',
+    timeStamp: '12:00 AM',
+    description: 'Fresh strawberries, peppery arugula, creamy feta, and crunchy pecans tossed in a homemade honey ginger dressing. A fresh and colorful Christmas salad is here!',
+    heroImage: 'images/recipes/strawberry-and-arugula-salad/hero.jpg',
+    recipeImage: 'images/recipes/strawberry-and-arugula-salad/recipe.jpg',
+    usCupFractions: true,
+    stepQuantityConversion: true,
+    story: `What is the traditional Christmas dessert in your country?
+
+I'm from Japan, and when I think of Christmas, the first thing that comes to mind is strawberry shortcake. A fluffy sponge cake, sweet white whipped cream, and fresh strawberries on top. I think almost everyone in Japan would picture this cake when talking about Christmas, even if not everyone actually eats one every year.
+
+I never really questioned why strawberry shortcake became such a big part of Christmas in Japan. It was just something we grew up with. But recently, I got curious and looked into its history.
+
+one of the companies that helped popularize it was Fujiya, a famous Japanese confectionery company known for its girl mascot, Peko-chan. Fujiya started selling Christmas cakes in 1910 and introduced its Japanese-style shortcake in 1922. Over time, the cake became a Christmas classic.
+
+There is also a cultural connection. In Japan, red and white are traditionally considered lucky colors, often used for celebrations and special occasions. The combination of bright red strawberries and white cream fits this idea perfectly.
+
+Now that Christmas is just around the corner, I keep seeing red, white, and green everywhere!
+
+I'd love to say I'm making a strawberry shortcake tonight, but instead, I'm turning those Christmas colors into something a little different: a fresh strawberry and arugula salad.
+
+Sweet strawberries (red), peppery greens (green), creamy feta (white), and crunchy pecans (oops, a little brown!), all tossed in a homemade honey ginger dressing! A little Christmas on a plate!`,
+    ingredientFile: [
+      {
+        name: 'FRESH ARUGULA',
+        tag: 'THE GRINCH\'S GREENS',
+        details: [
+          [
+            'FLAVOUR',
+            'Slightly bitter, peppery taste. It might seem like an unusual match for sweet strawberries, but that\'s exactly why it works. The sweetness of the berries balances the sharpness of the greens.'
+          ],
+          [
+            'SUBSTITUTE',
+            'Baby spinach is a great alternative if you prefer something milder. Spring mix also works, although the salad will have a milder, less peppery flavour.'
+          ]
+        ]
+      },
+      {
+        name: 'FRESH STRAWBERRIES',
+        tag: 'SANTA\'S RED BERRIES',
+        details: [
+          [
+            'FLAVOUR',
+            'Fresh strawberries bring natural sweetness and a little acidity. They balance the peppery arugula and salty feta.'
+          ],
+          [
+            'BEST CHOICE',
+            'Choose bright red strawberries with a natural shine and fresh green leaves! Look for berries that are fragrant and firm but not hard. Fully red berries are usually sweeter than berries with large white or green patches.'
+          ],
+          [
+            'STORAGE',
+            'Keep strawberries unwashed until you\'re ready to use them. Store them in the refrigerator in a container lined with paper towels, with enough space to prevent them from getting crushed. Wash and dry them just before making the salad. Excess moisture can make the berries spoil faster and water down the dressing.'
+          ]
+        ]
+      },
+      {
+        name: 'FETA CHEESE',
+        tag: 'SNOWY CHRISTMAS CRUMBLES',
+        details: [
+          [
+            'FLAVOUR',
+            'Adds a salty, tangy flavour that balances the sweetness of the strawberries. Its creamy, crumbly texture also makes every bite more interesting.'
+          ],
+          [
+            'BEST CHOICE',
+            'If you can, try feta sold in blocks and stored in brine, especially at the cheese counter. It often has a fresher, creamier texture than pre-crumbled packaged feta. Traditional Greek feta is made mainly from sheep\'s milk, sometimes with some goat\'s milk. Cow\'s milk feta-style cheese is also common in Canadian supermarkets and tends to have a milder flavour.'
+          ],
+          [
+            'SUBSTITUTE',
+            'Goat cheese is creamier and slightly tangy, with a stronger flavour. Ricotta salata is firmer, milder, and less creamy. Cottage cheese is a milder, higher-protein alternative. Drain off any excess liquid before adding it to the salad.'
+          ]
+        ]
+      },
+      {
+        name: 'PECANS',
+        tag: 'REINDEER\'S CRUNCH',
+        details: [
+          [
+            'FLAVOUR',
+            'Naturally buttery, slightly sweet flavour. Their rich nuttiness works especially well with strawberries and feta.'
+          ],
+          [
+            'BEST CHOICE',
+            'Lightly toast the pecans in a dry pan over medium-low heat for a few minutes until fragrant. Let them cool before adding them to the salad. Toasting brings out their nutty flavour and gives the salad an extra layer of texture!'
+          ],
+          [
+            'SUBSTITUTE',
+            'Walnuts and almonds are both great alternatives. Walnuts have a slightly more bitter flavour, while almonds offer a firmer crunch.'
+          ]
+        ]
+      },
+      {
+        name: 'RICE VINEGAR',
+        tag: 'CHRISTMAS BRIGHTNESS',
+        details: [
+          [
+            'FLAVOUR',
+            'Mild, clean acidity with a slightly delicate sweetness. It\'s less sharp than regular white vinegar, making it a good match for fresh strawberries.'
+          ],
+          [
+            'WHY HERE',
+            'I wanted a dressing that would brighten the salad without overpowering the natural sweetness of the strawberries. Rice vinegar gives it a gentle acidity while keeping the overall flavour light.'
+          ],
+          [
+            'BEST CHOICE',
+            'Use plain, unseasoned rice vinegar. Seasoned rice vinegar already contains sugar and salt, which can change the balance of the dressing.'
+          ],
+          [
+            'SUBSTITUTE',
+            'The same amount of lemon juice works and it gives the dressing a fresher, citrusy flavour instead of the mild fermented taste of rice vinegar. White vinegar can also be used, but it has a sharper, more acidic taste. Use 1 tbsp+1 tsp/20 ml white vinegar mixed with 2 tsp/10 ml water for a similar amount of liquid, then taste and adjust.'
+          ]
+        ]
+      },
+      {
+        name: 'HONEY',
+        tag: 'GOLDEN CHRISTMAS SWEETNESS',
+        details: [
+          ['FLAVOUR', 'Adds a gentle floral sweetness and a little body to the dressing.'],
+          [
+            'WHY HERE',
+            'It softens the acidity of the rice vinegar and balances the bitterness of the arugula without making the dressing too sweet.'
+          ],
+          [
+            'BEST CHOICE',
+            'A mild, light-coloured honey works best so it doesn\'t overpower the strawberries.'
+          ],
+          [
+            'SUBSTITUTE',
+            'The same amount of maple syrup gives the dressing a warmer, slightly woody sweetness. If using granulated sugar, use approximately 2 tsp/8 g sugar dissolved in 1 tsp/5 ml warm water. The dressing will have a cleaner sweetness and less body than when made with honey.'
+          ]
+        ]
+      },
+      {
+        name: 'FRESH GINGER',
+        tag: 'A LITTLE HOLIDAY SPARK',
+        details: [
+          ['FLAVOUR', 'Adds a clean, slightly spicy aroma with a refreshing finish.'],
+          [
+            'WHY HERE',
+            'It gives the dressing a little extra character without making it heavy. The gentle warmth of ginger pairs surprisingly well with sweet strawberries and peppery arugula.'
+          ],
+          [
+            'BEST CHOICE',
+            'Fresh ginger is my first choice. Peel and finely grate it so it blends easily into the dressing.'
+          ],
+          [
+            'SUBSTITUTE',
+            'Ground ginger powder works too Ground ginger works too if you don\'t want to buy fresh ginger just for this salad. Start with ⅛ tsp/about 0.3 g in place of 1 tsp/3 g fresh ginger.'
+          ],
+          ['STORAGE', 'You can keep fresh ginger in a jar of water in the refrigerator, changing the water regularly. For longer storage, peel and chop or grate the ginger, then freeze it in small portions. You can use it straight from the freezer whenever you need it.']
+        ]
+      }
+    ],
+    ingredients: [
+      { group: 'Honey Ginger Dressing' },
+      { amount: 89, unit: 'ml', imperialAmount: 6, imperialUnit: 'tbsp', item: 'Extra virgin olive oil' },
+      { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Rice vinegar' },
+      { amount: 5.18, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Dijon mustard' },
+      { amount: 12, unit: 'g', imperialAmount: 2, imperialUnit: 'tsp', item: 'Honey' },
+      { amount: 3, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Fresh ginger, grated' },
+      { amount: 1.5, unit: 'g', imperialAmount: 0.25, imperialUnit: 'tsp', item: 'Salt' },
+      { group: 'Strawberry & Arugula Salad' },
+      { amount: 340, unit: 'g', imperialAmount: 2.5, imperialUnit: 'cup', item: 'Fresh strawberries, sliced' },
+      { amount: 142, unit: 'g', imperialAmount: 5, imperialUnit: 'cup', item: 'Fresh arugula' },
+      { amount: 60, unit: 'g', imperialAmount: 0.333, imperialUnit: 'cup', item: 'Feta cheese, crumbled' },
+      { amount: 50, unit: 'g', imperialAmount: 1/2, imperialUnit: 'cup', item: 'Pecans, roasted, chopped' }
+    ],
+    stats: { prep: '10 mins', cook: '', total: '10 mins', serves: '4', quiet: '⭐⭐⭐⭐⭐' },
+    steps: [
+      {
+        number: '01',
+        title: 'WHISK UP SOME CHRISTMAS MAGIC',
+        clock: '12:00 AM',
+        paragraphs: [
+          'In a small bowl, combine {{qty:Honey Ginger Dressing::Extra virgin olive oil}} olive oil, {{qty:Honey Ginger Dressing::Rice vinegar}} rice vinegar, {{qty:Honey Ginger Dressing::Dijon mustard}} Dijon mustard, {{qty:Honey Ginger Dressing::Honey}} honey, {{qty:Honey Ginger Dressing::Fresh ginger, grated}} freshly grated ginger, and {{qty:Honey Ginger Dressing::Salt}} salt.',
+          'Whisk until the dressing is lightly emulsified. Give it a taste and adjust the seasoning if needed.'
+        ],
+        stepImages: [
+          'images/recipes/strawberry-and-arugula-salad/step-01-01.jpg',
+          'images/recipes/strawberry-and-arugula-salad/step-01-02.jpg'
+        ]
+      },
+      {
+        number: '02',
+        title: 'DECK THE GREENS!',
+        clock: '12:05 AM',
+        paragraphs: [
+          'Arrange {{qty:Strawberry & Arugula Salad::Fresh arugula}} arugula and {{qty:Strawberry & Arugula Salad::Fresh strawberries, sliced}} sliced strawberries on a large serving plate or in a salad bowl.',
+          'Scatter {{qty:Strawberry & Arugula Salad::Feta cheese, crumbled}} crumbled feta over the top. Drizzle with the honey ginger dressing, starting with about 3–4 tablespoons and adding more to taste.',
+          'Finish with {{qty:Strawberry & Arugula Salad::Pecans, roasted, chopped}} chopped pecans and serve immediately.'
+        ],
+        stepImages: ['images/recipes/strawberry-and-arugula-salad/step-02-01.jpg']
+      }
+    ],
+    notes: [],
+    finePrint: {
+      'BEST EATEN': 'Tonight while the arugula stays fresh and crisp, and the strawberries keep their shape and texture!',
+      'MAKE AHEAD': 'You can prepare the dressing ahead of time. Keep the washed and thoroughly dried ingredients separate until you\'re ready to serve.',
+      STORAGE: 'Store leftover salad dressing in an airtight container in the refrigerator for up to 5 days. Olive oil may become cloudy or solidify when chilled, but don\'t worry ! Let it sit at room temperature for a little while and shake well before using.',
+      FREEZER: 'Not suitable.',
+      REHEAT: 'No reheating needed! Simply assemble and serve.'
+    },
+    tags: [
+      'Strawberry Salad',
+      'Arugula Salad',
+      'Christmas Salad',
+      'Holiday Salad',
+      'Honey Ginger Dressing',
+      'Feta Salad',
+      'Fresh Strawberry Recipes',
+      'Vegetarian Salad',
+      'No Cook Recipes',
+      'Christmas Recipes',
+      'Holiday Staples'
+    ],
+    mainIngredients: ['Strawberries', 'Arugula', 'Feta Cheese', 'Pecans', 'Olive Oil', 'Rice Vinegar', 'Dijon Mustard', 'Honey', 'Fresh Ginger'],
+    usualsCategory: ''
   }
 ];
 
@@ -4594,7 +4821,8 @@ window.MIDNIGHT_CUISINES = {
   'Africa':['South African','Moroccan','Ethiopian'],
   'North America':['Canadian','American','Hawaiian','Mexican','Puerto Rico'],
   'Central & South America':['Brazilian','Peruvian','Colombian','Argentinian'],
-  'Oceania':['Australian','New Zealand']
+  'Oceania':['Australian','New Zealand'],
+  'Global & Beyond': ['Global']
 };
 
 window.MIDNIGHT_USUALS_CATEGORIES = ['SAUCES & DRESSINGS','BASES & CRUSTS','SWEET STAPLES','MAYBE MORE…'];
