@@ -4715,7 +4715,7 @@ This pie is made from what you have☆彡`,
     title: 'Strawberry and Arugula Salad with  Honey Ginger Dressing',
     seoTitle: 'Strawberry Arugula Salad',
     source: 'Family & Tradition',
-    cuisine: 'Japanese',
+    cuisine: 'Global',
     course: 'Salads',
     courseDisplay: 'Salads',
     categories: ['Salads'],
@@ -4732,7 +4732,7 @@ I'm from Japan, and when I think of Christmas, the first thing that comes to min
 
 I never really questioned why strawberry shortcake became such a big part of Christmas in Japan. It was just something we grew up with. But recently, I got curious and looked into its history.
 
-one of the companies that helped popularize it was Fujiya, a famous Japanese confectionery company known for its girl mascot, Peko-chan. Fujiya started selling Christmas cakes in 1910 and introduced its Japanese-style shortcake in 1922. Over time, the cake became a Christmas classic.
+One of the companies that helped popularize it was Fujiya, a famous Japanese confectionery company known for its girl mascot, Peko-chan. Fujiya started selling Christmas cakes in 1910 and introduced its Japanese-style shortcake in 1922. Over time, the cake became a Christmas classic.
 
 There is also a cultural connection. In Japan, red and white are traditionally considered lucky colors, often used for celebrations and special occasions. The combination of bright red strawberries and white cream fits this idea perfectly.
 
