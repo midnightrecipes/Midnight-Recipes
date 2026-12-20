@@ -595,7 +595,7 @@ ingredientFile:[
       ['Substitute', 'The same amount of 2% milk and unsweetened plant-based milk works too, but the filling will be slightly lighter.']
         ]
       }
-    ]
+    ],
     stats: { prep: '20 mins', cook: '30 mins', chill: '3 hrs+', total: '3 hrs 50 mins+', serves: '6-8', pan: '9 inch / 23 cm pie dish', quiet: '⭐⭐⭐☆☆' },
     showPan: true,
     showChill: true,
