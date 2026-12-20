@@ -592,7 +592,149 @@ ingredientFile:[
     tag:'THE CREAMY BALANCE',
     details:[
       ['Why Whole Milk?','Its fat content gives the filling a richer, creamier mouthfeel while keeping the custard lighter than one made entirely with cream.'],
+      ['Substitute', 'The same amount of 2% milk and unsweetened plant-based milk works too, but the filling will be slightly lighter.']
+        ]
+      }
+    ]
+    stats: { prep: '20 mins', cook: '30 mins', chill: '3 hrs+', total: '3 hrs 50 mins+', serves: '6-8', pan: '9 inch / 23 cm pie dish', quiet: '⭐⭐⭐☆☆' },
+    showPan: true,
+    showChill: true,
+    ingredients: [
+      { group: 'CRUST' },
+      { amount: 200, unit: 'g', imperialAmount: 1.6, imperialUnit: 'cup', item: 'Plain biscuits, finely crushed' },
+      { amount: 2, unit: 'g', imperialAmount: 0.5, imperialUnit: 'tsp', item: 'Ground cinnamon' },
+      { amount: 1, unit: 'g', imperialAmount: 0.25, imperialUnit: 'tsp', item: 'Ground ginger' },
+      { amount: 1, unit: 'pinch', imperialAmount: 1, imperialUnit: 'pinch', item: 'Ground nutmeg' },
+      { amount: 1.5, unit: 'g', imperialAmount: 0.25, imperialUnit: 'tsp', item: 'Salt' },
+      { amount: 80, unit: 'g', imperialAmount: 0.35, imperialUnit: 'cup', item: 'Unsalted butter, melted' },
+      { group: 'FILLING' },
+      { amount: 250, unit: 'g', imperialAmount: 3, imperialUnit: 'medium', item: 'VERY ripe bananas, mashed' },
+      { amount: 2, unit: '', imperialAmount: 2, imperialUnit: 'medium', item: 'Firm ripe bananas, cut in half lengthwise' },
+      { amount: 400, unit: 'ml', imperialAmount: 1.6, imperialUnit: 'cup', item: 'Whole milk' },
+      { amount: 54, unit: 'g', imperialAmount: 3, imperialUnit: 'large', item: 'Egg yolks' },
+      { amount: 50, unit: 'g', imperialAmount: 4, imperialUnit: 'tbsp', item: 'Granulated sugar' },
+      { amount: 32, unit: 'g', imperialAmount: 4, imperialUnit: 'tbsp', item: 'Cornstarch' },
+      { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Vanilla extract' },
+      { amount: 1, unit: 'pinch', imperialAmount: 1, imperialUnit: 'pinch', item: 'Salt' },
+      { group: 'TOPPING (Optional)' },
+      { amount: 180, unit: 'ml', imperialAmount: 0.75, imperialUnit: 'cup', item: '35% whipping cream' },
+      { amount: 38, unit: 'g', imperialAmount: 3, imperialUnit: 'tbsp', item: 'Granulated sugar' },
+      { unit: '', item: 'Cinnamon, for finishing', hideIngredientInfo: true },
+      { unit: '', item: 'Sliced Banana, for finishing', hideIngredientInfo: true }
     ],
+    steps: [
+      {
+        number: '01',
+        stepImageAlts: [
+          'Three very ripe, spotted bananas on a white surface',
+          'Mashed bananas in a nonstick skillet before cooking down',
+          'Mashed bananas cooked down into a darker, jammy paste, stirred with a wooden spoon'
+        ],
+        title: 'TURN IT UP & MAKE IT JAMMY',
+        clock: '2:55 AM',
+        paragraphs: [
+          'Preheat your oven to 175°C/350°F.',
+          'Cook {{qty:VERY ripe bananas, mashed}} very ripe mashed bananas in a nonstick skillet over medium-low heat for 8–12 mins, stirring often.',
+          'Keep cooking until the moisture cooks off and the banana turns thick, glossy, and jammy.',
+          'No sugar. No butter. Just banana. Set aside.'
+        ],
+        stepImages: []
+      },
+      {
+        number: '02',
+        stepImageAlts: [
+          'Crushed biscuit crumbs with melted butter and spice in a glass bowl',
+          'Buttery crumb mixture spread loosely in a pie dish',
+          'Crumb mixture pressed firmly into an even pie crust'
+        ],
+        title: 'FAKE THE BISCOFF',
+        clock: '3:08 AM',
+        paragraphs: [
+          'Crush {{qty:Plain biscuits, finely crushed}} plain biscuits finely.',
+          '**Food Processor (Fastest):** Pulse for about 30 seconds.',
+          '**Quiet Mode:** Seal in a zip-top bag and roll with a rolling pin—perfect for late-night baking.',
+          'Mix with {{qty:Ground cinnamon}} cinnamon, {{qty:Ground ginger}} ginger, {{qty:Ground nutmeg}} nutmeg, {{qty:Salt}} salt, and {{qty:Unsalted butter, melted}} melted butter.',
+          'Press firmly into a 9 inch/23 cm pie dish.',
+          'Bake for 8-10 mins , then let cool.'
+        ],
+        stepNote: '**Midnight Shortcut:** Skip the oven entirely! Just press the crust into the dish and freeze it while making the filling. It won\'t be quite as toasted, but it sets super fast.',
+        stepImages: []
+      },
+      {
+        number: '03',
+        stepImageAlts: [
+          'Banana halves cut lengthwise on a wooden cutting board',
+          'Banana halves arranged in a ring around the edge of the crumb crust'
+        ],
+        title: 'HIDE THE BANANAS',
+        clock: '3:18 AM',
+        paragraphs: [
+          'Peel {{qty:firm ripe bananas, cut in half lengthwise}} firm-ripe bananas and cut each one in half lengthwise.',
+          'Arrange the banana halves along the outer edge of the cooled crust, flat-side down.'
+        ],
+        stepImages: ['images\recipes\banana-banana-cream-pie\step-03-01.jpg', 'images\recipes\banana-banana-cream-pie\step-03-02.jpg', 'images\recipes\banana-banana-cream-pie\step-03-03.jpg']
+      },
+      {
+        number: '04',
+        stepImageAlts: ['Sugar, cornstarch, and salt in a glass bowl', 'Eggs being whisked into the mixture', 'Smooth, pale yellow paste of egg and cornstarch in a glass bowl','Milk being heated in a saucepan'],
+        title: 'PREPARE THE CUSTARD BASE',
+        clock: '3:22 AM',
+        paragraphs: [
+          'In a mixing bowl, combine {{qty:FILLING::granulated sugar}} sugar, {{qty:cornstarch}} cornstarch, and {{qty:FILLING::salt}} salt.',
+          'Add {{qty:FILLING::Egg yolks}} egg yolks and whisk until smooth and completely lump-free.',
+          'Meanwhile, heat {{qty:FILLING::Whole milk}} milk in a saucepan over medium heat until steaming, with small bubbles forming around the edges. Do not boil.'
+        ],
+        stepImages: ['images\recipes\banana-banana-cream-pie\step-04-01.jpg', 'images\recipes\banana-banana-cream-pie\step-04-02.jpg', 'images\recipes\banana-banana-cream-pie\step-04-03.jpg', 'images\recipes\banana-banana-cream-pie\step-04-04.jpg']
+      },
+      {
+        number: '05',
+        stepImageAlts: [
+          'Warm milk poured slowly into the egg and flour mixture while whisking',
+          'Milk custard whisked smooth in a saucepan',
+          'Thickened custard in a saucepan, being stirred with a whisk',
+        ],
+        title: 'MAKE IT THICK',
+        clock: '3:26 AM',
+        paragraphs: [
+          'Slowly pour the warm milk into the egg mixture while whisking continuously.',
+          'Return the mixture to the saucepan and cook over medium-low heat, whisking constantly and scraping the bottom and corners.',
+          'Once the custard thickens and large bubbles appear, continue cooking for another minute while whisking.',
+          'Remove from the heat.'
+        ],
+        stepImages: ['images\recipes\banana-banana-cream-pie\step-05-01.jpg', 'images\recipes\banana-banana-cream-pie\step-05-02.jpg', 'images\recipes\banana-banana-cream-pie\step-05-03.jpg']
+      },
+      {
+        number: '06',
+        stepImageAlts: [
+          'Cooked banana and vanilla added to the warm custard in the saucepan',
+          'Banana custard blended smooth in a blender jar',
+          'Smooth banana custard filling spread over the bananas in the pie crust'
+        ],
+        title: 'BLEND THE BANANA IN',
+        clock: '3:30 AM',
+        paragraphs: [
+          'Add the concentrated banana and {{qty:vanilla extract}} vanilla extract to the warm custard.',
+          'Blend until completely smooth and silky.',
+          'Pour the banana cream over the top and smooth the surface.',
+          'Refrigerate for at least 4 hours. Overnight is even better!'
+        ],
+        stepImages: ['images\recipes\banana-banana-cream-pie\step-06-01.jpg', 'images\recipes\banana-banana-cream-pie\step-06-02.jpg', 'images\recipes\banana-banana-cream-pie\step-06-03.jpg'],
+        stepNote: '**Quiet Mode:** Want a little texture? Skip the food processor and stir it in by hand.'
+      },
+      {
+        number: '07',
+        stepImageAlts: [
+          'Whipped cream in a glass bowl',
+          'Finished banana cream pie ringed with whipped cream dollops and banana slices'
+        ],
+        title: 'TOP IT OFF',
+        clock: 'NEXT DAY',
+        paragraphs: [
+          'Whip {{qty:TOPPING (Optional)::35% whipping cream}} cold heavy cream to soft peaks. Add {{qty:TOPPING (Optional)::Granulated sugar}} sugar and whip to medium-firm peaks.',
+          'Dollop over the chilled pie and finish with cinnamon and sliced banana, if you like.'
+        ],
+        stepImages: ['images\recipes\banana-banana-cream-pie\step-07-01.jpg', 'images\recipes\banana-banana-cream-pie\step-07-02.jpg']
+      }
     ],
     notes:[
       ['Midnight (Non)Compromises','Even in the middle of the night, concentrating the bananas is a non-negotiable.\n\nThose nearly black bananas are already packed with natural sweetness, so instead of adding more sugar, I cook them down in a skillet until their moisture evaporates and their natural sugars become concentrated.'],
