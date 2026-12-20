@@ -615,7 +615,7 @@ What if we just stopped treating the banana like an afterthought and made the ba
             'Why Whole Milk?',
             'Its fat content gives the filling a richer, creamier mouthfeel while keeping the custard lighter than one made entirely with cream.'
           ],
-          ['Substitute', 'The same amount of 2% milk works too, but the filling will be slightly lighter.']
+          ['Substitute', 'The same amount of 2% milk and unsweetened plant-based milk works too, but the filling will be slightly lighter.']
         ]
       }
     ],
@@ -631,11 +631,11 @@ What if we just stopped treating the banana like an afterthought and made the ba
       { amount: 1.5, unit: 'g', imperialAmount: 0.25, imperialUnit: 'tsp', item: 'Salt' },
       { amount: 80, unit: 'g', imperialAmount: 0.35, imperialUnit: 'cup', item: 'Unsalted butter, melted' },
       { group: 'FILLING' },
-      { amount: 250, unit: 'g', imperialAmount: 3, imperialUnit: '', item: 'VERY ripe bananas, mashed' },
-      { amount: 2, unit: '', imperialAmount: 2, imperialUnit: '', item: 'Firm ripe bananas, cut in half lengthwise' },
+      { amount: 250, unit: 'g', imperialAmount: 3, imperialUnit: 'medium', item: 'VERY ripe bananas, mashed' },
+      { amount: 2, unit: '', imperialAmount: 2, imperialUnit: 'medium', item: 'Firm ripe bananas, cut in half lengthwise' },
       { amount: 400, unit: 'ml', imperialAmount: 1.6, imperialUnit: 'cup', item: 'Whole milk' },
       { amount: 54, unit: 'g', imperialAmount: 3, imperialUnit: 'large', item: 'Egg yolks' },
-      { amount: 35, unit: 'g', imperialAmount: 3, imperialUnit: 'tbsp', item: 'Granulated sugar' },
+      { amount: 50, unit: 'g', imperialAmount: 4, imperialUnit: 'tbsp', item: 'Granulated sugar' },
       { amount: 32, unit: 'g', imperialAmount: 4, imperialUnit: 'tbsp', item: 'Cornstarch' },
       { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Vanilla extract' },
       { amount: 1, unit: 'pinch', imperialAmount: 1, imperialUnit: 'pinch', item: 'Salt' },
@@ -686,7 +686,7 @@ What if we just stopped treating the banana like an afterthought and made the ba
       {
         number: '03',
         stepImageAlts: [
-          'Four banana halves cut lengthwise on a wooden cutting board',
+          'Banana halves cut lengthwise on a wooden cutting board',
           'Banana halves arranged in a ring around the edge of the crumb crust'
         ],
         title: 'HIDE THE BANANAS',
