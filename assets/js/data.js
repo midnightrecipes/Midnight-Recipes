@@ -11,7 +11,9 @@ window.MIDNIGHT_RECIPES = [
   {
     slug:'chocolate-cream-comfort-pie', title:'Dark Chocolate Cream Comfort Pie', source:'Movie & TV', original:'JULIE & JULIA (2009)', dish:'Dark Chocolate Cream Pie', cuisine:'American', course:'Baking', courseDisplay:'Baking, Desserts', categories:['Baking','Desserts'], dateAdded:'2026-09-26', timeStamp:'11:20 PM',
     description: 'Homemade dark chocolate cream pie with a silky espresso-kissed custard filling and crisp graham cracker crust—inspired by Julie & Julia.',
-    heroImage:'images/recipes/chocolate-cream-comfort-pie/hero.jpg', recipeImage:'images/recipes/chocolate-cream-comfort-pie/recipe.jpg',
+    heroImage:'images/recipes/chocolate-cream-comfort-pie/hero.jpg',
+    heroImageAlt: 'Dark chocolate cream pie topped with whipped cream and chocolate shavings, beside chunks of dark chocolate', recipeImage:'images/recipes/chocolate-cream-comfort-pie/recipe.jpg',
+    recipeImageAlt: 'Whole dark chocolate cream pie with whipped cream and chocolate shavings, one slice removed, on a lace cloth',
     unitOverrides:{imperial:{'unsalted butter':'tbsp','unsalted butter melted':'tbsp'}},
     integerUnits:{metric:['unsweetened cocoa powder']},
     stepQuantityConversion:true,
@@ -26,7 +28,7 @@ This pie is more than just a dessert. *Reine de Saba* (chocolate cake with slice
 
 It’s kind of funny, but the more tired I am, the more I actually want to bake late at night. There’s just something so comforting about tuning everything out and focusing on simple things—whisking milk, watching chocolate slowly melt, and just letting the night quiet down. Tonight, this pie was exactly what I needed. Rich, super chocolatey, and pure comfort in every bite.
 
-The real secret here... Just use a dark chocolate that you’d happily eat straight out of the wrapper. It gives you this incredibly smooth, rich filling that isn't crazy sweet. Plus, it’s one of those desserts people always get excited about—seeing friends take that first bite and smile makes all the late-night whisking 100% worth it!`,
+The real secret here... Just use a dark chocolate that you’d happily eat straight out of the wrapper. It gives you this incredibly smooth, rich filling that isn’t crazy sweet. Plus, it’s one of those desserts people always get excited about—seeing friends take that first bite and smile makes all the late-night whisking 100% worth it!`,
     ingredientFile: [
   {
     name: "GRAHAM CRACKERS",
@@ -87,15 +89,15 @@ The real secret here... Just use a dark chocolate that you’d happily eat strai
       {amount:38,unit:'g',imperialAmount:3,imperialUnit:'tbsp',item:'Granulated sugar'},
       {unit:'',item:'Cocoa powder, cacao nibs, or flaky sea salt, for finishing'}
     ],
-    stats:{prep:'15 mins',cook:'15 mins',chill:'4 hrs',total:'4 hrs 30 min',serves:'6-8',pan:'9 inch/23 cm pie dish',quiet:'⭐⭐⭐☆☆'},
+    stats:{prep:'15 mins',cook:'15 mins',chill:'4 hrs',total:'4 hrs 30 min',serves:'6-8',pan:'9 inch / 23 cm pie dish',quiet:'⭐⭐⭐☆☆'},
     steps:[
       {number:'01',title:'CRUSH IT DOWN',clock:'11:20 PM',paragraphs:[
-        'Preheat your oven to 175°C/350°F.',
+        'Preheat your oven to 175°C / 350°F.',
         'Crush {{qty:GRAHAM CRACKER CRUST::Graham crackers, finely crushed}} graham crackers finely.',
         '**Food Processor (Fastest):** Pulse for about 30 seconds.',
         '**Quiet Mode:** Seal in a zip-top bag and roll with a rolling pin—perfect for late-night baking.',
         'Add {{qty:GRAHAM CRACKER CRUST::Unsalted butter, melted}} melted butter to the crushed graham crackers and mix until the crumbs are evenly coated.',
-        'Press the crumb mixture firmly into a 9 inch/23 cm pie dish using the flat bottom of a cup.',
+        'Press the crumb mixture firmly into a 9 inch / 23 cm pie dish using the flat bottom of a cup.',
         'Bake for 8–10 mins. Let it cool.'
       ],stepNote:'**Midnight Shortcut:** Skip baking and freeze the crust while you make the filling.',stepImages:['images/recipes/chocolate-cream-comfort-pie/step-01-01.jpg','images/recipes/chocolate-cream-comfort-pie/step-01-02.jpg','images/recipes/chocolate-cream-comfort-pie/step-01-03.jpg'],
       stepImageAlts: [
@@ -133,7 +135,7 @@ The real secret here... Just use a dark chocolate that you’d happily eat strai
     notes:[
       ['Recreating the Flavour','I use dark chocolate together with cocoa powder and a hint of espresso powder to take the filling beyond a simple cocoa base, creating a deeper and more layered chocolate flavour.'],
       ['Why I Temper the Egg Yolks','There are several ways to make custard. An experienced cook may be comfortable combining everything in the saucepan from the beginning, but I prefer to temper the egg yolks by gradually whisking in some of the hot chocolate mixture. It adds a step, but it gives me more control over how quickly the yolks warm up. I find it easier to take my time than to rush and risk ending up with bits of cooked egg in the filling.'],
-      ["Don't Forget the Corners",'Keep whisking and scrape the bottom and corners of the saucepan as the custard thickens. Mixture can collect in these spots and cook faster than the rest. I like using a silicone spatula to reach the corners, especially when the filling starts to get thick.']
+      ["Don’t Forget the Corners",'Keep whisking and scrape the bottom and corners of the saucepan as the custard thickens. Mixture can collect in these spots and cook faster than the rest. I like using a silicone spatula to reach the corners, especially when the filling starts to get thick.']
     ],
     finePrint:{
       'BEST EATEN':'Tomorrow, after chilling thoroughly. The filling becomes firmer and the flavours settle overnight.',
@@ -157,7 +159,9 @@ The real secret here... Just use a dark chocolate that you’d happily eat strai
     dateAdded:'2026-09-27',
     timeStamp:'11:14 PM',
     description:'Easy Misen-inspired spicy Taiwan ground pork (Taiwan ramen mince) with garlic, chili, and doubanjiang served over rice with a soft-boiled egg.',
-    heroImage:'images/recipes/addictive-spicy-taiwan-ground-pork/hero.jpg', recipeImage:'images/recipes/addictive-spicy-taiwan-ground-pork/recipe.jpg',
+    heroImage:'images/recipes/addictive-spicy-taiwan-ground-pork/hero.jpg',
+    heroImageAlt: 'Spicy Taiwanese ground pork over rice with a soft-boiled egg in a gold-rimmed bowl, with dried red chilies beside it', recipeImage:'images/recipes/addictive-spicy-taiwan-ground-pork/recipe.jpg',
+    recipeImageAlt: 'Overhead view of spicy Taiwanese ground pork over rice with a halved soft-boiled egg, with dried chilies beside the bowl',
     unitOverrides:{imperial:{'sesame oil':'tbsp','soy sauce':'tbsp','Shaoxing wine':'tbsp','doubanjiang':'tbsp','sugar':'tsp'}},
     stepQuantityConversion:true,
     usCupFractions:true,
@@ -165,7 +169,7 @@ The real secret here... Just use a dark chocolate that you’d happily eat strai
     richTextNotes:true,
     story:`*Taiwan Ramen* (台湾ラーメン) at Misen (味仙) is absolute comfort food in my hometown, Nagoya, Japan. Despite the name, this fiery dish isn’t actually from Taiwan—the founder named it after his own Taiwanese heritage. It’s a true Nagoya original that evolved entirely in Japan, and the flavour is something you never really forget. Every time I go back home, I find myself drawn straight back to Misen, sitting at a noisy table surrounded by people happily sweating their way through a bowl.
 
-What makes it so addictive isn't just the heat—it’s that intense, punchy wallop of fresh chili and minced garlic seamlessly blended into rich, savoury pork fat. It’s crazy spicy, but there’s this deep, craveable umami underneath that keeps you reaching for the next bite before the last one even settles. 
+What makes it so addictive isn’t just the heat—it’s that intense, punchy wallop of fresh chili and minced garlic seamlessly blended into rich, savoury pork fat. It’s crazy spicy, but there’s this deep, craveable umami underneath that keeps you reaching for the next bite before the last one even settles.
 
 Tonight, I’m taking that iconic flavour and making the ground pork the star, serving it over hot rice with a rich soft-boiled egg. As you break the egg, the creamy, runny yolk flows into the spicy mince, perfectly cutting through the fiery punch and rounding out all those sharp garlic notes. It’s dangerous, intensely savoury, and so good it might just keep me up all night.`,
     ingredientFile:[
@@ -213,7 +217,7 @@ Tonight, I’m taking that iconic flavour and making the ground pork the star, s
     tag:'THE FRESH FINISH',
     details:[
       ['Flavour','Garlic chives add a fresh, sharp, garlicky flavour, a little crunch, and a vivid green finish that lifts the rich pork mince.'],
-      ['When to Add','Cut the chives into 2 inch/5 cm pieces and add them near the end. Toss for about 30–45 seconds—just long enough to soften them slightly while keeping their colour and fresh aroma.'],
+      ['When to Add','Cut the chives into 2 inch / 5 cm pieces and add them near the end. Toss for about 30–45 seconds—just long enough to soften them slightly while keeping their colour and fresh aroma.'],
       ['Substitute','Green onions (scallions) are an easy substitute. They are milder and less garlicky.'],
     ]
   }
@@ -232,7 +236,7 @@ ingredients:[
       {amount:4,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Granulated sugar'},
       {amount:5,unit:'ml',imperialAmount:1,imperialUnit:'tsp',item:'Chicken bouillon powder'},
       {amount:180,unit:'ml',imperialAmount:0.75,imperialUnit:'cup',item:'Water'},
-      {amount:55,unit:'g',imperialAmount:1,imperialUnit:'small bunch',item:'Garlic chives or green onion, cut into 2 inch/5 cm pieces'},
+      {amount:55,unit:'g',imperialAmount:1,imperialUnit:'small bunch',item:'Garlic chives or green onion, cut into 2 inch / 5 cm pieces'},
       {amount:5,unit:'ml',imperialAmount:1,imperialUnit:'tsp',item:'Sesame oil, for finishing'},
       {group:'TO SERVE'},
       {unit:'',item:'Steamed rice'},
@@ -304,7 +308,9 @@ ingredients:[
     dateAdded:'2026-09-27',
     timeStamp:'11:20 PM',
     description:'French apple crème brûlée with spiced cinnamon apples under a silky custard and crisp caramelized sugar top—inspired by Amélie.',
-    heroImage:'images/recipes/apple-creme-brulee/hero.jpg', recipeImage:'images/recipes/apple-creme-brulee/recipe.jpg',
+    heroImage:'images/recipes/apple-creme-brulee/hero.jpg',
+    heroImageAlt: 'Apple crème brûlée in a white cocotte with a caramelized sugar top, a spoon lifting out a scoop, on a red gingham cloth', recipeImage:'images/recipes/apple-creme-brulee/recipe.jpg',
+    recipeImageAlt: 'Overhead view of four apple crème brûlée cocottes with caramelized sugar tops on a red gingham cloth',
     unitOverrides:{metric:{'apples':'g','unsalted butter':'g','brown sugar':'g','lemon juice':'ml','ground cinnamon':'g','whole milk':'ml','35% whipping cream':'ml','granulated sugar':'g','granulated sugar, for brûlée':'g','vanilla extract':'ml'},imperial:{'apples':'cup','unsalted butter':'tbsp','brown sugar':'tbsp','lemon juice':'tbsp','granulated sugar':'tbsp','ground cinnamon':'tsp','vanilla extract':'tsp'}},
     integerUnits:{metric:['apples','unsalted butter','brown sugar','lemon juice','ground cinnamon','whole milk','35% whipping cream','granulated sugar','vanilla extract','granulated sugar, for brûlée','granulated sugar for br l e']},
     usCupFractions:true,
@@ -312,28 +318,28 @@ ingredients:[
     stepQuantityConversion:true,
     story:`What is the first thing that comes to mind when you hear crème brûlée?
 
-For me, it's the movie *Amélie*. She's so cut but a little awkward, wonderfully imaginative, and knows exactly what she likes and dislikes. More than anything, she's someone who finds happiness in the smallest, simplest things. Plunging her hand into a sack of grain, skipping stones across a canal, dipping her fingers into water, and, of course, cracking the caramelized top of a crème brûlée with the back of a teaspoon.
-That little scene has always stayed with me. There's something so satisfying about the sound of a spoon breaking through that thin, glass-like layer of caramel, revealing the soft custard underneath. It's such a simple pleasure, but somehow it feels special every single time.
-It reminds me that happiness doesn't always have to come from something big or extraordinary. Sometimes, it's just about slowing down and appreciating the little things we might otherwise overlook. A favourite dessert, a quiet evening, or that first satisfying crack of caramel.
+For me, it’s the movie *Amélie*. She’s so cut but a little awkward, wonderfully imaginative, and knows exactly what she likes and dislikes. More than anything, she’s someone who finds happiness in the smallest, simplest things. Plunging her hand into a sack of grain, skipping stones across a canal, dipping her fingers into water, and, of course, cracking the caramelized top of a crème brûlée with the back of a teaspoon.
+That little scene has always stayed with me. There’s something so satisfying about the sound of a spoon breaking through that thin, glass-like layer of caramel, revealing the soft custard underneath. It’s such a simple pleasure, but somehow it feels special every single time.
+It reminds me that happiness doesn’t always have to come from something big or extraordinary. Sometimes, it’s just about slowing down and appreciating the little things we might otherwise overlook. A favourite dessert, a quiet evening, or that first satisfying crack of caramel.
 
 So, one night, I felt like making crème brûlée. But, as usual, I wanted to give a classic recipe my own little twist.
-Instead of serving a traditional vanilla custard on its own, I tucked a layer of tender, cinnamon-spiced apples at the bottom of each ramekin. They're gently cooked until soft but not mushy, with just enough cinnamon to bring out their natural sweetness. Hidden underneath the custard, they make a lovely little surprise when you dig your spoon all the way to the bottom.
-The combination also reminds me a little of apple pie and vanilla custard, two comforting flavours that are hard to go wrong with. The apples bring a gentle tartness and a fruity sweetness, while the cinnamon adds a cosy warmth. It's a small change, but it gives the dessert a completely different personality.
+Instead of serving a traditional vanilla custard on its own, I tucked a layer of tender, cinnamon-spiced apples at the bottom of each ramekin. They’re gently cooked until soft but not mushy, with just enough cinnamon to bring out their natural sweetness. Hidden underneath the custard, they make a lovely little surprise when you dig your spoon all the way to the bottom.
+The combination also reminds me a little of apple pie and vanilla custard, two comforting flavours that are hard to go wrong with. The apples bring a gentle tartness and a fruity sweetness, while the cinnamon adds a cosy warmth. It’s a small change, but it gives the dessert a completely different personality.
 
 I also decided to experiment with the custard itself. Traditional crème brûlée is usually made with heavy cream, egg yolks, sugar, and vanilla. For this version, I use a combination of 35% whipping cream and whole milk instead of relying entirely on cream.
 Why? Because I wanted something rich and silky, but not too heavy. The milk softens the richness of the cream and gives the custard a delicate texture with a clean finish. It also lets the vanilla and cinnamon-spiced apples shine without making the whole dessert feel overly rich. With the fruit layer underneath, I think this lighter balance works particularly well.
 
-One little lesson I learned the hard way: the first time I made crème brûlée, I completely forgot that I didn't own a kitchen torch. Somehow, I thought a tiny lighter would do the job. Let me tell you, trying to caramelize the sugar with that little thing took forever! After that experience, I finally bought a proper kitchen torch, and now the whole process takes just a few seconds.
-So, before you start, make sure you actually have a kitchen torch ready. You don't want to find yourself in the same situation as I did. After all, that beautifully crackable caramelized top is the whole point of crème brûlée!
+One little lesson I learned the hard way: the first time I made crème brûlée, I completely forgot that I didn’t own a kitchen torch. Somehow, I thought a tiny lighter would do the job. Let me tell you, trying to caramelize the sugar with that little thing took forever! After that experience, I finally bought a proper kitchen torch, and now the whole process takes just a few seconds.
+So, before you start, make sure you actually have a kitchen torch ready. You don’t want to find yourself in the same situation as I did. After all, that beautifully crackable caramelized top is the whole point of crème brûlée!
 
 And then comes the best part: the caramelized top, of course!
 A little sugar, a kitchen torch, and just a few moments are all you need to create that thin, crisp layer of caramel. Let it cool until it hardens, then take the back of a teaspoon and give it a gentle tap. That little crack is practically the whole reason to make crème brûlée!
 Beneath the crisp caramel is a smooth vanilla custard, followed by a layer of soft, fragrant apples. Every spoonful brings together the contrast of crunchy and creamy, rich and refreshing, sweet and slightly tart.
 
-It's not quite the classic French crème brûlée, and that's perfectly fine. I like the idea of taking something familiar and making it a little more personal.
-Maybe that's what I love most about this dessert. It's inspired by a movie about finding joy in everyday moments, and it gives me one more little reason to enjoy a quiet night in.
+It’s not quite the classic French crème brûlée, and that’s perfectly fine. I like the idea of taking something familiar and making it a little more personal.
+Maybe that’s what I love most about this dessert. It’s inspired by a movie about finding joy in everyday moments, and it gives me one more little reason to enjoy a quiet night in.
 
-So, get comfortable, stretch out on the sofa, put on your favourite film, and make yourself something good. And whatever you do, don't forget to crack the top before taking your first bite!
+So, get comfortable, stretch out on the sofa, put on your favourite film, and make yourself something good. And whatever you do, don’t forget to crack the top before taking your first bite!
 `,
     ingredientFile:[
   {
@@ -376,7 +382,7 @@ So, get comfortable, stretch out on the sofa, put on your favourite film, and ma
 ],
     ingredients:[
       {group:'APPLE MIXTURE'},
-      {amount:300,unit:'g',imperialAmount:1.5,imperialUnit:'cup',item:'Apples, peeled, cored, and cut into 1/2 inch/1 cm cubes'},
+      {amount:300,unit:'g',imperialAmount:1.5,imperialUnit:'cup',item:'Apples, peeled, cored, and cut into 1/2 inch / 1 cm cubes'},
       {amount:14,unit:'g',imperialAmount:1,imperialUnit:'tbsp',item:'Unsalted butter'},
       {amount:20,unit:'g',imperialAmount:1.5,imperialUnit:'tbsp',item:'Brown sugar'},
       {amount:15,unit:'ml',imperialAmount:1,imperialUnit:'tbsp',item:'Lemon juice'},
@@ -410,7 +416,7 @@ So, get comfortable, stretch out on the sofa, put on your favourite film, and ma
         'Slowly add the hot dairy while whisking.',
         'Stir in {{qty:vanilla extract}} vanilla extract.',
         'Strain through a fine-mesh sieve.',
-        'Let the custard rest for 5-10 mins , then skim off any foam.'
+        'Let the custard rest for 5–10 mins, then skim off any foam.'
       ],stepImages:['images/recipes/apple-creme-brulee/step-02-01.jpg','images/recipes/apple-creme-brulee/step-02-02.JPG','images/recipes/apple-creme-brulee/step-02-03.jpg','images/recipes/apple-creme-brulee/step-02-04.jpg']},
       {number:'03',
         stepImageAlts: ['Six small white cocottes filled with cooked diced apples'],title:'FILL',clock:'11:42 PM',paragraphs:[
@@ -422,7 +428,7 @@ So, get comfortable, stretch out on the sofa, put on your favourite film, and ma
         'Place the cocottes in a deep baking dish.',
         'Add hot water until it reaches halfway up the sides of the cocottes.',
         'Bake at 140°C / 285°F for 30–35 mins.',
-        'The edges should be set while the centers still have a gentle, even wobble.',
+        'The edges should be set while the centres still have a gentle, even wobble.',
         'Carefully remove the cocottes from the water bath.',
         'Cool, then refrigerate for at least 2 hours, preferably overnight.'
       ],stepImages:['images/recipes/apple-creme-brulee/step-04-01.jpg']},
@@ -437,7 +443,7 @@ So, get comfortable, stretch out on the sofa, put on your favourite film, and ma
     notes:[
       ['Keeping the Apples Distinct','Cooking the apples separately concentrates their flavour and removes excess moisture before they meet the custard. Just be careful not to overcook them—keeping a slight crispness gives the best contrast in texture.'],
       ['A Smooth Surface','Gentle mixing, straining, resting, and skimming off any foam help keep the custard surface glass-smooth. Baking in a water bath is equally crucial, as it gently cooks the eggs and prevents your silky custard from turning into scrambled eggs.'],
-      ["Don't Overbake",'The center should still wobble gently when it comes out of the oven. It will continue to set as it cools in its ramekin.']
+      ["Don’t Overbake",'The centre should still wobble gently when it comes out of the oven. It will continue to set as it cools in its ramekin.']
     ],
     finePrint:{
       'BEST EATEN':'Tomorrow, after chilling thoroughly. Caramelize the sugar just before serving.',
@@ -460,13 +466,15 @@ So, get comfortable, stretch out on the sofa, put on your favourite film, and ma
     dateAdded:'2026-09-27', timeStamp:'11:48 PM',
     usCupFractions:true, stepQuantityConversion:true,
     heroImage:'images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/hero.jpg',
+    heroImageAlt: 'Slice of glazed pumpkin pie with pumpkin seeds on a white plate, with a sugar skull and marigolds behind it',
     recipeTitle:'Calabaza en Tacha Pumpkin Pie', showPan:true,
-    recipeImage:'images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/recipe.jpg', usesUsual:'building-block-pie-crust',
-    story:`Mexico's *Día de Muertos*, the traditional celebration featured in the movie *Coco*, centers around remembering and welcoming back loved ones who have passed away.
+    recipeImage:'images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/recipe.jpg',
+    recipeImageAlt: 'Slice of glazed pumpkin pie with pumpkin seeds on a white plate with a fork, on a colorful skull-patterned cloth', usesUsual:'building-block-pie-crust',
+    story:`Mexico’s *Día de Muertos*, the traditional celebration featured in the movie *Coco*, centres around remembering and welcoming back loved ones who have passed away.
 
 Celebrated especially on November 1 and 2, families create vibrant ofrendas (altars) decorated with photographs, candles, marigolds, and the favourite foods that their loved ones enjoyed.
 
-Growing up in Japan, our summer tradition of welcoming ancestral spirits during *Obon* (お盆) was always quiet, solemn, and reflective. I wasn't used to a tradition that celebrates and remembers the dead in such a bright, warm, and lively way. When I watched *Coco*, I found that perspective beautiful and special.
+Growing up in Japan, our summer tradition of welcoming ancestral spirits during *Obon* (お盆) was always quiet, solemn, and reflective. I wasn’t used to a tradition that celebrates and remembers the dead in such a bright, warm, and lively way. When I watched *Coco*, I found that perspective beautiful and special.
 
 *Calabaza en Tacha* is a traditional Mexican seasonal pumpkin sweet often placed on these ofrendas. Traditionally, pieces of hard-shelled pumpkin are slowly simmered in a dark piloncillo (panela) syrup infused with whole cinnamon, cloves, star anise, and fresh orange until perfectly tender and glazed.
 
@@ -492,37 +500,37 @@ Tonight, I wanted to create something a little different from a standard pumpkin
         ['The Magic of Orange Peel', 'Steeping a strip of fresh orange peel introduces bright citrus oils to the dairy. It cuts through the heavy pumpkin and rich eggs, leaving a fresh, fragrant finish that defines Calabaza en Tacha. Just be careful not to over-steep, as it can turn bitter.']]
     }
   ],
-    stats:{prep:'25 mins',cook:'55–65 mins',chill:'4 hrs+',total:'5 hrs 20 mins+',serves:'6-8',pan:'9 inch/23 cm pie dish',quiet:'⭐⭐⭐⭐☆'},
+    stats:{prep:'25 mins',cook:'55–65 mins',chill:'4 hrs+',total:'5 hrs 20 mins+',serves:'6-8',pan:'9 inch / 23 cm pie dish',quiet:'⭐⭐⭐⭐☆'},
    ingredients:[
       {group:'PIE CRUST',usualSlug:'building-block-pie-crust',usualLabel:'Building Block Pie Crust'},
       {group:'CALABAZA FILLING'},
       {amount:400,unit:'g',imperialAmount:1.6,imperialUnit:'cup',item:'Pumpkin purée'}, {amount:2,unit:'large',imperialAmount:2,imperialUnit:'large',item:'Eggs'}, {amount:180,unit:'ml',imperialAmount:0.75,imperialUnit:'cup',item:'10% cream (Half & Half)'},
       {amount:55,unit:'g',imperialAmount:0.25,imperialUnit:'cup',item:'Dark brown sugar'}, {amount:10,unit:'ml',imperialAmount:2,imperialUnit:'tsp',item:'Molasses'}, {amount:15,unit:'ml',imperialAmount:1,imperialUnit:'tbsp',item:'Orange juice'}, {amount:1.5,unit:'g',imperialAmount:0.25,imperialUnit:'tsp',item:'Salt'},
       {group:'SPICE INFUSION'},
-      {amount:0.5,unit:'',imperialAmount:0.5,imperialUnit:'',item:'Cinnamon stick'}, {amount:2,unit:'',imperialAmount:2,imperialUnit:'',item:'Whole cloves'}, {amount:1,unit:'',imperialAmount:1,imperialUnit:'',item:'Star anise'}, {amount:1,unit:'strip',imperialAmount:1,imperialUnit:'strip',item:'Orange peel, 1 inch/2-3 cm long'},
+      {amount:0.5,unit:'',imperialAmount:0.5,imperialUnit:'',item:'Cinnamon stick'}, {amount:2,unit:'',imperialAmount:2,imperialUnit:'',item:'Whole cloves'}, {amount:1,unit:'',imperialAmount:1,imperialUnit:'',item:'Star anise'}, {amount:1,unit:'strip',imperialAmount:1,imperialUnit:'strip',item:'Orange peel, 1 inch / 2–3 cm long'},
       {group:'THE PILONCILLO SYRUP'},
-      {amount:38,unit:'g',imperialAmount:3,imperialUnit:'tbsp',item:'Dark brown sugar'}, {amount:5,unit:'ml',imperialAmount:1,imperialUnit:'tsp',item:'Molasses'}, {amount:30,unit:'ml',imperialAmount:2,imperialUnit:'tbsp',item:'Orange juice'}, {amount:15,unit:'ml',imperialAmount:1,imperialUnit:'tbsp',item:'Water'}, {amount:1,unit:'strip',imperialAmount:1,imperialUnit:'strip',item:'Orange peel, 1 inch/2–3 cm long'}, {amount:1,unit:'pinch',imperialAmount:1,imperialUnit:'pinch',item:'Salt'}
+      {amount:38,unit:'g',imperialAmount:3,imperialUnit:'tbsp',item:'Dark brown sugar'}, {amount:5,unit:'ml',imperialAmount:1,imperialUnit:'tsp',item:'Molasses'}, {amount:30,unit:'ml',imperialAmount:2,imperialUnit:'tbsp',item:'Orange juice'}, {amount:15,unit:'ml',imperialAmount:1,imperialUnit:'tbsp',item:'Water'}, {amount:1,unit:'strip',imperialAmount:1,imperialUnit:'strip',item:'Orange peel, 1 inch / 2–3 cm long'}, {amount:1,unit:'pinch',imperialAmount:1,imperialUnit:'pinch',item:'Salt'}
     ],
     steps:[
       {number:'01',
       stepImageAlts: ['Unbaked pie crust pricked with a fork in a glass pie dish', 'Partially blind-baked pie crust, pale golden and set'],
-      title:'MAKE THE CRUST',clock:'11:48 PM',paragraphs:['Preheat your oven to 175°C/350°F.','Start with one of our usual recipes - Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).', 'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 350°F/175°C for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, prick the base with a fork and bake for 15 minutes without weights.)','Let cool slightly before adding the filling.'],stepNote:'**Midnight Shortcut:** Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.',
+      title:'MAKE THE CRUST',clock:'11:48 PM',paragraphs:['Preheat your oven to 175°C / 350°F.','Start with one of our usual recipes - Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).', 'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 350°F/175°C for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, prick the base with a fork and bake for 15 minutes without weights.)','Let cool slightly before adding the filling.'],stepNote:'**Midnight Shortcut:** Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.',
       stepImages:['images/recipes/building-block-pie-crust/step-04-01.jpg','images/recipes/building-block-pie-crust/step-04-02.jpg']
       },
       {number:'02',
-        stepImageAlts: ['Orange peel strip, star anise, cloves and a cinnamon stick laid out on a white surface', 'Cream with cloves, cinnamon stick and orange peel in a saucepan', 'Warm spiced cream infusion in a saucepan, ready to strain'],title:'INFUSE THE SPICES',clock:'12:05 AM',paragraphs:['Squeeze the orange juice and keep the orange peel strip aside for the spice infusion and syrup.','Pour {{qty:CALABAZA FILLING::10% Cream (Half & Half)}} 10% cream into a small saucepan.','Add {{qty:SPICE INFUSION::Cinnamon Stick}} cinnamon stick, {{qty:SPICE INFUSION::Whole Cloves}} whole cloves, {{qty:SPICE INFUSION::Star Anise}} star anise, and {{qty:SPICE INFUSION::Orange peel, 1 inch/2-3 cm long}} of orange peel.','Warm gently over low heat for 10 mins. Do not let the 10% cream boil.','Turn off the heat and let the spices steep for another 10 mins.','Remove the cinnamon stick, cloves, star anise, and orange peel. Prolonged steeping can make the peel bitter.','While the infused 10% cream is still warm, whisk in {{qty:CALABAZA FILLING::Dark Brown Sugar}} dark brown sugar and {{qty:CALABAZA FILLING::Molasses}} molasses until completely dissolved.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-01.jpg','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-02.JPG','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-03.jpg']},
+        stepImageAlts: ['Orange peel strip, star anise, cloves and a cinnamon stick laid out on a white surface', 'Cream with cloves, cinnamon stick and orange peel in a saucepan', 'Warm spiced cream infusion in a saucepan, ready to strain'],title:'INFUSE THE SPICES',clock:'12:05 AM',paragraphs:['Squeeze the orange juice and keep the orange peel strip aside for the spice infusion and syrup.','Pour {{qty:CALABAZA FILLING::10% Cream (Half & Half)}} 10% cream into a small saucepan.','Add {{qty:SPICE INFUSION::Cinnamon Stick}} cinnamon stick, {{qty:SPICE INFUSION::Whole Cloves}} whole cloves, {{qty:SPICE INFUSION::Star Anise}} star anise, and {{qty:SPICE INFUSION::Orange peel, 1 inch / 2–3 cm long}} of orange peel.','Warm gently over low heat for 10 mins. Do not let the 10% cream boil.','Turn off the heat and let the spices steep for another 10 mins.','Remove the cinnamon stick, cloves, star anise, and orange peel. Prolonged steeping can make the peel bitter.','While the infused 10% cream is still warm, whisk in {{qty:CALABAZA FILLING::Dark Brown Sugar}} dark brown sugar and {{qty:CALABAZA FILLING::Molasses}} molasses until completely dissolved.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-01.jpg','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-02.JPG','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-03.jpg']},
       {number:'03',
         stepImageAlts: ['Pumpkin purée and two egg yolks in a glass bowl before whisking', 'Pumpkin filling whisked smooth in a glass bowl'],title:'MAKE THE FILLING',clock:'12:18 AM',paragraphs:['In a large bowl, whisk together {{qty:CALABAZA FILLING::Pumpkin purée}} pumpkin purée, {{qty:CALABAZA FILLING::Eggs}} eggs, {{qty:CALABAZA FILLING::Orange Juice}} orange juice, and {{qty:CALABAZA FILLING::Salt}} salt.','Slowly pour in the warm spiced 10% cream mixture.','Whisk gently until everything is smooth and evenly combined.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-03-01.JPG','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-03-02.JPG']},
       {number:'04',
-        stepImageAlts: ['Pumpkin filling poured into an unbaked pie crust'],title:'BAKE',clock:'12:22 AM',paragraphs:['Pour the pumpkin filling into the crust.','Bake for 40–50 mins.','The edges should be set while the center still has a slight wobble when the pie is gently shaken.','Remove from the oven.','Let the pie cool slightly until it is no longer hot, then refrigerate.','Don\'t worry if the center looks slightly soft when it first comes out. The custard will continue to set as it cools.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-04-01.JPG']},
+        stepImageAlts: ['Pumpkin filling poured into an unbaked pie crust'],title:'BAKE',clock:'12:22 AM',paragraphs:['Pour the pumpkin filling into the crust.','Bake for 40–50 mins.','The edges should be set while the centre still has a slight wobble when the pie is gently shaken.','Remove from the oven.','Let the pie cool slightly until it is no longer hot, then refrigerate.','Don’t worry if the centre looks slightly soft when it first comes out. The custard will continue to set as it cools.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-04-01.JPG']},
       {number:'05',
-        stepImageAlts: ['Piloncillo-style syrup of dark sugar, molasses and orange peel in a saucepan'],title:'FAKE THE PILONCILLO SYRUP',clock:'12:45 AM',paragraphs:['Add {{qty:THE PILONCILLO SYRUP::Dark Brown Sugar}} dark brown sugar, {{qty:THE PILONCILLO SYRUP::Molasses}} molasses, {{qty:THE PILONCILLO SYRUP::Orange Juice}} orange juice, {{qty:THE PILONCILLO SYRUP::Water}} water, {{qty:THE PILONCILLO SYRUP::Orange peel, 1 inch/2–3 cm long}} of orange peel, and {{qty:THE PILONCILLO SYRUP::Salt}} salt to a small saucepan.','Bring to a gentle simmer over medium-low heat.','Cook for 3–5 mins, stirring occasionally, until the sugar has dissolved and the syrup has thickened slightly.','Remove the orange peel. Let the syrup cool slightly.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-05-01.JPG']},
+        stepImageAlts: ['Piloncillo-style syrup of dark sugar, molasses and orange peel in a saucepan'],title:'FAKE THE PILONCILLO SYRUP',clock:'12:45 AM',paragraphs:['Add {{qty:THE PILONCILLO SYRUP::Dark Brown Sugar}} dark brown sugar, {{qty:THE PILONCILLO SYRUP::Molasses}} molasses, {{qty:THE PILONCILLO SYRUP::Orange Juice}} orange juice, {{qty:THE PILONCILLO SYRUP::Water}} water, {{qty:THE PILONCILLO SYRUP::Orange peel, 1 inch / 2–3 cm long}} of orange peel, and {{qty:THE PILONCILLO SYRUP::Salt}} salt to a small saucepan.','Bring to a gentle simmer over medium-low heat.','Cook for 3–5 mins, stirring occasionally, until the sugar has dissolved and the syrup has thickened slightly.','Remove the orange peel. Let the syrup cool slightly.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-05-01.JPG']},
       {number:'06',
         stepImageAlts: ['Baked and chilled pumpkin pie glazed with a thin layer of dark syrup', 'Finished pie decorated with five pumpkin seeds around the edge'],title:'FINISH',clock:'NEXT DAY',paragraphs:['Once the pie is no longer hot, refrigerate for at least 4 hours, preferably overnight.','Before serving, spoon a thin layer of the piloncillo syrup over the surface. For the glossiest finish, warm the syrup slightly and drizzle it over the pie just before serving.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-06-01.jpg','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-06-02.jpg']}
     ],
     notes:[
       ['The Art of Steeping (Why Whole Spices Matter)','Instead of dumping ground "pumpkin pie spice" into the bowl, I steep whole cinnamon, star anise, cloves, and orange peel in warm 10% cream over low heat. Fat is an incredible flavour carrier. By letting the spices sit in the warm dairy for 20 mins, you get a clean, silky custard infused with a soft, rounded botanical aroma without any grittiness.'],
-      ['Recreating Piloncillo without Piloncillo',"Authentic Calabaza en Tacha relies on piloncillo cones. Since it's not always in my pantry late at night, combining dark brown sugar with a splash of molasses mimics that deep, unrefined caramel profile effortlessly."],
+      ['Recreating Piloncillo without Piloncillo',"Authentic Calabaza en Tacha relies on piloncillo cones. Since it’s not always in my pantry late at night, combining dark brown sugar with a splash of molasses mimics that deep, unrefined caramel profile effortlessly."],
       ['Why the Glaze Goes on Last (And How to Apply It)','Traditional Calabaza en Tacha pumpkin is coated in a sticky, glossy reduction. Drizzling our warm orange-molasses syrup over the chilled custard just before serving gives each slice a gorgeous sheen and an instant hit of bright citrus-caramel sweetness on your first bite. Do not drizzle the syrup the night before, as the custard will gradually absorb it, leaving the top surface looking dull and matte. Also, I recommend gently pouring or spooning the syrup straight over the pie instead of brushing it on—a pastry brush can leave unsightly streak marks on the delicate custard surface.']
     ],
     finePrint:{
@@ -535,278 +543,90 @@ Tonight, I wanted to create something a little different from a standard pumpkin
     tags:['Movie & TV', 'Baking', 'Desserts', 'Mexican', 'Pumpkin', 'Pumpkin Pie', 'Pie', 'Calabaza en Tacha', 'Día de Muertos', 'Ofrenda', 'Cinnamon', 'Molasses', 'Make Ahead'], mainIngredients:['Pumpkin Purée', 'Dark Brown Sugar', 'Molasses', 'Orange', 'Cinnamon', 'Star Anise', 'Cloves'], usualsCategory:''
   },
   {
-    slug: 'banana-banana-cream-pie',
-    title: 'Banana Banana Cream Pie',
-    description: 'Rich homemade banana cream pie made with skillet-cooked overripe bananas blended into silky custard, fresh banana halves, and a spiced biscuit crust.',
-    source: 'Midnight Experiment',
-    dish: 'Banana Cream Pie with Roasted Banana Custard & Spiced Crust',
-    cuisine: 'American',
-    course: 'Baking',
-    courseDisplay: 'Baking, Desserts',
-    categories: ['Baking', 'Desserts'],
-    dateAdded: '2026-09-27',
-    timeStamp: '2:55 AM',
-    heroImage: 'images/recipes/banana-banana-cream-pie/hero.jpg',
-    recipeImage: 'images/recipes/banana-banana-cream-pie/recipe.jpg',
-    unitOverrides: {
-      imperial: { 'plain biscuits, finely crushed': 'cup', 'unsalted butter, melted': 'cup', 'whole milk': 'cup', 'granulated sugar': 'tbsp', cornstarch: 'tbsp', '35% Whipping Cream': 'cup', 'Granulated Sugar, To Taste': 'tbsp' }
-    },
-    densityOverrides: { 'plain biscuits|cup': 100, 'granulated sugar|tbsp': 11.666666666666666 },
-    usCupFractions: true,
-    forceCupUnits: true,
-    compactStory: true,
-    stepQuantityConversion: true,
-    story: `A few nearly black bananas had been sitting on my counter for way too long. They were way past the point where I'd normally eat them fresh, but as it turns out, they were absolute perfection for this pie.
+    slug:'banana-banana-cream-pie', title:'Banana Banana Cream Pie', description:'Rich homemade banana cream pie made with skillet-cooked overripe bananas blended into silky custard, fresh banana halves, and a spiced biscuit crust.', source:'Midnight Experiment', dish:'Banana Cream Pie with Roasted Banana Custard & Spiced Crust', cuisine:'American',
+    course:'Baking', courseDisplay:'Baking, Desserts', categories:['Baking','Desserts'], dateAdded:'2026-09-27', timeStamp:'2:55 AM',
+    heroImage:'images/recipes/banana-banana-cream-pie/hero.jpg',
+    heroImageAlt: 'Slice of banana cream pie topped with whipped cream and banana slices on a white plate with lace behind it', recipeImage:'images/recipes/banana-banana-cream-pie/recipe.jpg',
+    recipeImageAlt: 'Overhead view of a banana cream pie decorated with whipped cream and banana slices, with bananas beside the pie dish',
+    unitOverrides:{imperial:{'plain biscuits, finely crushed':'cup','unsalted butter, melted':'cup','whole milk':'cup','granulated sugar':'tbsp','cornstarch':'tbsp','35% Whipping Cream':'cup','Granulated Sugar, To Taste':'tbsp'}},
+    densityOverrides:{'plain biscuits|cup':100,'granulated sugar|tbsp':35/3},
+    usCupFractions:true,
+    forceCupUnits:true,
+    compactStory:true,
+    stepQuantityConversion:true,
+    story:`A few nearly black bananas had been sitting on my counter for way too long. They were way past the point where I’d normally eat them fresh, but as it turns out, they were absolute perfection for this pie.
 
-I started looking through traditional banana cream pie recipes and noticed that most of them rely on a few slices of fresh banana hiding underneath a mountain of standard vanilla custard. 
+I started looking through traditional banana cream pie recipes and noticed that most of them rely on a few slices of fresh banana hiding underneath a mountain of standard vanilla custard.
 
 I wanted a pie that was seriously, unapologetically banana-y. Not vanilla pudding with a vague hint of banana flavour, but a rich, velvety banana custard made from real fruit.
 
 So I took those overripe bananas, cooked them down in a skillet until they were thick, dark, and sweet, and blended them right into the custard. Then, I tucked fresh banana halves underneath for a little bite and that beautiful, clean cross-section when you slice into it.
 
-To complement all that fruitiness, I crafted a custom spiced biscuit crust. The warm, exotic notes of cinnamon, ginger, and nutmeg cut through the rich sweetness of the banana, creating a beautiful depth of flavour. 
+To complement all that fruitiness, I crafted a custom spiced biscuit crust. The warm, exotic notes of cinnamon, ginger, and nutmeg cut through the rich sweetness of the banana, creating a beautiful depth of flavour.
 
-Basically, this pie is my answer to one very simple, late-night question: 
+Basically, this pie is my answer to one very simple, late-night question:
 What if we just stopped treating the banana like an afterthought and made the banana the custard itself?`,
-    ingredientFile: [
-      {
-        name: 'BANANA',
-        tag: 'OUR HERO!',
-        details: [
-          ['Flavour', 'Deep and caramel-like when roasted, with a fresh, aromatic sweetness when raw.'],
-          ['Where to find', 'Your Kitchen Counter'],
-          [
-            'Best Choice',
-            'Choose very ripe bananas with heavily spotted or almost completely black skins. The blacker, the better! As bananas develop dark skins and abundant brown spots, their starches convert into natural sugars, making them soft, fragrant, and ideal for baking.'
-          ],
-          [
-            'Storage',
-            'Keep at room temperature until fully ripe. If your bananas are still green, place them in a paper bag with a ripe apple or banana to speed up ripening.'
-          ],
-          [
-            'Why Cook?',
-            'Cooking the bananas in a skillet drives off excess moisture and concentrates their natural sugars, creating a thick, jammy texture and deep banana flavour without adding extra sugar.'
-          ]
-        ]
-      },
-      {
-        name: 'PLAIN BISCUITS',
-        tag: 'THE CRUST FOUNDATION',
-        details: [
-          [
-            'Flavour',
-            'A crisp, spiced crumb crust featuring cinnamon, ginger, and nutmeg that beautifully balances the rich, sweet banana filling.'
-          ],
-          [
-            'Substitute',
-            'Biscoff cookies or graham crackers. If using Biscoff, skip the cinnamon, ginger, and nutmeg. Simply combine the crumbs with melted butter.'
-          ],
-          [
-            'Crust Technique',
-            'Baking the crust for 8-10 mins  helps set its structure, preventing it from becoming soggy under the rich custard and fresh bananas.'
-          ]
-        ]
-      },
-      {
-        name: 'WHOLE MILK',
-        tag: 'THE CREAMY BALANCE',
-        details: [
-          [
-            'Why Whole Milk?',
-            'Its fat content gives the filling a richer, creamier mouthfeel while keeping the custard lighter than one made entirely with cream.'
-          ],
-          ['Substitute', 'The same amount of 2% milk and unsweetened plant-based milk works too, but the filling will be slightly lighter.']
-        ]
-      }
+ingredientFile:[
+  {
+    name:'BANANA',
+    tag:'OUR HERO!',
+    details:[
+      ['Flavour','Deep and caramel-like when roasted, with a fresh, aromatic sweetness when raw.'],
+      ['Where to find','Your Kitchen Counter'],
+      ['Best Choice','Choose very ripe bananas with heavily spotted or almost completely black skins. The blacker, the better! As bananas develop dark skins and abundant brown spots, their starches convert into natural sugars, making them soft, fragrant, and ideal for baking.'],
+      ['Storage','Keep at room temperature until fully ripe. If your bananas are still green, place them in a paper bag with a ripe apple or banana to speed up ripening.'],
+      ['Why Cook?','Cooking the bananas in a skillet drives off excess moisture and concentrates their natural sugars, creating a thick, jammy texture and deep banana flavour without adding extra sugar.']
+    ]
+  },
+  {
+    name:'PLAIN BISCUITS',
+    tag:'THE CRUST FOUNDATION',
+    details:[
+      ['Flavour','A crisp, spiced crumb crust featuring cinnamon, ginger, and nutmeg that beautifully balances the rich, sweet banana filling.'],
+      ['Substitute','Biscoff cookies or graham crackers. If using Biscoff, skip the cinnamon, ginger, and nutmeg. Simply combine the crumbs with melted butter.'],
+      ['Crust Technique','Baking the crust for 8–10 mins helps set its structure, preventing it from becoming soggy under the rich custard and fresh bananas.']
+    ]
+  },
+  {
+    name:'WHOLE MILK',
+    tag:'THE CREAMY BALANCE',
+    details:[
+      ['Why Whole Milk?','Its fat content gives the filling a richer, creamier mouthfeel while keeping the custard lighter than one made entirely with cream.'],
     ],
-    stats: { prep: '20 mins', cook: '30 mins', chill: '3 hrs+', total: '3 hrs 50 mins+', serves: '6-8', pan: '9 inch/23 cm pie dish', quiet: '⭐⭐⭐☆☆' },
-    showPan: true,
-    showChill: true,
-    ingredients: [
-      { group: 'CRUST' },
-      { amount: 200, unit: 'g', imperialAmount: 1.6, imperialUnit: 'cup', item: 'Plain biscuits, finely crushed' },
-      { amount: 2, unit: 'g', imperialAmount: 0.5, imperialUnit: 'tsp', item: 'Ground cinnamon' },
-      { amount: 1, unit: 'g', imperialAmount: 0.25, imperialUnit: 'tsp', item: 'Ground ginger' },
-      { amount: 1, unit: 'pinch', imperialAmount: 1, imperialUnit: 'pinch', item: 'Ground nutmeg' },
-      { amount: 1.5, unit: 'g', imperialAmount: 0.25, imperialUnit: 'tsp', item: 'Salt' },
-      { amount: 80, unit: 'g', imperialAmount: 0.35, imperialUnit: 'cup', item: 'Unsalted butter, melted' },
-      { group: 'FILLING' },
-      { amount: 250, unit: 'g', imperialAmount: 3, imperialUnit: 'medium', item: 'VERY ripe bananas, mashed' },
-      { amount: 2, unit: '', imperialAmount: 2, imperialUnit: 'medium', item: 'Firm ripe bananas, cut in half lengthwise' },
-      { amount: 400, unit: 'ml', imperialAmount: 1.6, imperialUnit: 'cup', item: 'Whole milk' },
-      { amount: 54, unit: 'g', imperialAmount: 3, imperialUnit: 'large', item: 'Egg yolks' },
-      { amount: 50, unit: 'g', imperialAmount: 4, imperialUnit: 'tbsp', item: 'Granulated sugar' },
-      { amount: 32, unit: 'g', imperialAmount: 4, imperialUnit: 'tbsp', item: 'Cornstarch' },
-      { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Vanilla extract' },
-      { amount: 1, unit: 'pinch', imperialAmount: 1, imperialUnit: 'pinch', item: 'Salt' },
-      { group: 'TOPPING (Optional)' },
-      { amount: 180, unit: 'ml', imperialAmount: 0.75, imperialUnit: 'cup', item: '35% whipping cream' },
-      { amount: 38, unit: 'g', imperialAmount: 3, imperialUnit: 'tbsp', item: 'Granulated sugar' },
-      { unit: '', item: 'Cinnamon, for finishing', hideIngredientInfo: true },
-      { unit: '', item: 'Sliced Banana, for finishing', hideIngredientInfo: true }
     ],
-    steps: [
-      {
-        number: '01',
-        stepImageAlts: [
-          'Three very ripe, spotted bananas on a white surface',
-          'Mashed bananas in a nonstick skillet before cooking down',
-          'Mashed bananas cooked down into a darker, jammy paste, stirred with a wooden spoon'
-        ],
-        title: 'TURN IT UP & MAKE IT JAMMY',
-        clock: '2:55 AM',
-        paragraphs: [
-          'Preheat your oven to 175°C/350°F.',
-          'Cook {{qty:VERY ripe bananas, mashed}} very ripe mashed bananas in a nonstick skillet over medium-low heat for 8–12 mins, stirring often.',
-          'Keep cooking until the moisture cooks off and the banana turns thick, glossy, and jammy.',
-          'No sugar. No butter. Just banana. Set aside.'
-        ],
-        stepImages: []
-      },
-      {
-        number: '02',
-        stepImageAlts: [
-          'Crushed biscuit crumbs with melted butter and spice in a glass bowl',
-          'Buttery crumb mixture spread loosely in a pie dish',
-          'Crumb mixture pressed firmly into an even pie crust'
-        ],
-        title: 'FAKE THE BISCOFF',
-        clock: '3:08 AM',
-        paragraphs: [
-          'Crush {{qty:Plain biscuits, finely crushed}} plain biscuits finely.',
-          '**Food Processor (Fastest):** Pulse for about 30 seconds.',
-          '**Quiet Mode:** Seal in a zip-top bag and roll with a rolling pin—perfect for late-night baking.',
-          'Mix with {{qty:Ground cinnamon}} cinnamon, {{qty:Ground ginger}} ginger, {{qty:Ground nutmeg}} nutmeg, {{qty:Salt}} salt, and {{qty:Unsalted butter, melted}} melted butter.',
-          'Press firmly into a 9 inch/23 cm pie dish.',
-          'Bake for 8-10 mins , then let cool.'
-        ],
-        stepNote: '**Midnight Shortcut:** Skip the oven entirely! Just press the crust into the dish and freeze it while making the filling. It won\'t be quite as toasted, but it sets super fast.',
-        stepImages: []
-      },
-      {
-        number: '03',
-        stepImageAlts: [
-          'Banana halves cut lengthwise on a wooden cutting board',
-          'Banana halves arranged in a ring around the edge of the crumb crust'
-        ],
-        title: 'HIDE THE BANANAS',
-        clock: '3:18 AM',
-        paragraphs: [
-          'Peel {{qty:firm ripe bananas, cut in half lengthwise}} firm-ripe bananas and cut each one in half lengthwise.',
-          'Arrange the banana halves along the outer edge of the cooled crust, flat-side down.'
-        ],
-        stepImages: ['images\recipes\banana-banana-cream-pie\step-03-01.jpg', 'images\recipes\banana-banana-cream-pie\step-03-02.jpg', 'images\recipes\banana-banana-cream-pie\step-03-03.jpg']
-      },
-      {
-        number: '04',
-        stepImageAlts: ['Sugar, cornstarch, and salt in a glass bowl', 'Eggs being whisked into the mixture', 'Smooth, pale yellow paste of egg and cornstarch in a glass bowl','Milk being heated in a saucepan'],
-        title: 'PREPARE THE CUSTARD BASE',
-        clock: '3:22 AM',
-        paragraphs: [
-          'In a mixing bowl, combine {{qty:FILLING::granulated sugar}} sugar, {{qty:cornstarch}} cornstarch, and {{qty:FILLING::salt}} salt.',
-          'Add {{qty:FILLING::Egg yolks}} egg yolks and whisk until smooth and completely lump-free.',
-          'Meanwhile, heat {{qty:FILLING::Whole milk}} milk in a saucepan over medium heat until steaming, with small bubbles forming around the edges. Do not boil.'
-        ],
-        stepImages: ['images\recipes\banana-banana-cream-pie\step-04-01.jpg', 'images\recipes\banana-banana-cream-pie\step-04-02.jpg', 'images\recipes\banana-banana-cream-pie\step-04-03.jpg', 'images\recipes\banana-banana-cream-pie\step-04-04.jpg']
-      },
-      {
-        number: '05',
-        stepImageAlts: [
-          'Warm milk poured slowly into the egg and flour mixture while whisking',
-          'Milk custard whisked smooth in a saucepan',
-          'Thickened custard in a saucepan, being stirred with a whisk',
-        ],
-        title: 'MAKE IT THICK',
-        clock: '3:26 AM',
-        paragraphs: [
-          'Slowly pour the warm milk into the egg mixture while whisking continuously.',
-          'Return the mixture to the saucepan and cook over medium-low heat, whisking constantly and scraping the bottom and corners.',
-          'Once the custard thickens and large bubbles appear, continue cooking for another minute while whisking.',
-          'Remove from the heat.'
-        ],
-        stepImages: ['images\recipes\banana-banana-cream-pie\step-05-01.jpg', 'images\recipes\banana-banana-cream-pie\step-05-02.jpg', 'images\recipes\banana-banana-cream-pie\step-05-03.jpg']
-      },
-      {
-        number: '06',
-        stepImageAlts: [
-          'Cooked banana and vanilla added to the warm custard in the saucepan',
-          'Banana custard blended smooth in a blender jar',
-          'Smooth banana custard filling spread over the bananas in the pie crust'
-        ],
-        title: 'BLEND THE BANANA IN',
-        clock: '3:30 AM',
-        paragraphs: [
-          'Add the concentrated banana and {{qty:vanilla extract}} vanilla extract to the warm custard.',
-          'Blend until completely smooth and silky.',
-          'Pour the banana cream over the top and smooth the surface.',
-          'Refrigerate for at least 4 hours. Overnight is even better!'
-        ],
-        stepImages: ['images\recipes\banana-banana-cream-pie\step-06-01.jpg', 'images\recipes\banana-banana-cream-pie\step-06-02.jpg', 'images\recipes\banana-banana-cream-pie\step-06-03.jpg'],
-        stepNote: '**Quiet Mode:** Want a little texture? Skip the food processor and stir it in by hand.'
-      },
-      {
-        number: '07',
-        stepImageAlts: [
-          'Whipped cream in a glass bowl',
-          'Finished banana cream pie ringed with whipped cream dollops and banana slices'
-        ],
-        title: 'TOP IT OFF',
-        clock: 'NEXT DAY',
-        paragraphs: [
-          'Whip {{qty:TOPPING (Optional)::35% whipping cream}} cold heavy cream to soft peaks. Add {{qty:TOPPING (Optional)::Granulated sugar}} sugar and whip to medium-firm peaks.',
-          'Dollop over the chilled pie and finish with cinnamon and sliced banana, if you like.'
-        ],
-        stepImages: ['images\recipes\banana-banana-cream-pie\step-07-01.jpg', 'images\recipes\banana-banana-cream-pie\step-07-02.jpg']
-      }
+    notes:[
+      ['Midnight (Non)Compromises','Even in the middle of the night, concentrating the bananas is a non-negotiable.\n\nThose nearly black bananas are already packed with natural sweetness, so instead of adding more sugar, I cook them down in a skillet until their moisture evaporates and their natural sugars become concentrated.'],
+      ['Experiment 1: The Banana Shape','Putting whole round banana slices in the pie made the banana presence too overwhelming.\n\nThe slices took over each bite and made the texture feel repetitive.\n\nCutting the fresh bananas **in half lengthwise** solved that problem.\n\nThe larger pieces create a clean cross-section while giving the pie a firm, juicy banana texture that contrasts with the smooth filling.'],
+      ['Experiment 2: Concentrating the Banana','Simply mashing overripe bananas into the custard didn’t give the banana flavour enough intensity.\n\nCooking the banana in a skillet first changed everything.\n\nThe excess moisture cooks away, the natural sugars become concentrated, and the banana develops a deeper, almost caramel-like flavour.'],
+      ['Experiment 3: Blend it All Together',"I originally considered keeping the banana and vanilla custards separate, but that meant making two different layers and adding extra steps.\n\nInstead, I decided to blend the concentrated banana directly into the finished custard.\n\nThe food processor turns everything into a completely smooth, silky banana cream while keeping the process simple. (If you prefer a little rustic texture or don’t want to wake up the house by running a food processor late at night—you can simply whisk or mash the cooked banana paste into the custard by hand.)\n\nThe result is a filling that tastes intensely of banana from the first bite to the last."],
+      ['The Result','The final pie has a simple but satisfying contrast.\n\nThe fresh banana gives it texture, the concentrated banana brings depth, and the whipped cream adds a light finish.\n\nMost importantly, the banana isn’t just sitting somewhere underneath the custard.\n\n**The banana is the custard!**']
     ],
-    notes: [
-      [
-        'Midnight (Non)Compromises',
-        'Even in the middle of the night, concentrating the bananas is a non-negotiable.\n\nThose nearly black bananas are already packed with natural sweetness, so instead of adding more sugar, I cook them down in a skillet until their moisture evaporates and their natural sugars become concentrated.'
-      ],
-      [
-        'Experiment 1: The Banana Shape',
-        'Putting whole round banana slices in the pie made the banana presence too overwhelming.\n\nThe slices took over each bite and made the texture feel repetitive.\n\nCutting the fresh bananas **in half lengthwise** solved that problem.\n\nThe larger pieces create a clean cross-section while giving the pie a firm, juicy banana texture that contrasts with the smooth filling.'
-      ],
-      [
-        'Experiment 2: Concentrating the Banana',
-        'Simply mashing overripe bananas into the custard didn\'t give the banana flavour enough intensity.\n\nCooking the banana in a skillet first changed everything.\n\nThe excess moisture cooks away, the natural sugars become concentrated, and the banana develops a deeper, almost caramel-like flavour.'
-      ],
-      [
-        'Experiment 3: Blend it All Together',
-        'I originally considered keeping the banana and vanilla custards separate, but that meant making two different layers and adding extra steps.\n\nInstead, I decided to blend the concentrated banana directly into the finished custard.\n\nThe food processor turns everything into a completely smooth, silky banana cream while keeping the process simple. (If you prefer a little rustic texture or don\'t want to wake up the house by running a food processor late at night—you can simply whisk or mash the cooked banana paste into the custard by hand.)\n\nThe result is a filling that tastes intensely of banana from the first bite to the last.'
-      ],
-      [
-        'The Result',
-        'The final pie has a simple but satisfying contrast.\n\nThe fresh banana gives it texture, the concentrated banana brings depth, and the whipped cream adds a light finish.\n\nMost importantly, the banana isn\'t just sitting somewhere underneath the custard.\n\n**The banana is the custard!**'
-      ]
-    ],
-    finePrint: {
-      'BEST EATEN': 'Tomorrow, after chilling thoroughly. Enjoy chilled straight from the fridge.',
-      'MAKE AHEAD': 'Yes. Prepare the pie the day before serving so it has time to chill thoroughly.',
-      STORAGE: 'Store in an airtight container in the refrigerator for up to 3 days.',
-      FREEZER: 'Freezing is not recommended. The bananas may darken and the custard filling can become watery or change texture after thawing.',
-      REHEAT: 'Not applicable.'
+    finePrint:{
+      'BEST EATEN':'Tomorrow, after chilling thoroughly. Enjoy chilled straight from the fridge.',
+      'MAKE AHEAD':'Yes. Prepare the pie the day before serving so it has time to chill thoroughly.',
+      'STORAGE':'Store in an airtight container in the refrigerator for up to 3 days.',
+      'FREEZER':'Freezing is not recommended. The bananas may darken and the custard filling can become watery or change texture after thawing.',
+      'REHEAT':'Not applicable.'
     },
-    tags: ['Baking', 'Desserts', 'American', 'Banana', 'Banana Cream Pie', 'Pie', 'Biscuit Crust', 'Cinnamon', 'Ginger', 'Make Ahead'],
-    mainIngredients: ['Bananas', 'Whole Milk', 'Egg Yolks', 'Biscuits', 'Cinnamon'],
-    usualsCategory: ''
+    tags:['Baking', 'Desserts', 'American', 'Banana', 'Banana Cream Pie', 'Pie', 'Biscuit Crust', 'Cinnamon', 'Ginger', 'Make Ahead'], mainIngredients:['Bananas', 'Whole Milk', 'Egg Yolks', 'Biscuits', 'Cinnamon'],usualsCategory:''
   },
   {
     slug:'sweet-potato-ginger-pie', title:'Sweet Potato Ginger Pie', description:'Creamy sweet potato ginger pie inspired by Chinese sweet potato ginger soup, balancing roasted sweet potato with fresh grated ginger and cinnamon.', source:'Midnight Experiment', dish:'Sweet Potato Ginger Pie with Spiced Sweet Potato Custard Pie',original:'', cuisine:'Chinese', cuisineSecondary:'American',
     course:'Baking', courseDisplay:'Baking, Desserts', categories:['Baking','Desserts'], dateAdded:'2026-09-27', timeStamp:'11:35 PM',
-    heroImage:'images/recipes/sweet-potato-ginger-pie/hero.jpg', recipeImage:'images/recipes/sweet-potato-ginger-pie/recipe.jpg', usesUsual:'building-block-pie-crust', usCupFractions:true, forceCupUnits:true, stepQuantityConversion:true,
-    story:`This pie is inspired by a traditional Chinese dessert soup called Sweet Potato Ginger Soup (番薯姜糖水). It's a simple, comforting sweet soup made by simmering sweet potatoes with fresh ginger and sugar in water. Nothing fancy, just a few everyday ingredients that come together beautifully.
+    heroImage:'images/recipes/sweet-potato-ginger-pie/hero.jpg',
+    heroImageAlt: 'Slice of sweet potato ginger pie with a sprig of mint on a white plate, with the whole pie in the background', recipeImage:'images/recipes/sweet-potato-ginger-pie/recipe.jpg',
+    recipeImageAlt: 'Whole sweet potato ginger pie topped with candied ginger on a rustic cloth, with a small bowl of limes and spices', usesUsual:'building-block-pie-crust', usCupFractions:true, forceCupUnits:true, stepQuantityConversion:true,
+    story:`This pie is inspired by a traditional Chinese dessert soup called Sweet Potato Ginger Soup (番薯姜糖水). It’s a simple, comforting sweet soup made by simmering sweet potatoes with fresh ginger and sugar in water. Nothing fancy, just a few everyday ingredients that come together beautifully.
 
-I've always loved how well sweet potato and ginger go together. The earthy, natural sweetness of sweet potato balances the warm, peppery kick of fresh ginger. When I came across this combination, I thought, why not turn it into a pie? And it works even better than I imagined!
+I’ve always loved how well sweet potato and ginger go together. The earthy, natural sweetness of sweet potato balances the warm, peppery kick of fresh ginger. When I came across this combination, I thought, why not turn it into a pie? And it works even better than I imagined!
 
 Rather than simply swapping pumpkin for sweet potato in a classic pumpkin pie recipe, I wanted to give this pie its own personality. I wanted something a little warmer and more fragrant, with fresh ginger playing a starring role instead of sitting quietly in the background.
 
-That's why I use freshly grated ginger rather than ground ginger. Fresh ginger has a brighter, livelier flavour and a gentle heat that spreads through every bite. It's especially lovely on a cold evening or after a long, exhausting day when all you want is something comforting.
+That’s why I use freshly grated ginger rather than ground ginger. Fresh ginger has a brighter, livelier flavour and a gentle heat that spreads through every bite. It’s especially lovely on a cold evening or after a long, exhausting day when all you want is something comforting.
 
-The result is a silky, creamy filling made with naturally sweet roasted sweet potatoes, a little cinnamon for warmth, and plenty of fresh ginger to give it that distinctive, warming kick. It's familiar and comforting, but with a little twist that makes it feel different from your usual sweet potato pie.
+The result is a silky, creamy filling made with naturally sweet roasted sweet potatoes, a little cinnamon for warmth, and plenty of fresh ginger to give it that distinctive, warming kick. It’s familiar and comforting, but with a little twist that makes it feel different from your usual sweet potato pie.
 
-A slice of this pie is almost like enjoying that traditional ginger and sweet potato soup in a completely different form. And I think that's what makes it so special.`,
+A slice of this pie is almost like enjoying that traditional ginger and sweet potato soup in a completely different form. And I think that’s what makes it so special.`,
     ingredientFile:[
   {
     name:'SWEET POTATOES',
@@ -849,7 +669,7 @@ A slice of this pie is almost like enjoying that traditional ginger and sweet po
     steps:[
       {number:'01',
         stepImageAlts: ['One whole sweet potato on a dark baking tray before roasting', 'Roasted sweet potato with its skin peeled away on a dark tray'],title:'COOK THE SWEET POTATO',clock:'11:35 PM',paragraphs:[
-        'For the best flavour, roast whole sweet potatoes at 175°C/350°F for 45–60 mins, until completely soft.',
+        'For the best flavour, roast whole sweet potatoes at 175°C / 350°F for 45–60 mins, until completely soft.',
         'Midnight Shortcut — Microwave','Peel and cut the sweet potato into chunks. Place in a microwave-safe bowl with a small splash of water and cover.',
         'Midnight Shortcut — Boil','Peel and cut the sweet potato into chunks. Simmer in water for 15–20 mins, until fork-tender.'
       ],stepImages:[]},
@@ -868,7 +688,7 @@ A slice of this pie is almost like enjoying that traditional ginger and sweet po
       {number:'04',
         stepImageAlts: ['Sweet potato filling poured into an unbaked pie crust', 'Baked sweet potato pie with a set, slightly cracked surface'],title:'BAKE',clock:'12:30 AM',paragraphs:[
         'Pour the filling into the crust.',
-        'Bake at 175°C/350°F for 40–50 mins.',
+        'Bake at 175°C / 350°F for 40–50 mins.',
         'The edges should be set and the centre should still have a slight wobble.',
         'Remove from the oven and cool completely at room temperature.',
         'The filling will continue to set as it cools.'
@@ -883,7 +703,7 @@ A slice of this pie is almost like enjoying that traditional ginger and sweet po
     notes:[
       ['Recreating the Soup Flavour',`Fresh ginger is the signature. It gives the pie the warm, peppery character that defines Chinese Sweet Potato Ginger Dessert Soup (番薯姜糖水).
 Keep the spices simple. There is no nutmeg, cloves, cardamom, or vanilla. Cinnamon supports the ginger instead of turning this into a classic pumpkin-spice pie.
-Don\'t over-sweeten it. The sweet potato provides natural sweetness, while crystallized ginger adds a little sweetness and a pleasant spicy bite.`],
+Don’t over-sweeten it. The sweet potato provides natural sweetness, while crystallized ginger adds a little sweetness and a pleasant spicy bite.`],
       ['Moisture Control (This is CRUCIAL!)',`No time to roast? If you take the midnight shortcut and boil your sweet potato chunks, spread them out on a plate for 5 mins after draining to let the steam escape. Excess trapped water will weaken the custard structure and lead to a soggy pie base.`]
     ],
     finePrint:{
@@ -899,8 +719,9 @@ Don\'t over-sweeten it. The sweet potato provides natural sweetness, while cryst
     slug:'building-block-pie-crust', title:'Building Block Pie Crust', source:'The Usuals', cuisine:'American', course:'Baking', courseDisplay:'Baking', categories:['Baking'], dish:'Homemade Pie Crust (3 Ways: No-Bake, Partial & Full Blind-Bake)',dateAdded:'2026-09-27', timeStamp:'',
     isUsuals:true, usualsCategory:'BASES & CRUSTS', foundInIntro:'Recipes that use this crust...', hideRecipeTags:true,
     description:'Reliable homemade butter pie crust with instructions for no pre-bake, partial blind-bake, and full blind-bake for sweet or savoury pies.',
-    usualIntro:`This is our go-to pie crust — the one we come back to whenever a recipe needs a buttery, tender crust. Nothing fancy. Just a reliable crust that works.\n\nWe use it for sweet pies, savoury pies, and pretty much anything in between.\n\nAt Midnight Recipes, our pies take three different routes: some go into the oven with an unbaked crust (No Pre-Baking), some need a little head start (Partial Blind-Baking), and others need the crust fully baked before the filling goes in (Full Blind-Baking).\n\n**No Pre-Baking** is for pies like Sweet Cherry Pie, where the filling and crust bake together. For a double-crust pie, the second portion of dough becomes the top crust.\n\n**Partial Blind-Baking** gives the crust a head start before the filling goes in. We use this method for pies like [Classic Pumpkin Pie](recipes/recipe.html?slug=classic-pumpkin-pie) and [Sweet Potato Ginger Pie](recipes/recipe.html?slug=sweet-potato-ginger-pie), where the crust needs extra time to bake without overcooking the filling.\n\n**Full Blind-Baking** takes the crust all the way to golden and crisp before the filling is added. This is useful for pies with fillings that are already cooked or don't need to be baked.\n\nThree methods, one dependable crust. Choose the route that suits your pie.\n\nThis recipe makes enough for one double-crust pie, or two single-crust pies. If you only need a bottom crust, use half and freeze the rest. Or make the full batch anyway. Future-you might be grateful when the midnight urge to bake strikes.`,
+    usualIntro:`This is our go-to pie crust — the one we come back to whenever a recipe needs a buttery, tender crust. Nothing fancy. Just a reliable crust that works.\n\nWe use it for sweet pies, savoury pies, and pretty much anything in between.\n\nAt Midnight Recipes, our pies take three different routes: some go into the oven with an unbaked crust (No Pre-Baking), some need a little head start (Partial Blind-Baking), and others need the crust fully baked before the filling goes in (Full Blind-Baking).\n\n**No Pre-Baking** is for pies like Sweet Cherry Pie, where the filling and crust bake together. For a double-crust pie, the second portion of dough becomes the top crust.\n\n**Partial Blind-Baking** gives the crust a head start before the filling goes in. We use this method for pies like [Classic Pumpkin Pie](recipes/recipe.html?slug=classic-pumpkin-pie) and [Sweet Potato Ginger Pie](recipes/recipe.html?slug=sweet-potato-ginger-pie), where the crust needs extra time to bake without overcooking the filling.\n\n**Full Blind-Baking** takes the crust all the way to golden and crisp before the filling is added. This is useful for pies with fillings that are already cooked or don’t need to be baked.\n\nThree methods, one dependable crust. Choose the route that suits your pie.\n\nThis recipe makes enough for one double-crust pie, or two single-crust pies. If you only need a bottom crust, use half and freeze the rest. Or make the full batch anyway. Future-you might be grateful when the midnight urge to bake strikes.`,
     heroImage:'images/recipes/building-block-pie-crust/hero.jpg',
+    heroImageAlt: 'Golden baked pie crust in a glass pie dish on a gray linen cloth',
     unitOverrides:{imperial:{'all-purpose flour':'cup','cold unsalted butter, cubed':'cup','salt':'tsp'},metric:{'cold water':'ml'}},
     densityOverrides:{'all purpose flour|cup':120,'cold unsalted butter cubed|cup':113},
     stepQuantityConversion:true,
@@ -926,7 +747,7 @@ Don\'t over-sweeten it. The sweet potato provides natural sweetness, while cryst
       {amount:6,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Salt'},
       {minAmount:80,maxAmount:100,unit:'ml',imperialMinAmount:5,imperialMaxAmount:7,imperialMinUnit:'tbsp',imperialMaxUnit:'tbsp',item:'Cold water'}
     ],
-    stats:{prep:'20 mins',cook:'20–45 mins depending on finish',total:'40–65 mins depending on finish',serves:'Enough for one 9 inch/23 cm double-crust pie, or two single-crust pies.',pan:'9 inch/23 cm pie dish',quiet:'⭐⭐⭐⭐☆'},
+    stats:{prep:'20 mins',cook:'20–45 mins depending on finish',total:'40–65 mins depending on finish',serves:'Enough for one 9 inch / 23 cm double-crust pie, or two single-crust pies.',pan:'9 inch / 23 cm pie dish',quiet:'⭐⭐⭐⭐☆'},
     steps:[
       {number:'01',
         stepImageAlts: ['Flour with cubes of cold butter in a glass bowl', 'Butter worked into the flour until it resembles coarse crumbs', 'Shaggy pie dough coming together in a glass bowl'],title:'MAKE THE DOUGH',clock:'',paragraphs:[
@@ -951,7 +772,7 @@ Don\'t over-sweeten it. The sweet potato provides natural sweetness, while cryst
       {number:'',
         stepImageAlts: ['Unbaked pie crust pricked with a fork in a glass pie dish', 'Partially blind-baked pie crust, pale golden and set'],title:'OPTION B — PARTIAL BLIND-BAKE',clock:'',paragraphs:[
         '**For pies that need a head start**',
-        'Preheat your oven to 175°C/350°F, unless the individual pie recipe specifies otherwise.',
+        'Preheat your oven to 175°C / 350°F, unless the individual pie recipe specifies otherwise.',
         'Prick the base several times with a fork.','Line the chilled crust with parchment paper, pressing it gently into the base and sides. Fill with pie weights or dried beans, distributing them evenly to support the sides as well as the base.',
         'Bake for about 10 mins, until the edges are set and the pastry no longer looks raw. Carefully remove the parchment and weights. Return the crust to the oven for another 5 mins. The base should look dry and set, but it does not need to be fully browned.',
         'Let the crust cool slightly, then add the filling and continue baking according to the individual pie recipe.',
@@ -960,7 +781,7 @@ Don\'t over-sweeten it. The sweet potato provides natural sweetness, while cryst
       {number:'',
         stepImageAlts: ['Unbaked pie crust pricked all over with a fork before blind-baking', 'Fully blind-baked pie crust, deep golden brown'],title:'OPTION C — FULL BLIND-BAKE',clock:'',paragraphs:[
         '**For pies with cooked or no-bake fillings**',
-        'Preheat your oven to 175°C/350°F, unless the filling recipe specifies otherwise.',
+        'Preheat your oven to 175°C / 350°F, unless the filling recipe specifies otherwise.',
         'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake for about 15–20 mins, until the edges are set and the pastry no longer looks raw.',
         'Carefully remove the parchment and weights. Prick the base several times with a fork, then return the crust to the oven for another 15–25 mins, checking regularly, until the base is dry and the pastry is evenly golden.',
         'The total baking time will vary depending on your oven and pie dish, so look for the finished texture and colour rather than relying on the clock alone. Cool completely before adding the filling.'
@@ -990,19 +811,21 @@ Don\'t over-sweeten it. The sweet potato provides natural sweetness, while cryst
     description:'Easy key lime pie made with accessible Persian limes, extra lime zest, sweetened condensed milk, sour cream, and toasted meringue.',
     story:`Key Lime Pie is everywhere in Toronto. I kept seeing it in grocery store freezer sections and bakery display cases, almost as if it were just another everyday dessert.
 
-One night, I decided to make one myself and went looking for actual Key limes. 
-And suddenly, they were nowhere to be found. 
+One night, I decided to make one myself and went looking for actual Key limes.
+And suddenly, they were nowhere to be found.
 
 The pie was easy to find. The Key limes were not.
 
-So I stopped hunting for the elusive Key lime and worked with what I could actually buy: standard Persian limes. 
+So I stopped hunting for the elusive Key lime and worked with what I could actually buy: standard Persian limes.
 
 A traditional Key Lime Pie is a clash of extremes—intensely sharp lime sourness meeting heavy, syrup-sweet condensed milk. The first time I ever tried an authentic slice, my immediate thought was, *“Wow, everything about this is SO strong... this is THE classic American flavour!”*
 
-To make it a little milder and more refined for my late-night palate, I brought in sour cream for extra body and a soft, smooth tang. 
+To make it a little milder and more refined for my late-night palate, I brought in sour cream for extra body and a soft, smooth tang.
 
-It isn't a traditional Key Lime Pie, but it delivers all the creamy, tart, and sun-bright character I was craving. It’s a Key Lime Pie-inspired dessert, made with the limes you can actually find!`,
-    heroImage:'images/recipes/fun-key-lime-pie/hero.jpg', recipeImage:'images/recipes/fun-key-lime-pie/recipe.jpg',
+It isn’t a traditional Key Lime Pie, but it delivers all the creamy, tart, and sun-bright character I was craving. It’s a Key Lime Pie-inspired dessert, made with the limes you can actually find!`,
+    heroImage:'images/recipes/fun-key-lime-pie/hero.jpg',
+    heroImageAlt: 'Slice of key lime pie with a toasted meringue top on a white plate, with fresh limes and the rest of the pie behind it', recipeImage:'images/recipes/fun-key-lime-pie/recipe.jpg',
+    recipeImageAlt: 'Overhead view of a key lime pie with a toasted meringue topping, with fresh limes beside the dish',
     stepQuantityConversion:true,
     usCupFractions:true,
     forceCupUnits:true,
@@ -1067,17 +890,17 @@ It isn't a traditional Key Lime Pie, but it delivers all the creamy, tart, and s
       {amount:50,unit:'g',imperialAmount:0.25,imperialUnit:'cup',item:'Granulated sugar'},
       {amount:0.5,unit:'g',imperialAmount:0.125,imperialUnit:'tsp',item:'Cream of tartar'}
     ],
-    stats:{prep:'20 mins',cook:'30 mins',chill:'4 hrs+',total:'4 hrs 50 mins+',serves:'6-8',pan:'9 inch/23 cm pie dish',quiet:'⭐☆☆☆☆'},
+    stats:{prep:'20 mins',cook:'30 mins',chill:'4 hrs+',total:'4 hrs 50 mins+',serves:'6-8',pan:'9 inch / 23 cm pie dish',quiet:'⭐☆☆☆☆'},
     steps:[
       {number:'01',
         stepImageAlts: ['Graham crackers being crushed in a zip-top bag with a rolling pin', 'Graham cracker crumbs mixed with melted butter in a glass bowl', 'Graham cracker crumbs pressed into a pie dish to form the crust'],title:'CRUSH IT DOWN',clock:'11:20 PM',paragraphs:[
-        'Preheat your oven to 175°C/350°F.',
+        'Preheat your oven to 175°C / 350°F.',
         'Crush {{qty:GRAHAM CRACKER CRUST::Graham crackers, finely crushed}} graham crackers finely.',
         '**Food Processor (Fastest):** Pulse for about 30 seconds.',
         '**Quiet Mode:** Seal in a zip-top bag and roll with a rolling pin—perfect for late-night baking.',
         'Add {{qty:GRAHAM CRACKER CRUST::Unsalted butter, melted}} melted butter to the crushed graham crackers and mix until the crumbs are evenly coated.',
-        'Press the crumb mixture firmly into a 9 inch/23 cm pie dish using the flat bottom of a cup.',
-        'Bake for 8-10 mins . Let it cool.'
+        'Press the crumb mixture firmly into a 9 inch / 23 cm pie dish using the flat bottom of a cup.',
+        'Bake for 8–10 mins. Let it cool.'
       ],stepNote:'**Midnight Shortcut:** Skip baking and freeze the crust while you make the filling.',stepImages:['images/recipes/fun-key-lime-pie/step-01-01.jpg','images/recipes/fun-key-lime-pie/step-01-02.jpg','images/recipes/fun-key-lime-pie/step-01-03.jpg']},
       {number:'02',
         stepImageAlts: ['Fresh lime zest on a metal grater with a whole lime', 'Squeezed lime halves and a citrus press next to a cup of fresh lime juice', 'Egg yolks, condensed milk and lime zest in a glass bowl before mixing', 'Lime filling whisked smooth and pale yellow in a glass bowl'],title:'MIX THE LIME FILLING',clock:'11:32 PM',paragraphs:[
@@ -1089,9 +912,9 @@ It isn't a traditional Key Lime Pie, but it delivers all the creamy, tart, and s
       {number:'03',
         stepImageAlts: ['Pale lime filling poured into the graham cracker crust', 'Lime filling after a short bake, set at the edges with a slightly firmer surface'],title:'BAKE THE FILLING',clock:'11:40 PM',paragraphs:[
         'Pour the lime filling into the cooled graham cracker crust.',
-        'Bake at 175°C/350°F for 10 mins.',
-        'The edges should be beginning to set while the center still has a gentle jiggle.',
-        'Remove the pie from the oven and let it rest for 5-10 mins  while preparing the meringue.'
+        'Bake at 175°C / 350°F for 10 mins.',
+        'The edges should be beginning to set while the centre still has a gentle jiggle.',
+        'Remove the pie from the oven and let it rest for 5–10 mins while preparing the meringue.'
       ],stepNote:'**Midnight Shortcut:** You can make the meringue before this step and bake the filling and meringue together for about 10 mins. Doing them separately is a little less risky and gives you more control.',stepImages:['images/recipes/fun-key-lime-pie/step-03-01.jpg','images/recipes/fun-key-lime-pie/step-03-02.jpg']},
       {number:'04',
         stepImageAlts: ['Egg whites being whipped with a hand mixer in a glass bowl', 'Glossy white meringue with soft peaks in a glass bowl'],title:'WHIP THE MERINGUE',clock:'11:50 PM',paragraphs:[
@@ -1108,14 +931,14 @@ It isn't a traditional Key Lime Pie, but it delivers all the creamy, tart, and s
       ],stepImages:['images/recipes/fun-key-lime-pie/step-05-01.jpg','images/recipes/fun-key-lime-pie/step-05-02.jpg']},
       {number:'06',
         stepImageAlts: ['Baked key lime pie with a lightly golden meringue topping'],title:'BROWN THE MERINGUE & CHILL',clock:'12:00 AM',paragraphs:[
-        'Return the pie to the 175°C/350°F oven for 5-10 mins , until the peaks are lightly golden.',
+        'Return the pie to the 175°C / 350°F oven for 5–10 mins, until the peaks are lightly golden.',
         'Watch closely near the end because the tips can brown quickly.',
         'Refrigerate for at least 4 hours before slicing.'
       ],stepImages:['images/recipes/fun-key-lime-pie/step-06-01.jpg']}
     ],
     notes:[
-      ['This is a seriously easy pie.','If I had to name the most annoying part, it\'s squeezing the limes and grating the zest. Once that\'s done, you\'re basically finished. Everything else is just mixing, baking, and waiting for the pie to chill—which is most of the work. So if you\'re making this at midnight, don\'t let the long recipe card fool you. The lime is the hardest part!'],
-      ["Can't Find Key Limes? Not a Problem at All!",'Key limes are tiny, seeded, and notoriously hard to find in Toronto. Regular Persian limes are readily available everywhere. By doubling down on fresh zest and adding sour cream, you get all the vivid citrus punch and creamy texture without a wild goose chase.'],
+      ['This is a seriously easy pie.','If I had to name the most annoying part, it’s squeezing the limes and grating the zest. Once that’s done, you’re basically finished. Everything else is just mixing, baking, and waiting for the pie to chill—which is most of the work. So if you’re making this at midnight, don’t let the long recipe card fool you. The lime is the hardest part!'],
+      ["Can’t Find Key Limes? Not a Problem at All!",'Key limes are tiny, seeded, and notoriously hard to find in Toronto. Regular Persian limes are readily available everywhere. By doubling down on fresh zest and adding sour cream, you get all the vivid citrus punch and creamy texture without a wild goose chase.'],
       ['Preventing Meringue Weeping','Meringue weeps (releases droplets of syrup or separates from the filling) when there is a temperature mismatch or moisture trapped between layers.\n1. Spread Over Warm Filling: Always dollop your meringue while the baked lime custard is still warm (fresh out of Step 03). The heat from below cooks the bottom of the meringue slightly, anchoring it firmly to the custard.\n2. Seal to the Edge: Spread the meringue so it touches the graham crust all the way around. Leaving any exposed filling creates a gap where moisture condenses as the pie cools.\n3. Stabilize with Acid: Cream of tartar prevents the egg white proteins from collapsing, holding onto moisture.'],
     ],
     finePrint:{
@@ -1145,13 +968,15 @@ It isn't a traditional Key Lime Pie, but it delivers all the creamy, tart, and s
 
 It sounded like a dream combination: creamy coconut milk, the bright citrus of makrut lime leaf and lemongrass, fresh lime acidity, and the gentle heat and peppery bite of chilies and galangal.
 
-The biggest challenge was simply finding all the ingredients. The actual cooking is surprisingly quick and simple, and in a diverse city like Toronto, hunting down those fresh Asian herbs isn't as difficult as you might think.
+The biggest challenge was simply finding all the ingredients. The actual cooking is surprisingly quick and simple, and in a diverse city like Toronto, hunting down those fresh Asian herbs isn’t as difficult as you might think.
 
 When I took my first sip, I instantly understood why it earned that top spot. It’s an incredible balance of contrasts: the soothing, rich coconut milk hits you first, followed by the sharp citrus of makrut lime and lemongrass, the woody-peppery warmth of fresh galangal, and finally a clean, bright sour kick from fresh lime juice. It’s rich, velvety, sour, and mildly spicy all in one spoon.
 
 If the internet was calling it the world’s best chicken soup, I just had to find out for myself even at midnight…!`,
     heroImage:'images/recipes/tom-kha-gai/hero.jpg',
+    heroImageAlt: 'Bowl of tom kha gai coconut chicken soup with cilantro, makrut lime leaves, red chilies and lime, in a blue-and-white bowl',
     recipeImage:'images/recipes/tom-kha-gai/recipe.jpg',
+    recipeImageAlt: 'Overhead view of tom kha gai in a blue bowl, topped with cilantro, makrut lime leaves, red chilies and a lime wedge',
     stepQuantityConversion:true,
     usCupFractions:true,
     ingredientFile:[
@@ -1222,11 +1047,11 @@ If the internet was calling it the world’s best chicken soup, I just had to fi
     steps:[
       {number:'01',
         stepImageAlts: ['Makrut lime leaves, red chilies, galangal, sliced onion and mushrooms on a wooden cutting board', 'Aromatics, onion, galangal and red chilies simmering in broth in a saucepan'],title:'BUILD THE AROMATIC BROTH',clock:'11:21 PM',paragraphs:[
-        'If using dried {{qty:Makrut Lime Leaves, Rehydrated if Dried}} makrut lime leaves, soak them in hot water for 5-10 mins . Drain and gently tear them.',
+        'If using dried {{qty:Makrut Lime Leaves, Rehydrated if Dried}} makrut lime leaves, soak them in hot water for 5–10 mins. Drain and gently tear them.',
         'Thinly slice {{qty:Galangal, Thinly Sliced}} galangal. Remove the tough outer layers from {{qty:Lemongrass, Bruised and Cut Into Pieces}} lemongrass stalks, bruise them with the back of a knife, and cut them into 5–6 cm pieces.',
         'If using minced lemongrass instead, measure 1½ tbsp.',
         'Add {{qty:Water or Chicken Stock}} water or chicken stock, galangal, lemongrass, makrut lime leaves, {{qty:Onion, Sliced}} onion, {{qty:Garlic, Lightly Crushed}} garlic, and {{qty:Fresh Chilies, Lightly Crushed}} fresh chilies to a saucepan.',
-        'Bring to a gentle simmer over medium heat and cook for 5-10 mins , until the broth smells deeply aromatic.'
+        'Bring to a gentle simmer over medium heat and cook for 5–10 mins, until the broth smells deeply aromatic.'
       ],stepImages:['images/recipes/tom-kha-gai/step-01-01.jpg','images/recipes/tom-kha-gai/step-01-02.jpg']},
       {number:'02',
         stepImageAlts: ['Raw chicken thigh pieces added to the broth with mushrooms', 'Chicken simmered until just cooked through in the aromatic broth', 'Creamy coconut milk broth with mushrooms, chicken and a red chili'],title:'COOK THE CHICKEN & COCONUT',clock:'11:33 PM',paragraphs:[
@@ -1238,7 +1063,7 @@ If the internet was calling it the world’s best chicken soup, I just had to fi
       ],stepImages:['images/recipes/tom-kha-gai/step-02-01.jpg','images/recipes/tom-kha-gai/step-02-02.jpg','images/recipes/tom-kha-gai/step-02-03.jpg']},
       {number:'03',
         stepImageAlts: ['Tom kha gai in the pot topped with fresh cilantro', 'Bowl of tom kha gai with chicken, cilantro, makrut lime leaves, red chilies and a lime wedge'],title:'SEASON & FINISH',clock:'11:41 PM',paragraphs:[
-        'Stir in {{qty:Fish Sauce}} fish sauce and {{qty:Palm Sugar or Granulated Sugar}} palm sugar or granulated sugar. Turn off the heat.',
+        'Stir in {{qty:Fish Sauce}} fish sauce and {{qty:Palm Sugar or Granulated Sugar}} palm sugar or granulated sugar, plus {{qty:Salt}} salt if the broth needs it. Turn off the heat.',
         'Add {{qty:Fresh Lime Juice}} fresh lime juice.',
         'Taste and adjust with a little more fish sauce for saltiness, lime juice for acidity, or sugar if the flavours feel too sharp.',
         'Finish with fresh cilantro.'
@@ -1276,17 +1101,19 @@ If the internet was calling it the world’s best chicken soup, I just had to fi
     description:'Quick 25-minute one-pan sweet chili peanut chicken with crispy cornstarch-coated chicken thighs tossed in a sweet, tangy, spicy peanut butter sauce.',
     story:`I first fell in love with the combination of sweet chili sauce and peanuts in Thailand. They were served alongside crispy Thai fish cakes (Tod Mun Pla), and honestly, I think I enjoyed the sauce just as much as the fish cakes, if not more.
 
-It was sweet, tangy, a little spicy, and had that nice crunch from the crushed peanuts. Such a simple combination, but I couldn't stop thinking about it even after I got back home.
+It was sweet, tangy, a little spicy, and had that nice crunch from the crushed peanuts. Such a simple combination, but I couldn’t stop thinking about it even after I got back home.
 
-Thailand isn't exactly around the corner from Toronto, and going back just for that sauce wasn't really an option. So one night, with some chicken sitting in the fridge, I started wondering if I could bring those flavours into a dish of my own.
+Thailand isn’t exactly around the corner from Toronto, and going back just for that sauce wasn’t really an option. So one night, with some chicken sitting in the fridge, I started wondering if I could bring those flavours into a dish of my own.
 
 I decided to give it a try.
 
-This isn't a traditional Thai dish, and I'm not trying to recreate the original fish cakes. I just wanted to bring back a flavour I really liked and see what I could make with it.
+This isn’t a traditional Thai dish, and I’m not trying to recreate the original fish cakes. I just wanted to bring back a flavour I really liked and see what I could make with it.
 
-And that's how this recipe came about. Sometimes, it's not the dish itself that stays with you, but a flavour you just can't forget.`,
+And that’s how this recipe came about. Sometimes, it’s not the dish itself that stays with you, but a flavour you just can’t forget.`,
     heroImage:'images/recipes/sweet-chili-peanut-chicken/hero.jpg',
+    heroImageAlt: 'Crispy sweet chili peanut chicken garnished with cilantro and crushed peanuts on a black plate',
     recipeImage:'images/recipes/sweet-chili-peanut-chicken/recipe.jpg',
+    recipeImageAlt: 'Crispy sweet chili peanut chicken with cilantro and crushed peanuts on a black plate',
     stepQuantityConversion:true,
     usCupFractions:true,
     ingredientFile:[
@@ -1324,51 +1151,51 @@ And that's how this recipe came about. Sometimes, it's not the dish itself that 
 ],
     ingredients:[
       {group:'CRISPY CHICKEN'},
-      {amount:454,unit:'g',imperialAmount:1,imperialUnit:'lb',item:'Chicken Thighs, Cut Into Bite-Sized Pieces'},
+      {amount:454,unit:'g',imperialAmount:1,imperialUnit:'lb',item:'Chicken thighs, cut into bite-sized pieces'},
       {amount:24,unit:'g',imperialAmount:3,imperialUnit:'tbsp',item:'Cornstarch'},
       {amount:3,unit:'g',imperialAmount:0.5,imperialUnit:'tsp',item:'Salt'},
-      {amount:1,unit:'g',imperialAmount:0.25,imperialUnit:'tsp',item:'Black Pepper'},
-      {amount:30,unit:'ml',imperialAmount:2,imperialUnit:'tbsp',item:'Neutral Oil, for Pan-Frying'},
+      {amount:1,unit:'g',imperialAmount:0.25,imperialUnit:'tsp',item:'Black pepper'},
+      {amount:30,unit:'ml',imperialAmount:2,imperialUnit:'tbsp',item:'Neutral oil, for pan-frying'},
       {group:'SWEET CHILI PEANUT SAUCE'},
-      {amount:32,unit:'g',imperialAmount:2,imperialUnit:'tbsp',item:'100% Peanut Butter'},
+      {amount:32,unit:'g',imperialAmount:2,imperialUnit:'tbsp',item:'100% peanut butter'},
       {amount:45,unit:'ml',imperialAmount:3,imperialUnit:'tbsp',item:'Water'},
-      {amount:30,unit:'ml',imperialAmount:2,imperialUnit:'tbsp',item:'Rice Vinegar'},
-      {amount:25,unit:'g',imperialAmount:2,imperialUnit:'tbsp',item:'Granulated Sugar'},
-      {amount:5,unit:'ml',imperialAmount:1,imperialUnit:'tsp',item:'Soy Sauce'},
-      {amount:5,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Sambal Oelek'},
-      {amount:5,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Garlic, Finely Grated'},
-      {amount:5,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Fresh Ginger, Finely Grated'},
-      {amount:5,unit:'ml',imperialAmount:1,imperialUnit:'tsp',item:'Sesame Oil'},
+      {amount:30,unit:'ml',imperialAmount:2,imperialUnit:'tbsp',item:'Rice vinegar'},
+      {amount:25,unit:'g',imperialAmount:2,imperialUnit:'tbsp',item:'Granulated sugar'},
+      {amount:5,unit:'ml',imperialAmount:1,imperialUnit:'tsp',item:'Soy sauce'},
+      {amount:5,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Sambal oelek'},
+      {amount:5,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Garlic, finely grated'},
+      {amount:5,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Fresh ginger, finely grated'},
+      {amount:5,unit:'ml',imperialAmount:1,imperialUnit:'tsp',item:'Sesame oil'},
       {amount:1,unit:'pinch',imperialAmount:1,imperialUnit:'pinch',item:'Salt, or to taste'},
       {group:'GARNISH'},
-      {unit:'',item:'Roasted Peanuts, Roughly Crushed'},
-      {unit:'',item:'Fresh Cilantro, Chopped'},
-      {unit:'',item:'1–2 Lime Wedges'}
+      {unit:'',item:'Roasted peanuts, roughly crushed'},
+      {unit:'',item:'Fresh cilantro, chopped'},
+      {unit:'',item:'1–2 lime wedges'}
     ],
     stats:{prep:'10 mins',cook:'15 mins',total:'25 mins',serves:'2',quiet:'⭐⭐⭐☆☆'},
     steps:[
       {number:'01',
         stepImageAlts: ['Raw chicken thigh pieces with cornstarch, salt and pepper in a glass bowl', 'Chicken pieces evenly coated in cornstarch in a glass bowl', 'Cornstarch-coated chicken pieces laid out in a nonstick skillet before frying', 'Chicken pieces fried golden and crispy in the skillet'],title:'CRISP THE CHICKEN',clock:'10:15 PM',paragraphs:[
-        'Pat the {{qty:Chicken Thighs, Cut Into Bite-Sized Pieces}} chicken thighs dry and cut them into bite-sized pieces.',
-        'Toss the chicken with the {{qty:CRISPY CHICKEN::Cornstarch}} cornstarch, {{qty:CRISPY CHICKEN::Salt}} salt, and {{qty:Black Pepper}} black pepper until evenly coated.',
-        'Heat the {{qty:Neutral Oil, for Pan-Frying}} neutral oil in a large skillet over medium-high heat.',
+        'Pat the {{qty:Chicken thighs, cut into bite-sized pieces}} chicken thighs dry and cut them into bite-sized pieces.',
+        'Toss the chicken with the {{qty:CRISPY CHICKEN::Cornstarch}} cornstarch, {{qty:CRISPY CHICKEN::Salt}} salt, and {{qty:Black pepper}} black pepper until evenly coated.',
+        'Heat the {{qty:Neutral oil, for pan-frying}} neutral oil in a large skillet over medium-high heat.',
         'Arrange the chicken in a single layer. Cook for 3–4 mins per side until golden and crisp. Work in batches if needed.',
         'Transfer the chicken to a plate, leaving some of the remaining oil in the skillet.'
       ],stepImages:['images/recipes/sweet-chili-peanut-chicken/step-01-01.jpg','images/recipes/sweet-chili-peanut-chicken/step-01-02.jpg','images/recipes/sweet-chili-peanut-chicken/step-01-03.jpg','images/recipes/sweet-chili-peanut-chicken/step-01-04.jpg']},
       {number:'02',
         stepImageAlts: ['Minced garlic, ginger and sambal oelek sizzling in an empty skillet', 'Thick, glossy peanut sweet chili sauce in the skillet'],title:'BUILD THE SAUCE',clock:'10:25 PM',paragraphs:[
         'Reduce the heat to medium-low.',
-        'Add the {{qty:Sambal Oelek}} sambal oelek, {{qty:Garlic, Finely Grated}} garlic, and {{qty:Fresh Ginger, Finely Grated}} fresh ginger to the skillet. Sauté for 20–30 seconds, stirring gently. Do not let the garlic burn.',
-        'Add the {{qty:100% Peanut Butter}} peanut butter, {{qty:Water}} water, {{qty:Rice Vinegar}} rice vinegar, {{qty:Granulated Sugar}} granulated sugar, {{qty:Soy Sauce}} soy sauce, and {{qty:SWEET CHILI PEANUT SAUCE::Salt, or to taste}} salt.',
+        'Add the {{qty:Sambal oelek}} sambal oelek, {{qty:Garlic, finely grated}} garlic, and {{qty:Fresh ginger, finely grated}} fresh ginger to the skillet. Sauté for 20–30 seconds, stirring gently. Do not let the garlic burn.',
+        'Add the {{qty:100% peanut butter}} peanut butter, {{qty:Water}} water, {{qty:Rice vinegar}} rice vinegar, {{qty:Granulated sugar}} granulated sugar, {{qty:Soy sauce}} soy sauce, and {{qty:SWEET CHILI PEANUT SAUCE::Salt, or to taste}} salt.',
         'Stir for 1–2 mins until the sauce becomes smooth and glossy.',
-        'Stir in the {{qty:Sesame Oil}} sesame oil.',
+        'Stir in the {{qty:Sesame oil}} sesame oil.',
         'Taste and adjust the seasoning. Add a little more salt only if needed. If the sauce is too thick, add water a teaspoon at a time.'
       ],stepImages:['images/recipes/sweet-chili-peanut-chicken/step-02-01.jpg','images/recipes/sweet-chili-peanut-chicken/step-02-02.jpg']},
       {number:'03',
         stepImageAlts: ['Crispy chicken returned to the skillet and being tossed in the sauce', 'Chicken pieces fully coated in a glossy peanut sauce in the skillet'],title:'COAT THE CHICKEN',clock:'10:29 PM',paragraphs:[
         'Return the crispy chicken to the skillet.',
         'Toss gently for 1–2 mins until the pieces are evenly coated.',
-        'If the sauce is too thick, add {{fixed:1-2 tsp / 5–10 ml}} water and toss again. This is extra adjustment water, separate from the sauce water listed in the ingredients.',
+        'If the sauce is too thick, add {{fixed:1–2 tsp / 5–10 ml}} water and toss again. This is extra adjustment water, separate from the sauce water listed in the ingredients.',
         'Remove from the heat once the chicken is coated in the glossy sauce.'
       ],stepImages:['images/recipes/sweet-chili-peanut-chicken/step-03-01.jpg','images/recipes/sweet-chili-peanut-chicken/step-03-02.jpg']},
       {number:'04',
@@ -1421,7 +1248,9 @@ You might be more familiar with Salisbury steak, which is often served with a ri
 The patty is soft and bouncy, with a golden crust on the outside and plenty of juicy, savoury flavour in every bite!`,
 
   heroImage: 'images/recipes/moms-hamburg-steak/hero.jpg',
+    heroImageAlt: 'Japanese hamburg steak with glossy brown sauce and fresh lettuce on a white plate',
   recipeImage: 'images/recipes/moms-hamburg-steak/recipe.jpg',
+    recipeImageAlt: 'Japanese hamburg steak with brown sauce and green lettuce on a white plate over a blue patterned cloth',
   stepQuantityConversion: true,
   usCupFractions: true,
 
@@ -1533,7 +1362,7 @@ The patty is soft and bouncy, with a golden crust on the outside and plenty of j
       title: 'SHAPE & SEAR',
       clock: '1:23 AM',
       paragraphs: [
-        'Divide the mixture into 4 equal portions. Toss each portion gently between your hands a few times to release trapped air, then shape into smooth ovals and press a shallow dimple into the center of each patty.',
+        'Divide the mixture into 4 equal portions. Toss each portion gently between your hands a few times to release trapped air, then shape into smooth ovals and press a shallow dimple into the centre of each patty.',
         'Heat a little neutral oil in a skillet over medium heat. Sear the patties for 2–3 mins per side until deep golden brown.'
       ],
       stepImages: [
@@ -1547,7 +1376,7 @@ The patty is soft and bouncy, with a golden crust on the outside and plenty of j
       title: 'STEAM & REST',
       clock: '1:30 AM',
       paragraphs: [
-        'Pour a splash of sake or water into the skillet and cover immediately with a lid. Reduce heat to medium-low and steam gently for 5–7 mins until cooked through to the center.',
+        'Pour a splash of sake or water into the skillet and cover immediately with a lid. Reduce heat to medium-low and steam gently for 5–7 mins until cooked through to the centre.',
         'Transfer the patties to a warm plate and let rest for 3–5 mins. Keep the skillet unwashed for the sauce.'
       ],
       stepImages: [
@@ -1572,7 +1401,7 @@ The patty is soft and bouncy, with a golden crust on the outside and plenty of j
   notes: [
     ['CHILLED MEAT & SALT FOR JUICINESS', 'Mixing cold meat with salt first helps develop myosin, a meat protein that makes the mixture sticky and helps the patties hold together.'],
     ['CATCH-BALL MOTION TO PREVENT CRACKS', 'Gently tossing the mixture between your hands helps remove air pockets and create smoother patties, reducing the chance of cracks as they cook.'],
-    ['STEAMING WITH WATER OR SAKE', 'Hamburg patties are thick, so searing alone may brown the outside before the center is cooked. Adding a splash of water or sake and covering the skillet helps cook the inside gently.'],
+    ['STEAMING WITH WATER OR SAKE', 'Hamburg patties are thick, so searing alone may brown the outside before the centre is cooked. Adding a splash of water or sake and covering the skillet helps cook the inside gently.'],
     ['STALE BREADCRUMB HACK', 'If you have hard, stale bread on hand, grate it into crumbs. Crushed crackers, oatmeal, or leftover cooked white rice can also help bind the patties when you are out of breadcrumbs.'],
     ['SAVE THE PAN FOND', 'Don’t wash the skillet after searing! The browned bits left behind add flavour to the sauce when you scrape them up with the liquid.']
   ],
@@ -1603,7 +1432,9 @@ The patty is soft and bouncy, with a golden crust on the outside and plenty of j
     dateAdded: '2026-10-10',
     timeStamp: '10:10 PM',
     heroImage: 'images/recipes/silky-cheesecake/hero.jpg',
+    heroImageAlt: 'Slices of silky Japanese-style cheesecake on a black slate board with a fork',
     recipeImage: 'images/recipes/silky-cheesecake/recipe.jpg',
+    recipeImageAlt: 'Slices of silky baked cheesecake arranged on a black slate board',
     story: `In Haruki Murakami’s *Norwegian Wood*, there’s a memorable scene where Midori changes her mind about strawberry shortcake and considers having either chocolate mousse or cheesecake instead. That little moment somehow stayed with me, and it made me think about cheesecake.
 
 If I had been in her place, I think I would have chosen cheesecake. And that’s exactly what inspired me to make this one.
@@ -1659,7 +1490,7 @@ I may not know whether Midori would have chosen this one, but how about you? If 
       { amount: 10, unit: 'ml', imperialAmount: 2, imperialUnit: 'tsp', item: 'Lemon juice' },
       { amount: 2.5, unit: 'ml', imperialAmount: 0.5, imperialUnit: 'tsp', item: 'Vanilla extract' }
     ],
-    stats: { prep: '20 mins', cook: '45–50 mins', chill: '8 hrs+', total: '9 hrs 5 mins+', serves: '6-8', pan: '7 inch/18 cm loaf pan', quiet: '⭐⭐⭐⭐⭐' },
+    stats: { prep: '20 mins', cook: '45–50 mins', chill: '8 hrs+', total: '9 hrs 5 mins+', serves: '6-8', pan: '7 inch / 18 cm loaf pan', quiet: '⭐⭐⭐⭐⭐' },
     showPan: true,
     showChill: true,
     stepQuantityConversion: true,
@@ -1671,7 +1502,7 @@ I may not know whether Midori would have chosen this one, but how about you? If 
         clock: '10:10 PM',
         paragraphs: [
           'Bring {{qty:Cream cheese}} cream cheese, {{qty:Sour Cream}} sour cream, and {{qty:Eggs}} eggs close to room temperature.',
-          'Preheat your oven to 150°C/300°F. Line a 7 inch/18 cm loaf pan with parchment paper.',
+          'Preheat your oven to 150°C / 300°F. Line a 7 inch / 18 cm loaf pan with parchment paper.',
           'Beat the eggs in a separate bowl and set aside.'
         ],
         stepImages: []
@@ -1708,7 +1539,7 @@ I may not know whether Midori would have chosen this one, but how about you? If 
         clock: '10:30 PM',
         paragraphs: [
           'Place the loaf pan inside a larger, deep oven-safe tray. Carefully pour hot water into the outer tray to create a water bath.',
-          'Bake at 150°C/300°F for approximately 45–50 mins, checking for doneness from around 45 mins. The edges should be set while the center still jiggles slightly when the pan is gently moved.',
+          'Bake at 150°C / 300°F for approximately 45–50 mins, checking for doneness from around 45 mins. The edges should be set while the centre still jiggles slightly when the pan is gently moved.',
           'While the cheesecake bakes, you can go take a shower. Let the oven do the work for a while.'
         ],
         stepImages: ['images/recipes/silky-cheesecake/step-04-01.jpg']
@@ -1730,10 +1561,10 @@ I may not know whether Midori would have chosen this one, but how about you? If 
       ['Not Quite New York, Not Quite Soufflé', 'This cheesecake sits somewhere between a dense New York-style cheesecake and a light Japanese soufflé cheesecake. It has a creamy, silky mouthfeel without feeling quite so heavy, while remaining rich enough to satisfy a cheesecake craving. The goal is a delicate texture that feels just right, even for a late-night slice.'],
       ['Why Bake It in a Water Bath?', 'A water bath helps moderate the heat around the pan, encouraging the cheesecake to bake more gently and evenly. This is especially useful when aiming for a soft, creamy texture rather than a dry or overly firm one.'],
       ['To Strain or Not to Strain?', 'Straining is optional, but I recommend it if you want the smoothest texture. A fine-mesh sieve catches small lumps of cream cheese and any undissolved bits that might otherwise affect the finished mouthfeel.'],
-      ['The Gentle Jiggle', 'The cheesecake should still have a slight wobble in the center when it comes out of the oven. It will continue to set as it cools and chills. Waiting until the center is completely firm in the oven may result in a drier texture.']
+      ['The Gentle Jiggle', 'The cheesecake should still have a slight wobble in the centre when it comes out of the oven. It will continue to set as it cools and chills. Waiting until the centre is completely firm in the oven may result in a drier texture.']
     ],
     finePrint: {
-      'BEST EATEN': 'Tomorrow. Let the cheesecake sit at room temperature for 5-10 mins  before serving. This helps soften the texture and bring out its creamy, silky mouthfeel.',
+      'BEST EATEN': 'Tomorrow. Let the cheesecake sit at room temperature for 5–10 mins before serving. This helps soften the texture and bring out its creamy, silky mouthfeel.',
       'MAKE AHEAD': 'Yes. Prepare the cheesecake the day before serving and refrigerate overnight to allow it to set completely.',
       'STORAGE': 'Cover and refrigerate for up to 4 days.',
       'FREEZER': 'Cheesecake can be frozen for longer storage. For the best texture, wrap individual slices tightly and place them in an airtight freezer-safe container. Use within 1 month for best quality. Thaw overnight in the refrigerator before serving. The texture may change slightly after freezing.',
@@ -1757,7 +1588,9 @@ I may not know whether Midori would have chosen this one, but how about you? If 
     dateAdded: '2026-10-11',
     timeStamp: '12:15 AM',
     heroImage: 'images/recipes/classic-pumpkin-pie/hero.jpg',
+    heroImageAlt: 'Slice of pumpkin pie topped with whipped cream beside the whole pie, with candles and holiday decorations',
     recipeImage: 'images/recipes/classic-pumpkin-pie/recipe.jpg',
+    recipeImageAlt: 'Overhead view of a whole pumpkin pie in a glass dish, surrounded by candles, berries and pinecones',
     usesUsual: 'building-block-pie-crust',
     showPan: true,
     showChill: true,
@@ -1767,17 +1600,17 @@ I may not know whether Midori would have chosen this one, but how about you? If 
     fractionDenominator: 16,
     story: `Pumpkin pie is *the* Canadian Thanksgiving classic, and I had my very first bite on Thanksgiving Monday during my first year in Canada. Safe to say, I was completely hooked! The smooth, silky filling and that warm combination of cinnamon, cloves, and nutmeg were unlike anything I had ever tasted back home in Japan, where kabocha is much more familiar.
 
-In Japan, when we talk about pumpkin, we're usually thinking of kabocha, the dark green-skinned squash with deep orange flesh. So discovering this bright orange pumpkin and seeing it turned into a dessert was something entirely new to me. To be honest, if I were simply choosing one to eat as a vegetable, I'd probably still pick Japanese kabocha. It's naturally sweet, rich, and wonderfully creamy. But when it comes to pumpkin pie, I have to admit that the orange pumpkin is the one for the job!
+In Japan, when we talk about pumpkin, we’re usually thinking of kabocha, the dark green-skinned squash with deep orange flesh. So discovering this bright orange pumpkin and seeing it turned into a dessert was something entirely new to me. To be honest, if I were simply choosing one to eat as a vegetable, I’d probably still pick Japanese kabocha. It’s naturally sweet, rich, and wonderfully creamy. But when it comes to pumpkin pie, I have to admit that the orange pumpkin is the one for the job!
 
-I think what makes it work so well is its relatively mild flavour. It has just enough pumpkin character without overpowering the spices, allowing cinnamon, cloves, and nutmeg to shine while still giving the filling its lovely colour and silky texture. It's almost like a blank canvas for all those warm autumn spices.
+I think what makes it work so well is its relatively mild flavour. It has just enough pumpkin character without overpowering the spices, allowing cinnamon, cloves, and nutmeg to shine while still giving the filling its lovely colour and silky texture. It’s almost like a blank canvas for all those warm autumn spices.
 
 After that first slice, I went a little crazy trying pumpkin pie everywhere I could get my hands on. Every bakery, every Thanksgiving gathering, every opportunity was another excuse to try one. I started paying closer attention to the filling, the texture, and especially the balance of spices. Some were heavily spiced, others were sweeter, and some had a firmer texture than I liked.
 
-After countless pie tastings and plenty of experimenting in my own kitchen, I finally landed on my dream spice mix. It's warm, fragrant, and just bold enough to complement the pumpkin without taking over.
+After countless pie tastings and plenty of experimenting in my own kitchen, I finally landed on my dream spice mix. It’s warm, fragrant, and just bold enough to complement the pumpkin without taking over.
 
-My favourite part is the filling itself. I love it when it's baked just right: smooth, silky, and almost custard-like. I prefer not to overbake it, because that delicate, creamy texture is exactly what makes a good pumpkin pie so irresistible to me.
+My favourite part is the filling itself. I love it when it’s baked just right: smooth, silky, and almost custard-like. I prefer not to overbake it, because that delicate, creamy texture is exactly what makes a good pumpkin pie so irresistible to me.
 
-And although pumpkin pie is often associated with autumn and Thanksgiving, I definitely don't save mine for just one season. Canned pumpkin is a pantry staple in my kitchen, so I can make one whenever the craving strikes. Why wait until Thanksgiving when you can have pumpkin pie in the middle of spring, summer, or even on a random Tuesday night?
+And although pumpkin pie is often associated with autumn and Thanksgiving, I definitely don’t save mine for just one season. Canned pumpkin is a pantry staple in my kitchen, so I can make one whenever the craving strikes. Why wait until Thanksgiving when you can have pumpkin pie in the middle of spring, summer, or even on a random Tuesday night?
 
 After all, some recipes are just too good to be seasonal.`,
     ingredientFile: [
@@ -1828,14 +1661,14 @@ details: [
       { amount: 0.5, unit: 'g', imperialAmount: 0.125, imperialUnit: 'tsp', item: 'Ground cloves' },
       { amount: 1.5, unit: 'g', imperialAmount: 0.25, imperialUnit: 'tsp', item: 'Salt' }
     ],
-    stats: { prep: '20 mins', cook: '35–45 mins', chill: '2 hrs', total: '2 hrs 55 mins+', serves: '6-8', pan: '9 inch/23 cm pie dish', quiet: '⭐⭐⭐⭐☆' },
+    stats: { prep: '20 mins', cook: '35–45 mins', chill: '2 hrs', total: '2 hrs 55 mins+', serves: '6-8', pan: '9 inch / 23 cm pie dish', quiet: '⭐⭐⭐⭐☆' },
     steps: [
       {
         number: '01',
         stepImageAlts: ['Unbaked pie crust pricked with a fork in a glass pie dish', 'Partially blind-baked pie crust, pale golden and set'],
         title: 'MAKE THE CRUST',clock: '12:15 AM',
         paragraphs: [
-          'Preheat your oven to 175°C/350°F.','Start with one of our usual recipes — Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).', 'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 350°F/175°C for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, prick the base with a fork and bake for 15 minutes without weights.)', 'Let cool slightly before adding the filling.',
+          'Preheat your oven to 175°C / 350°F.','Start with one of our usual recipes — Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).', 'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 350°F/175°C for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, prick the base with a fork and bake for 15 minutes without weights.)', 'Let cool slightly before adding the filling.',
         ],
         stepNote: '**Midnight Shortcut:** Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.',
         stepImages:['images/recipes/building-block-pie-crust/step-04-01.jpg','images/recipes/building-block-pie-crust/step-04-02.jpg']
@@ -1857,7 +1690,7 @@ details: [
         clock: '12:50 AM',
         paragraphs: [
           'Pour the filling into the warm crust.',
-          'Bake at 175°C/350°F for 35–40 mins, until the edges are set but the center still has a slight wobble.'
+          'Bake at 175°C / 350°F for 35–40 mins, until the edges are set but the centre still has a slight wobble.'
         ],
         stepImages: ['images/recipes/classic-pumpkin-pie/step-03-01.jpg']
       },
@@ -1874,13 +1707,13 @@ details: [
     ],
     notes: [
       ['BUILD YOUR OWN PUMPKIN PIE SPICE', 'The balance of spices makes a big difference in pumpkin pie. I personally like cinnamon to be the main flavour, with ginger adding a little warmth and nutmeg bringing depth. Go easy on the cloves, though. They have a surprisingly strong, sharp flavour and can easily take over the whole filling. It’s always easier to add a little more than to fix an overpowering spice blend.'],
-      ['THE PERFECT WOBBLE', 'Don’t wait until the center looks completely firm before taking the pie out of the oven. The edges should be set, but the center should still have a slight wobble. It will continue to set as it cools and chills. Overbaking can make the filling less smooth, so a little patience goes a long way.']
+      ['THE PERFECT WOBBLE', 'Don’t wait until the centre looks completely firm before taking the pie out of the oven. The edges should be set, but the centre should still have a slight wobble. It will continue to set as it cools and chills. Overbaking can make the filling less smooth, so a little patience goes a long way.']
     ],
     finePrint: {
       'BEST EATEN': 'Tomorrow, after chilling thoroughly. The filling becomes smoother and more fully set after chilling.',
       'MAKE AHEAD': 'Yes. Ideal to bake the night before.',
       'STORAGE': 'Keep covered and refrigerated for up to 4 days.',
-      'REHEAT': 'Best chilled or at room temperature. For a warm slice, heat at 160°C/325°F for 5-10 mins .',
+      'REHEAT': 'Best chilled or at room temperature. For a warm slice, heat at 160°C / 325°F for 5–10 mins.',
       'FREEZER': 'Freeze tightly wrapped individual slices for up to 1 month.'
     },
     tags: ['Family & Tradition', 'Baking', 'Desserts', 'Canadian', 'American', 'Thanksgiving', 'Fall', 'Pumpkin', 'Pumpkin Pie', 'Pie', 'Cinnamon', 'Pumpkin Pie Spice', 'Make Ahead'],
@@ -1900,7 +1733,9 @@ details: [
   categories: ['Sides'],
   dateAdded: '2026-11-02', timeStamp:'12:04 AM',
   heroImage: 'images/recipes/khai-yat-sai/hero.JPG',
+    heroImageAlt: 'Khai yat sai, a Thai omelette parcel filled with minced pork and cilantro, on a speckled plate with cucumber salad',
   recipeImage: 'images/recipes/khai-yat-sai/recipe.jpg',
+    recipeImageAlt: 'Overhead view of khai yat sai, a folded omelette parcel of minced pork with cilantro, on a speckled plate with cucumber salad',
 
   usesUsual: '',
   showPan: false,
@@ -1915,11 +1750,11 @@ For this version, I cook ground pork with garlic, onion, and tomato, then season
 
 One thing I particularly love about this dish is how it looks. When I shared this recipe with a few people I know, it was probably the dish that caught their attention the most. I even got compliments like "artistic" and "delicious-looking"! I mean, we all know that we eat with our eyes first. If food looks good, it must taste good too, right?
 
-Of course, that's not always the case. Some of the most delicious home-cooked meals, including the kind of dishes grandma might make, aren't necessarily the prettiest. Sometimes they're just a whole lot of brown on a plate! But there's something special about a dish that looks as lovely as it tastes.
+Of course, that’s not always the case. Some of the most delicious home-cooked meals, including the kind of dishes grandma might make, aren’t necessarily the prettiest. Sometimes they’re just a whole lot of brown on a plate! But there’s something special about a dish that looks as lovely as it tastes.
 
 And this one really delivers on both. When you cut into it, the thin omelette gives way to a fragrant, savoury filling of ground pork and vegetables. The fish sauce and oyster sauce bring a lovely depth of umami, while the tomato adds a little tanginess. Every bite is savoury, slightly sweet, juicy, and full of flavour.
 
-It's simple, satisfying, and a lovely reminder that a little creativity with everyday ingredients can turn something familiar into a dish that feels a little more special.
+It’s simple, satisfying, and a lovely reminder that a little creativity with everyday ingredients can turn something familiar into a dish that feels a little more special.
 `,
   ingredientFile: [
     {
@@ -1964,7 +1799,7 @@ ingredients: [
     {item: 'Peanuts, crushed, for garnish',}
   ],
   stats: {
-    prep:'15 mins',cook:'20 mins',total:'35 mins',serves:'4',pan:'8 inch/20 cm frying pan',quiet:'⭐⭐⭐⭐⭐'
+    prep:'15 mins',cook:'20 mins',total:'35 mins',serves:'4',pan:'8 inch / 20 cm frying pan',quiet:'⭐⭐⭐⭐⭐'
   },
 
   steps: [
@@ -2009,14 +1844,14 @@ ingredients: [
         'images/recipes/khai-yat-sai/step-03-01.jpg'
       ],
       paragraphs: [
-        'This recipe makes {{divide:Omelette::Large Eggs/2}} individual omelettes. Cook them one at a time, using 2 eggs for each omelette in an 8 inch/20 cm frying pane.',
+        'This recipe makes {{divide:Omelette::Large Eggs/2}} individual omelettes. Cook them one at a time, using 2 eggs for each omelette in an 8 inch / 20 cm frying pane.',
         'Beat {{qty:Omelette::Eggs}} eggs in a bowl. Add {{qty:Omelette::Water (optional)}} water if you prefer a slightly softer texture.',
-        'Lightly grease an 8 inch/20 cm non-stick frying pan with oil. Heat over medium-low heat.',
+        'Lightly grease an 8 inch / 20 cm non-stick frying pan with oil. Heat over medium-low heat.',
         'Pour in the eggs and gently swirl the pan to create a thin, even layer.',
         'Cook until the bottom is set and the surface is just beginning to set but still soft. Turn off the heat. Avoid browning the egg.',
         'Repeat with the remaining eggs to make the omelettes in the same way.',
         '**Easy Pan Guide˚‧︵‿☆**',
-'1 egg → 6 inch/15–16 cm pan\n2 eggs → 8 inch/20 cm pan\n3 eggs → 9 inch/23 cm pan\n4 eggs → 9½ inch/24 cm pan']
+'1 egg → 6 inch / 15–16 cm pan\n2 eggs → 8 inch / 20 cm pan\n3 eggs → 9 inch / 23 cm pan\n4 eggs → 9½ inch / 24 cm pan']
     },
     {
       number: 4,
@@ -2029,7 +1864,7 @@ ingredients: [
         'images/recipes/khai-yat-sai/step-04-03.jpg'
       ],
       paragraphs: [
-        'Divide the pork filling into {{divide:Omelette::Large Eggs/2}} equal portions. Place one portion in the centre of each omelette, leaving approximately 2 inches/5 cm of space around the edges.',
+        'Divide the pork filling into {{divide:Omelette::Large Eggs/2}} equal portions. Place one portion in the centre of each omelette, leaving approximately 2 inches / 5 cm of space around the edges.',
         'Fold the top and bottom edges towards the centre, then fold in the left and right sides to create a neat square parcel.'
       ]
     },
@@ -2072,10 +1907,11 @@ usualsCategory: ''
   isUsuals:true,usualsCategory:'SAUCES & DRESSINGS', foundInIntro:'Recipes that use this sauce...', hideRecipeTags:true,stepQuantityConversion:true,
   description:'Quick 5-minute homemade BBQ sauce made with ketchup, apple cider vinegar, brown sugar, molasses, smoked paprika, and cumin—great for grilling and meal prep.',
   usualIntro:`A go-to smoky, tangy, and sweet BBQ sauce we keep coming back to whenever we need a quick batch. Apple cider vinegar brings a bright tang, while brown sugar and molasses add a gentle sweetness. Smoked paprika and cumin give it a warm, smoky depth.
-  
+
 It works beautifully with grilled meats, burgers, sandwiches, fries, and just about anything that could use a little BBQ goodness.
-Keep a jar in the fridge, and you're always ready.`,
+Keep a jar in the fridge, and you’re always ready.`,
   heroImage:'images/recipes/cowboy-bbq-sauce/hero.jpg',
+    heroImageAlt: 'Jar of dark homemade cowboy BBQ sauce on a linen napkin',
   ingredientFile: [
   { name: 'APPLE CIDER VINEGAR',
     tag: 'THE TANGY KICK',
@@ -2095,7 +1931,7 @@ Keep a jar in the fridge, and you're always ready.`,
       item:'Ketchup',amount:204,unit:'g',imperialAmount:0.75,imperialUnit:'cup'
     },
     {
-      item:'Apple cider Vinegar',amount:60,unit:'ml',imperialAmount:0.25,imperialUnit:'cup'
+      item:'Apple cider vinegar',amount:60,unit:'ml',imperialAmount:0.25,imperialUnit:'cup'
     },
     {
       item:'Water',amount:60,unit:'ml',imperialAmount:0.25,imperialUnit:'cup'
@@ -2141,7 +1977,7 @@ Keep a jar in the fridge, and you're always ready.`,
         stepImageAlts: ['Ketchup, molasses, spices and seasonings added to a small saucepan before stirring', 'BBQ sauce simmered until dark, glossy and slightly thickened in the saucepan', 'Finished cowboy BBQ sauce in a small glass bowl'],title:'EVERYTHING IN!',clock:'',paragraphs:[
         'Add {{qty:Ketchup}} ketchup, {{qty:Apple Cider Vinegar}} apple cider vinegar, {{qty:Water}} water, {{qty:Brown sugar}} brown sugar, {{qty:Molasses}} molasses, {{qty:Worcestershire sauce}} Worcestershire sauce, {{qty:Mustard powder}} mustard powder, {{qty:Ground cumin}} ground cumin, {{qty:Garlic powder}} garlic powder, {{qty:Onion powder}} onion powder, {{qty:Smoked paprika}} smoked paprika, {{qty:Black pepper}} black pepper, and {{qty:Salt}} salt to a small saucepan.',
         'Bring to a gentle simmer over low to medium-low heat.',
-        'Simmer for 5-10 , stirring occasionally, until slightly thickened.',
+        'Simmer for 5–10 mins, stirring occasionally, until slightly thickened.',
         'Let cool before using.'
       ],
       stepImages:[
@@ -2192,24 +2028,26 @@ Keep a jar in the fridge, and you're always ready.`,
     timeStamp:'10:20 PM',
     description:'Moist Australian & New Zealand lumberjack cake packed with apples and dates and crowned with a golden, caramelized coconut topping.',
     heroImage:'images/recipes/lumberjack-cake/hero.jpg',
+    heroImageAlt: 'Piece of lumberjack cake with a toasted coconut topping and a fork, with an apple and a date beside it',
     recipeImage:'images/recipes/lumberjack-cake/recipe.jpg',
+    recipeImageAlt: 'Four squares of lumberjack cake with a toasted coconut topping, with an apple and a date behind them',
     usCupFractions:true,
     stepQuantityConversion:true,
     showPan:true,
-    story:`Have you ever heard of a cake called Lumberjack Cake? Made with apples, dates, and a rich coconut topping, it's a wonderfully comforting cake.
+    story:`Have you ever heard of a cake called Lumberjack Cake? Made with apples, dates, and a rich coconut topping, it’s a wonderfully comforting cake.
 
-Although the word *lumberjack* has its roots in the North American logging industry, Lumberjack Cake doesn't seem to be particularly well known in Canada. It's said to be more popular in Australia and New Zealand.
+Although the word *lumberjack* has its roots in the North American logging industry, Lumberjack Cake doesn’t seem to be particularly well known in Canada. It’s said to be more popular in Australia and New Zealand.
 
 The word *lumberjack* also reminded me of a well-known book on personal development, *The 7 Habits of Highly Effective People* by Stephen R. Covey.
 In the book, Covey shares a story that illustrates the idea of "sharpening the saw."
 
 A lumberjack was working hard to cut down trees with a dull axe. A passerby noticed how hard he was struggling and suggested that he take a break to sharpen his axe. With a sharper blade, he could work more efficiently and get the job done faster.
-But the lumberjack was so focused on finishing the job that he couldn't see the value of stepping away, even briefly, to make his work easier.
+But the lumberjack was so focused on finishing the job that he couldn’t see the value of stepping away, even briefly, to make his work easier.
 
 Covey uses this story to illustrate the importance of taking care of our greatest asset: ourselves.
-I think this lesson is especially relevant to our busy lives today. Technology has made so many things faster, easier, and more convenient. We can get more done than ever before, but does that necessarily mean we're any less tired? Perhaps we're simply finding more things to fill our time with.
+I think this lesson is especially relevant to our busy lives today. Technology has made so many things faster, easier, and more convenient. We can get more done than ever before, but does that necessarily mean we’re any less tired? Perhaps we’re simply finding more things to fill our time with.
 
-Sometimes, the best way to get more done is to step away from the work and give yourself time to recharge. Taking care of ourselves isn't time wasted; it may be what helps us live and work better in the long run.
+Sometimes, the best way to get more done is to step away from the work and give yourself time to recharge. Taking care of ourselves isn’t time wasted; it may be what helps us live and work better in the long run.
 
 And perhaps this is where a comforting cake comes in!
 
@@ -2282,7 +2120,7 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
       chill:'1 hr+',
       total:'2 hrs 20 mins+',
       serves:'8-16',
-      pan:'8 inch/20 cm square baking pan',
+      pan:'8 inch / 20 cm square baking pan',
       quiet:'⭐⭐⭐⭐☆'
     },
     steps:[
@@ -2291,7 +2129,7 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
         title:'GET STARTED',
         clock:'10:20 PM',
         paragraphs:[
-          'Preheat your oven to 350°F / 175°C. Line an 8 inch/20 cm square baking pan with parchment paper.',
+          'Preheat your oven to 350°F / 175°C. Line an 8 inch / 20 cm square baking pan with parchment paper.',
           'Peel and core {{qty:Apples, Peeled and Cored}} apples, then cut them into small 5–8 mm cubes.',
           'Finely chop {{qty:Pitted Dates, Chopped}} pitted dates.'
         ]
@@ -2360,7 +2198,7 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
           'Spread the coconut mixture evenly over the surface.',
           'Gently press the topping with the back of a spoon to help it adhere to the cake.',
           'Return the cake to the oven and bake for another 20–30 mins, until the coconut topping is golden brown and caramelized and the cake is fully baked.',
-          'Check the center with a skewer. It should come out without wet batter.'
+          'Check the centre with a skewer. It should come out without wet batter.'
         ],
         stepImages:[
           'images/recipes/lumberjack-cake/step-06-01.JPG',
@@ -2386,7 +2224,7 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
     notes:[
       [
         'Recreating the Flavour',
-        'The cake should be moist and tender, with soft pieces of apple and dates throughout. It\'s delicious both warm and chilled, with a soft, moist texture either way. If you want neat, clean slices, let the cake cool completely before cutting.'
+        'The cake should be moist and tender, with soft pieces of apple and dates throughout. It’s delicious both warm and chilled, with a soft, moist texture either way. If you want neat, clean slices, let the cake cool completely before cutting.'
       ],
       [
         'Topping',
@@ -2419,7 +2257,9 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
     timeStamp:'10:45 PM',
     description:'Comforting one-pot beef chili with kidney beans, tomatoes, corn, and a rich spice blend with cocoa, coffee, and chili powder—great for meal prep and leftovers.',
     heroImage:'images/recipes/beef-chili/hero.jpg',
+    heroImageAlt: 'Beef chili with beans and corn in a red Dutch oven on a red gingham cloth',
     recipeImage:'images/recipes/beef-chili/recipe.jpg',
+    recipeImageAlt: 'Bowl of beef chili topped with shredded cheese and cilantro on a red gingham cloth, with a red Dutch oven behind it',
     usCupFractions:true,
     stepQuantityConversion:true,
     story:`These days, food trends change so quickly that sometimes, it feels a little overwhelming—and honestly, a little easy to feel left behind.
@@ -2548,9 +2388,9 @@ A familiar classic, made for a midnight kitchen...☆彡`,
         paragraphs:[
           'Simmer gently for 30 mins, stirring occasionally.',
           'Add {{qty:THE CHILI::Corn, fresh or frozen}} corn during the final 10–15 mins of cooking. Adding it later keeps some of its natural sweetness and texture.',
-          'If the chili is still too loose, remove the lid and simmer for another 5-10 mins, until thick and spoonable.',
+          'If the chili is still too loose, remove the lid and simmer for another 5–10 mins, until thick and spoonable.',
           'Taste and adjust if needed. Add more salt for seasoning, more cayenne for extra heat, more black pepper for a sharper finish, or more smoked paprika for extra smokiness.',
-          'Turn off the heat and stir in {{qty:TO FINISH::Fresh lime juice}} fresh lime juice. The lime shouldn\'t make the chili taste sour. It simply wakes up all the flavours.'
+          'Turn off the heat and stir in {{qty:TO FINISH::Fresh lime juice}} fresh lime juice. The lime shouldn’t make the chili taste sour. It simply wakes up all the flavours.'
         ],
         stepImages:['images/recipes/beef-chili/step-04-01.jpg','images/recipes/beef-chili/step-04-02.jpg']
       },
@@ -2560,7 +2400,7 @@ A familiar classic, made for a midnight kitchen...☆彡`,
         clock:'11:45 PM',
         paragraphs:[
           'Ladle the chili into bowls.',
-          'Top with shredded cheddar cheese, sour cream, green onions, fresh cilantro, and jalapeño, or any combination of your choice !',
+          'Top with shredded cheddar cheese, sour cream, green onions, fresh cilantro, and jalapeño, or any combination of your choice!',
           'Serve with tortilla chips, crackers, bread, or rice.'
         ]
       }
@@ -2568,11 +2408,11 @@ A familiar classic, made for a midnight kitchen...☆彡`,
     notes:[
       [
         'Recreating the Flavour',
-        'Wendy\'s was the starting point, not a recipe to copy. I kept the comforting idea of ground beef, beans, tomatoes, peppers, and vegetables, then built my own seasoning around it. The goal wasn\'t to make the chili more complicated. It was to make a familiar chili taste a little deeper, smokier, and more satisfying at midnight.'
+        'Wendy’s was the starting point, not a recipe to copy. I kept the comforting idea of ground beef, beans, tomatoes, peppers, and vegetables, then built my own seasoning around it. The goal wasn’t to make the chili more complicated. It was to make a familiar chili taste a little deeper, smokier, and more satisfying at midnight.'
       ],
       [
         'The Cocoa Trick',
-        'It adds a subtle bitterness and depth to the tomato and beef. You shouldn\'t be able to identify chocolate in the finished chili.'
+        'It adds a subtle bitterness and depth to the tomato and beef. You shouldn’t be able to identify chocolate in the finished chili.'
       ],
       [
         'The Coffee Trick',
@@ -2592,7 +2432,7 @@ A familiar classic, made for a midnight kitchen...☆彡`,
       ],
       [
         'The Next-Day Upgrade',
-        'Don\'t stop at a bowl of chili. Try the leftovers on a baked potato with cheddar and sour cream, chili cheese toast, nachos, or chili cheese fries. Or simply serve it over rice, with bread, or alongside crackers. That\'s the beauty of chili.'
+        'Don’t stop at a bowl of chili. Try the leftovers on a baked potato with cheddar and sour cream, chili cheese toast, nachos, or chili cheese fries. Or simply serve it over rice, with bread, or alongside crackers. That’s the beauty of chili.'
       ]
     ],
     finePrint:{
@@ -2602,7 +2442,7 @@ A familiar classic, made for a midnight kitchen...☆彡`,
       'FREEZER':'Freeze in an airtight container for up to 3 months. Thaw overnight in the refrigerator before reheating.',
       'REHEAT':'Stovetop over medium-low heat or microwave until hot throughout. Add a splash of water or beef broth if the chili has thickened too much.'
     },
-    tags:['Wendy\'s ',
+    tags:['Wendy’s',
       'Beef Chili',
       'Comfort Food',
       'One-Pot',
@@ -2619,7 +2459,7 @@ A familiar classic, made for a midnight kitchen...☆彡`,
   {
     slug: 'syrniki-farmers-cheese-pancakes',
     title: 'Syrniki (Farmer\’s Cheese Pancakes)',
-    seoTitle: 'Farmer\'s Cheese Pancakes',
+    seoTitle: 'Farmer’s Cheese Pancakes',
     source: 'Internet Find',
     dish: 'Syrniki / Syrnyky / Tvorozhniki',
     cuisine: 'Eastern European', cuisineSecondary:'Russian', cuisines: ['Ukraine'],
@@ -2630,30 +2470,32 @@ A familiar classic, made for a midnight kitchen...☆彡`,
     timeStamp: '11:26 PM',
     description: 'Tender, creamy Eastern European syrniki pancakes made with pressed cottage cheese (twarog/tvorog), eggs, and minimal flour for sweet or savoury toppings.',
     heroImage: 'images/recipes/syrniki-farmers-cheese-pancakes/hero.jpg',
+    heroImageAlt: 'Golden syrniki cheese pancakes with sour cream and fresh berries on a blue-and-white plate',
     recipeImage: 'images/recipes/syrniki-farmers-cheese-pancakes/recipe.jpg',
+    recipeImageAlt: 'Golden syrniki cheese pancakes dusted with sugar, served with sour cream and fresh berries on a blue-and-white plate',
     usCupFractions: true,
     stepQuantityConversion: true,
-    story: `Cottage cheese has been getting a lot of attention lately, especially among people looking for easy ways to add more protein to their meals. I've seen it everywhere online, from pancakes and cheesecakes to creamy pasta sauces and even ice cream. It's one of those ingredients that seems to have endless possibilities.
+    story: `Cottage cheese has been getting a lot of attention lately, especially among people looking for easy ways to add more protein to their meals. I’ve seen it everywhere online, from pancakes and cheesecakes to creamy pasta sauces and even ice cream. It’s one of those ingredients that seems to have endless possibilities.
 
 While browsing through recipes, I came across Syrniki, traditional Eastern European farmer’s cheese pancakes. At first glance, they looked a little like regular pancakes, but something about their texture caught my attention. They were thicker, smaller, and had a lovely golden exterior with a soft, almost cheesecake-like centre. I immediately wanted to try making them.
 
-One thing I didn't expect was how easy it would be to find the traditional cheese here in Canada. The farmer's cheese used for Syrniki, usually called twarog or tvorog, is actually available at regular grocery stores like No Frills, Loblaws, Walmart, and Metro, and Costco in Canada. Apparently, I had walked past it thousands of times without ever noticing it! It was one of those funny little discoveries that makes exploring recipes from other food cultures so enjoyable.
+One thing I didn’t expect was how easy it would be to find the traditional cheese here in Canada. The farmer’s cheese used for Syrniki, usually called twarog or tvorog, is actually available at regular grocery stores like No Frills, Loblaws, Walmart, and Metro, and Costco in Canada. Apparently, I had walked past it thousands of times without ever noticing it! It was one of those funny little discoveries that makes exploring recipes from other food cultures so enjoyable.
 
-That's something I really love about cooking dishes from around the world. Sometimes you don't need to visit a specialty shop or order unusual ingredients online. You just need to know what to look for. An ingredient that has been sitting on a grocery store shelf all along can suddenly become the starting point for an entirely new favourite recipe.
+That’s something I really love about cooking dishes from around the world. Sometimes you don’t need to visit a specialty shop or order unusual ingredients online. You just need to know what to look for. An ingredient that has been sitting on a grocery store shelf all along can suddenly become the starting point for an entirely new favourite recipe.
 
-Syrniki are traditionally associated with several Eastern European food cultures, including Ukrainian, Russian, and Belarusian cooking. They are commonly enjoyed for breakfast or as a sweet snack, often served with sour cream, jam, honey, or fresh fruit. Although they look like pancakes, their main ingredient is farmer's cheese rather than flour. That's what gives them their distinctive flavour and texture.
+Syrniki are traditionally associated with several Eastern European food cultures, including Ukrainian, Russian, and Belarusian cooking. They are commonly enjoyed for breakfast or as a sweet snack, often served with sour cream, jam, honey, or fresh fruit. Although they look like pancakes, their main ingredient is farmer’s cheese rather than flour. That’s what gives them their distinctive flavour and texture.
 
 For my version, I wanted the cheese itself to be the star. I used pressed cottage cheese and kept the amount of flour relatively low. Some recipes use more flour to make the mixture firmer and easier to handle, but I prefer a softer, creamier centre with plenty of cheese flavour. The mixture is a little delicate to work with, but I think the result is worth it.
 
 The trick is to let the batter rest in the refrigerator before shaping. This gives the flour time to absorb some of the moisture and makes the mixture easier to handle without adding too much extra flour. I also like to leave a little texture in the cheese rather than blending everything until completely smooth. It gives the finished pancakes a lovely homemade feel.
 
-Once pan-fried in butter, the outside becomes beautifully golden while the inside stays soft and tender. They're not quite like American pancakes, and they're not exactly like cheesecake either. Somewhere in between, with their own little personality!
+Once pan-fried in butter, the outside becomes beautifully golden while the inside stays soft and tender. They’re not quite like American pancakes, and they’re not exactly like cheesecake either. Somewhere in between, with their own little personality!
 
-Another thing I love about Syrniki is how versatile they are. For a sweet breakfast, serve them with fresh berries, fruit preserves, honey, or a generous spoonful of sour cream. If you're more in the mood for something savoury, try garlic and dill mayonnaise instead. The mild, slightly tangy cheese flavour works surprisingly well with both.
+Another thing I love about Syrniki is how versatile they are. For a sweet breakfast, serve them with fresh berries, fruit preserves, honey, or a generous spoonful of sour cream. If you’re more in the mood for something savoury, try garlic and dill mayonnaise instead. The mild, slightly tangy cheese flavour works surprisingly well with both.
 
-I originally found this recipe while looking for creative ways to use cottage cheese, but Syrniki turned out to be much more than just another internet food trend. They're a lovely example of how a few simple ingredients can create something comforting and satisfying.
+I originally found this recipe while looking for creative ways to use cottage cheese, but Syrniki turned out to be much more than just another internet food trend. They’re a lovely example of how a few simple ingredients can create something comforting and satisfying.
 
-If you've never tried farmer's cheese pancakes before, this is a great place to start. And if you already have a favourite way of eating Syrniki, I'd love to hear about your favourite toppings!`,
+If you’ve never tried farmer’s cheese pancakes before, this is a great place to start. And if you already have a favourite way of eating Syrniki, I’d love to hear about your favourite toppings!`,
     ingredientFile: [
       {
         name: 'PRESSED COTTAGE CHEESE (TWAROG / TVOROG)',
@@ -2683,11 +2525,11 @@ If you've never tried farmer's cheese pancakes before, this is a great place to 
     steps: [
       {
         number: '01',
-        stepImageAlts: ['Crumbled farmer\'s cheese in a glass bowl', 'Eggs, sugar and flour added on top of the cheese in the bowl', 'Syrniki batter mixed into a crumbly, slightly textured dough'],
+        stepImageAlts: ['Crumbled farmer’s cheese in a glass bowl', 'Eggs, sugar and flour added on top of the cheese in the bowl', 'Syrniki batter mixed into a crumbly, slightly textured dough'],
         title: 'MIX THE BATTER',
         clock: '11:26 PM',
         paragraphs: [
-          'Break up {{qty:Pressed cottage cheese (Twarog/Tvorog)}} cheese gently with a fork,  leaving some small curds for texture. You do not need to make it completely smooth. Add {{qty:Eggs}} eggs, {{qty:Granulated sugar}} sugar, {{qty:Salt}} salt, and {{qty:Vanilla extract}} vanilla extract. Mix gently until everything is evenly combined. The mixture should look moist and slightly textured.',
+          'Break up {{qty:Pressed cottage cheese (Twarog/Tvorog)}} cheese gently with a fork, leaving some small curds for texture. You do not need to make it completely smooth. Add {{qty:Eggs}} eggs, {{qty:Granulated sugar}} sugar, {{qty:Salt}} salt, and {{qty:Vanilla extract}} vanilla extract. Mix gently until everything is evenly combined. The mixture should look moist and slightly textured.',
           'Add {{qty:All-purpose flour}} flour and mix just until incorporated. Avoid overmixing.'
         ],
         stepNote: '★ The batter will be soft and slightly sticky. This is intentional! Resist the temptation to add lots of extra flour at this stage.',
@@ -2705,7 +2547,7 @@ If you've never tried farmer's cheese pancakes before, this is a great place to 
         paragraphs: [
           'Cover and refrigerate the mixture for about 20 mins so the flour absorbs moisture and makes shaping easier.'
         ],
-        stepNote: '**Midnight Shortcut:** If the batter still feels too soft to shape after chilling or if you\'re in a rush to get to bed, mix in {{fixed:1 tbsp / 8 g}} of extra flour at a time. But try not to add more flour than necessary. Remember, the less flour you use, the more the farmer’s cheese can shine through in the finished pancakes.',
+        stepNote: '**Midnight Shortcut:** If the batter still feels too soft to shape after chilling or if you’re in a rush to get to bed, mix in {{fixed:1 tbsp / 8 g}} of extra flour at a time. But try not to add more flour than necessary. Remember, the less flour you use, the more the farmer’s cheese can shine through in the finished pancakes.',
         stepImages: ['images/recipes/syrniki-farmers-cheese-pancakes/step-02-01.jpg']
       },
       {
@@ -2772,34 +2614,36 @@ If you've never tried farmer's cheese pancakes before, this is a great place to 
     timeStamp: '12:32 AM',
     description: 'Sichuan kung pao chicken with tender chicken thighs, Sichuan peppercorns (huajiao), red chilies, Chinese black vinegar, and peanuts. Ready in 25 mins.',
     heroImage: 'images/recipes/sichuan-kung-pao-chicken/hero.jpg',
+    heroImageAlt: 'Kung Pao chicken with peanuts and dried red chilies on a white plate over a red placemat',
     recipeImage: 'images/recipes/sichuan-kung-pao-chicken/recipe.jpg',
+    recipeImageAlt: 'Kung Pao chicken with peanuts and dried red chilies on a white plate over a red placemat, with chopsticks and origami',
     usCupFractions: true,
     stepQuantityConversion: true,
     story: `The word *huajiao* always reminds me of a detective show I watched with my grandpa when I was a kid.
 
-I don't remember the name of the show, but I remember spending nights with my grandpa in a little room separate from the rest of the family. It felt like our own little secret hideout. I wasn't really there for the TV (to be honest, I wasn't a fan of his choice of shows at all, haha). I just loved having that time with him, just the two of us.
+I don’t remember the name of the show, but I remember spending nights with my grandpa in a little room separate from the rest of the family. It felt like our own little secret hideout. I wasn’t really there for the TV (to be honest, I wasn’t a fan of his choice of shows at all, haha). I just loved having that time with him, just the two of us.
 
-But I still remember one episode. The killer used a crazy amount of Sichuan peppercorns to numb the victim's tongue and hide the bitter taste of poison. The victim couldn't taste the poison and ended up finishing the whole meal!
+But I still remember one episode. The killer used a crazy amount of Sichuan peppercorns to numb the victim’s tongue and hide the bitter taste of poison. The victim couldn’t taste the poison and ended up finishing the whole meal!
 
-I honestly don't remember what happened next, but that strange idea stuck with me. Who knew a spice could do something like that?
+I honestly don’t remember what happened next, but that strange idea stuck with me. Who knew a spice could do something like that?
 
-Now, years later, I actually love that numbing feeling. Sichuan peppercorns have a citrusy, slightly woody aroma. When you eat them, they leave a little tingling sensation on your tongue. It's quite different from the heat you get from chili peppers. At first, it feels a little strange, but once you get used to it, it's hard to stop!
+Now, years later, I actually love that numbing feeling. Sichuan peppercorns have a citrusy, slightly woody aroma. When you eat them, they leave a little tingling sensation on your tongue. It’s quite different from the heat you get from chili peppers. At first, it feels a little strange, but once you get used to it, it’s hard to stop!
 
-That's one of the reasons I love Kung Pao Chicken.
+That’s one of the reasons I love Kung Pao Chicken.
 
-For this version, I'm using juicy chicken thighs, fresh red chilies, Sichuan peppercorns, and roasted peanuts. I coat the chicken lightly in cornstarch before cooking. It helps keep the chicken tender and gives the outside a nice texture, while helping the sauce stick to every piece. And honestly, I prefer this to deep-frying. I love fried food, but I really don't love the mess afterwards!
+For this version, I’m using juicy chicken thighs, fresh red chilies, Sichuan peppercorns, and roasted peanuts. I coat the chicken lightly in cornstarch before cooking. It helps keep the chicken tender and gives the outside a nice texture, while helping the sauce stick to every piece. And honestly, I prefer this to deep-frying. I love fried food, but I really don’t love the mess afterwards!
 
-The sauce is a mix of soy sauce, Shaoxing wine, Chinese black vinegar, a little sugar, and water. It's savoury with a touch of sweetness and a nice tang from the vinegar. I personally love that little bit of sourness. It keeps the sauce from feeling too heavy, especially with the chicken and peanuts.
+The sauce is a mix of soy sauce, Shaoxing wine, Chinese black vinegar, a little sugar, and water. It’s savoury with a touch of sweetness and a nice tang from the vinegar. I personally love that little bit of sourness. It keeps the sauce from feeling too heavy, especially with the chicken and peanuts.
 
-When you take a bite, you get a little bit of everything. The chicken is tender, the sauce is rich and savoury, and the fresh chilies bring a nice kick of heat. Then come the Sichuan peppercorns. Their citrusy aroma comes through, followed by that familiar tingling feeling on your tongue. It's not just about making the dish spicy. It's the combination of chili heat and that numbing sensation that makes every bite so interesting.
+When you take a bite, you get a little bit of everything. The chicken is tender, the sauce is rich and savoury, and the fresh chilies bring a nice kick of heat. Then come the Sichuan peppercorns. Their citrusy aroma comes through, followed by that familiar tingling feeling on your tongue. It’s not just about making the dish spicy. It’s the combination of chili heat and that numbing sensation that makes every bite so interesting.
 
-And don't forget the peanuts! I love the little crunch they add. They're slightly sweet and nutty, and go so well with the savoury sauce. Make sure to add them right at the end so they stay crunchy.
+And don’t forget the peanuts! I love the little crunch they add. They’re slightly sweet and nutty, and go so well with the savoury sauce. Make sure to add them right at the end so they stay crunchy.
 
-This dish has a little bit of everything I enjoy: a savoury sauce, a touch of sweetness, a nice sour kick, fresh chili heat, and that lovely Sichuan pepper tingle. It's full of flavour without being complicated to make.
+This dish has a little bit of everything I enjoy: a savoury sauce, a touch of sweetness, a nice sour kick, fresh chili heat, and that lovely Sichuan pepper tingle. It’s full of flavour without being complicated to make.
 
 No deep-frying, no fancy techniques, and just one pan. Perfect for a late-night craving.
 
-No poison this time. Just a dangerously good late-night dinner. I hope it won't kill you!`,
+No poison this time. Just a dangerously good late-night dinner. I hope it won’t kill you!`,
     ingredientFile: [
       {
         name: 'SICHUAN PEPPERCORNS (HUAJIAO)',
@@ -2873,7 +2717,7 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
     ],
     ingredients: [
       { group: 'THE CHICKEN' },
-      { amount: 454, unit: 'g', imperialAmount: 1, imperialUnit: 'lb', item: 'Chicken thighs, cut Into 2–3 cm pieces' },
+      { amount: 454, unit: 'g', imperialAmount: 1, imperialUnit: 'lb', item: 'Chicken thighs, cut into 2–3 cm pieces' },
       { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Soy sauce' },
       { amount: 10, unit: 'ml', imperialAmount: 2, imperialUnit: 'tsp', item: 'Shaoxing wine' },
       { amount: 2.5, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Cornstarch' },
@@ -2881,15 +2725,15 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
       { amount: 2, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Sichuan peppercorns (huajiao), lightly crushed' },
       { amount: 5, unit: '', imperialAmount: 5, imperialUnit: '', item: 'Fresh red chilies, lightly crushed' },
       { amount: 10, unit: 'g', imperialAmount: 2, imperialUnit: 'clove', item: 'Garlic, minced' },
-      { amount: 10, unit: 'g', imperialAmount: 1, imperialUnit: 'tbsp', item: 'Fresh Ginger, minced' },
+      { amount: 10, unit: 'g', imperialAmount: 1, imperialUnit: 'tbsp', item: 'Fresh ginger, minced' },
       { amount: 15, unit: 'g', imperialAmount: 1, imperialUnit: 'stalk', item: 'Scallion, cut into 1–2 cm pieces' },
       { amount: 60, unit: 'g', imperialAmount: 1/2, imperialUnit: 'cup', item: 'Roasted peanuts, chopped' },
       { item: 'Neutral oil, for pan-frying' },
       { group: 'KUNG PAO SAUCE' },
-      { amount: 15, unit: 'ml', imperialAmount: 1, imperialUnit: 'tbsp', item: 'Soy Sauce' },
+      { amount: 15, unit: 'ml', imperialAmount: 1, imperialUnit: 'tbsp', item: 'Soy sauce' },
       { amount: 15, unit: 'ml', imperialAmount: 1, imperialUnit: 'tbsp', item: 'Shaoxing wine' },
-      {minAmount:15,maxAmount:25,unit:'ml',imperialMinAmount:1,imperialMaxAmount:1.666,imperialMinUnit:'tbsp', item: 'Chinese Black Vinegar' },
-      { amount: 4, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Granulated Sugar' },
+      {minAmount:15,maxAmount:25,unit:'ml',imperialMinAmount:1,imperialMaxAmount:1.666,imperialMinUnit:'tbsp', item: 'Chinese black vinegar' },
+      { amount: 4, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Granulated sugar' },
       { amount: 5, unit: 'g', imperialAmount: 2, imperialUnit: 'tsp', item: 'Cornstarch' },
       { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Water' }
     ],
@@ -2901,10 +2745,10 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
         title: 'MARINATE & PREP',
         clock: '12:32 AM',
         paragraphs: [
-          'Place {{qty:THE CHICKEN::Chicken thighs, cut Into 2–3 cm pieces}}  diced chicken in a bowl. Add {{qty:THE CHICKEN::Soy sauce}} soy sauce, {{qty:THE CHICKEN::Shaoxing wine}} Shaoxing wine, and {{qty:THE CHICKEN::Cornstarch}} cornstarch in a bowl. Mix well until every piece is lightly coated. Let it marinate for 10 mins.',
+          'Place {{qty:THE CHICKEN::Chicken thighs, cut into 2–3 cm pieces}} diced chicken in a bowl. Add {{qty:THE CHICKEN::Soy sauce}} soy sauce, {{qty:THE CHICKEN::Shaoxing wine}} Shaoxing wine, and {{qty:THE CHICKEN::Cornstarch}} cornstarch in a bowl. Mix well until every piece is lightly coated. Let it marinate for 10 mins.',
           'Meanwhile, lightly crush {{qty:AROMATICS & SPICES::Sichuan peppercorns (Huajiao), lightly crushed}} Sichuan peppercorns and {{qty:AROMATICS & SPICES::Fresh red chilies, lightly crushed}} fresh red chilies. Remove the chili seeds if you prefer less heat.',
-          'Mince {{qty:AROMATICS & SPICES::Garlic, minced}}  garlic and {{qty:AROMATICS & SPICES::Fresh Ginger, minced}} ginger, and cut {{qty:AROMATICS & SPICES::Scallion, cut into 1–2 cm pieces}}  scallion into 1–2 cm pieces.',
-          'In a separate bowl, whisk together the {{qty:KUNG PAO SAUCE::Soy Sauce}}  soy sauce, {{qty:KUNG PAO SAUCE::Shaoxing wine}}  Shaoxing wine, {{qty:KUNG PAO SAUCE::Chinese Black Vinegar}}  Chinese black vinegar, {{qty:KUNG PAO SAUCE::Granulated Sugar}}  sugar, {{qty:KUNG PAO SAUCE::Water}}  water, and {{qty:KUNG PAO SAUCE::Cornstarch}}  cornstarch until smooth.',
+          'Mince {{qty:AROMATICS & SPICES::Garlic, minced}} garlic and {{qty:AROMATICS & SPICES::Fresh ginger, minced}} ginger, and cut {{qty:AROMATICS & SPICES::Scallion, cut into 1–2 cm pieces}} scallion into 1–2 cm pieces.',
+          'In a separate bowl, whisk together the {{qty:KUNG PAO SAUCE::Soy sauce}} soy sauce, {{qty:KUNG PAO SAUCE::Shaoxing wine}} Shaoxing wine, {{qty:KUNG PAO SAUCE::Chinese black vinegar}} Chinese black vinegar, {{qty:KUNG PAO SAUCE::Granulated sugar}} sugar, {{qty:KUNG PAO SAUCE::Water}} water, and {{qty:KUNG PAO SAUCE::Cornstarch}} cornstarch until smooth.',
           'Set the sauce aside.'
         ]
       },
@@ -2916,7 +2760,7 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
         paragraphs: [
           'Heat oil in a wok or large skillet over medium-high heat.',
           'Add the marinated chicken in a single layer. Sear for 3–4 mins, turning occasionally, until golden brown on the outside. Transfer to a plate.',
-          'Reduce the heat to medium-low. Add {{qty:AROMATICS & SPICES::Sichuan peppercorns (Huajiao), lightly crushed}}  crushed Sichuan peppercorns, {{qty:AROMATICS & SPICES::Garlic, minced}} garlic, and {{qty:AROMATICS & SPICES::Fresh Ginger, minced}} ginger to the remaining oil.',
+          'Reduce the heat to medium-low. Add {{qty:AROMATICS & SPICES::Sichuan peppercorns (Huajiao), lightly crushed}} crushed Sichuan peppercorns, {{qty:AROMATICS & SPICES::Garlic, minced}} garlic, and {{qty:AROMATICS & SPICES::Fresh ginger, minced}} ginger to the remaining oil.',
           'Stir-fry for 20–30 seconds until fragrant.',
           'Add the fresh red chilies and cook for another 15–20 seconds, allowing their aroma to infuse the oil without burning.'
         ]
@@ -2937,7 +2781,7 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
     notes: [
       [
         'The Huajiao Moment',
-        'Sichuan peppercorns don\'t need to be toasted separately. Adding them after searing the chicken, together with garlic and ginger, lets their citrusy, numbing aroma bloom in the chicken-infused oil.'
+        'Sichuan peppercorns don’t need to be toasted separately. Adding them after searing the chicken, together with garlic and ginger, lets their citrusy, numbing aroma bloom in the chicken-infused oil.'
       ],
       [
         'Fresh Chili, Gentle Heat',
@@ -2977,21 +2821,23 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won't 
     timeStamp: '10:09 PM',
     description: 'Easy make-ahead Puerto Rican coconut pudding (tembleque) that is naturally vegan, dairy-free, and gluten-free with a silky wobble and cinnamon finish.',
     heroImage: 'images/recipes/tembleque/hero.jpg',
+    heroImageAlt: 'Unmoulded coconut tembleque pudding dusted with cinnamon and shredded coconut on a blue striped plate',
     recipeImage: 'images/recipes/tembleque/recipe.jpg',
+    recipeImageAlt: 'Two servings of coconut tembleque in blue bowls, one with a spoonful taken out, topped with cinnamon and coconut',
     usCupFractions: true,
     stepQuantityConversion: true,
-    story: `It's the holiday season!
+    story: `It’s the holiday season!
 
-Tembleque is one of Puerto Rico's beloved traditional holiday desserts, especially enjoyed during Christmas and New Year's celebrations. Puerto Rico is a vibrant island in the northeastern Caribbean, part of the Greater Antilles.
-The name "tembleque" comes from the Spanish verb "temblar," meaning "to tremble" or "to shake." Once chilled and unmolded, this coconut pudding gently wobbles when you move the plate. That's exactly what makes it so special!
+Tembleque is one of Puerto Rico’s beloved traditional holiday desserts, especially enjoyed during Christmas and New Year’s celebrations. Puerto Rico is a vibrant island in the northeastern Caribbean, part of the Greater Antilles.
+The name "tembleque" comes from the Spanish verb "temblar," meaning "to tremble" or "to shake." Once chilled and unmoulded, this coconut pudding gently wobbles when you move the plate. That’s exactly what makes it so special!
 Interestingly, tembleque has a long history as a holiday treat. It was already mentioned in an 18th-century account of Puerto Rican Christmas celebrations, where it appeared among the foods served during festive visits between families.
 
-When developing my version, one of the things I had to figure out was the amount of cornstarch. My first attempt used 5 tablespoons, which gave the pudding a fairly firm, chewy texture. I actually enjoyed it that way, but it wasn't quite what I had in mind. I wanted something a little softer, with a texture that would gently melt away in your mouth while still holding its shape when unmolded.
-So, I reduced the cornstarch to 4 tablespoons. And I'm happy with the result! The pudding is still firm enough to come out of its mould, but the texture is softer and silkier, letting the rich coconut flavour really shine. It's a small adjustment, but it makes a noticeable difference.
+When developing my version, one of the things I had to figure out was the amount of cornstarch. My first attempt used 5 tablespoons, which gave the pudding a fairly firm, chewy texture. I actually enjoyed it that way, but it wasn’t quite what I had in mind. I wanted something a little softer, with a texture that would gently melt away in your mouth while still holding its shape when unmoulded.
+So, I reduced the cornstarch to 4 tablespoons. And I’m happy with the result! The pudding is still firm enough to come out of its mould, but the texture is softer and silkier, letting the rich coconut flavour really shine. It’s a small adjustment, but it makes a noticeable difference.
 
-This dessert is so simple to make. Just mix the ingredients, cook until thickened, pour into molds, and let the refrigerator do the rest! Its creamy coconut flavour and delicate, jiggly texture make it a wonderful addition to any holiday table.
+This dessert is so simple to make. Just mix the ingredients, cook until thickened, pour into moulds, and let the refrigerator do the rest! Its creamy coconut flavour and delicate, jiggly texture make it a wonderful addition to any holiday table.
 
-If you're planning a Christmas party but don't have much time to prepare an elaborate dessert, this easy make-ahead recipe is perfect. You can make it the day before and simply unmold and garnish it when you're ready to serve!`,
+If you’re planning a Christmas party but don’t have much time to prepare an elaborate dessert, this easy make-ahead recipe is perfect. You can make it the day before and simply unmould and garnish it when you’re ready to serve!`,
     ingredientFile: [
       {
         name: 'COCONUT MILK',
@@ -3012,7 +2858,7 @@ If you're planning a Christmas party but don't have much time to prepare an elab
         tag: 'THE SECRET TO THE JIGGLE',
         details: [
           ['Best Choice', 'Regular cornstarch is ideal for a smooth, delicate pudding.'],
-          ['Why Here', 'Thickens the coconut milk and helps the pudding hold its shape when unmolded.'],
+          ['Why Here', 'Thickens the coconut milk and helps the pudding hold its shape when unmoulded.'],
           ['Substitute',
             'Tapioca starch can be used in the same amount by weight. It creates a glossier, slightly more elastic and chewy texture.'
           ]
@@ -3047,7 +2893,7 @@ If you're planning a Christmas party but don't have much time to prepare an elab
     ],
     ingredients: [
       { amount: 500, unit: 'ml', imperialAmount: 2, imperialUnit: 'cup', item: 'Coconut milk, full-fat' },
-      { amount: 65, unit: 'g', imperialAmount: 0.325, imperialUnit: 'cup', item: 'Granulated Sugar' },
+      { amount: 65, unit: 'g', imperialAmount: 0.325, imperialUnit: 'cup', item: 'Granulated sugar' },
       { amount: 32, unit: 'g', imperialAmount: 4, imperialUnit: 'tbsp', item: 'Cornstarch' },
       { amount: 1, unit: 'pinch', imperialAmount: 1, imperialUnit: 'pinch', item: 'Salt' },
       { amount: 1, unit: '', imperialAmount: 1, imperialUnit: '', item: 'Cinnamon stick' },
@@ -3056,7 +2902,7 @@ If you're planning a Christmas party but don't have much time to prepare an elab
       { item: 'Ground cinnamon' },
       { item: 'Shredded coconut, unsweetened' }
     ],
-    stats: { prep: '5 mins', cook: '10 mins', chill: '4 hrs+', total: '4 hrs 15 mins+', serves: '6', pan: '6-cup muffin mold', quiet: '⭐⭐⭐⭐⭐' },
+    stats: { prep: '5 mins', cook: '10 mins', chill: '4 hrs+', total: '4 hrs 15 mins+', serves: '6', pan: '6-cup muffin mould', quiet: '⭐⭐⭐⭐⭐' },
     steps: [
       {
         number: '01',
@@ -3065,7 +2911,7 @@ If you're planning a Christmas party but don't have much time to prepare an elab
         clock: '10:09 PM',
         paragraphs: [
           'Set aside about {{fixed:1/3 cup / 100 ml}} out of {{qty:Coconut milk, full-fat}} coconut milk. Add {{qty:Cornstarch}} cornstarch and whisk until completely smooth with no lumps.',
-          'Add {{qty:Granulated Sugar}} sugar and {{qty:Salt}} salt to the cornstarch mixture and stir to combine. Pour in the remaining coconut milk and add {{qty:Cinnamon stick}}  cinnamon stick.'
+          'Add {{qty:Granulated sugar}} sugar and {{qty:Salt}} salt to the cornstarch mixture and stir to combine. Pour in the remaining coconut milk and add {{qty:Cinnamon stick}} cinnamon stick.'
         ],
         stepImages: [
           'images/recipes/tembleque/step-01-01.jpg',
@@ -3091,7 +2937,7 @@ If you're planning a Christmas party but don't have much time to prepare an elab
         clock: '10:19 PM',
         paragraphs: [
           'Remove the cinnamon stick and stir in {{qty:Vanilla extract}} vanilla extract.',
-          'Quickly divide the warm mixture among the muffin molds, as it sets quickly. Cover with plastic wrap and gently smooth the tops.'
+          'Quickly divide the warm mixture among the muffin moulds, as it sets quickly. Cover with plastic wrap and gently smooth the tops.'
         ],
         stepImages: ['images/recipes/tembleque/step-03-01.jpg', 'images/recipes/tembleque/step-03-02.jpg']
       },
@@ -3105,18 +2951,18 @@ If you're planning a Christmas party but don't have much time to prepare an elab
       },
       {
         number: '05',
-        stepImageAlts: ['Unmolded tembleque on a blue striped plate, dusted with cinnamon and shredded coconut'],
+        stepImageAlts: ['Unmoulded tembleque on a blue striped plate, dusted with cinnamon and shredded coconut'],
         title: 'GARNISH & SERVE',
         clock: 'NEXT DAY',
-        paragraphs: ['Unmold and dust with ground cinnamon and sprinkle with shredded coconut before serving.'],
-        stepNote: '**Midnight Tips:** **For a metal muffin pan**, gently run a thin knife around the edges of each pudding. Briefly dip the bottom of the pan in warm water for a few seconds to help release them. **For a silicone mold,** gently push up from the bottom to release each pudding. Turn out onto individual serving plates.',
+        paragraphs: ['Unmould and dust with ground cinnamon and sprinkle with shredded coconut before serving.'],
+        stepNote: '**Midnight Tips:** **For a metal muffin pan**, gently run a thin knife around the edges of each pudding. Briefly dip the bottom of the pan in warm water for a few seconds to help release them. **For a silicone mould,** gently push up from the bottom to release each pudding. Turn out onto individual serving plates.',
         stepImages: ['images/recipes/tembleque/step-05-01.jpg']
       }
     ],
     notes: [
       [
         'Quick filling',
-        'The mixture starts to set surprisingly quickly, so pour it into the molds as soon as you take it off the heat. This is the secret to getting a smooth surface. You can also cover it with plastic wrap and gently smooth the tops through the wrap.\n\n(But honestly, since the bottom becomes the top when you unmold it, a little messiness is no big deal. No one will see it anyway..!)'
+        'The mixture starts to set surprisingly quickly, so pour it into the moulds as soon as you take it off the heat. This is the secret to getting a smooth surface. You can also cover it with plastic wrap and gently smooth the tops through the wrap.\n\n(But honestly, since the bottom becomes the top when you unmould it, a little messiness is no big deal. No one will see it anyway...!)'
       ],
       [
         'Cinnamon & Cinnamon!',
@@ -3148,14 +2994,16 @@ If you're planning a Christmas party but don't have much time to prepare an elab
     timeStamp: '10:52 PM',
     description: 'Traditional South African milk tart (melktert) featuring a buttery sweet crust, smooth stovetop milk-and-egg custard, and a classic cinnamon dusting.',
     heroImage: 'images/recipes/melktert/hero.jpg',
+    heroImageAlt: 'Slice of melktert, a South African milk tart with a cinnamon-dusted custard, on a white plate, with the whole tart behind',
     recipeImage: 'images/recipes/melktert/recipe.jpg',
+    recipeImageAlt: 'Whole melktert with a slice cut out, a bottle of milk and cinnamon sticks beside it',
     usCupFractions: true,
     stepQuantityConversion: true,
     story: `Do you have something sitting in your fridge that you bought ages ago and keep forgetting to use?
 
 One day, I bought a carton of milk, thinking I would get through it pretty quickly. But somehow, it kept sitting there, and every time I opened the fridge, I felt a little pressure to finally use it.
 
-So I started looking for something that could turn that leftover milk into something worth making. That's when I came across **Melktert**, a traditional South African milk tart.
+So I started looking for something that could turn that leftover milk into something worth making. That’s when I came across **Melktert**, a traditional South African milk tart.
 
 Made with a simple milk-and-egg custard, a sweet buttery crust, and its signature dusting of cinnamon, it is a dessert that feels both comforting and uncomplicated.
 
@@ -3165,7 +3013,7 @@ What makes it special is that final layer of cinnamon. It might look like a simp
 
 There are many variations, with some recipes adding vanilla, almond, or citrus peel. Some are baked with the custard, while others are chilled until set.
 
-Tonight, I wanted something simple. So I'm making an easy, no-fuss version with a smooth stovetop custard and a delicate dusting of cinnamon.`,
+Tonight, I wanted something simple. So I’m making an easy, no-fuss version with a smooth stovetop custard and a delicate dusting of cinnamon.`,
     ingredientFile: [
       {
         name: 'WHOLE MILK',
@@ -3237,14 +3085,14 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
         title: 'MAKE THE DOUGH',
         clock: '10:52 PM',
         paragraphs: [
-          'Preheat the oven to 175°C/350°F.',
+          'Preheat the oven to 175°C / 350°F.',
           'Combine {{qty:SWEET CRUST::All-purpose flour}} all-purpose flour, {{qty:SWEET CRUST::Icing sugar}} icing sugar, and {{qty:SWEET CRUST::Salt}} salt in a large bowl.',
-          'Cut {{qty:SWEET CRUST::Unsalted butter, cold}}  cold butter into small cubes and work it into the flour mixture until it resembles coarse crumbs.',
-          'Add {{qty:SWEET CRUST::Egg yolk}}  egg yolk and {{qty:SWEET CRUST::Cold water}} cold water. Mix until the dough starts to come together.',
+          'Cut {{qty:SWEET CRUST::Unsalted butter, cold}} cold butter into small cubes and work it into the flour mixture until it resembles coarse crumbs.',
+          'Add {{qty:SWEET CRUST::Egg yolk}} egg yolk and {{qty:SWEET CRUST::Cold water}} cold water. Mix until the dough starts to come together.',
           'Add more cold water, a little at a time, only if needed.',
           'Shape into a flat disc, wrap, and refrigerate until firm for about 30 mins.'
         ],
-        stepNote: '**Midnight Shortcut:** Place the dough in the freezer for about 15 mins if you\'re short on time, until firm enough to roll out.',
+        stepNote: '**Midnight Shortcut:** Place the dough in the freezer for about 15 mins if you’re short on time, until firm enough to roll out.',
         stepImages: [
           'images/recipes/melktert/step-01-01.jpg',
           'images/recipes/melktert/step-01-02.jpg',
@@ -3260,7 +3108,7 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
         paragraphs: [
           'Roll the chilled dough to about 3 mm thick and fit it into a 23 cm tart pan.',
           'Prick the base with a fork, line with parchment paper, and fill with pie weights if you have them.',
-          'Bake for about 20 mins (15 mins with the weights and bake for another 5-10 mins without weights.)',
+          'Bake for about 20 mins (15 mins with the weights and bake for another 5–10 mins without weights.)',
           'Let the tart shell cool completely.'
         ],
         stepImages: [
@@ -3271,7 +3119,7 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
       },
       {
         number: '03',
-        stepImageAlts: ['Sugar, cornstarch, and salt in a glass bowl', 'Eggs being whisked into the mixture', 'Smooth, pale yellow paste of egg and cornstarch in a glass bowl', 'Milk being heated in a saucepan'],
+        stepImageAlts: ['Flour and cornstarch in a glass bowl', 'Egg yolk being whisked into the flour mixture', 'Smooth, pale yellow paste of egg and flour in a glass bowl'],
         title: 'PREPARE THE CUSTARD BASE',
         clock: '11:47 PM',
         paragraphs: [
@@ -3282,8 +3130,7 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
         stepImages: [
           'images/recipes/melktert/step-03-01.jpg',
           'images/recipes/melktert/step-03-02.jpg',
-          'images/recipes/melktert/step-03-03.jpg',
-          'images/recipes/apple-creme-brulee/step-02-02.JPG'
+          'images/recipes/melktert/step-03-03.jpg'
         ]
       },
       {
@@ -3355,15 +3202,17 @@ Tonight, I wanted something simple. So I'm making an easy, no-fuss version with 
     timeStamp: '12:43 AM',
     description: 'Rich maple pecan pie made without corn syrup, combining nutty brown butter, pure maple syrup, brown sugar, and toasted pecans in a flaky pie crust.',
     heroImage: 'images/recipes/brown-butter-maple-pecan-pie/hero.jpg',
+    heroImageAlt: 'Brown butter maple pecan pie with a slice cut out, a pie server and a slice on a plate, on a lace tablecloth',
     recipeImage: 'images/recipes/brown-butter-maple-pecan-pie/recipe.jpg',
+    recipeImageAlt: 'Slice of brown butter maple pecan pie with whipped cream on a white plate, with the whole pie and a pie server behind it',
     usesUsual:'building-block-pie-crust',
     usCupFractions: true,
     stepQuantityConversion: true,
-    story: `It's the holiday season!
+    story: `It’s the holiday season!
 
 While exploring holiday desserts from around the world, I came across pecan pie, a traditional holiday dessert in the United States and Canada. Its signature gooey filling, traditionally made with corn syrup and butter, sounded absolutely delicious.
 
-Now, there's nothing wrong with corn syrup itself, but personally, it's not really my thing. So I wanted to create my own version.
+Now, there’s nothing wrong with corn syrup itself, but personally, it’s not really my thing. So I wanted to create my own version.
 
 This pie takes a slightly different direction from the traditional American pecan pie:
 
@@ -3372,15 +3221,15 @@ This pie takes a slightly different direction from the traditional American peca
 ☆Brown sugar brings rich caramel notes.
 ☆Plenty of pecans make the filling wonderfully nutty and rich.
 
-Of course, without corn syrup, the texture isn't exactly the same as a classic pecan pie. I used a little cornstarch to help stabilize the filling and create a smooth, gooey, caramel-like texture.
+Of course, without corn syrup, the texture isn’t exactly the same as a classic pecan pie. I used a little cornstarch to help stabilize the filling and create a smooth, gooey, caramel-like texture.
 
-Before settling on the recipe, I asked someone whose taste I really trust (she's a wonderful baker!). She loved the pie, but pointed out that it wasn't quite a traditional pecan pie.
+Before settling on the recipe, I asked someone whose taste I really trust (she’s a wonderful baker!). She loved the pie, but pointed out that it wasn’t quite a traditional pecan pie.
 
 Fair enough. I decided to give it a name of its own: **Brown Butter Maple Pecan Pie**.
 
-It's not meant to be a traditional pecan pie. It's my own midnight interpretation, inspired by a holiday classic and made with flavours I love. Not too sweet (at least, that's what my Canadian taste testers say!), this pie is lovely with a cup of coffee — even for breakfast.
+It’s not meant to be a traditional pecan pie. It’s my own midnight interpretation, inspired by a holiday classic and made with flavours I love. Not too sweet (at least, that’s what my Canadian taste testers say!), this pie is lovely with a cup of coffee — even for breakfast.
 
-I hope you'll enjoy this little twist as much as I do!`,
+I hope you’ll enjoy this little twist as much as I do!`,
     ingredientFile: [
       {
         name: 'PECANS',
@@ -3490,8 +3339,8 @@ I hope you'll enjoy this little twist as much as I do!`,
         title: 'TOAST THE PECANS',
         clock: '12:43 AM',
         paragraphs: [
-          'Preheat the oven to 175°C/350°F.',
-          'Spread {{qty:FILLING::Pecans, toasted, chopped}} (for the filling) + {{qty:TOPPING (optional)::Pecan halves, toasted}} (for the topping) pecans on a baking sheet and toast for 5-10 mins, until fragrant.',
+          'Preheat the oven to 175°C / 350°F.',
+          'Spread {{qty:FILLING::Pecans, toasted, chopped}} (for the filling) + {{qty:TOPPING (optional)::Pecan halves, toasted}} (for the topping) pecans on a baking sheet and toast for 5–10 mins, until fragrant.',
           'Let cool completely. Roughly chop {{qty:FILLING::Pecans, toasted, chopped}} pecans and reserve the remaining {{qty:TOPPING (optional)::Pecan halves, toasted}} whole pecan halves for the topping.'
         ],
         stepImages: ['images/recipes/brown-butter-maple-pecan-pie/step-01-01.jpg']
@@ -3548,7 +3397,7 @@ I hope you'll enjoy this little twist as much as I do!`,
         paragraphs: [
           'Pour the filling into the blind-baked pie crust.',
           'Arrange the reserved pecan halves over the surface in a decorative pattern.',
-          'Bake at 175°C/350°F for approximately 30–40 mins, until the edges are set and the centre still has a slight wobble.',
+          'Bake at 175°C / 350°F for approximately 30–40 mins, until the edges are set and the centre still has a slight wobble.',
           'If the crust edges and the pecans on top brown too quickly, cover them loosely with foil.'
         ],
         stepImages: [
@@ -3579,7 +3428,7 @@ I hope you'll enjoy this little twist as much as I do!`,
       ],
       [
         'Uneven Surface?',
-        'Because this recipe uses maple syrup instead of corn syrup, the filling may puff up unevenly during baking, creating raised and sunken areas on the surface.\n\nDon\'t worry! As the pie cools, steam escapes and the filling settles and contracts, which may make some of the unevenness less noticeable.\n\nTry to distribute the filling evenly throughout the crust and arrange the pecans in a relatively uniform layer. Areas with more pecans may heat and puff differently from areas with fewer nuts.'
+        'Because this recipe uses maple syrup instead of corn syrup, the filling may puff up unevenly during baking, creating raised and sunken areas on the surface.\n\nDon’t worry! As the pie cools, steam escapes and the filling settles and contracts, which may make some of the unevenness less noticeable.\n\nTry to distribute the filling evenly throughout the crust and arrange the pecans in a relatively uniform layer. Areas with more pecans may heat and puff differently from areas with fewer nuts.'
       ],
       [
         'Avoid Overbaking',
@@ -3591,7 +3440,7 @@ I hope you'll enjoy this little twist as much as I do!`,
       'MAKE AHEAD': 'Yes.',
       STORAGE: 'Cover and refrigerate for up to 4 days.',
       FREEZER: 'Freeze tightly wrapped slices for up to 2 months. Thaw overnight in the refrigerator.',
-      REHEAT: 'Warm individual slices in a 150°C/300°F oven for about 8-10 mins .'
+      REHEAT: 'Warm individual slices in a 150°C / 300°F oven for about 8–10 mins.'
     },
     tags:['Midnight Experiment', 'Family & Tradition', 'Baking', 'Desserts', 'American', 'Canadian', 'Pecan Pie', 'Maple Pecan Pie', 'No Corn Syrup', 'Corn Syrup Free', 'Brown Butter', 'Maple Syrup', 'Pecans', 'Thanksgiving', 'Christmas', 'Holiday Staples'],
     mainIngredients:['Pecans', 'Maple Syrup', 'Unsalted Butter', 'Light Brown Sugar', 'Eggs', 'Cornstarch'],
@@ -3599,10 +3448,11 @@ I hope you'll enjoy this little twist as much as I do!`,
   },
   {
     slug: 'pf-changs-chicken-lettuce-wraps',
-    title: 'P.F. Chang\'s Chicken Lettuce Wraps',
+    heroImageAlt: 'Hand holding a romaine lettuce leaf filled with chicken lettuce wrap filling',
+    title: 'P.F. Chang’s Chicken Lettuce Wraps',
     source: 'Restaurant',
-    original: 'P.F. Chang\'s',
-    dish: 'Chang\'s Chicken Lettuce Wraps',
+    original: 'P.F. Chang’s',
+    dish: 'Chang’s Chicken Lettuce Wraps',
     cuisine: 'American',
     cuisineSecondary: 'Chinese',
     course: 'Appetizers',
@@ -3612,19 +3462,20 @@ I hope you'll enjoy this little twist as much as I do!`,
     timeStamp: '9:01 PM',
     description: 'P.F. Chang’s-inspired chicken lettuce wraps with savoury minced chicken, shiitake mushrooms, crunchy water chestnuts, and umami sauce in crisp romaine cups.',
     recipeImage: 'images/recipes/pf-changs-chicken-lettuce-wraps/recipe.jpg',
+    recipeImageAlt: 'Romaine lettuce cups filled with chicken lettuce wrap filling on a white plate',
     usCupFractions: true,
     stepQuantityConversion: true,
-    story: `One day, I was watching my favourite YouTuber's vlog about her trip to N.Y.C. During her stay, she visited P.F. Chang's several times. The first time, she ordered their famous Chicken Lettuce Wraps to share with her friend. Apparently, they were so good that when she went back again, she ordered a whole serving just for herself! That definitely caught my attention.
+    story: `One day, I was watching my favourite YouTuber’s vlog about her trip to N.Y.C. During her stay, she visited P.F. Chang’s several times. The first time, she ordered their famous Chicken Lettuce Wraps to share with her friend. Apparently, they were so good that when she went back again, she ordered a whole serving just for herself! That definitely caught my attention.
 
-The wraps looked so delicious, and I immediately wanted to try them. There was just one problem: there is no P.F. Chang's in Toronto. So, naturally, I decided to make my own version at home.
+The wraps looked so delicious, and I immediately wanted to try them. There was just one problem: there is no P.F. Chang’s in Toronto. So, naturally, I decided to make my own version at home.
 
-I can't say this recipe is an exact copycat of P.F. Chang's Chicken Lettuce Wraps, but I can tell you that I really enjoyed making and eating them. They're light, fresh, and full of flavour, especially when you spoon the warm chicken mixture into crisp, cool romaine lettuce leaves.
+I can’t say this recipe is an exact copycat of P.F. Chang’s Chicken Lettuce Wraps, but I can tell you that I really enjoyed making and eating them. They’re light, fresh, and full of flavour, especially when you spoon the warm chicken mixture into crisp, cool romaine lettuce leaves.
 
 What I particularly love about this recipe is the combination of textures and flavours. The chicken filling is savoury and packed with umami from mushroom bouillon and finely chopped shiitake mushrooms. Water chestnuts add little pops of crunch, which make every bite more interesting. Wrapped in fresh romaine lettuce, the whole thing feels surprisingly refreshing and not too heavy.
 
-I also love how easy they are to put together. You don't need anything fancy, and they're fun to eat, too. Just spoon the filling into a lettuce leaf, wrap it up, and take a bite!
+I also love how easy they are to put together. You don’t need anything fancy, and they’re fun to eat, too. Just spoon the filling into a lettuce leaf, wrap it up, and take a bite!
 
-Now, I'm curious to know how close my version is to the original. If you've ever tried P.F. Chang's Chicken Lettuce Wraps, let me know what you think! I'd love to hear how they compare.`,
+Now, I’m curious to know how close my version is to the original. If you’ve ever tried P.F. Chang’s Chicken Lettuce Wraps, let me know what you think! I’d love to hear how they compare.`,
     ingredientFile: [
       {
         name: 'MUSHROOM BOUILLON CUBE',
@@ -3690,7 +3541,7 @@ Now, I'm curious to know how close my version is to the original. If you've ever
           ['FLAVOUR', 'Rich, bittersweet depth that balances the tangy vinegar and savoury umami notes.'],
           [
             'WHY HERE',
-            'Gives the sauce deep flavour plus P.F. Chang\'s signature dark mahogany colour without needing dark soy sauce.'
+            'Gives the sauce deep flavour plus P.F. Chang’s signature dark mahogany colour without needing dark soy sauce.'
           ],
           ['SUBSTITUTE', 'Dark brown sugar (increase slightly and reduce granulated sugar) or a splash of dark soy sauce.']
         ]
@@ -3727,7 +3578,7 @@ Now, I'm curious to know how close my version is to the original. If you've ever
     ],
     ingredients: [
       { group: 'CHICKEN FILLING' },
-      { amount: 454, unit: 'g', imperialAmount: 1, imperialUnit: 'lb', item: 'Ground Chicken' },
+      { amount: 454, unit: 'g', imperialAmount: 1, imperialUnit: 'lb', item: 'Ground chicken' },
       { amount: 100, unit: 'g', imperialAmount: 1, imperialUnit: 'cup', item: 'Shiitake mushrooms, finely diced' },
       { amount: 115, unit: 'g', imperialAmount: 0.5, imperialUnit: 'cup', item: 'Water chestnuts, drained and diced' },
       { amount: 70, unit: 'g', imperialAmount: 0.5, imperialUnit: 'medium', item: 'Yellow onion, finely diced' },
@@ -3799,7 +3650,7 @@ Now, I'm curious to know how close my version is to the original. If you've ever
         title: 'ADD THE CHICKEN',
         clock: '9:16 PM',
         paragraphs: [
-          'Push the vegetables to one side of the pan and add {{qty:CHICKEN FILLING::Ground Chicken}} ground chicken to the empty space.',
+          'Push the vegetables to one side of the pan and add {{qty:CHICKEN FILLING::Ground chicken}} ground chicken to the empty space.',
           'Break it apart with a spatula and cook, stirring frequently, until no longer pink and any released pan liquid has evaporated.'
         ],
         stepImages: [
@@ -3847,7 +3698,7 @@ Now, I'm curious to know how close my version is to the original. If you've ever
       ],
       [
         'Why No Hoisin Sauce?',
-        'Many copycat recipes rely on hoisin sauce, likely as a shortcut to get that thick texture and dark colour. However, P.F. Chang\'s own bottled lettuce wrap sauce actually doesn\'t contain hoisin sauce—so this Midnight Experiment stays faithful to the real ingredient profile by building colour and body with molasses, oyster sauce, and cornstarch instead.'
+        'Many copycat recipes rely on hoisin sauce, likely as a shortcut to get that thick texture and dark colour. However, P.F. Chang’s own bottled lettuce wrap sauce actually doesn’t contain hoisin sauce—so this Midnight Experiment stays faithful to the real ingredient profile by building colour and body with molasses, oyster sauce, and cornstarch instead.'
       ]
     ],
     finePrint: {
@@ -3862,7 +3713,7 @@ Now, I'm curious to know how close my version is to the original. If you've ever
       'appetizers',
       'chicken',
       'american chinese',
-      'P.F. Chang\'s',
+      'P.F. Chang’s',
       'Chicken Lettuce Wraps',
       'low carbs',
       'Lettuce Wraps',
@@ -3871,7 +3722,6 @@ Now, I'm curious to know how close my version is to the original. If you've ever
     ],
     mainIngredients: [
       'Ground Chicken',
-      'Ground meat',
       'shiitake mushrooms',
       'water chestnuts',
       'oyster sauce',
@@ -3886,7 +3736,7 @@ Now, I'm curious to know how close my version is to the original. If you've ever
     title: 'Japanese Tahini Chicken Salad (Easy Banbanji)',
     seoTitle: 'Tahini Chicken Salad (Easy Banbanji) Recipe',
     source: 'Memory',
-    dish: 'Japanese-style Bang Bang Chicken (Banbanji) with Sesame Sauce / 棒棒鶏',
+    dish: 'Banbanji (Japanese-style Bang Bang Chicken) / 棒棒鶏',
     cuisine: 'Japanese',
     cuisineSecondary: 'Chinese',
     course: 'Salads',
@@ -3896,12 +3746,14 @@ Now, I'm curious to know how close my version is to the original. If you've ever
     timeStamp: '9:32 PM',
     description: 'Japanese-style Bang Bang Chicken (Banbanji) with tender chicken breast, crisp cucumber and creamy, nutty tahini sesame sauce.',
     heroImage: 'images/recipes/japanese-tahini-chicken-salad-banbanji/hero.jpg',
+    heroImageAlt: 'Banbanji chicken salad, shredded chicken over cucumber matchsticks with sesame sauce, on a blue fish-shaped plate with chopsticks',
     recipeImage: 'images/recipes/japanese-tahini-chicken-salad-banbanji/recipe.jpg',
+    recipeImageAlt: 'Overhead view of Japanese tahini chicken salad on a blue fish-shaped plate, with chopsticks on a rest',
     usCupFractions: true,
     stepQuantityConversion: true,
     story: `When I lived in Japan, I sometimes worked night shifts. After a long shift, I’d be hungry on my way home in the morning, but I wanted something light, high-protein, and refreshing, and I was usually too tired to cook.
 
-So I often stopped at 7-Eleven, one of Japan’s iconic convenience stores (Convenience stores in Japan are amazing: they’re open 24/7 and seem to have everything). One of my all-time go-to options was **Japanese Banbanji**: tender shredded chicken with crisp cucumber and a rich, creamy sesame sauce. 
+So I often stopped at 7-Eleven, one of Japan’s iconic convenience stores (Convenience stores in Japan are amazing: they’re open 24/7 and seem to have everything). One of my all-time go-to options was **Japanese Banbanji**: tender shredded chicken with crisp cucumber and a rich, creamy sesame sauce.
 
 It’s pronounced *ban-ban-jee*. And if you’re familiar with North American “Bang Bang Chicken,” you might be surprised: they’re quite different dishes. The version commonly found in North America is often crispy fried chicken coated in a sweet-and-spicy mayo-based sauce. Japanese-style **banbanji**, on the other hand, is a cold or room-temperature chicken salad made with juicy steamed or poached chicken breast, fresh vegetables, and a savoury roasted sesame dressing.
 
@@ -3941,7 +3793,7 @@ So, this is my take on **Japanese-style Bang Bang Chicken (Banbanji)**, a light,
           ['FLAVOUR', 'Nutty, rich and slightly earthy, with a smooth sesame flavour.'],
           [
             'WHY HERE',
-            'An easy-to-find substitute for Japanese neri goma (sesame paste), helping create a creamy sesame sauce that\'s close to the flavour of traditional Japanese Banbanji.'
+            'An easy-to-find substitute for Japanese neri goma (sesame paste), helping create a creamy sesame sauce that’s close to the flavour of traditional Japanese Banbanji.'
           ],
           [
             'BEST CHOICE',
@@ -3998,7 +3850,7 @@ So, this is my take on **Japanese-style Bang Bang Chicken (Banbanji)**, a light,
           ],
           [
             'SUBSTITUTE',
-            'A little extra tahini if you are out, although it won\'t provide quite the same toasted aroma.'
+            'A little extra tahini if you are out, although it won’t provide quite the same toasted aroma.'
           ]
         ]
       },
@@ -4035,20 +3887,19 @@ So, this is my take on **Japanese-style Bang Bang Chicken (Banbanji)**, a light,
       }
     ],
     ingredients: [
-      { amount: 454, unit: 'g', imperialAmount: 1, imperialUnit: 'lb', item: 'Chicken Breast, poached' },
+      { amount: 454, unit: 'g', imperialAmount: 1, imperialUnit: 'lb', item: 'Chicken breast, poached' },
       { amount: 2, unit: 'L', imperialAmount: 8, imperialUnit: 'cup', item: 'Water' },
       { amount: 12, unit: 'g', imperialAmount: 2, imperialUnit: 'tsp', item: 'Salt' },
       { group: 'Banbanji Sauce' },
       { amount: 60, unit: 'g', imperialAmount: 1/4, imperialUnit: 'cup', item: 'Tahini' },
       { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Soy sauce' },
       { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Rice vinegar' },
-      { amount: 12.5, unit: 'g', imperialAmount: 1, imperialUnit: 'tbsp', item: 'Granulated Sugar' },
+      { amount: 12.5, unit: 'g', imperialAmount: 1, imperialUnit: 'tbsp', item: 'Granulated sugar' },
       { amount: 5, unit: 'g', imperialAmount: 1, imperialUnit: 'clove', item: 'Garlic, grated' },
       { amount: 5, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Fresh ginger, grated' },
       { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Chili oil' },
       { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Sesame oil' },
       { item: 'Chicken poaching liquid, to adjust' },
-      { item: 'Salt, to taste' },
       { group: 'TO SERVE' },
       { amount: 1/2, unit: '', imperialAmount: 1/2, imperialUnit: '', item: 'Cucumber, thinly sliced' },
       { item: 'Chili crisp, for garnishing' },
@@ -4061,10 +3912,9 @@ So, this is my take on **Japanese-style Bang Bang Chicken (Banbanji)**, a light,
         title: 'POACH THE CHICKEN',
         clock: '9:32 PM',
         paragraphs: [
-          'Take {{qty:Chicken Breast, poached}} chicken breast out of the fridge before cooking so it cooks evenly.',
-          'Bring the water and salt to a boil in a large pot. Add the chicken breast and bring the water back to a boil.',
+          'Take {{qty:Chicken breast, poached}} chicken breast out of the fridge before cooking so it cooks evenly.',
           'Once the water starts boiling again, turn off the heat completely. Cover with a lid and leave the chicken in the hot water for about 30 mins, without opening the lid.',
-          'Check that the thickest part of the chicken reaches an internal temperature of 74°C / 165°F. If it hasn\'t, continue cooking until it reaches that temperature.',
+          'Check that the thickest part of the chicken reaches an internal temperature of 74°C / 165°F. If it hasn’t, continue cooking until it reaches that temperature.',
           'Let the chicken cool in the poaching liquid to help keep it moist. Reserve some of the liquid for the sesame sauce.'
         ],
         stepNote: '★ The chicken should be fully submerged in the water!',
@@ -4082,7 +3932,7 @@ So, this is my take on **Japanese-style Bang Bang Chicken (Banbanji)**, a light,
         title: 'WHISK THE BANBANJI SAUCE',
         clock: '9:38 PM',
         paragraphs: [
-          'In a bowl, whisk together {{qty:Banbanji Sauce::Tahini}} tahini, {{qty:Banbanji Sauce::Soy sauce}} soy sauce, {{qty:Banbanji Sauce::Rice vinegar}} rice vinegar, {{qty:Banbanji Sauce::Granulated Sugar}} sugar, {{qty:Banbanji Sauce::Garlic, grated}} garlic, {{qty:Banbanji Sauce::Fresh ginger, grated}} ginger, {{qty:Banbanji Sauce::Chili oil}} chili oil and {{qty:Banbanji Sauce::Sesame oil}} sesame oil until smooth.',
+          'In a bowl, whisk together {{qty:Banbanji Sauce::Tahini}} tahini, {{qty:Banbanji Sauce::Soy sauce}} soy sauce, {{qty:Banbanji Sauce::Rice vinegar}} rice vinegar, {{qty:Banbanji Sauce::Granulated sugar}} sugar, {{qty:Banbanji Sauce::Garlic, grated}} garlic, {{qty:Banbanji Sauce::Fresh ginger, grated}} ginger, {{qty:Banbanji Sauce::Chili oil}} chili oil and {{qty:Banbanji Sauce::Sesame oil}} sesame oil until smooth.',
           'Taste and adjust the salt if needed.'
         ],
         stepNote: '**Midnight Fix:** If the sauce is too thick, gradually add a little chicken poaching liquid until it reaches a creamy, pourable consistency.',
@@ -4129,36 +3979,18 @@ So, this is my take on **Japanese-style Bang Bang Chicken (Banbanji)**, a light,
     notes: [
       [
         'Keep the Chicken Moist',
-        'Take the chicken out of the fridge shortly before cooking.\n\nUsing plenty of water is important. It helps maintain the temperature when the chicken is added and keeps enough heat in the pot for gentle residual-heat cooking. Make sure the chicken is fully submerged.\n\nI know you\'ll be tempted to lift the lid and check, but be patient! Keep the lid on so the heat stays trapped inside.\n\nLet the chicken cool in the poaching liquid rather than removing it immediately. This helps keep the meat moist and tender.'
+        'Take the chicken out of the fridge shortly before cooking.\n\nUsing plenty of water is important. It helps maintain the temperature when the chicken is added and keeps enough heat in the pot for gentle residual-heat cooking. Make sure the chicken is fully submerged.\n\nI know you’ll be tempted to lift the lid and check, but be patient! Keep the lid on so the heat stays trapped inside.\n\nLet the chicken cool in the poaching liquid rather than removing it immediately. This helps keep the meat moist and tender.'
       ]
     ],
     finePrint: {
       'BEST EATEN': 'Tonight. Freshly assembled on the same day while the cucumber is crisp.',
       'MAKE AHEAD': 'Yes. Poach the chicken and whisk the tahini sesame dressing up to 3 days in advance. Slice the cucumber just before serving.',
-      STORAGE: 'Store the chicken and sesame sauce separately in airtight containers in the fridge for up to 3-4 days. Keep the chicken with a little poaching liquid to help it stay moist.',
+      STORAGE: 'Store the chicken and sesame sauce separately in airtight containers in the fridge for up to 3–4 days. Keep the chicken with a little poaching liquid to help it stay moist.',
       FREEZER: 'Cooked chicken and the sauce can be frozen separately for up to 2 months. Thaw overnight in the refrigerator before using.',
       REHEAT: 'This salad is best served cold or at room temperature. If you prefer warm chicken, gently reheat it with a little poaching liquid.'
     },
-    tags: ['Japanese Banbanji',
-      'Japanese Bang Bang Chicken',
-      'sesame chicken salad',
-      'tahini dressing',
-      'chicken breast salad',
-      'Japanese chicken salad',
-      'easy chicken recipe'
-    ],
-    mainIngredients: [
-      'Chicken breast',
-      'cucumber',
-      'tahini',
-      'soy sauce',
-      'rice vinegar',
-      'sesame oil',
-      'ginger',
-      'garlic',
-      'chili oil',
-      'sesame seeds'
-    ],
+    tags: ['Japanese Banbanji', 'Japanese Bang Bang Chicken', 'Sesame Chicken Salad', 'Tahini Dressing', 'Chicken Breast Salad', 'Japanese Chicken Salad', 'Easy Chicken Recipe'],
+    mainIngredients: ['Chicken Breast', 'Cucumber', 'Tahini', 'Soy Sauce', 'Rice Vinegar', 'Sesame Oil', 'Ginger', 'Garlic', 'Chili Oil', 'Sesame Seeds'],
     usualsCategory: ''
   },
 
@@ -4180,26 +4012,28 @@ So, this is my take on **Japanese-style Bang Bang Chicken (Banbanji)**, a light,
 
   usualIntro: `Do You Actually Like Caesar Salad?
 
-I wasn't always a fan of Caesar salad. To me, it tasted like someone had dumped a whole lot of mayo over some green lettuce.
+I wasn’t always a fan of Caesar salad. To me, it tasted like someone had dumped a whole lot of mayo over some green lettuce.
 
 That is, until I tried homemade Caesar dressing.
 
 A few years ago, when I was in college, we had food labs where we experimented with different recipes. One of them was Caesar Salad Supreme.
 
-I think it was my first time trying homemade Caesar dressing, and it was SO good. I absolutely devoured it. Honestly, I was almost tempted to steal the salad off my classmate's plate.
+I think it was my first time trying homemade Caesar dressing, and it was SO good. I absolutely devoured it. Honestly, I was almost tempted to steal the salad off my classmate’s plate.
 
-It didn't taste like plain mayo at all. It was rich, savoury, garlicky, slightly citrusy, and just so well balanced.
+It didn’t taste like plain mayo at all. It was rich, savoury, garlicky, slightly citrusy, and just so well balanced.
 
-Ever since then, I've never bought bottled Caesar dressing. I always make my own.
+Ever since then, I’ve never bought bottled Caesar dressing. I always make my own.
 
-Salad is usually considered a healthy choice because you're eating lots of vegetables. But I'm not sure that applies here when the dressing is this good. You might end up enjoying the dressing more than the vegetables!
+Salad is usually considered a healthy choice because you’re eating lots of vegetables. But I’m not sure that applies here when the dressing is this good. You might end up enjoying the dressing more than the vegetables!
 
 Perfect for Caesar salads, sandwiches, wraps, or whenever you want something creamy and full of flavour.
 
-Here's my advice: try this recipe if you want to eat the dressing, not the vegetables.`,
+Here’s my advice: try this recipe if you want to eat the dressing, not the vegetables.`,
 
   heroImage: 'images/recipes/homemade-caesar-dressing/hero.jpg',
+    heroImageAlt: 'Spoonful of creamy homemade Caesar dressing lifting from a blue scalloped bowl, with romaine leaves behind',
   recipeImage: 'images/recipes/homemade-caesar-dressing/recipe.jpg',
+    recipeImageAlt: 'Romaine salad tossed with creamy Caesar dressing and croutons in a glass bowl, with the dressing in a blue bowl beside it',
 
   usCupFractions: true,
   stepQuantityConversion: true,
@@ -4376,7 +4210,7 @@ Here's my advice: try this recipe if you want to eat the dressing, not the veget
 
   stats: {
     prep: '10 mins',
-    cook: '0 min',
+    cook: '0 mins',
     chill: '30 mins (optional)',
     total: '10 mins',
     serves: 'About 1 cup',
@@ -4390,7 +4224,7 @@ Here's my advice: try this recipe if you want to eat the dressing, not the veget
       clock: '',
       paragraphs: [
         'Finely grate {{qty:Garlic, grated}} garlic cloves.',
-        'Add {{qty:Mayonnaise}} mayonnaise, {{qty:Garlic, grated}} garlic, {{qty:Anchovy paste}} anchovy paste, {{qty:Olive oil}} olive oil, {{qty:Lemon juice}} lemon juice, {{qty:Worcestershire sauce}} Worcestershire sauce, {{qty:Dijon mustard}} Dijon mustard, {{qty:Soy sauce}} soy sauce,  and olive oil to a mixing bowl.',
+        'Add {{qty:Mayonnaise}} mayonnaise, {{qty:Garlic, grated}} garlic, {{qty:Anchovy paste}} anchovy paste, {{qty:Olive oil}} olive oil, {{qty:Lemon juice}} lemon juice, {{qty:Worcestershire sauce}} Worcestershire sauce, {{qty:Dijon mustard}} Dijon mustard, and {{qty:Soy sauce}} soy sauce to a mixing bowl.',
         'Add {{qty:Parmesan cheese, grated}} Parmesan cheese and mix everything together until smooth and well combined.',
         'Season with {{qty:Black pepper, to taste}} ground black pepper to taste.'
       ],
@@ -4472,7 +4306,9 @@ Here's my advice: try this recipe if you want to eat the dressing, not the veget
     timeStamp: '10:28 PM',
     description: 'A classic Southern American pie made with everyday kitchen staples. This simple custard-style pie is easy to adapt with ingredients you already have at home.',
     heroImage: 'images/recipes/chess-pie/hero.jpg',
+    heroImageAlt: 'Slice of chess pie with a caramelized golden top and a custard filling on a white plate, with the whole pie behind it',
     recipeImage: 'images/recipes/chess-pie/recipe.jpg',
+    recipeImageAlt: 'Whole chess pie with a slice cut out and another slice on a plate beside it, on a kitchen towel',
     usCupFractions: true,
     stepQuantityConversion: true,
     story: `Have you ever heard of a desperation pie?
@@ -4485,17 +4321,17 @@ At its simplest, Chess Pie is a baked custard pie made with everyday ingredients
 
 But where did the name Chess Pie come from?
 
-There are several theories. One of my favourites is that it came from the Southern expression "It's jes' pie!" — meaning, quite simply, "It's just pie!" Over time, the phrase supposedly evolved into "Chess Pie." Nobody knows for certain, but I like this little story.
+There are several theories. One of my favourites is that it came from the Southern expression "It’s jes' pie!" — meaning, quite simply, "It’s just pie!" Over time, the phrase supposedly evolved into "Chess Pie." Nobody knows for certain, but I like this little story.
 
 For this recipe, I wanted to make a Chess Pie using ingredients I normally keep in my kitchen.
 
-I almost always have eggs and milk, but cornmeal isn't something I regularly use. So why buy a whole bag just for one pie? If you don't have lemon on hand, a little vinegar can provide a similar touch of acidity. And if you usually reach for brown sugar rather than white sugar, you can experiment with that swap, too.
+I almost always have eggs and milk, but cornmeal isn’t something I regularly use. So why buy a whole bag just for one pie? If you don’t have lemon on hand, a little vinegar can provide a similar touch of acidity. And if you usually reach for brown sugar rather than white sugar, you can experiment with that swap, too.
 
-The idea isn't to follow a recipe so strictly that you have to make a special trip to the grocery store. It's about making something delicious with what you already know and love.
+The idea isn’t to follow a recipe so strictly that you have to make a special trip to the grocery store. It’s about making something delicious with what you already know and love.
 
 The most important ingredient is your own familiar kitchen staples.
 
-I'd love to see your version of Kitchen Staples Chess Pie. Use what you have, make it your own, and share your pie with us!
+I’d love to see your version of Kitchen Staples Chess Pie. Use what you have, make it your own, and share your pie with us!
 
 This pie is made from what you have☆彡`,
     ingredientFile: [
@@ -4510,13 +4346,13 @@ This pie is made from what you have☆彡`,
           ],
           [
             'SUBSTITUTE',
-            'Use the sweetener you already have at home and make this pie your own!\n★Brown sugar: Adds a mild molasses flavour and may create a deeper colour and slightly different texture.\n★Honey: Adds floral notes and a distinct sweetness. Since honey is liquid, it can affect the filling\'s moisture and texture.\n★Maple syrup: Adds a warm maple flavour. Like honey, it adds liquid, so the filling may need adjustments to maintain its consistency.\nGranulated sugar is the most straightforward choice for this recipe, but don\'t be afraid to experiment with your favourite sweetener. The flavour and texture may vary.'
+            'Use the sweetener you already have at home and make this pie your own!\n★Brown sugar: Adds a mild molasses flavour and may create a deeper colour and slightly different texture.\n★Honey: Adds floral notes and a distinct sweetness. Since honey is liquid, it can affect the filling’s moisture and texture.\n★Maple syrup: Adds a warm maple flavour. Like honey, it adds liquid, so the filling may need adjustments to maintain its consistency.\nGranulated sugar is the most straightforward choice for this recipe, but don’t be afraid to experiment with your favourite sweetener. The flavour and texture may vary.'
           ]
         ]
       },
       {
         name: 'UNSALTED BUTTER',
-        tag: 'THE QUEEN\'S RICHNESS',
+        tag: 'THE QUEEN’S RICHNESS',
         details: [
           [
             'FLAVOUR',
@@ -4556,7 +4392,7 @@ This pie is made from what you have☆彡`,
           ['BEST CHOICE', 'Whole milk (3.25% milk) for a creamy, balanced result.'],
           [
             'SUBSTITUTE',
-            '2% milk can be used for a slightly lighter filling (you probably won\'t notice). Unsweetened plant-based milk may work, but the flavour and texture will differ.'
+            '2% milk can be used for a slightly lighter filling (you probably won’t notice). Unsweetened plant-based milk may work, but the flavour and texture will differ.'
           ]
         ]
       },
@@ -4582,7 +4418,7 @@ This pie is made from what you have☆彡`,
           ['FLAVOUR', 'Adds a gentle acidity that balances the sweetness and richness of the filling.'],
           [
             'WHY HERE',
-            'A little acidity helps keep the buttery sweetness from tasting too heavy. It is also a practical pantry alternative when fresh lemons aren\'t available.'
+            'A little acidity helps keep the buttery sweetness from tasting too heavy. It is also a practical pantry alternative when fresh lemons aren’t available.'
           ],
           ['BEST CHOICE', 'Regular white vinegar, which has a clean, neutral acidity.'],
           [
@@ -4604,7 +4440,7 @@ This pie is made from what you have☆彡`,
       { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Vanilla extract' },
       { amount: 1.5, unit: 'g', imperialAmount: 1/4, imperialUnit: 'tsp', item: 'Salt' }
     ],
-    stats: { prep: '30 mins', cook: '40 mins', chill: '2 hrs+', total: '3 hrs 10 mins+', serves: '8-10', pan: '9 inch/23 cm pie', quiet: '⭐⭐⭐⭐☆' },
+    stats: { prep: '30 mins', cook: '40 mins', chill: '2 hrs+', total: '3 hrs 10 mins+', serves: '8-10', pan: '9 inch / 23 cm pie', quiet: '⭐⭐⭐⭐☆' },
     steps: [
       {
         number: '01',
@@ -4612,9 +4448,9 @@ This pie is made from what you have☆彡`,
         title: 'MAKE THE CRUST',
         clock: '10:28 PM',
         paragraphs: [
-          'Preheat your oven to 175°C/350°F.',
+          'Preheat your oven to 175°C / 350°F.',
           'Start with one of our usual recipes - Building Block Pie Crust (OPTION A — NO PRE-BAKING).',
-          'Roll out the dough and line a 9 inch/23 cm pie dish.',
+          'Roll out the dough and line a 9 inch / 23 cm pie dish.',
           'Trim and shape the edges as desired.',
           'Refrigerate the prepared crust.'
         ],
@@ -4623,6 +4459,7 @@ This pie is made from what you have☆彡`,
       },
       {
         number: '02',
+        stepImageAlts: ['Sugar and flour in a glass bowl before mixing', 'Three eggs cracked into a well in the sugar and flour mixture', 'Eggs whisked into the dry mixture until smooth and yellow', 'Cooled melted butter and vanilla being whisked into the egg mixture'],
         title: 'MIX THE FILLING',
         clock: '10:43 PM',
         paragraphs: [
@@ -4650,17 +4487,19 @@ This pie is made from what you have☆彡`,
       },
       {
         number: '03',
+        stepImageAlts: ['Smooth, pale yellow chess pie filling in a glass bowl', 'Chess pie filling poured into an unbaked pie crust'],
         title: 'FILL THE PIE & BAKE',
         clock: '10:56 PM',
         paragraphs: [
           'Pour the filling into the chilled, unbaked pie shell.',
-          'Bake at 175°C/350°F for 40-50 mins.',
+          'Bake at 175°C / 350°F for 40–50 mins.',
           'The edges should look set, while the centre should retain a slight wobble.'
         ],
         stepImages: ['images/recipes/chess-pie/step-03-01.jpg', 'images/recipes/chess-pie/step-03-02.jpg']
       },
       {
         number: '04',
+        stepImageAlts: ['Baked chess pie with a deep golden, slightly cracked top'],
         title: 'COOL & SET',
         clock: '11:36 PM',
         paragraphs: [
@@ -4678,15 +4517,15 @@ This pie is made from what you have☆彡`,
       ],
       [
         'A NOT-TOO-SWEET PIE',
-        'I wanted a Chess Pie that wasn\'t overwhelmingly sweet. The 135g of sugar in this test is lower than in many traditional recipes, yet I wanted to keep the characteristic brown surface with this lower-sugar version.\n\nI also wanted to keep the whole eggs at three while increasing the milk compared with my earlier experiment, hoping to make the egg flavour less prominent.'
+        'I wanted a Chess Pie that wasn’t overwhelmingly sweet. The 135g of sugar in this test is lower than in many traditional recipes, yet I wanted to keep the characteristic brown surface with this lower-sugar version.\n\nI also wanted to keep the whole eggs at three while increasing the milk compared with my earlier experiment, hoping to make the egg flavour less prominent.'
       ],
       [
         'A NOTE FROM THE TEST KITCHEN',
-        'My first test didn\'t go quite as planned.\n\nThe filling puffed up much more than expected, the surface became uneven, and some butter seemed to separate and float to the top.\n\nI had mixed the filling thoroughly, so the problem may involve more than just mixing technique. The temperature of the ingredients, the way the butter combines with the egg mixture, and the baking conditions all need further testing.\n\nFor the next attempt, I focused on gently mixing the ingredients without incorporating too much air, making sure the butter has cooled, and checking the filling as it bakes.\nSame ingredients, same amounts — simply changing the way they\'re mixed transforms the result completely!'
+        'My first test didn’t go quite as planned.\n\nThe filling puffed up much more than expected, the surface became uneven, and some butter seemed to separate and float to the top.\n\nI had mixed the filling thoroughly, so the problem may involve more than just mixing technique. The temperature of the ingredients, the way the butter combines with the egg mixture, and the baking conditions all need further testing.\n\nFor the next attempt, I focused on gently mixing the ingredients without incorporating too much air, making sure the butter has cooled, and checking the filling as it bakes.\nSame ingredients, same amounts — simply changing the way they’re mixed transforms the result completely!'
       ],
       [
         'Let the melted butter cool completely before using',
-        'I learned this the hard way during my first test. I added the melted butter while it was still hot, and it partially cooked the eggs, leaving bits of cooked egg in the filling. It was a reminder that melted butter must be cooled to room temperature before being incorporated.\n\nThis is a small but important step for a smooth, evenly mixed custard filling. Don\'t rush it!'
+        'I learned this the hard way during my first test. I added the melted butter while it was still hot, and it partially cooked the eggs, leaving bits of cooked egg in the filling. It was a reminder that melted butter must be cooled to room temperature before being incorporated.\n\nThis is a small but important step for a smooth, evenly mixed custard filling. Don’t rush it!'
       ]
     ],
     finePrint: {
@@ -4709,233 +4548,6 @@ This pie is made from what you have☆彡`,
     ],
     mainIngredients: ['eggs', 'granulated sugar', 'unsalted butter', 'milk', 'flour', 'white vinegar'],
     usualsCategory: ''
-  },
-  {
-    slug: 'strawberry-and-arugula-salad',
-    title: 'Strawberry and Arugula Salad with  Honey Ginger Dressing',
-    seoTitle: 'Strawberry Arugula Salad',
-    source: 'Family & Tradition',
-    cuisine: 'Global',
-    course: 'Salads',
-    courseDisplay: 'Salads',
-    categories: ['Salads'],
-    dateAdded: '2026-12-18',
-    timeStamp: '12:00 AM',
-    description: 'Fresh strawberries, peppery arugula, creamy feta, and crunchy pecans tossed in a homemade honey ginger dressing. A fresh and colorful Christmas salad is here!',
-    heroImage: 'images/recipes/strawberry-and-arugula-salad/hero.jpg',
-    recipeImage: 'images/recipes/strawberry-and-arugula-salad/recipe.jpg',
-    usCupFractions: true,
-    stepQuantityConversion: true,
-    story: `What is the traditional Christmas dessert in your country?
-
-I'm from Japan, and when I think of Christmas, the first thing that comes to mind is strawberry shortcake. A fluffy sponge cake, sweet white whipped cream, and fresh strawberries on top. I think almost everyone in Japan would picture this cake when talking about Christmas, even if not everyone actually eats one every year.
-
-I never really questioned why strawberry shortcake became such a big part of Christmas in Japan. It was just something we grew up with. But recently, I got curious and looked into its history.
-
-One of the companies that helped popularize it was Fujiya, a famous Japanese confectionery company known for its girl mascot, Peko-chan. Fujiya started selling Christmas cakes in 1910 and introduced its Japanese-style shortcake in 1922. Over time, the cake became a Christmas classic.
-
-There is also a cultural connection. In Japan, red and white are traditionally considered lucky colors, often used for celebrations and special occasions. The combination of bright red strawberries and white cream fits this idea perfectly.
-
-Now that Christmas is just around the corner, I keep seeing red, white, and green everywhere!
-
-I'd love to say I'm making a strawberry shortcake tonight, but instead, I'm turning those Christmas colors into something a little different: a fresh strawberry and arugula salad.
-
-Sweet strawberries (red), peppery greens (green), creamy feta (white), and crunchy pecans (oops, a little brown!), all tossed in a homemade honey ginger dressing! A little Christmas on a plate!`,
-    ingredientFile: [
-      {
-        name: 'FRESH ARUGULA',
-        tag: 'THE GRINCH\'S GREENS',
-        details: [
-          [
-            'FLAVOUR',
-            'Slightly bitter, peppery taste. It might seem like an unusual match for sweet strawberries, but that\'s exactly why it works. The sweetness of the berries balances the sharpness of the greens.'
-          ],
-          [
-            'SUBSTITUTE',
-            'Baby spinach is a great alternative if you prefer something milder. Spring mix also works, although the salad will have a milder, less peppery flavour.'
-          ]
-        ]
-      },
-      {
-        name: 'FRESH STRAWBERRIES',
-        tag: 'SANTA\'S RED BERRIES',
-        details: [
-          [
-            'FLAVOUR',
-            'Fresh strawberries bring natural sweetness and a little acidity. They balance the peppery arugula and salty feta.'
-          ],
-          [
-            'BEST CHOICE',
-            'Choose bright red strawberries with a natural shine and fresh green leaves! Look for berries that are fragrant and firm but not hard. Fully red berries are usually sweeter than berries with large white or green patches.'
-          ],
-          [
-            'STORAGE',
-            'Keep strawberries unwashed until you\'re ready to use them. Store them in the refrigerator in a container lined with paper towels, with enough space to prevent them from getting crushed. Wash and dry them just before making the salad. Excess moisture can make the berries spoil faster and water down the dressing.'
-          ]
-        ]
-      },
-      {
-        name: 'FETA CHEESE',
-        tag: 'SNOWY CHRISTMAS CRUMBLES',
-        details: [
-          [
-            'FLAVOUR',
-            'Adds a salty, tangy flavour that balances the sweetness of the strawberries. Its creamy, crumbly texture also makes every bite more interesting.'
-          ],
-          [
-            'BEST CHOICE',
-            'If you can, try feta sold in blocks and stored in brine, especially at the cheese counter. It often has a fresher, creamier texture than pre-crumbled packaged feta. Traditional Greek feta is made mainly from sheep\'s milk, sometimes with some goat\'s milk. Cow\'s milk feta-style cheese is also common in Canadian supermarkets and tends to have a milder flavour.'
-          ],
-          [
-            'SUBSTITUTE',
-            'Goat cheese is creamier and slightly tangy, with a stronger flavour. Ricotta salata is firmer, milder, and less creamy. Cottage cheese is a milder, higher-protein alternative. Drain off any excess liquid before adding it to the salad.'
-          ]
-        ]
-      },
-      {
-        name: 'PECANS',
-        tag: 'REINDEER\'S CRUNCH',
-        details: [
-          [
-            'FLAVOUR',
-            'Naturally buttery, slightly sweet flavour. Their rich nuttiness works especially well with strawberries and feta.'
-          ],
-          [
-            'BEST CHOICE',
-            'Lightly toast the pecans in a dry pan over medium-low heat for a few minutes until fragrant. Let them cool before adding them to the salad. Toasting brings out their nutty flavour and gives the salad an extra layer of texture!'
-          ],
-          [
-            'SUBSTITUTE',
-            'Walnuts and almonds are both great alternatives. Walnuts have a slightly more bitter flavour, while almonds offer a firmer crunch.'
-          ]
-        ]
-      },
-      {
-        name: 'RICE VINEGAR',
-        tag: 'CHRISTMAS BRIGHTNESS',
-        details: [
-          [
-            'FLAVOUR',
-            'Mild, clean acidity with a slightly delicate sweetness. It\'s less sharp than regular white vinegar, making it a good match for fresh strawberries.'
-          ],
-          [
-            'WHY HERE',
-            'I wanted a dressing that would brighten the salad without overpowering the natural sweetness of the strawberries. Rice vinegar gives it a gentle acidity while keeping the overall flavour light.'
-          ],
-          [
-            'BEST CHOICE',
-            'Use plain, unseasoned rice vinegar. Seasoned rice vinegar already contains sugar and salt, which can change the balance of the dressing.'
-          ],
-          [
-            'SUBSTITUTE',
-            'The same amount of lemon juice works and it gives the dressing a fresher, citrusy flavour instead of the mild fermented taste of rice vinegar. White vinegar can also be used, but it has a sharper, more acidic taste. Use 1 tbsp+1 tsp/20 ml white vinegar mixed with 2 tsp/10 ml water for a similar amount of liquid, then taste and adjust.'
-          ]
-        ]
-      },
-      {
-        name: 'HONEY',
-        tag: 'GOLDEN CHRISTMAS SWEETNESS',
-        details: [
-          ['FLAVOUR', 'Adds a gentle floral sweetness and a little body to the dressing.'],
-          [
-            'WHY HERE',
-            'It softens the acidity of the rice vinegar and balances the bitterness of the arugula without making the dressing too sweet.'
-          ],
-          [
-            'BEST CHOICE',
-            'A mild, light-coloured honey works best so it doesn\'t overpower the strawberries.'
-          ],
-          [
-            'SUBSTITUTE',
-            'The same amount of maple syrup gives the dressing a warmer, slightly woody sweetness. If using granulated sugar, use approximately 2 tsp/8 g sugar dissolved in 1 tsp/5 ml warm water. The dressing will have a cleaner sweetness and less body than when made with honey.'
-          ]
-        ]
-      },
-      {
-        name: 'FRESH GINGER',
-        tag: 'A LITTLE HOLIDAY SPARK',
-        details: [
-          ['FLAVOUR', 'Adds a clean, slightly spicy aroma with a refreshing finish.'],
-          [
-            'WHY HERE',
-            'It gives the dressing a little extra character without making it heavy. The gentle warmth of ginger pairs surprisingly well with sweet strawberries and peppery arugula.'
-          ],
-          [
-            'BEST CHOICE',
-            'Fresh ginger is my first choice. Peel and finely grate it so it blends easily into the dressing.'
-          ],
-          [
-            'SUBSTITUTE',
-            'Ground ginger powder works too Ground ginger works too if you don\'t want to buy fresh ginger just for this salad. Start with ⅛ tsp/about 0.3 g in place of 1 tsp/3 g fresh ginger.'
-          ],
-          ['STORAGE', 'You can keep fresh ginger in a jar of water in the refrigerator, changing the water regularly. For longer storage, peel and chop or grate the ginger, then freeze it in small portions. You can use it straight from the freezer whenever you need it.']
-        ]
-      }
-    ],
-    ingredients: [
-      { group: 'Honey Ginger Dressing' },
-      { amount: 89, unit: 'ml', imperialAmount: 6, imperialUnit: 'tbsp', item: 'Extra virgin olive oil' },
-      { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Rice vinegar' },
-      { amount: 5.18, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Dijon mustard' },
-      { amount: 12, unit: 'g', imperialAmount: 2, imperialUnit: 'tsp', item: 'Honey' },
-      { amount: 3, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Fresh ginger, grated' },
-      { amount: 1.5, unit: 'g', imperialAmount: 0.25, imperialUnit: 'tsp', item: 'Salt' },
-      { group: 'Strawberry & Arugula Salad' },
-      { amount: 340, unit: 'g', imperialAmount: 2.5, imperialUnit: 'cup', item: 'Fresh strawberries, sliced' },
-      { amount: 142, unit: 'g', imperialAmount: 5, imperialUnit: 'cup', item: 'Fresh arugula' },
-      { amount: 60, unit: 'g', imperialAmount: 0.333, imperialUnit: 'cup', item: 'Feta cheese, crumbled' },
-      { amount: 50, unit: 'g', imperialAmount: 1/2, imperialUnit: 'cup', item: 'Pecans, roasted, chopped' }
-    ],
-    stats: { prep: '10 mins', cook: '0 min', total: '10 mins', serves: '4', quiet: '⭐⭐⭐⭐⭐' },
-    steps: [
-      {
-        number: '01',
-        title: 'WHISK UP SOME CHRISTMAS MAGIC',
-        clock: '12:00 AM',
-        paragraphs: [
-          'In a small bowl, combine {{qty:Honey Ginger Dressing::Extra virgin olive oil}} olive oil, {{qty:Honey Ginger Dressing::Rice vinegar}} rice vinegar, {{qty:Honey Ginger Dressing::Dijon mustard}} Dijon mustard, {{qty:Honey Ginger Dressing::Honey}} honey, {{qty:Honey Ginger Dressing::Fresh ginger, grated}} freshly grated ginger, and {{qty:Honey Ginger Dressing::Salt}} salt.',
-          'Whisk until the dressing is lightly emulsified. Give it a taste and adjust the seasoning if needed.'
-        ],
-        stepImages: [
-          'images/recipes/strawberry-and-arugula-salad/step-01-01.jpg',
-          'images/recipes/strawberry-and-arugula-salad/step-01-02.jpg'
-        ]
-      },
-      {
-        number: '02',
-        title: 'DECK THE GREENS!',
-        clock: '12:05 AM',
-        paragraphs: [
-          'Arrange {{qty:Strawberry & Arugula Salad::Fresh arugula}} arugula and {{qty:Strawberry & Arugula Salad::Fresh strawberries, sliced}} sliced strawberries on a large serving plate or in a salad bowl.',
-          'Scatter {{qty:Strawberry & Arugula Salad::Feta cheese, crumbled}} crumbled feta over the top. Drizzle with the honey ginger dressing, starting with about 3–4 tablespoons and adding more to taste.',
-          'Finish with {{qty:Strawberry & Arugula Salad::Pecans, roasted, chopped}} chopped pecans and serve immediately.'
-        ],
-        stepImages: ['images/recipes/strawberry-and-arugula-salad/step-02-01.jpg']
-      }
-    ],
-    notes: [],
-    finePrint: {
-      'BEST EATEN': 'Tonight while the arugula stays fresh and crisp, and the strawberries keep their shape and texture!',
-      'MAKE AHEAD': 'You can prepare the dressing ahead of time. Keep the washed and thoroughly dried ingredients separate until you\'re ready to serve.',
-      STORAGE: 'Store leftover salad dressing in an airtight container in the refrigerator for up to 5 days. Olive oil may become cloudy or solidify when chilled, but don\'t worry ! Let it sit at room temperature for a little while and shake well before using.',
-      FREEZER: 'Not suitable.',
-      REHEAT: 'No reheating needed! Simply assemble and serve.'
-    },
-    tags: [
-      'Strawberry Salad',
-      'Arugula Salad',
-      'Christmas Salad',
-      'Holiday Salad',
-      'Honey Ginger Dressing',
-      'Feta Salad',
-      'Fresh Strawberry Recipes',
-      'Vegetarian Salad',
-      'No Cook Recipes',
-      'Christmas Recipes',
-      'Holiday Staples'
-    ],
-    mainIngredients: ['Strawberries', 'Arugula', 'Feta Cheese', 'Pecans', 'Olive Oil', 'Rice Vinegar', 'Dijon Mustard', 'Honey', 'Fresh Ginger'],
-    usualsCategory: ''
   }
 ];
 
@@ -4951,8 +4563,6 @@ window.MIDNIGHT_CUISINES = {
   'Africa':['South African','Moroccan','Ethiopian'],
   'North America':['Canadian','American','Hawaiian','Mexican','Puerto Rico'],
   'Central & South America':['Brazilian','Peruvian','Colombian','Argentinian'],
-  'Oceania':['Australian','New Zealand'],
-  'Global & Beyond': ['Global']
 };
 
 window.MIDNIGHT_USUALS_CATEGORIES = ['SAUCES & DRESSINGS','BASES & CRUSTS','SWEET STAPLES','MAYBE MORE…'];
