@@ -1879,3 +1879,7 @@ body[data-page="usuals"] .usuals-category:hover {
   object-fit: cover;
   object-position: center;
 }
+
+/* --- The Usuals page photo --- */
+.usuals-photo{margin:26px 0 34px}
+.usuals-photo img{display:block;width:100%;height:auto;max-height:560px;object-fit:cover;background:rgba(21,27,31,.18)}

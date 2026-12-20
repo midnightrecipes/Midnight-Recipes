@@ -109,8 +109,8 @@ function editMerge(S,r){const o=S._o,b=Object.assign({},r);
  return mergeKeep(o,b,MANAGED)}
 function build(S){const r=buildNew(S);return S.edit&&S._o?editMerge(S,r):r}
 const _ev=v=>{try{return typeof v==='number'?v:(v&&v.raw!==undefined?Function('return '+v.raw)():Number(v))}catch(e){return NaN}};
-const CUPML={cup:240,tbsp:15,tsp:5},CUPFRAC={cup:1,tbsp:1/16,tsp:1/48},DENS={flour:120,'granulated sugar':200,sugar:200,'brown sugar':220,'unsalted butter':227,butter:227,cornstarch:128,cocoa:86,salt:288},
- LIQ=/\b(milk|cream|water|juice|oil|vinegar|sauce|wine|sake|mirin|stock|broth|extract|syrup)\b/i,NOTLIQ=/(sour cream|cream cheese|cream of tartar|peanut butter|powder|sugar)/i,SOLID=/\b(flour|sugar|butter|cocoa|cornstarch|salt|pepper|nutmeg|cinnamon|cloves|ginger|oats|breadcrumbs|chocolate|zest|tartar|yeast)\b/i;
+const CUPML={cup:240,tbsp:15,tsp:5},CUPFRAC={cup:1,tbsp:1/16,tsp:1/48},DENS={'icing sugar':120,'powdered sugar':120,flour:120,'granulated sugar':200,sugar:200,'brown sugar':220,'unsalted butter':227,butter:227,cornstarch:128,cocoa:86,salt:288},
+ LIQ=/\b(milk|cream|water|juice|oil|vinegar|sauce|wine|sake|mirin|stock|broth|extract|syrup)\b/i,NOTLIQ=/(sour cream|cream cheese|cream of tartar|peanut butter|powder|sugar|water chestnut)/i,SOLID=/\b(flour|sugar|butter|cocoa|cornstarch|salt|pepper|nutmeg|cinnamon|cloves|ginger|oats|breadcrumbs|chocolate|zest|tartar|yeast)\b/i;
 function unitCheck(items){const out=[];items.forEach(i=>{const nm=i.item;if(i.unit==='g'&&LIQ.test(nm)&&!NOTLIQ.test(nm))out.push('「'+nm+'」は液体に見えますが単位が g です');if(i.unit==='ml'&&SOLID.test(nm)&&!LIQ.test(nm))out.push('「'+nm+'」は固体に見えますが単位が ml です');
   const am=_ev(i.amount),ia=_ev(i.imperialAmount);if(i.imperialUnit&&CUPML[i.imperialUnit]&&am>0&&ia>0){const lc=nm.toLowerCase(),per=Object.keys(DENS).filter(k=>lc.includes(k)).sort((a,b)=>b.length-a.length)[0];
    if(i.unit==='ml'){const d=(ia*CUPML[i.imperialUnit]-am)/am;if(Math.abs(d)>.1)out.push('「'+nm+'」: '+am+' ml と '+numStr(ia)+' '+i.imperialUnit+' が '+Math.round(d*100)+'% ずれています')}

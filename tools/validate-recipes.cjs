@@ -18,9 +18,9 @@ const findings=[];const add=(sev,slug,msg)=>findings.push({sev,slug,msg});
 const slugs=new Set(R.map(r=>r.slug));
 const mins=t=>{const m=String(t||'').match(/^(\d+):(\d+)\s*(AM|PM)$/i);if(!m)return null;let h=Number(m[1])%12;if(/PM/i.test(m[3]))h+=12;return h*60+Number(m[2])};
 const dur=s=>{s=String(s||'').toLowerCase().replace(/(\d+)\s*(?:–|—|-|to)\s*\d+/g,'$1').replace(/\+/g,'');const h=s.match(/(\d+)\s*(?:hrs?|hours?)/),m=s.match(/(\d+)\s*(?:mins?|minutes?)/);return (h?60*h[1]:0)+(m?+m[1]:0)};
-const LIQ=/\b(milk|cream|water|juice|oil|vinegar|sauce|wine|sake|mirin|stock|broth|extract|syrup)\b/i,NOTLIQ=/(sour cream|cream cheese|cream of tartar|peanut butter|powder|sugar)/i;
+const LIQ=/\b(milk|cream|water|juice|oil|vinegar|sauce|wine|sake|mirin|stock|broth|extract|syrup)\b/i,NOTLIQ=/(sour cream|cream cheese|cream of tartar|peanut butter|powder|sugar|water chestnut)/i;
 const SOLID=/\b(flour|sugar|butter|cocoa|cornstarch|salt|pepper|nutmeg|cinnamon|cloves|ginger|oats|breadcrumbs|chocolate|zest|tartar|yeast)\b/i;
-const DENS={'flour':120,'granulated sugar':200,'sugar':200,'brown sugar':220,'unsalted butter':227,'butter':227,'cornstarch':128,'cocoa':86,'salt':288};
+const DENS={'icing sugar':120,'powdered sugar':120,'flour':120,'granulated sugar':200,'sugar':200,'brown sugar':220,'unsalted butter':227,'butter':227,'cornstarch':128,'cocoa':86,'salt':288};
 const CUPML={cup:240,tbsp:15,tsp:5},CUPFRAC={cup:1,tbsp:1/16,tsp:1/48};
 const imgOk=/^(hero(-list)?|recipe|step-(\d\d)-(\d\d))\.(jpe?g|webp)$/i;
 
