@@ -4691,7 +4691,6 @@ This pie is made from what you have☆彡`,
     mainIngredients: ['eggs', 'granulated sugar', 'unsalted butter', 'milk', 'flour', 'white vinegar'],
     usualsCategory: ''
   },
-  },
   {
     slug: 'strawberry-and-arugula-salad',
     title: 'Strawberry and Arugula Salad with  Honey Ginger Dressing',
