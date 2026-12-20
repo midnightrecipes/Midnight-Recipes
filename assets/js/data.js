@@ -4705,6 +4705,7 @@ window.MIDNIGHT_CUISINES = {
   'Africa':['South African','Moroccan','Ethiopian'],
   'North America':['Canadian','American','Hawaiian','Mexican','Puerto Rico'],
   'Central & South America':['Brazilian','Peruvian','Colombian','Argentinian'],
+  'Oceania': ['Australian', 'New Zealand']
 };
 
 window.MIDNIGHT_USUALS_CATEGORIES = ['SAUCES & DRESSINGS','BASES & CRUSTS','SWEET STAPLES','MAYBE MORE…'];
