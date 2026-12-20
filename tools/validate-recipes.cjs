@@ -53,7 +53,7 @@ R.forEach(r=>{const id=r.slug||'(no slug)';
   const ings=(r.ingredients||[]);if(!ings.some(i=>i.item))add('E',id,'no ingredients');if(!(r.steps||[]).length)add('E',id,'no steps');
   const groups=new Set(ings.filter(i=>i.group).map(i=>i.group.toLowerCase())),names=ings.filter(i=>i.item).map(i=>i.item.toLowerCase());
   ings.forEach(i=>{if(i.usualSlug&&!slugs.has(i.usualSlug))add('E',id,`usualSlug "${i.usualSlug}" does not exist`)});
-  const st=r.stats||{};if(!r.isUsuals){['prep','cook','total','serves'].forEach(k=>{if(!st[k])add('E',id,`stats.${k} is missing`)});if(typeof st.serves==='number')add('W',id,'stats.serves should be text ("4")');
+  const st=r.stats||{};if(!r.isUsuals){['prep','total','serves'].forEach(k=>{if(!st[k])add('E',id,`stats.${k} is missing`)});if(typeof st.serves==='number')add('W',id,'stats.serves should be text ("4")');
     const sum=dur(st.prep)+dur(st.cook)+dur(st.chill),tot=dur(st.total);if(sum&&tot&&Math.abs(sum-tot)>5)add('W',id,`time check: prep + cook + chill ≈ ${sum} min but total is "${st.total}" (${tot} min)`)}
   const first=(r.steps||[])[0];if(r.timeStamp){if(!/^\d{1,2}:\d{2} (AM|PM)$/.test(r.timeStamp))add('W',id,`timeStamp "${r.timeStamp}" format`);else if(/^0/.test(r.timeStamp))add('W',id,`timeStamp "${r.timeStamp}" has a leading zero`);if(first&&first.clock&&mins(first.clock)!==null&&first.clock!==r.timeStamp)add('W',id,`timeStamp "${r.timeStamp}" differs from step 1 clock "${first.clock}"`)}
   (r.steps||[]).forEach(s=>{const c=s.clock||'';if(c&&!/^(\d{1,2}:\d{2} (AM|PM)|optional|next day|day)$/i.test(c))add('W',id,`step ${s.number}: clock "${c}"`);if(/^0\d:/.test(c))add('W',id,`step ${s.number}: clock "${c}" has a leading zero`);

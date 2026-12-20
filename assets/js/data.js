@@ -84,7 +84,7 @@ The real secret here... Just use a dark chocolate that you’d happily eat strai
       {amount:1,unit:'pinch',imperialAmount:1,imperialUnit:'pinch',item:'Salt'},
       {amount:500,unit:'ml',imperialAmount:2,imperialUnit:'cup',item:'Whole milk'},
       {amount:21,unit:'g',imperialAmount:1.5,imperialUnit:'tbsp',item:'Unsalted butter'},
-      {group:'TOPPING (optional)'},
+      {group:'TOPPING (OPTIONAL)'},
       {amount:250,unit:'ml',imperialAmount:1,imperialUnit:'cup',item:'35% whipping cream'},
       {amount:38,unit:'g',imperialAmount:3,imperialUnit:'tbsp',item:'Granulated sugar'},
       {unit:'',item:'Cocoa powder, cacao nibs, or flaky sea salt, for finishing'}
@@ -249,7 +249,7 @@ ingredients:[
         'Add {{qty:sesame oil}} sesame oil, minced {{qty:garlic}}, and {{qty:fresh red chilies}} finely minced fresh red chilies to a cold frying pan.',
         'Turn the heat to low and gently cook for 1–2 mins.',
         'Keep the garlic pale. You want the oil infused with garlic and chili, not burnt garlic.'
-      ],stepImages:['images/recipes/addictive-spicy-taiwan-ground-pork/step-01-01.JPG','images/recipes/addictive-spicy-taiwan-ground-pork/step-01-02.JPG','images/recipes/addictive-spicy-taiwan-ground-pork/step-01-03.JPG']},
+      ],stepImages:['images/recipes/addictive-spicy-taiwan-ground-pork/step-01-01.jpg','images/recipes/addictive-spicy-taiwan-ground-pork/step-01-02.jpg','images/recipes/addictive-spicy-taiwan-ground-pork/step-01-03.jpg']},
       {number:'02',
         stepImageAlts: ['Ground pork breaking apart and browning in the pan', 'Chili bean paste added to the browned ground pork'],title:'COOK THE PORK',clock:'11:17 PM',paragraphs:[
         'Increase the heat to medium-high and add {{qty:ground pork (regular)}} ground pork.',
@@ -257,7 +257,7 @@ ingredients:[
         'Break it apart and continue cooking until deeply browned and the pork fat has rendered.',
         'Push the pork toward one side of the pan. Add {{qty:doubanjiang}} doubanjiang to the exposed oil.',
         'Fry the doubanjiang for 30–45 seconds, then mix it thoroughly into the pork.',
-      ],stepImages:['images/recipes/addictive-spicy-taiwan-ground-pork/step-02-01.JPG','images/recipes/addictive-spicy-taiwan-ground-pork/step-02-02.JPG']},
+      ],stepImages:['images/recipes/addictive-spicy-taiwan-ground-pork/step-02-01.jpg','images/recipes/addictive-spicy-taiwan-ground-pork/step-02-02.jpg']},
       {number:'03',
         stepImageAlts: ['Ground pork simmering in a bubbling, reddish sauce', 'Braised ground pork with the sauce reduced to a thick, sticky glaze'],title:'BRAISE & REDUCE',clock:'11:22 PM',paragraphs:[
         'Add {{qty:Shaoxing wine}} Shaoxing wine and let it bubble for about 30 seconds.',
@@ -265,13 +265,13 @@ ingredients:[
         'Stir everything together and bring to a simmer. Reduce the heat to low and simmer uncovered for 10–15 mins.',
         'Do not completely dry out the mince.',
         'The finished meat should be deeply coloured, glossy and intensely savoury, with a small amount of concentrated sauce and pork fat still coating the pan.'
-      ],stepImages:['images/recipes/addictive-spicy-taiwan-ground-pork/step-03-01.JPG','images/recipes/addictive-spicy-taiwan-ground-pork/step-03-02.JPG']},
+      ],stepImages:['images/recipes/addictive-spicy-taiwan-ground-pork/step-03-01.jpg','images/recipes/addictive-spicy-taiwan-ground-pork/step-03-02.jpg']},
       {number:'04',
         stepImageAlts: ['Garlic chives scattered over the cooked ground pork', 'Garlic chives tossed through the pork until just wilted'],title:'FINISH WITH GARLIC CHIVES',clock:'11:34 PM',paragraphs:[
         'Add {{qty:garlic chives or green onion}} garlic chives.',
         'Toss over medium heat for 30–45 seconds.',
         'Turn off the heat. Add {{qty:sesame oil, for finishing}} sesame oil.',
-      ],stepImages:['images/recipes/addictive-spicy-taiwan-ground-pork/step-04-01.JPG','images/recipes/addictive-spicy-taiwan-ground-pork/step-04-02.JPG']},
+      ],stepImages:['images/recipes/addictive-spicy-taiwan-ground-pork/step-04-01.jpg','images/recipes/addictive-spicy-taiwan-ground-pork/step-04-02.jpg']},
       {number:'05',
         stepImageAlts: ['Taiwan-style ground pork over white rice with a soft-boiled egg, served in a gold-rimmed bowl'],title:'BRING IT HOME',clock:'11:37 PM',paragraphs:[
         'Spoon hot steamed white rice into a shallow bowl.',
@@ -412,17 +412,17 @@ So, get comfortable, stretch out on the sofa, put on your favourite film, and ma
       {number:'02',
         stepImageAlts: ['Egg yolks and sugar in a glass bowl', 'Milk and cream heating in a saucepan', 'Smooth pale custard mixture in a glass bowl', 'Custard being strained through a fine-mesh sieve into a bowl'],title:'MAKE THE CUSTARD',clock:'11:32 PM',paragraphs:[
         'Heat {{qty:whole milk}} whole milk and {{qty:35% whipping cream}} 35% whipping cream over medium-low heat until hot and steaming, but do not boil.',
-        'Whisk {{qty:Egg yolks}} egg yolks, {{qty:APPLE MIXTURE::Granulated sugar}} sugar, and a pinch of salt gently. Avoid creating too much foam.',
+        'Whisk {{qty:Egg yolks}} egg yolks, {{qty:CUSTARD::Granulated sugar}} sugar, and a pinch of salt gently. Avoid creating too much foam.',
         'Slowly add the hot dairy while whisking.',
         'Stir in {{qty:vanilla extract}} vanilla extract.',
         'Strain through a fine-mesh sieve.',
         'Let the custard rest for 5–10 mins, then skim off any foam.'
-      ],stepImages:['images/recipes/apple-creme-brulee/step-02-01.jpg','images/recipes/apple-creme-brulee/step-02-02.JPG','images/recipes/apple-creme-brulee/step-02-03.jpg','images/recipes/apple-creme-brulee/step-02-04.jpg']},
+      ],stepImages:['images/recipes/apple-creme-brulee/step-02-01.jpg','images/recipes/apple-creme-brulee/step-02-02.jpg','images/recipes/apple-creme-brulee/step-02-03.jpg','images/recipes/apple-creme-brulee/step-02-04.jpg']},
       {number:'03',
         stepImageAlts: ['Six small white cocottes filled with cooked diced apples'],title:'FILL',clock:'11:42 PM',paragraphs:[
         'Divide the apples among mini cocottes.',
         'Pour the custard over the apples, almost to the top.'
-      ],stepImages:['images/recipes/apple-creme-brulee/step-03-01.JPG']},
+      ],stepImages:['images/recipes/apple-creme-brulee/step-03-01.jpg']},
       {number:'04',
         stepImageAlts: ['Custard poured over the apples in six cocottes, set in a baking pan for a water bath'],title:'WATER BATH & BAKE',clock:'11:45 PM',paragraphs:[
         'Place the cocottes in a deep baking dish.',
@@ -514,17 +514,17 @@ Tonight, I wanted to create something a little different from a standard pumpkin
     steps:[
       {number:'01',
       stepImageAlts: ['Unbaked pie crust pricked with a fork in a glass pie dish', 'Partially blind-baked pie crust, pale golden and set'],
-      title:'MAKE THE CRUST',clock:'11:48 PM',paragraphs:['Preheat your oven to 175°C / 350°F.','Start with one of our usual recipes - Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).', 'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 350°F/175°C for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, prick the base with a fork and bake for 15 minutes without weights.)','Let cool slightly before adding the filling.'],stepNote:'**Midnight Shortcut:** Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.',
+      title:'MAKE THE CRUST',clock:'11:48 PM',paragraphs:['Preheat your oven to 175°C / 350°F.','Start with one of our usual recipes — Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).', 'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 175°C / 350°F for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, prick the base with a fork and bake for 15 minutes without weights.)','Let cool slightly before adding the filling.'],stepNote:'**Midnight Shortcut:** Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.',
       stepImages:['images/recipes/building-block-pie-crust/step-04-01.jpg','images/recipes/building-block-pie-crust/step-04-02.jpg']
       },
       {number:'02',
-        stepImageAlts: ['Orange peel strip, star anise, cloves and a cinnamon stick laid out on a white surface', 'Cream with cloves, cinnamon stick and orange peel in a saucepan', 'Warm spiced cream infusion in a saucepan, ready to strain'],title:'INFUSE THE SPICES',clock:'12:05 AM',paragraphs:['Squeeze the orange juice and keep the orange peel strip aside for the spice infusion and syrup.','Pour {{qty:CALABAZA FILLING::10% Cream (Half & Half)}} 10% cream into a small saucepan.','Add {{qty:SPICE INFUSION::Cinnamon Stick}} cinnamon stick, {{qty:SPICE INFUSION::Whole Cloves}} whole cloves, {{qty:SPICE INFUSION::Star Anise}} star anise, and {{qty:SPICE INFUSION::Orange peel, 1 inch / 2–3 cm long}} of orange peel.','Warm gently over low heat for 10 mins. Do not let the 10% cream boil.','Turn off the heat and let the spices steep for another 10 mins.','Remove the cinnamon stick, cloves, star anise, and orange peel. Prolonged steeping can make the peel bitter.','While the infused 10% cream is still warm, whisk in {{qty:CALABAZA FILLING::Dark Brown Sugar}} dark brown sugar and {{qty:CALABAZA FILLING::Molasses}} molasses until completely dissolved.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-01.jpg','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-02.JPG','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-03.jpg']},
+        stepImageAlts: ['Orange peel strip, star anise, cloves and a cinnamon stick laid out on a white surface', 'Cream with cloves, cinnamon stick and orange peel in a saucepan', 'Warm spiced cream infusion in a saucepan, ready to strain'],title:'INFUSE THE SPICES',clock:'12:05 AM',paragraphs:['Squeeze the orange juice and keep the orange peel strip aside for the spice infusion and syrup.','Pour {{qty:CALABAZA FILLING::10% Cream (Half & Half)}} 10% cream into a small saucepan.','Add {{qty:SPICE INFUSION::Cinnamon Stick}} cinnamon stick, {{qty:SPICE INFUSION::Whole Cloves}} whole cloves, {{qty:SPICE INFUSION::Star Anise}} star anise, and {{qty:SPICE INFUSION::Orange peel, 1 inch / 2–3 cm long}} of orange peel.','Warm gently over low heat for 10 mins. Do not let the 10% cream boil.','Turn off the heat and let the spices steep for another 10 mins.','Remove the cinnamon stick, cloves, star anise, and orange peel. Prolonged steeping can make the peel bitter.','While the infused 10% cream is still warm, whisk in {{qty:CALABAZA FILLING::Dark Brown Sugar}} dark brown sugar and {{qty:CALABAZA FILLING::Molasses}} molasses until completely dissolved.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-01.jpg','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-02.jpg','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-03.jpg']},
       {number:'03',
-        stepImageAlts: ['Pumpkin purée and two egg yolks in a glass bowl before whisking', 'Pumpkin filling whisked smooth in a glass bowl'],title:'MAKE THE FILLING',clock:'12:18 AM',paragraphs:['In a large bowl, whisk together {{qty:CALABAZA FILLING::Pumpkin purée}} pumpkin purée, {{qty:CALABAZA FILLING::Eggs}} eggs, {{qty:CALABAZA FILLING::Orange Juice}} orange juice, and {{qty:CALABAZA FILLING::Salt}} salt.','Slowly pour in the warm spiced 10% cream mixture.','Whisk gently until everything is smooth and evenly combined.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-03-01.JPG','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-03-02.JPG']},
+        stepImageAlts: ['Pumpkin purée and two egg yolks in a glass bowl before whisking', 'Pumpkin filling whisked smooth in a glass bowl'],title:'MAKE THE FILLING',clock:'12:18 AM',paragraphs:['In a large bowl, whisk together {{qty:CALABAZA FILLING::Pumpkin purée}} pumpkin purée, {{qty:CALABAZA FILLING::Eggs}} eggs, {{qty:CALABAZA FILLING::Orange Juice}} orange juice, and {{qty:CALABAZA FILLING::Salt}} salt.','Slowly pour in the warm spiced 10% cream mixture.','Whisk gently until everything is smooth and evenly combined.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-03-01.jpg','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-03-02.jpg']},
       {number:'04',
-        stepImageAlts: ['Pumpkin filling poured into an unbaked pie crust'],title:'BAKE',clock:'12:22 AM',paragraphs:['Pour the pumpkin filling into the crust.','Bake for 40–50 mins.','The edges should be set while the centre still has a slight wobble when the pie is gently shaken.','Remove from the oven.','Let the pie cool slightly until it is no longer hot, then refrigerate.','Don’t worry if the centre looks slightly soft when it first comes out. The custard will continue to set as it cools.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-04-01.JPG']},
+        stepImageAlts: ['Pumpkin filling poured into an unbaked pie crust'],title:'BAKE',clock:'12:22 AM',paragraphs:['Pour the pumpkin filling into the crust.','Bake for 40–50 mins.','The edges should be set while the centre still has a slight wobble when the pie is gently shaken.','Remove from the oven.','Let the pie cool slightly until it is no longer hot, then refrigerate.','Don’t worry if the centre looks slightly soft when it first comes out. The custard will continue to set as it cools.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-04-01.jpg']},
       {number:'05',
-        stepImageAlts: ['Piloncillo-style syrup of dark sugar, molasses and orange peel in a saucepan'],title:'FAKE THE PILONCILLO SYRUP',clock:'12:45 AM',paragraphs:['Add {{qty:THE PILONCILLO SYRUP::Dark Brown Sugar}} dark brown sugar, {{qty:THE PILONCILLO SYRUP::Molasses}} molasses, {{qty:THE PILONCILLO SYRUP::Orange Juice}} orange juice, {{qty:THE PILONCILLO SYRUP::Water}} water, {{qty:THE PILONCILLO SYRUP::Orange peel, 1 inch / 2–3 cm long}} of orange peel, and {{qty:THE PILONCILLO SYRUP::Salt}} salt to a small saucepan.','Bring to a gentle simmer over medium-low heat.','Cook for 3–5 mins, stirring occasionally, until the sugar has dissolved and the syrup has thickened slightly.','Remove the orange peel. Let the syrup cool slightly.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-05-01.JPG']},
+        stepImageAlts: ['Piloncillo-style syrup of dark sugar, molasses and orange peel in a saucepan'],title:'FAKE THE PILONCILLO SYRUP',clock:'12:45 AM',paragraphs:['Add {{qty:THE PILONCILLO SYRUP::Dark Brown Sugar}} dark brown sugar, {{qty:THE PILONCILLO SYRUP::Molasses}} molasses, {{qty:THE PILONCILLO SYRUP::Orange Juice}} orange juice, {{qty:THE PILONCILLO SYRUP::Water}} water, {{qty:THE PILONCILLO SYRUP::Orange peel, 1 inch / 2–3 cm long}} of orange peel, and {{qty:THE PILONCILLO SYRUP::Salt}} salt to a small saucepan.','Bring to a gentle simmer over medium-low heat.','Cook for 3–5 mins, stirring occasionally, until the sugar has dissolved and the syrup has thickened slightly.','Remove the orange peel. Let the syrup cool slightly.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-05-01.jpg']},
       {number:'06',
         stepImageAlts: ['Baked and chilled pumpkin pie glazed with a thin layer of dark syrup', 'Finished pie decorated with five pumpkin seeds around the edge'],title:'FINISH',clock:'NEXT DAY',paragraphs:['Once the pie is no longer hot, refrigerate for at least 4 hours, preferably overnight.','Before serving, spoon a thin layer of the piloncillo syrup over the surface. For the glossiest finish, warm the syrup slightly and drizzle it over the pie just before serving.'],stepImages:['images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-06-01.jpg','images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-06-02.jpg']}
     ],
@@ -616,7 +616,7 @@ ingredientFile:[
       { amount: 32, unit: 'g', imperialAmount: 4, imperialUnit: 'tbsp', item: 'Cornstarch' },
       { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Vanilla extract' },
       { amount: 1, unit: 'pinch', imperialAmount: 1, imperialUnit: 'pinch', item: 'Salt' },
-      { group: 'TOPPING (Optional)' },
+      { group: 'TOPPING (OPTIONAL)' },
       { amount: 180, unit: 'ml', imperialAmount: 0.75, imperialUnit: 'cup', item: '35% whipping cream' },
       { amount: 38, unit: 'g', imperialAmount: 3, imperialUnit: 'tbsp', item: 'Granulated sugar' },
       { unit: '', item: 'Cinnamon, for finishing', hideIngredientInfo: true },
@@ -633,7 +633,7 @@ ingredientFile:[
         title: 'TURN IT UP & MAKE IT JAMMY',
         clock: '2:55 AM',
         paragraphs: [
-          'Preheat your oven to 175°C/350°F.',
+          'Preheat your oven to 175°C / 350°F.',
           'Cook {{qty:VERY ripe bananas, mashed}} very ripe mashed bananas in a nonstick skillet over medium-low heat for 8–12 mins, stirring often.',
           'Keep cooking until the moisture cooks off and the banana turns thick, glossy, and jammy.',
           'No sugar. No butter. Just banana. Set aside.'
@@ -654,8 +654,8 @@ ingredientFile:[
           '**Food Processor (Fastest):** Pulse for about 30 seconds.',
           '**Quiet Mode:** Seal in a zip-top bag and roll with a rolling pin—perfect for late-night baking.',
           'Mix with {{qty:Ground cinnamon}} cinnamon, {{qty:Ground ginger}} ginger, {{qty:Ground nutmeg}} nutmeg, {{qty:Salt}} salt, and {{qty:Unsalted butter, melted}} melted butter.',
-          'Press firmly into a 9 inch/23 cm pie dish.',
-          'Bake for 8-10 mins , then let cool.'
+          'Press firmly into a 9 inch / 23 cm pie dish.',
+          'Bake for 8-10 mins, then let cool.'
         ],
         stepNote: '**Midnight Shortcut:** Skip the oven entirely! Just press the crust into the dish and freeze it while making the filling. It won\'t be quite as toasted, but it sets super fast.',
         stepImages: []
@@ -672,7 +672,7 @@ ingredientFile:[
           'Peel {{qty:firm ripe bananas, cut in half lengthwise}} firm-ripe bananas and cut each one in half lengthwise.',
           'Arrange the banana halves along the outer edge of the cooled crust, flat-side down.'
         ],
-        stepImages: ['images\recipes\banana-banana-cream-pie\step-03-01.jpg', 'images\recipes\banana-banana-cream-pie\step-03-02.jpg', 'images\recipes\banana-banana-cream-pie\step-03-03.jpg']
+        stepImages: ['images/recipes/banana-banana-cream-pie/step-03-01.jpg', 'images/recipes/banana-banana-cream-pie/step-03-02.jpg']
       },
       {
         number: '04',
@@ -684,7 +684,7 @@ ingredientFile:[
           'Add {{qty:FILLING::Egg yolks}} egg yolks and whisk until smooth and completely lump-free.',
           'Meanwhile, heat {{qty:FILLING::Whole milk}} milk in a saucepan over medium heat until steaming, with small bubbles forming around the edges. Do not boil.'
         ],
-        stepImages: ['images\recipes\banana-banana-cream-pie\step-04-01.jpg', 'images\recipes\banana-banana-cream-pie\step-04-02.jpg', 'images\recipes\banana-banana-cream-pie\step-04-03.jpg', 'images\recipes\banana-banana-cream-pie\step-04-04.jpg']
+        stepImages: ['images/recipes/banana-banana-cream-pie/step-04-01.jpg', 'images/recipes/banana-banana-cream-pie/step-04-02.jpg', 'images/recipes/banana-banana-cream-pie/step-04-03.jpg', 'images/recipes/banana-banana-cream-pie/step-04-04.jpg']
       },
       {
         number: '05',
@@ -701,7 +701,7 @@ ingredientFile:[
           'Once the custard thickens and large bubbles appear, continue cooking for another minute while whisking.',
           'Remove from the heat.'
         ],
-        stepImages: ['images\recipes\banana-banana-cream-pie\step-05-01.jpg', 'images\recipes\banana-banana-cream-pie\step-05-02.jpg', 'images\recipes\banana-banana-cream-pie\step-05-03.jpg']
+        stepImages: ['images/recipes/banana-banana-cream-pie/step-05-01.jpg', 'images/recipes/banana-banana-cream-pie/step-05-02.jpg', 'images/recipes/banana-banana-cream-pie/step-05-03.jpg']
       },
       {
         number: '06',
@@ -713,12 +713,12 @@ ingredientFile:[
         title: 'BLEND THE BANANA IN',
         clock: '3:30 AM',
         paragraphs: [
-          'Add the concentrated banana and {{qty:vanilla extract}} vanilla extract to the warm custard.',
+          'Transfer the warm custard to a food processor. Add the concentrated banana and {{qty:vanilla extract}} vanilla extract.',
           'Blend until completely smooth and silky.',
           'Pour the banana cream over the top and smooth the surface.',
-          'Refrigerate for at least 4 hours. Overnight is even better!'
+          'Refrigerate for at least 3 hours. Overnight is even better!'
         ],
-        stepImages: ['images\recipes\banana-banana-cream-pie\step-06-01.jpg', 'images\recipes\banana-banana-cream-pie\step-06-02.jpg', 'images\recipes\banana-banana-cream-pie\step-06-03.jpg'],
+        stepImages: ['images/recipes/banana-banana-cream-pie/step-06-01.jpg', 'images/recipes/banana-banana-cream-pie/step-06-02.jpg', 'images/recipes/banana-banana-cream-pie/step-06-03.jpg'],
         stepNote: '**Quiet Mode:** Want a little texture? Skip the food processor and stir it in by hand.'
       },
       {
@@ -733,7 +733,7 @@ ingredientFile:[
           'Whip {{qty:TOPPING (Optional)::35% whipping cream}} cold heavy cream to soft peaks. Add {{qty:TOPPING (Optional)::Granulated sugar}} sugar and whip to medium-firm peaks.',
           'Dollop over the chilled pie and finish with cinnamon and sliced banana, if you like.'
         ],
-        stepImages: ['images\recipes\banana-banana-cream-pie\step-07-01.jpg', 'images\recipes\banana-banana-cream-pie\step-07-02.jpg']
+        stepImages: ['images/recipes/banana-banana-cream-pie/step-07-01.jpg', 'images/recipes/banana-banana-cream-pie/step-07-02.jpg']
       }
     ],
     notes:[
@@ -805,20 +805,20 @@ A slice of this pie is almost like enjoying that traditional ginger and sweet po
       {group:'PIE CRUST',usualSlug:'building-block-pie-crust',usualLabel:'Building Block Pie Crust'},
       {group:'FILLING'},
       {amount:400,unit:'g',imperialAmount:1.6,imperialUnit:'cup',item:'Sweet potato, cooked, mashed'}, {amount:90,unit:'ml',imperialAmount:6,imperialUnit:'tbsp',item:'10% cream (Half & Half)'}, {amount:70,unit:'g',imperialAmount:0.33,imperialUnit:'cup',item:'Granulated sugar'}, {amount:114,unit:'g',imperialAmount:2,imperialUnit:'large',item:'Eggs'}, {amount:6,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Fresh ginger, finely grated'}, {amount:2,unit:'g',imperialAmount:0.75,imperialUnit:'tsp',item:'Ground cinnamon'}, {amount:3,unit:'g',imperialAmount:0.5,imperialUnit:'tsp',item:'Salt'},
-      {group:'TOPPING (optional)'},
+      {group:'TOPPING (OPTIONAL)'},
       {unit:'',item:'Crystallized ginger, finely chopped, for finishing'}, {unit:'',item:'Ground cinnamon, for dusting'}
     ],
     steps:[
       {number:'01',
         stepImageAlts: ['One whole sweet potato on a dark baking tray before roasting', 'Roasted sweet potato with its skin peeled away on a dark tray'],title:'COOK THE SWEET POTATO',clock:'11:35 PM',paragraphs:[
         'For the best flavour, roast whole sweet potatoes at 175°C / 350°F for 45–60 mins, until completely soft.',
-        'Midnight Shortcut — Microwave','Peel and cut the sweet potato into chunks. Place in a microwave-safe bowl with a small splash of water and cover.',
-        'Midnight Shortcut — Boil','Peel and cut the sweet potato into chunks. Simmer in water for 15–20 mins, until fork-tender.'
+        '**Midnight Shortcut — Microwave**','Peel and cut the sweet potato into chunks. Place in a microwave-safe bowl with a small splash of water and cover. Microwave on high for 6–8 mins, stirring once halfway, until fork-tender.',
+        '**Midnight Shortcut — Boil**','Peel and cut the sweet potato into chunks. Simmer in water for 15–20 mins, until fork-tender.'
       ],stepImages:[]},
       {number:'02',
         stepImageAlts: ['Unbaked pie crust pricked with a fork in a glass pie dish', 'Partially blind-baked pie crust, pale golden and set'],title:'MAKE THE CRUST',clock:'11:45 PM',paragraphs:[
-        'While the sweet potatoes are roasting… start making Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).', 'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 350°F/175°C for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, prick the base with a fork and bake for 15 minutes without weights.)', 'Let cool slightly before adding the filling.',
-        'Midnight Shortcut','Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.'
+        'While the sweet potatoes are roasting… start making Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).', 'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 175°C / 350°F for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, prick the base with a fork and bake for 15 minutes without weights.)', 'Let cool slightly before adding the filling.',
+        '**Midnight Shortcut**','Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.'
       ],stepImages:['images/recipes/building-block-pie-crust/step-04-01.jpg','images/recipes/building-block-pie-crust/step-04-02.jpg']},
       {number:'03',
         stepImageAlts: ['Mashed sweet potato in a glass bowl', 'Sweet potato, eggs, cream, grated ginger and spices in a glass bowl before whisking', 'Sweet potato filling whisked smooth in a glass bowl'],title:'BLEND THE FILLING',clock:'12:25 AM',paragraphs:[
@@ -901,7 +901,7 @@ Don’t over-sweeten it. The sweet potato provides natural sweetness, while crys
         stepImageAlts: ['Pie dough block cut into two equal pieces', 'Two rounds of pie dough side by side', 'A disc of pie dough dusted with flour', 'Pie dough rolled out flat with a wooden rolling pin'],title:'DIVIDE & CHILL',clock:'',paragraphs:[
         'Divide the dough into two equal portions. Shape each portion into a flat disc, wrap tightly, and refrigerate for at least 30 mins, or until firm but still pliable.',
         'For a single-crust pie, use one portion and freeze the other for later. For a double-crust pie, use one disc for the base and the other for the top.',
-        'When ready to assemble, roll out the dough on a lightly floured surface. Transfer the bottom crust to a 23 cm / 9-inch pie dish, gently pressing it into the base and sides without stretching. Trim or crimp the edges as needed.',
+        'When ready to assemble, roll out the dough on a lightly floured surface. Transfer the bottom crust to a 9 inch / 23 cm pie dish, gently pressing it into the base and sides without stretching. Trim or crimp the edges as needed.',
         'If the dough feels too firm to roll, let it sit at room temperature for a few minutes. If it becomes soft or sticky, return it to the refrigerator before continuing.'
       ]},
       {number:'',
@@ -948,7 +948,7 @@ Don’t over-sweeten it. The sweet potato provides natural sweetness, while crys
   },
 
   {
-    slug:'fun-key-lime-pie', title:'Easy Fun(Key) Lime Pie', source:'Grocery Store Find', original:'', dish:'Easy Persian Lime Pie with Toasted Meringue)', cuisine:'American', dateAdded:'2026-10-08',
+    slug:'fun-key-lime-pie', title:'Easy Fun(Key) Lime Pie', source:'Grocery Store Find', original:'', dish:'Easy Persian Lime Pie with Toasted Meringue', cuisine:'American', dateAdded:'2026-10-08',
     course:'Baking', courseDisplay:'Baking, Desserts', categories:['Baking','Desserts'], timeStamp:'11:20 PM',
     description:'Easy key lime pie made with accessible Persian limes, extra lime zest, sweetened condensed milk, sour cream, and toasted meringue.',
     story:`Key Lime Pie is everywhere in Toronto. I kept seeing it in grocery store freezer sections and bakery display cases, almost as if it were just another everyday dessert.
@@ -1050,7 +1050,7 @@ It isn’t a traditional Key Lime Pie, but it delivers all the creamy, tart, and
         'Separate the eggs, placing the {{qty:LIME FILLING::Egg yolks}} egg yolks in a mixing bowl and reserving the {{qty:MERINGUE::Egg whites}} egg whites for the meringue.',
         'Add the {{qty:LIME FILLING::Sweetened condensed milk}} sweetened condensed milk, {{qty:Lime Filling::Sour Cream}} sour cream, lime zest, and lime juice to the egg yolks.',
         'Whisk everything together until completely smooth.'
-      ],stepImages:['images/recipes/fun-key-lime-pie/step-02-01.JPG','images/recipes/fun-key-lime-pie/step-02-02.jpg','images/recipes/fun-key-lime-pie/step-02-03.jpg','images/recipes/fun-key-lime-pie/step-02-04.jpg']},
+      ],stepImages:['images/recipes/fun-key-lime-pie/step-02-01.jpg','images/recipes/fun-key-lime-pie/step-02-02.jpg','images/recipes/fun-key-lime-pie/step-02-03.jpg','images/recipes/fun-key-lime-pie/step-02-04.jpg']},
       {number:'03',
         stepImageAlts: ['Pale lime filling poured into the graham cracker crust', 'Lime filling after a short bake, set at the edges with a slightly firmer surface'],title:'BAKE THE FILLING',clock:'11:40 PM',paragraphs:[
         'Pour the lime filling into the cooled graham cracker crust.',
@@ -1073,7 +1073,7 @@ It isn’t a traditional Key Lime Pie, but it delivers all the creamy, tart, and
       ],stepImages:['images/recipes/fun-key-lime-pie/step-05-01.jpg','images/recipes/fun-key-lime-pie/step-05-02.jpg']},
       {number:'06',
         stepImageAlts: ['Baked key lime pie with a lightly golden meringue topping'],title:'BROWN THE MERINGUE & CHILL',clock:'12:00 AM',paragraphs:[
-        'Return the pie to the 175°C / 350°F oven for 5–10 mins, until the peaks are lightly golden.',
+        'Return the pie to the 175°C / 350°F oven for about 10 mins, until the peaks are lightly golden.',
         'Watch closely near the end because the tips can brown quickly.',
         'Refrigerate for at least 4 hours before slicing.'
       ],stepImages:['images/recipes/fun-key-lime-pie/step-06-01.jpg']}
@@ -1182,7 +1182,7 @@ If the internet was calling it the world’s best chicken soup, I just had to fi
       {amount:30,unit:'ml',imperialAmount:2,imperialUnit:'tbsp',item:'Fresh lime juice'},
       {amount:4,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Palm sugar or granulated sugar'},
       {minAmount:2,maxAmount:3,unit:'g',imperialMinAmount:0.25,imperialMaxAmount:0.5,imperialMinUnit:'tsp',imperialMaxUnit:'tsp',item:'Salt',compactRange:true},
-      {group:'TOPPING (optional)'},
+      {group:'TOPPING (OPTIONAL)'},
       {unit:'',item:'Fresh cilantro'}
     ],
     stats:{prep:'10 mins',cook:'20 mins',total:'30 mins',serves:'2–3',quiet:'⭐⭐⭐⭐☆'},
@@ -1632,7 +1632,7 @@ I may not know whether Midori would have chosen this one, but how about you? If 
       { amount: 10, unit: 'ml', imperialAmount: 2, imperialUnit: 'tsp', item: 'Lemon juice' },
       { amount: 2.5, unit: 'ml', imperialAmount: 0.5, imperialUnit: 'tsp', item: 'Vanilla extract' }
     ],
-    stats: { prep: '20 mins', cook: '45–50 mins', chill: '8 hrs+', total: '9 hrs 5 mins+', serves: '6-8', pan: '7 inch / 18 cm loaf pan', quiet: '⭐⭐⭐⭐⭐' },
+    stats: { prep: '20 mins', cook: '45–50 mins', chill: '8 hrs+', total: '9 hrs 5 mins+', serves: '6-8', pan: '9 x 5 inch / 23 x 13 cm loaf pan', quiet: '⭐⭐⭐⭐⭐' },
     showPan: true,
     showChill: true,
     stepQuantityConversion: true,
@@ -1644,7 +1644,7 @@ I may not know whether Midori would have chosen this one, but how about you? If 
         clock: '10:10 PM',
         paragraphs: [
           'Bring {{qty:Cream cheese}} cream cheese, {{qty:Sour Cream}} sour cream, and {{qty:Eggs}} eggs close to room temperature.',
-          'Preheat your oven to 150°C / 300°F. Line a 7 inch / 18 cm loaf pan with parchment paper.',
+          'Preheat your oven to 150°C / 300°F. Line a 9 x 5 inch / 23 x 13 cm loaf pan with parchment paper.',
           'Beat the eggs in a separate bowl and set aside.'
         ],
         stepImages: []
@@ -1803,14 +1803,14 @@ details: [
       { amount: 0.5, unit: 'g', imperialAmount: 0.125, imperialUnit: 'tsp', item: 'Ground cloves' },
       { amount: 1.5, unit: 'g', imperialAmount: 0.25, imperialUnit: 'tsp', item: 'Salt' }
     ],
-    stats: { prep: '20 mins', cook: '35–45 mins', chill: '2 hrs', total: '2 hrs 55 mins+', serves: '6-8', pan: '9 inch / 23 cm pie dish', quiet: '⭐⭐⭐⭐☆' },
+    stats: { prep: '20 mins', cook: '50–55 mins', chill: '2 hrs', total: '3 hrs 10 mins+', serves: '6-8', pan: '9 inch / 23 cm pie dish', quiet: '⭐⭐⭐⭐☆' },
     steps: [
       {
         number: '01',
         stepImageAlts: ['Unbaked pie crust pricked with a fork in a glass pie dish', 'Partially blind-baked pie crust, pale golden and set'],
         title: 'MAKE THE CRUST',clock: '12:15 AM',
         paragraphs: [
-          'Preheat your oven to 175°C / 350°F.','Start with one of our usual recipes — Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).', 'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 350°F/175°C for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, prick the base with a fork and bake for 15 minutes without weights.)', 'Let cool slightly before adding the filling.',
+          'Preheat your oven to 175°C / 350°F.','Start with one of our usual recipes — Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).', 'Line the chilled crust with parchment paper and fill with pie weights or dried beans. Bake at 175°C / 350°F for 10 minutes. Remove the parchment and weights, then bake for another 5 minutes, until the bottom looks dry.','(Alternatively, prick the base with a fork and bake for 15 minutes without weights.)', 'Let cool slightly before adding the filling.',
         ],
         stepNote: '**Midnight Shortcut:** Use a good-quality store-bought pie crust and skip the blind-baking step. Tonight is about the filling.',
         stepImages:['images/recipes/building-block-pie-crust/step-04-01.jpg','images/recipes/building-block-pie-crust/step-04-02.jpg']
@@ -1874,7 +1874,7 @@ details: [
   courseDisplay: 'Sides',
   categories: ['Sides'],
   dateAdded: '2026-11-02', timeStamp:'12:04 AM',
-  heroImage: 'images/recipes/khai-yat-sai/hero.JPG',
+  heroImage: 'images/recipes/khai-yat-sai/hero.jpg',
     heroImageAlt: 'Khai yat sai, a Thai omelette parcel filled with minced pork and cilantro, on a speckled plate with cucumber salad',
   recipeImage: 'images/recipes/khai-yat-sai/recipe.jpg',
     recipeImageAlt: 'Overhead view of khai yat sai, a folded omelette parcel of minced pork with cilantro, on a speckled plate with cucumber salad',
@@ -1986,7 +1986,7 @@ ingredients: [
         'images/recipes/khai-yat-sai/step-03-01.jpg'
       ],
       paragraphs: [
-        'This recipe makes {{divide:Omelette::Large Eggs/2}} individual omelettes. Cook them one at a time, using 2 eggs for each omelette in an 8 inch / 20 cm frying pane.',
+        'This recipe makes {{divide:Omelette::Large Eggs/2}} individual omelettes. Cook them one at a time, using 2 eggs for each omelette in an 8 inch / 20 cm frying pan.',
         'Beat {{qty:Omelette::Eggs}} eggs in a bowl. Add {{qty:Omelette::Water (optional)}} water if you prefer a slightly softer texture.',
         'Lightly grease an 8 inch / 20 cm non-stick frying pan with oil. Heat over medium-low heat.',
         'Pour in the eggs and gently swirl the pan to create a thin, even layer.',
@@ -2271,7 +2271,7 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
         title:'GET STARTED',
         clock:'10:20 PM',
         paragraphs:[
-          'Preheat your oven to 350°F / 175°C. Line an 8 inch / 20 cm square baking pan with parchment paper.',
+          'Preheat your oven to 175°C / 350°F. Line an 8 inch / 20 cm square baking pan with parchment paper.',
           'Peel and core {{qty:Apples, Peeled and Cored}} apples, then cut them into small 5–8 mm cubes.',
           'Finely chop {{qty:Pitted Dates, Chopped}} pitted dates.'
         ]
@@ -2286,7 +2286,7 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
           'Pour over {{qty:Boiling Water}} boiling water and let stand for about 10 mins.',
           'Allow the mixture to cool slightly until warm.'
         ],
-        stepImages:['images/recipes/lumberjack-cake/step-02-01.JPG','images/recipes/lumberjack-cake/step-02-02.JPG']
+        stepImages:['images/recipes/lumberjack-cake/step-02-01.jpg','images/recipes/lumberjack-cake/step-02-02.jpg']
       },
       {
         number:'03',
@@ -2300,10 +2300,10 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
           'Add {{qty:All-Purpose Flour}} flour and {{qty:THE CAKE::Salt}} salt. Fold gently until no dry flour remains.'
         ],
         stepImages:[
-          'images/recipes/lumberjack-cake/step-03-01.JPG',
-          'images/recipes/lumberjack-cake/step-03-02.JPG',
-          'images/recipes/lumberjack-cake/step-03-03.JPG',
-          'images/recipes/lumberjack-cake/step-03-04.JPG'
+          'images/recipes/lumberjack-cake/step-03-01.jpg',
+          'images/recipes/lumberjack-cake/step-03-02.jpg',
+          'images/recipes/lumberjack-cake/step-03-03.jpg',
+          'images/recipes/lumberjack-cake/step-03-04.jpg'
         ]
       },
       {
@@ -2313,10 +2313,10 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
         clock:'10:40 PM',
         paragraphs:[
           'Pour the batter into the prepared cake pan and smooth the surface.',
-          'Bake at 350°F / 175°C for approximately 35–45 mins, until the surface is set enough to support the topping.',
+          'Bake at 175°C / 350°F for approximately 35–45 mins, until the surface is set enough to support the topping.',
           'The cake should not necessarily be fully baked at this stage.'
         ],
-        stepImages:['images/recipes/lumberjack-cake/step-04-01.JPG']
+        stepImages:['images/recipes/lumberjack-cake/step-04-01.jpg']
       },
       {
         number:'05',
@@ -2328,7 +2328,7 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
           'Heat gently over low heat on the stovetop, or microwave in short 15–20 second intervals, stirring between each interval, until the butter melts and the sugar dissolves into a smooth syrup.',
           'Remove from the heat. Do not reduce the mixture too much.'
         ],
-        stepImages:['images/recipes/lumberjack-cake/step-05-01.JPG','images/recipes/lumberjack-cake/step-05-02.JPG']
+        stepImages:['images/recipes/lumberjack-cake/step-05-01.jpg','images/recipes/lumberjack-cake/step-05-02.jpg']
       },
       {
         number:'06',
@@ -2343,9 +2343,9 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
           'Check the centre with a skewer. It should come out without wet batter.'
         ],
         stepImages:[
-          'images/recipes/lumberjack-cake/step-06-01.JPG',
-          'images/recipes/lumberjack-cake/step-06-02.JPG',
-          'images/recipes/lumberjack-cake/step-06-03.JPG'
+          'images/recipes/lumberjack-cake/step-06-01.jpg',
+          'images/recipes/lumberjack-cake/step-06-02.jpg',
+          'images/recipes/lumberjack-cake/step-06-03.jpg'
         ]
       },
       {
@@ -2378,7 +2378,7 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
       'MAKE AHEAD':'Yes. Bake a day ahead if desired. Allow the cake to cool completely before storing.',
       'STORAGE':'Store in an airtight container at room temperature for up to 2 days, or refrigerate for up to 5 days.',
       'FREEZER':'Freeze individual slices in an airtight container for up to 2 months. Thaw overnight in the refrigerator.',
-      'REHEAT':'Warm individual slices in a 300°F/150°C oven for 5–8 mins or microwave briefly until warmed through. Overheating can dry out the coconut topping.'
+      'REHEAT':'Warm individual slices in a 150°C / 300°F oven for 5–8 mins or microwave briefly until warmed through. Overheating can dry out the coconut topping.'
     },
     tags:['Book', 'Baking', 'Desserts', 'Australian', 'New Zealand', 'Cake', 'Apple Cake', 'Date Cake', 'Coconut Cake', 'Apples', 'Dates', 'Coconut', 'Brown Sugar', 'Afternoon Tea'],
     mainIngredients:['Apples', 'Pitted Dates', 'Unsweetened Shredded Coconut', 'Butter', 'Brown Sugar', 'Flour'],
@@ -2528,7 +2528,7 @@ A familiar classic, made for a midnight kitchen...☆彡`,
         title:'SIMMER & MAKE IT YOURS',
         clock:'11:08 PM',
         paragraphs:[
-          'Simmer gently for 30 mins, stirring occasionally.',
+          'Cover with a lid and simmer gently for 30 mins, stirring occasionally.',
           'Add {{qty:THE CHILI::Corn, fresh or frozen}} corn during the final 10–15 mins of cooking. Adding it later keeps some of its natural sweetness and texture.',
           'If the chili is still too loose, remove the lid and simmer for another 5–10 mins, until thick and spoonable.',
           'Taste and adjust if needed. Add more salt for seasoning, more cayenne for extra heat, more black pepper for a sharper finish, or more smoked paprika for extra smokiness.',
@@ -2655,7 +2655,7 @@ If you’ve never tried farmer’s cheese pancakes before, this is a great place
     ],
     ingredients: [
       { amount: 500, unit: 'g', imperialAmount: 2+1/4, imperialUnit: 'cup', item: 'Pressed cottage cheese (Twarog/Tvorog)' },
-      { amount: 127, unit: 'g', imperialAmount: 2, imperialUnit: 'large', item: 'Eggs' },
+      { amount: 114, unit: 'g', imperialAmount: 2, imperialUnit: 'large', item: 'Eggs' },
       { amount: 62, unit: 'g', imperialAmount: 1/2, imperialUnit: 'cup', item: 'All-purpose flour' },
       { amount: 50, unit: 'g', imperialAmount: 4, imperialUnit: 'tbsp', item: 'Granulated sugar' },
       { amount: 2, unit: 'g', imperialAmount: 1/3, imperialUnit: 'tsp', item: 'Salt' },
@@ -2874,7 +2874,7 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won’
       { group: 'KUNG PAO SAUCE' },
       { amount: 15, unit: 'ml', imperialAmount: 1, imperialUnit: 'tbsp', item: 'Soy sauce' },
       { amount: 15, unit: 'ml', imperialAmount: 1, imperialUnit: 'tbsp', item: 'Shaoxing wine' },
-      {minAmount:15,maxAmount:25,unit:'ml',imperialMinAmount:1,imperialMaxAmount:1.666,imperialMinUnit:'tbsp', item: 'Chinese black vinegar' },
+      {minAmount:15,maxAmount:25,unit:'ml',imperialMinAmount:1,imperialMaxAmount:1.666,imperialMinUnit:'tbsp', imperialMaxUnit:'tbsp', item: 'Chinese black vinegar' },
       { amount: 4, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Granulated sugar' },
       { amount: 5, unit: 'g', imperialAmount: 2, imperialUnit: 'tsp', item: 'Cornstarch' },
       { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Water' }
@@ -2887,7 +2887,7 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won’
         title: 'MARINATE & PREP',
         clock: '12:32 AM',
         paragraphs: [
-          'Place {{qty:THE CHICKEN::Chicken thighs, cut into 2–3 cm pieces}} diced chicken in a bowl. Add {{qty:THE CHICKEN::Soy sauce}} soy sauce, {{qty:THE CHICKEN::Shaoxing wine}} Shaoxing wine, and {{qty:THE CHICKEN::Cornstarch}} cornstarch in a bowl. Mix well until every piece is lightly coated. Let it marinate for 10 mins.',
+          'Place {{qty:THE CHICKEN::Chicken thighs, cut into 2–3 cm pieces}} diced chicken in a bowl. Add {{qty:THE CHICKEN::Soy sauce}} soy sauce, {{qty:THE CHICKEN::Shaoxing wine}} Shaoxing wine, and {{qty:THE CHICKEN::Cornstarch}} cornstarch. Mix well until every piece is lightly coated. Let it marinate for 10 mins.',
           'Meanwhile, lightly crush {{qty:AROMATICS & SPICES::Sichuan peppercorns (Huajiao), lightly crushed}} Sichuan peppercorns and {{qty:AROMATICS & SPICES::Fresh red chilies, lightly crushed}} fresh red chilies. Remove the chili seeds if you prefer less heat.',
           'Mince {{qty:AROMATICS & SPICES::Garlic, minced}} garlic and {{qty:AROMATICS & SPICES::Fresh ginger, minced}} ginger, and cut {{qty:AROMATICS & SPICES::Scallion, cut into 1–2 cm pieces}} scallion into 1–2 cm pieces.',
           'In a separate bowl, whisk together the {{qty:KUNG PAO SAUCE::Soy sauce}} soy sauce, {{qty:KUNG PAO SAUCE::Shaoxing wine}} Shaoxing wine, {{qty:KUNG PAO SAUCE::Chinese black vinegar}} Chinese black vinegar, {{qty:KUNG PAO SAUCE::Granulated sugar}} sugar, {{qty:KUNG PAO SAUCE::Water}} water, and {{qty:KUNG PAO SAUCE::Cornstarch}} cornstarch until smooth.',
@@ -3040,7 +3040,7 @@ If you’re planning a Christmas party but don’t have much time to prepare an 
       { amount: 1, unit: 'pinch', imperialAmount: 1, imperialUnit: 'pinch', item: 'Salt' },
       { amount: 1, unit: '', imperialAmount: 1, imperialUnit: '', item: 'Cinnamon stick' },
       { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Vanilla extract' },
-      { group: 'TOPPING (optional)' },
+      { group: 'TOPPING (OPTIONAL)' },
       { item: 'Ground cinnamon' },
       { item: 'Shredded coconut, unsweetened' }
     ],
@@ -3052,7 +3052,7 @@ If you’re planning a Christmas party but don’t have much time to prepare an 
         title: 'MAKE THE MIXTURE',
         clock: '10:09 PM',
         paragraphs: [
-          'Set aside about {{fixed:1/3 cup / 100 ml}} out of {{qty:Coconut milk, full-fat}} coconut milk. Add {{qty:Cornstarch}} cornstarch and whisk until completely smooth with no lumps.',
+          'Set aside about {{fixed:1/3 cup / 80 ml}} out of {{qty:Coconut milk, full-fat}} coconut milk. Add {{qty:Cornstarch}} cornstarch and whisk until completely smooth with no lumps.',
           'Add {{qty:Granulated sugar}} sugar and {{qty:Salt}} salt to the cornstarch mixture and stir to combine. Pour in the remaining coconut milk and add {{qty:Cinnamon stick}} cinnamon stick.'
         ],
         stepImages: [
@@ -3151,7 +3151,7 @@ Made with a simple milk-and-egg custard, a sweet buttery crust, and its signatur
 
 Melktert is enjoyed on many occasions, from afternoon tea and a sweet finish after dinner to holiday gatherings. Its gentle sweetness and familiar milky flavour make it easy to understand why it has remained a favourite for generations.
 
-What makes it special is that final layer of cinnamon. It might look like a simple milk custard pie, but that little dusting brings everything together.
+What makes it special is that final layer of cinnamon. It might look like a simple milk custard tart, but that little dusting brings everything together.
 
 There are many variations, with some recipes adding vanilla, almond, or citrus peel. Some are baked with the custard, while others are chilled until set.
 
@@ -3219,7 +3219,7 @@ Tonight, I wanted something simple. So I’m making an easy, no-fuss version wit
       { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Vanilla extract' },
       { unit: '', imperialUnit: '', item: 'Ground cinnamon, for dusting' }
     ],
-    stats: { prep: '35 mins', cook: '35 mins', chill: '4 hrs+', total: '5 hrs 10 mins+', serves: '6-8', pan: '23 cm / 9-inch tart pan', quiet: '⭐⭐⭐⭐⭐' },
+    stats: { prep: '35 mins', cook: '35 mins', chill: '4 hrs+', total: '5 hrs 10 mins+', serves: '6-8', pan: '9 inch / 23 cm tart pan', quiet: '⭐⭐⭐⭐⭐' },
     steps: [
       {
         number: '01',
@@ -3227,7 +3227,6 @@ Tonight, I wanted something simple. So I’m making an easy, no-fuss version wit
         title: 'MAKE THE DOUGH',
         clock: '10:52 PM',
         paragraphs: [
-          'Preheat the oven to 175°C / 350°F.',
           'Combine {{qty:SWEET CRUST::All-purpose flour}} all-purpose flour, {{qty:SWEET CRUST::Icing sugar}} icing sugar, and {{qty:SWEET CRUST::Salt}} salt in a large bowl.',
           'Cut {{qty:SWEET CRUST::Unsalted butter, cold}} cold butter into small cubes and work it into the flour mixture until it resembles coarse crumbs.',
           'Add {{qty:SWEET CRUST::Egg yolk}} egg yolk and {{qty:SWEET CRUST::Cold water}} cold water. Mix until the dough starts to come together.',
@@ -3244,13 +3243,14 @@ Tonight, I wanted something simple. So I’m making an easy, no-fuss version wit
       },
       {
         number: '02',
-        stepImageAlts: ['Pastry dough rolled out thin with a wooden rolling pin', 'Unbaked pastry shell pricked with a fork in the pie dish', 'Blind-baked pastry shell, golden brown with fork holes across the base'],
+        stepImageAlts: ['Pastry dough rolled out thin with a wooden rolling pin', 'Unbaked pastry shell pricked with a fork in the tart pan', 'Blind-baked pastry shell, golden brown with fork holes across the base'],
         title: 'BLIND-BAKE THE CRUST',
         clock: '11:37 PM',
         paragraphs: [
+          'Preheat the oven to 175°C / 350°F.',
           'Roll the chilled dough to about 3 mm thick and fit it into a 23 cm tart pan.',
           'Prick the base with a fork, line with parchment paper, and fill with pie weights if you have them.',
-          'Bake for about 20 mins (15 mins with the weights and bake for another 5–10 mins without weights.)',
+          'Bake for 15 mins with the weights. Remove the weights and bake for another 5–10 mins, until the base looks dry and lightly golden.',
           'Let the tart shell cool completely.'
         ],
         stepImages: [
@@ -3318,8 +3318,8 @@ Tonight, I wanted something simple. So I’m making an easy, no-fuss version wit
       ]
     ],
     finePrint: {
-      'BEST EATEN': 'Tomorrow, after chilled thoroughly.',
-      'MAKE AHEAD': 'Yes. Prepare the pie the day before serving so it has time to chill thoroughly.',
+      'BEST EATEN': 'Tomorrow, after chilling thoroughly.',
+      'MAKE AHEAD': 'Yes. Prepare the tart the day before serving so it has time to chill thoroughly.',
       STORAGE: 'Cover and refrigerate for up to 3 days. Keep chilled until ready to serve.',
       FREEZER: 'Freezing is not recommended. The custard may become watery or grainy after thawing, and the crust may lose its crisp texture.',
       REHEAT: 'Not recommended. Melktert is traditionally enjoyed chilled or at room temperature.'
@@ -3470,10 +3470,10 @@ I hope you’ll enjoy this little twist as much as I do!`,
       { amount: 5, unit: 'g', imperialAmount: 2, imperialUnit: 'tsp', item: 'Cornstarch' },
       { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Vanilla extract' },
       { amount: 3, unit: 'g', imperialAmount: 1/2, imperialUnit: 'tsp', item: 'Salt' },
-      { group: 'TOPPING (optional)' },
+      { group: 'TOPPING (OPTIONAL)' },
       { amount: 100, unit: 'g', imperialAmount: 1, imperialUnit: 'cup', item: 'Pecan halves, toasted' }
     ],
-    stats: { prep: '1 hr', cook: '45 mins', chill: '1 hr+', total: '2 hrs 45 mins+', serves: '6-8', pan: '23 cm / 9-inch pie dish', quiet: '⭐⭐⭐⭐' },
+    stats: { prep: '1 hr', cook: '45 mins', chill: '1 hr+', total: '2 hrs 45 mins+', serves: '6-8', pan: '9 inch / 23 cm pie dish', quiet: '⭐⭐⭐⭐' },
     steps: [
       {
         number: '01',
@@ -3554,7 +3554,6 @@ I hope you’ll enjoy this little twist as much as I do!`,
         clock: '1:55 AM',
         paragraphs: [
           'Remove the pie from the oven and allow it to cool until the filling has settled.',
-          'Enjoy warm tonight or chilled tomorrow.'
         ],
         stepImages: ['images/recipes/brown-butter-maple-pecan-pie/step-06-01.jpg']
       }
@@ -3578,7 +3577,7 @@ I hope you’ll enjoy this little twist as much as I do!`,
       ]
     ],
     finePrint: {
-      'BEST EATEN': 'Tonight AND Tomorrow. Best served at room temperature or slightly warmed, with the filling fully set.',
+      'BEST EATEN': 'Tonight AND Tomorrow. Best served at room temperature, with the filling fully set.',
       'MAKE AHEAD': 'Yes.',
       STORAGE: 'Cover and refrigerate for up to 4 days.',
       FREEZER: 'Freeze tightly wrapped slices for up to 2 months. Thaw overnight in the refrigerator.',
@@ -3729,7 +3728,7 @@ Now, I’m curious to know how close my version is to the original. If you’ve 
       { amount: 55, unit: 'g', imperialAmount: 1, imperialUnit: 'small bunch', item: 'Green onions, sliced' },
       { amount: 15, unit: 'ml', imperialAmount: 1, imperialUnit: 'tbsp', item: 'Vegetable oil' },
       { group: 'CHICKEN LETTUCE WRAP SAUCE' },
-      { amount: 3, unit: 'g', imperialAmount: 0.3333, imperialUnit: '', item: 'Mushroom bouillon cube, finely crushed' },
+      { amount: 3, unit: 'g', imperialAmount: 0.3333, imperialUnit: 'cube', item: 'Mushroom bouillon cube, finely crushed' },
       { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Water, lukewarm' },
       { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Light soy sauce' },
       { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Oyster sauce' },
@@ -4032,7 +4031,7 @@ So, this is my take on **Japanese-style Bang Bang Chicken (Banbanji)**, a light,
       { amount: 454, unit: 'g', imperialAmount: 1, imperialUnit: 'lb', item: 'Chicken breast, poached' },
       { amount: 2, unit: 'L', imperialAmount: 8, imperialUnit: 'cup', item: 'Water' },
       { amount: 12, unit: 'g', imperialAmount: 2, imperialUnit: 'tsp', item: 'Salt' },
-      { group: 'Banbanji Sauce' },
+      { group: 'BANBANJI SAUCE' },
       { amount: 60, unit: 'g', imperialAmount: 1/4, imperialUnit: 'cup', item: 'Tahini' },
       { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Soy sauce' },
       { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Rice vinegar' },
@@ -4055,6 +4054,7 @@ So, this is my take on **Japanese-style Bang Bang Chicken (Banbanji)**, a light,
         clock: '9:32 PM',
         paragraphs: [
           'Take {{qty:Chicken breast, poached}} chicken breast out of the fridge before cooking so it cooks evenly.',
+          'Add water and salt to a large pot and bring to a boil. Add the chicken so that it is fully submerged.',
           'Once the water starts boiling again, turn off the heat completely. Cover with a lid and leave the chicken in the hot water for about 30 mins, without opening the lid.',
           'Check that the thickest part of the chicken reaches an internal temperature of 74°C / 165°F. If it hasn’t, continue cooking until it reaches that temperature.',
           'Let the chicken cool in the poaching liquid to help keep it moist. Reserve some of the liquid for the sesame sauce.'
@@ -4352,7 +4352,6 @@ Here’s my advice: try this recipe if you want to eat the dressing, not the veg
 
   stats: {
     prep: '10 mins',
-    cook: '0 mins',
     chill: '30 mins (optional)',
     total: '10 mins',
     serves: 'About 1 cup',
@@ -4412,7 +4411,7 @@ Here’s my advice: try this recipe if you want to eat the dressing, not the veg
   finePrint: {
     'BEST EATEN': 'Tonight. Chilled, after the flavours have had time to come together.',
     'MAKE AHEAD': 'Yes. Prepare ahead and refrigerate before serving.',
-    'STORAGE': 'Keep the dressing covered in an airtight container in the refrigerator.',
+    'STORAGE': 'Keep the dressing covered in an airtight container in the refrigerator for up to 5 days.',
     'FREEZER': 'Not recommended.',
     'REHEAT': 'Not applicable. Serve chilled.'
   },
@@ -4591,12 +4590,12 @@ This pie is made from what you have☆彡`,
         clock: '10:28 PM',
         paragraphs: [
           'Preheat your oven to 175°C / 350°F.',
-          'Start with one of our usual recipes - Building Block Pie Crust (OPTION A — NO PRE-BAKING).',
+          'Start with one of our usual recipes — Building Block Pie Crust (OPTION A — NO PRE-BAKING).',
           'Roll out the dough and line a 9 inch / 23 cm pie dish.',
           'Trim and shape the edges as desired.',
           'Refrigerate the prepared crust.'
         ],
-        stepNote: 'Midnight Shortcut: Use a good-quality store-bought pie crust. Tonight is about the filling.',
+        stepNote: '**Midnight Shortcut:** Use a good-quality store-bought pie crust. Tonight is about the filling.',
         stepImages: ['images/recipes/building-block-pie-crust/step-02-04.jpg', 'images/recipes/building-block-pie-crust/step-03-01.jpg']
       },
       {
@@ -4693,7 +4692,7 @@ This pie is made from what you have☆彡`,
   },
   {
     slug: 'strawberry-and-arugula-salad',
-    title: 'Strawberry and Arugula Salad with  Honey Ginger Dressing',
+    title: 'Strawberry and Arugula Salad with Honey Ginger Dressing',
     seoTitle: 'Strawberry Arugula Salad',
     source: 'Family & Tradition',
     cuisine: 'Global',
@@ -4705,6 +4704,8 @@ This pie is made from what you have☆彡`,
     description: 'Fresh strawberries, peppery arugula, creamy feta, and crunchy pecans tossed in a homemade honey ginger dressing. A fresh and colorful Christmas salad is here!',
     heroImage: 'images/recipes/strawberry-and-arugula-salad/hero.jpg',
     recipeImage: 'images/recipes/strawberry-and-arugula-salad/recipe.jpg',
+    heroImageAlt: 'Strawberry and arugula salad with crumbled feta and chopped pecans on a white plate',
+    recipeImageAlt: 'Close-up of strawberry and arugula salad with crumbled feta and chopped pecans',
     usCupFractions: true,
     stepQuantityConversion: true,
     story: `What is the traditional Christmas dessert in your country?
@@ -4854,20 +4855,20 @@ Sweet strawberries (red), peppery arugula (green), creamy feta (white), and crun
       }
     ],
     ingredients: [
-      { group: 'Honey Ginger Dressing' },
+      { group: 'HONEY GINGER DRESSING' },
       { amount: 89, unit: 'ml', imperialAmount: 6, imperialUnit: 'tbsp', item: 'Extra virgin olive oil' },
       { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Rice vinegar' },
       { amount: 5.18, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Dijon mustard' },
       { amount: 12, unit: 'g', imperialAmount: 2, imperialUnit: 'tsp', item: 'Honey' },
       { amount: 3, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Fresh ginger, grated' },
       { amount: 1.5, unit: 'g', imperialAmount: 0.25, imperialUnit: 'tsp', item: 'Salt' },
-      { group: 'Strawberry & Arugula Salad' },
+      { group: 'STRAWBERRY & ARUGULA SALAD' },
       { amount: 340, unit: 'g', imperialAmount: 2.5, imperialUnit: 'cup', item: 'Fresh strawberries, sliced' },
       { amount: 142, unit: 'g', imperialAmount: 5, imperialUnit: 'cup', item: 'Fresh arugula' },
       { amount: 60, unit: 'g', imperialAmount: 0.333, imperialUnit: 'cup', item: 'Feta cheese, crumbled' },
       { amount: 50, unit: 'g', imperialAmount: 1/2, imperialUnit: 'cup', item: 'Pecans, roasted, chopped' }
     ],
-    stats: { prep: '10 mins', cook: '0 mins', total: '10 mins', serves: '4', quiet: '⭐⭐⭐⭐⭐' },
+    stats: { prep: '10 mins', total: '10 mins', serves: '4', quiet: '⭐⭐⭐⭐⭐' },
     steps: [
       {
         number: '01',
@@ -4880,7 +4881,8 @@ Sweet strawberries (red), peppery arugula (green), creamy feta (white), and crun
         stepImages: [
           'images/recipes/strawberry-and-arugula-salad/step-01-01.jpg',
           'images/recipes/strawberry-and-arugula-salad/step-01-02.jpg'
-        ]
+        ],
+        stepImageAlts: ['Honey ginger dressing ingredients in a small white bowl before whisking', 'Honey ginger dressing being whisked in a small white bowl with a green whisk'],
       },
       {
         number: '02',
@@ -4891,7 +4893,8 @@ Sweet strawberries (red), peppery arugula (green), creamy feta (white), and crun
           'Scatter {{qty:Strawberry & Arugula Salad::Feta cheese, crumbled}} crumbled feta over the top. Drizzle with the honey ginger dressing, starting with about 3–4 tablespoons and adding more to taste.',
           'Finish with {{qty:Strawberry & Arugula Salad::Pecans, roasted, chopped}} chopped pecans and serve immediately.'
         ],
-        stepImages: ['images/recipes/strawberry-and-arugula-salad/step-02-01.jpg']
+        stepImages: ['images/recipes/strawberry-and-arugula-salad/step-02-01.jpg'],
+        stepImageAlts: ['Arugula, sliced strawberries, crumbled feta and chopped pecans arranged on a white plate']
       }
     ],
     notes: [],

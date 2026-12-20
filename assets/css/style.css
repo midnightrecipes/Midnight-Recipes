@@ -396,10 +396,8 @@ html,body{max-width:100%;overflow-x:hidden}
 .recipe-actions .btn{margin:0;min-width:0;white-space:nowrap;}
 .ingredient-file{border-bottom:0!important;}
 .ingredient-file-item h4{font-weight:700;}
-.usuals-categories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;}
-.usuals-category{display:flex;min-height:110px;align-items:flex-end;padding:20px;text-decoration:none;border:1px solid var(--line);font-weight:700;}
-@media(max-width:720px){.recipe-actions{gap:7px}.recipe-actions .btn{padding:9px 10px;font-size:14px}.usuals-categories{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.usuals-category{min-height:88px;padding:14px;font-size:15px}}
-@media(max-width:430px){.recipe-actions{gap:5px}.recipe-actions .btn{font-size:13px;padding:8px 7px}.usuals-categories{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){.recipe-actions{gap:7px}.recipe-actions .btn{padding:9px 10px;font-size:14px}}
+@media(max-width:430px){.recipe-actions{gap:5px}.recipe-actions .btn{font-size:13px;padding:8px 7px}}
 
 
 /* Targeted typography refinements — preserve existing menu/card design */
@@ -1768,118 +1766,109 @@ body.mr-ready .js-footer,body.mr-ready #app[data-prerender]~.site-footer{visibil
 .sf-clear{justify-self:start;padding:5px 0;border:0;background:none;color:inherit;text-decoration:underline;cursor:pointer;font:inherit;font-size:13px}
 .sf-count{font-size:13px;margin:0 0 10px}
 
-/* ---------- The Usuals: quiet editorial layout ---------- */
+/* ---------- The Usuals: quiet editorial index ---------- */
+/* Categories come first and are easy to spot; the photo is a calm supporting image. */
+.usuals-layout{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,.86fr);
+  gap:64px;
+  align-items:start;
+  margin-top:8px;
+}
+.usuals-lede{font-size:19px;line-height:1.8;margin:0 0 10px;max-width:34em}
+.usuals-sub{font-size:16px;line-height:1.85;margin:0 0 36px;max-width:34em;opacity:.78}
+.usuals-index{border-top:1px solid var(--ink)}
+.usuals-category{
+  display:grid;
+  grid-template-columns:44px minmax(0,1fr) auto;
+  grid-template-areas:"num name arrow" "num note arrow";
+  column-gap:12px;
+  align-items:baseline;
+  padding:22px 4px 22px 0;
+  border-bottom:1px solid var(--line);
+  text-decoration:none;
+  color:var(--ink);
+  transition:background-color .2s ease,padding-left .2s ease;
+}
+.usuals-num{grid-area:num;font-size:13px;letter-spacing:.14em;opacity:.55;padding-top:.5em}
+.usuals-name{grid-area:name;font-size:24px;font-weight:600;letter-spacing:.07em;line-height:1.3}
+.usuals-note{grid-area:note;font-size:14.5px;line-height:1.6;margin-top:5px;opacity:.72}
+.usuals-count{white-space:nowrap}
+.usuals-arrow{grid-area:arrow;align-self:center;font-size:22px;transition:transform .2s ease}
+.usuals-category:hover,.usuals-category:focus-visible{background:rgba(255,255,255,.28);padding-left:10px}
+.usuals-category:hover .usuals-arrow,.usuals-category:focus-visible .usuals-arrow{transform:translateX(5px)}
+.usuals-category:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
 
-body[data-page="usuals"] .usuals-photo {
-  width: 100%;
-  max-width: 1000px;
-  margin: 38px auto 58px;
-  aspect-ratio: 3 / 2;
-  overflow: hidden;
+.usuals-photo{margin:0;position:relative;overflow:hidden;aspect-ratio:4/5;background:rgba(21,27,31,.18)}
+.usuals-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+
+@media (max-width:1100px){
+  .usuals-layout{grid-template-columns:1fr;gap:40px}
+  .usuals-photo{aspect-ratio:3/2;max-width:720px}
+}
+@media (max-width:720px){
+  .usuals-lede{font-size:17px}
+  .usuals-sub{margin-bottom:26px}
+  .usuals-category{grid-template-columns:34px minmax(0,1fr) auto;padding:18px 0}
+  .usuals-name{font-size:20px;letter-spacing:.05em}
+  .usuals-note{font-size:14px}
+  .usuals-photo{aspect-ratio:3/2}
 }
 
-body[data-page="usuals"] .usuals-photo img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-}
-
-/* Category section */
-
-body[data-page="usuals"] .usuals-section {
-  max-width: 760px;
-  margin: 0 auto;
-  padding-bottom: 30px;
-}
-
-body[data-page="usuals"] .usuals-heading {
-  text-align: center;
-  margin-bottom: 22px;
-}
-
-body[data-page="usuals"] .usuals-heading span {
-  font-size: 12px;
-  letter-spacing: .18em;
-  font-weight: 500;
-  opacity: .65;
-}
-
-/* Centered category links */
-
-body[data-page="usuals"] .usuals-categories {
-  display: block;
-  width: 100%;
-  margin: 0 auto;
-}
-
-body[data-page="usuals"] .usuals-category {
-  display: block;
-  width: 100%;
-  min-height: 0;
-  padding: 23px 12px;
-  border: 0;
-  border-bottom: 1px solid var(--line);
-  text-align: center;
-  text-decoration: none;
-  color: var(--ink);
-  font-size: 15px;
-  font-weight: 500;
-  letter-spacing: .12em;
-  transition: opacity .2s ease;
-}
-
-body[data-page="usuals"] .usuals-category:first-child {
-  border-top: 1px solid var(--line);
-}
-
-body[data-page="usuals"] .usuals-category:hover {
-  opacity: .55;
-}
-
-/* Mobile */
-
-@media (max-width: 720px) {
-  body[data-page="usuals"] .usuals-photo {
-    margin: 28px auto 42px;
-    aspect-ratio: 3 / 2;
+/* ---------- Desktop reading width (recipe pages & long text) ----------
+   Keeps the recipe card and its text at a comfortable width on large screens
+   instead of stretching to 1380px. Mobile/tablet layouts are untouched. */
+@media (min-width:1101px){
+  .wrap{max-width:1280px}
+  .recipe-card{
+    width:min(calc(100% - 68px),1080px);
+    padding:48px 52px 60px;
   }
+  .rtop{grid-template-columns:minmax(0,1fr) 380px;gap:48px}
+  .rtitle{font-size:44px;line-height:1.12}
 
-  body[data-page="usuals"] .usuals-section {
-    margin-top: 52px;
-  }
+  /* Story, ingredient file, notes: readable line length, left-aligned */
+  .recipe-card > section > .body-copy,
+  .recipe-card .body-copy,
+  .recipe-card .note-sub,
+  .recipe-card .notes-list li,
+  .recipe-card .ingredient-file-item{max-width:47rem}
+  .recipe-card .ingredient-file,
+  .recipe-card .ingredient-file-group,
+  .recipe-card .ingredient-file-details{max-width:47rem}
+  .recipe-card .ingredient-file-details p{max-width:47rem}
+  .recipe-card .body-copy{font-size:17px;line-height:1.95}
 
-  body[data-page="usuals"] .usuals-heading {
-    margin-bottom: 18px;
-  }
-
-  body[data-page="usuals"] .usuals-category {
-    padding: 20px 10px;
-    font-size: 14px;
-  }
-}
-/* The Usuals photograph */
-.usuals-photo {
-  position: relative;
-  display: block;
-  width: 100%;
-  max-width: 1000px;
-  aspect-ratio: 3 / 2;
-  margin: 38px auto 58px;
-  overflow: hidden;
-}
-
-.usuals-photo img {
-  position: absolute;
-  inset: 0;
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
+  /* The recipe box uses the full card width */
+  .recipe-card .recipe-inner{grid-template-columns:340px minmax(0,1fr);gap:44px}
+  .recipe-card .step-copy p,.recipe-card .step p{max-width:none}
+  .recipe-card #ingredient-file-section .ingredient-file,
+  .recipe-card #ingredient-file-section .ingredient-file-group,
+  .recipe-card #ingredient-file-section .ingredient-file-details,
+  .recipe-card #ingredient-file-section .ingredient-file-details p{max-width:47rem}
+  .recipe-card .review-form{max-width:560px}
+  .related .category-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 
-/* --- The Usuals page photo --- */
-.usuals-photo{margin:26px 0 34px}
-.usuals-photo img{display:block;width:100%;height:auto;max-height:560px;object-fit:cover;background:rgba(21,27,31,.18)}
+/* Long text on other pages (About, Contact, etc.) */
+@media (min-width:1101px){
+  .about p,.body-copy{max-width:46rem}
+}
+
+/* ---------- Recipe page top: compact hero + at-a-glance, centred reading column ---------- */
+.rglance{display:none}
+@media (min-width:1101px){
+  .recipe-card .rtop{grid-template-columns:minmax(0,1fr) 340px;gap:44px;align-items:stretch}
+  .recipe-card .rtop > div:first-child{display:flex;flex-direction:column;min-width:0}
+  .recipe-card .rtop img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+  .recipe-card .rglance{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:18px 24px;
+    margin:auto 0 22px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  }
+  .recipe-card .rglance dt{font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;margin:0 0 4px}
+  .recipe-card .rglance dd{margin:0;font-size:16px;line-height:1.35}
+  .recipe-card .recipe-jump-top{margin-top:0}
+
+  /* text sections sit in one centred reading column */
+  .recipe-card > section:not(.related):not(#the-recipe){max-width:47rem;margin-left:auto;margin-right:auto}
+}

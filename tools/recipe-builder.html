@@ -8,7 +8,7 @@ textarea{min-height:96px;overflow:hidden;resize:vertical;line-height:1.55}.th{di
 <script src="../assets/js/data.js"></script></head><body>
 <h1>Recipe Builder</h1><p><small>手順: ① data.js を読み込む → ② 入力と写真 → ③ 赤い✖がゼロになったら「アップロード用ZIP」→ 展開して GitHub に上書きアップロード。</small></p>
 <fieldset><legend>① 現在の data.js</legend><input type="file" id="f_data" accept=".js"><small id="dstat"></small>
-<div style="margin-top:8px"><label>image-manifest.json (任意。既存レシピの写真を表示し、ALTを編集するときに使います)</label><input type="file" id="f_man" accept=".json"></div>
+<div style="margin-top:8px"><label>image-manifest.json (任意。既存レシピの写真を表示し、ALTを編集するときに使います。編集中でも、選んだ瞬間に反映されます。assets/js/image-manifest.json を選んでください)</label><input type="file" id="f_man" accept=".json"></div>
 <div class="row" style="margin-top:8px"><div class="w"><label>既存レシピを編集する</label><select id="editSel"><option value="">— 新規作成 —</option></select></div><button id="b_edit" style="flex:0 0 auto">読み込んで編集</button></div><div id="editBanner"></div></fieldset>
 <fieldset><legend>② 基本情報</legend><div class="row"><div class="w"><label>タイトル (title)</label><input id="title"></div><div class="w"><label>スラッグ (slug / 半角英数とハイフン。写真フォルダ名にもなる)</label><input id="slug"></div></div>
 <div class="row"><div class="w"><label>SEOタイトル seoTitle (任意。空なら title を使います。検索結果のタイトル用) <span id="c_title"></span></label><input id="seoTitle" placeholder="例: Silky Cheesecake Recipe (Loaf Pan, Make-Ahead)"></div></div>
@@ -17,7 +17,7 @@ textarea{min-height:96px;overflow:hidden;resize:vertical;line-height:1.55}.th{di
 <label>コース (categories / 最初のものが course)</label><div class="chk" id="cats"></div>
 <label>説明 (description / 検索結果に出る1〜2文) <span id="c_desc"></span></label><textarea id="description" style="min-height:110px"></textarea>
 <label>ストーリー (story / 空行で段落、*斜体*) <span id="c_story"></span></label><textarea id="story" style="min-height:240px"></textarea>
-<div class="row"><div><label>準備 prep</label><input id="prep" placeholder="15 mins"></div><div><label>調理 cook</label><input id="cook" placeholder="50 mins"></div><div><label>寝かせ chill (任意)</label><input id="chill" placeholder="2 hrs"></div><div><label>合計 total</label><input id="total" placeholder="1 hr 5 mins"></div><div><label>人数 serves</label><input id="serves" placeholder="5-6"></div><div><label>型 pan (任意)</label><input id="pan"></div><div><label>静かさ ⭐</label><select id="quiet"><option>5<option>4<option>3<option>2<option>1</select></div></div></fieldset>
+<div class="row"><div><label>準備 prep</label><input id="prep" placeholder="15 mins"></div><div><label>調理 cook (任意。サラダなど加熱なしなら空欄でOK)</label><input id="cook" placeholder="50 mins"></div><div><label>寝かせ chill (任意)</label><input id="chill" placeholder="2 hrs"></div><div><label>合計 total</label><input id="total" placeholder="1 hr 5 mins"></div><div><label>人数 serves</label><input id="serves" placeholder="5-6"></div><div><label>型 pan (任意)</label><input id="pan"></div><div><label>静かさ ⭐</label><select id="quiet"><option>5<option>4<option>3<option>2<option>1</select></div></div></fieldset>
 <fieldset><legend>③ 材料</legend><small>手順の中の分量は「分量を挿入」で入れるので、材料名(item)は手順に出る名前そのままに。分数は 1/3、1 1/2 のように書けます。メートル法・US の両方を入れてください。</small><div id="ings"></div><button data-add="g">＋ グループ見出し</button> <button data-add="i">＋ 材料</button></fieldset>
 <fieldset><legend>③b 材料の解説カード (ingredient file / 任意)</legend><small>材料の横の ⓘ から開くカードです。カード名は材料名と同じか、材料名に含まれる名前に(例: GRAHAM CRACKERS)。各行は「ラベル | 本文」の形で、1行に1項目。</small><div id="spot"></div><button data-add="c">＋ カード</button><datalist id="dl"></datalist><datalist id="um"></datalist><datalist id="ui"></datalist></fieldset>
 <fieldset><legend>④ 手順と手順写真 (1手順あたり写真は最大4枚)</legend><div id="steps"></div><button data-add="s">＋ 手順</button></fieldset>
@@ -54,7 +54,7 @@ function buildNew(S){const ings=[];S.ings.forEach(i=>{if(i.g!==undefined){if(i.g
  const dir='images/recipes/'+S.slug,steps=trimSteps(S).map((s,k)=>{const n=stepNo(S,k),off=s.exN||0,o={number:n,title:(s.title||'').toUpperCase(),clock:s.clock||'',
   paragraphs:s.text.split('\n').map(x=>x.trim()).filter(Boolean)};if(s.note&&s.note.trim())o.stepNote=s.note.trim();
   if(s.n){o.stepImages=Array.from({length:s.n},(_,j)=>dir+'/step-'+n+'-'+String(off+j+1).padStart(2,'0')+'.jpg');const al=Array.from({length:s.n},(_,j)=>((s.alts||[])[j]||'').trim());if(al.some(Boolean))o.stepImageAlts=al}return o});
- const st={prep:S.prep,cook:S.cook};if(S.chill)st.chill=S.chill;st.total=S.total;st.serves=S.serves;if(S.pan)st.pan=S.pan;st.quiet=(()=>{const n=Math.max(1,Math.min(5,+S.quiet||5));return '⭐'.repeat(n)+'☆'.repeat(5-n)})();
+ const st={prep:S.prep};if(String(S.cook||'').trim())st.cook=S.cook;if(S.chill)st.chill=S.chill;st.total=S.total;st.serves=S.serves;if(S.pan)st.pan=S.pan;st.quiet=(()=>{const n=Math.max(1,Math.min(5,+S.quiet||5));return '⭐'.repeat(n)+'☆'.repeat(5-n)})();
  const cats=S.cats,r={slug:S.slug,title:S.title};if(S.seoTitle&&S.seoTitle.trim()&&S.seoTitle.trim()!==S.title)r.seoTitle=S.seoTitle.trim();r.source=S.source;if(S.sourceSecondary)r.sourceSecondary=S.sourceSecondary;
  if(S.original)r.original=S.original;if(S.originalUrl)r.originalUrl=S.originalUrl;if(S.dish)r.dish=S.dish;r.cuisine=S.cuisine;if(S.cuisineSecondary)r.cuisineSecondary=S.cuisineSecondary;if(S.cuisineTertiary)r.cuisineTertiary=S.cuisineTertiary;
  r.course=cats[0]||'';r.courseDisplay=cats.join(', ');r.categories=cats;r.dateAdded=S.dateAdded;r.timeStamp=t12(S.ts);r.description=S.description.trim();
@@ -159,7 +159,7 @@ function check(S,ctx){const E=[],W=[],e=m=>E.push(m),w=m=>W.push(m),r=build(S);
  S.steps.forEach((s,k)=>{const allA=(s.exAlts||[]).concat(Array.from({length:s.n},(_,j)=>(s.alts||[])[j]||''));for(let j=0;j<allA.length;j++){const a=String(allA[j]||'').trim();if(!a)w('手順'+(k+1)+' 写真'+(j+1)+': alt テキストが未入力です(画像検索とアクセシビリティ用。空だと自動の説明文になります)');else if(a.length>125)w('手順'+(k+1)+' 写真'+(j+1)+': alt が長すぎます('+a.length+'字。125字以内が目安)')}});
  {const tr=trimSteps(S);for(let q=tr.length;q<S.steps.length;q++)w('手順'+String(q+1).padStart(2,'0')+'は空のため書き出されません(不要なら削除してください)')}
  if(!r.steps.length)e('手順がありません');
- ['prep','cook','total','serves'].forEach(k=>{if(!String(S[k]||'').trim())e('stats.'+k+'が未入力')});
+ ['prep','total','serves'].forEach(k=>{if(!String(S[k]||'').trim())e('stats.'+k+'が未入力')});
  ['prep','cook','chill','total'].forEach(k=>{if(S[k]&&!/(min|hr|hour)/i.test(S[k]))e(k+' に単位が必要です(例: 15 mins / 1 hr 5 mins)。単位がないとGoogleに時間が伝わりません')});
  const sum=dur(S.prep)+dur(S.cook)+dur(S.chill),tot=dur(S.total);if(sum&&tot&&Math.abs(sum-tot)>5)w('時間: prep+cook+chill ≈ '+sum+'分 ですが total は '+tot+'分');
  if(!r.timeStamp)e('投稿時刻を入れてください');
@@ -298,9 +298,46 @@ function editUI(){$('slug').disabled=!!S.edit;$('editBanner').innerHTML=S.edit?'
 function loadEdit(){const slug=$('editSel').value;if(!slug)return;const r=(ctx.recipes||[]).find(x=>x.slug===slug);if(!r)return alert('レシピが見つかりません');
  if(!confirm('現在の入力内容は、「'+slug+'」の内容で置き換わります。続けますか?'))return;
  S=stateFromRecipe(r,man);ph={hero:null,recipe:null,steps:[]};psig='';idbDel();$('s_hero').textContent='';$('s_recipe').textContent='';syncFields();draw();run();
- if(!man&&S.steps.some(s=>s.exN===0))$('dstat').textContent+=' ※ image-manifest.json を読み込んでから開くと、既存の写真の表示とALT編集ができます'}
+ if(!man&&S.steps.some(s=>s.exN===0))$('dstat').textContent+=' ※ image-manifest.json を読み込んでから開くと、既存の写真の表示とALT編集ができます(編集中でも、あとから読み込めば反映されます)';if(man){const r=applyManifest();if(r&&r.found)$('dstat').textContent=' manifest から既存写真 '+r.photos+'枚を反映しました'}}
 $('b_edit').onclick=loadEdit;
-$('f_man').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{man=JSON.parse(await f.text());$('dstat').textContent=' manifest を読み込みました(次に「読み込んで編集」を押すと反映されます)'}catch(x){alert('manifest を読み込めません: '+x.message)}};
+function applyManifest(){
+  if(!man||!S||!S.edit)return null;
+  const entry=man[S.slug];
+  if(!entry)return{found:false,photos:0};
+  let photos=0;
+  S.steps.forEach((s,k)=>{
+    if(!s._o)return;
+    const no=String(s._o.number||(s._i+1)).replace(/\D/g,'').padStart(2,'0');
+    const list=(entry.steps&&entry.steps[no])||[];
+    if(!list.length)return;
+    const alts=Array.isArray(s.exAlts)?s.exAlts.slice():[];
+    const mx=Math.max(0,...list.map(p=>+((String(p).match(/-(\d+)\.[a-z]+$/i)||[])[1]||0)));
+    const n=Math.max(list.length,alts.length);
+    s.ex=Array.from({length:n},(_,j)=>list[j]||'');
+    s.exAlts=Array.from({length:n},(_,j)=>alts[j]||'');
+    s.exN=Math.max(mx,n);
+    photos+=list.length;
+  });
+  S._man=entry;
+  draw();run();
+  return{found:true,photos};
+}
+$('f_man').onchange=async e=>{
+  const f=e.target.files[0];if(!f)return;
+  try{
+    const j=JSON.parse(await f.text());
+    if(!j||typeof j!=='object'||Array.isArray(j))throw new Error('image-manifest.json の形式ではありません');
+    const n=Object.keys(j).length;
+    if(!n)throw new Error('中身が空です');
+    man=j;
+    const r=applyManifest();
+    let msg=' manifest を読み込みました('+n+'レシピ分)。';
+    if(r&&r.found)msg+='編集中の「'+S.slug+'」の既存写真 '+r.photos+'枚を反映しました。';
+    else if(r&&!r.found)msg+='⚠ 編集中の「'+S.slug+'」は manifest に載っていません(写真フォルダ名と slug が同じか確認してください)。';
+    else msg+='続けて「既存レシピを編集する」から読み込むと、既存の写真が表示されます。';
+    $('dstat').textContent=msg;
+  }catch(x){alert('manifest を読み込めません: '+x.message)}
+};
 editUI();restorePhotos();
 draw();run();
 </script></body></html>
