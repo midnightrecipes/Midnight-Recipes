@@ -110,6 +110,7 @@ The real secret here... Just use a dark chocolate that you’d happily eat strai
         'In a saucepan, whisk {{qty:CHOCOLATE FILLING::Granulated sugar}} sugar, {{qty:CHOCOLATE FILLING::Cornstarch}} cornstarch, {{qty:CHOCOLATE FILLING::Unsweetened cocoa powder}} cocoa powder, {{qty:CHOCOLATE FILLING::Espresso powder}} espresso powder, and {{qty:CHOCOLATE FILLING::Salt}} salt.',
         'Slowly pour in {{qty:CHOCOLATE FILLING::Whole milk}} whole milk, whisking thoroughly until completely smooth before turning on the heat.',
         'Cook over medium heat, whisking constantly until the mixture bubbles and thickens into a pudding-like consistency.',
+          'It is thick enough when it coats the back of a spoon and a line drawn with your finger stays clear.',
         'Remove the pan from the heat.'
       ],stepImages:['images/recipes/chocolate-cream-comfort-pie/step-02-01.jpg','images/recipes/chocolate-cream-comfort-pie/step-02-02.jpg','images/recipes/chocolate-cream-comfort-pie/step-02-03.jpg','images/recipes/chocolate-cream-comfort-pie/step-02-04.jpg']},
       {number:'03',
@@ -699,6 +700,7 @@ ingredientFile:[
           'Slowly pour the warm milk into the egg mixture while whisking continuously.',
           'Return the mixture to the saucepan and cook over medium-low heat, whisking constantly and scraping the bottom and corners.',
           'Once the custard thickens and large bubbles appear, continue cooking for another minute while whisking.',
+           'It is thick enough when it coats the back of a spoon and a line drawn with your finger stays clear.',
           'Remove from the heat.'
         ],
         stepImages: ['images/recipes/banana-banana-cream-pie/step-05-01.jpg', 'images/recipes/banana-banana-cream-pie/step-05-02.jpg', 'images/recipes/banana-banana-cream-pie/step-05-03.jpg']
@@ -861,7 +863,7 @@ Don’t over-sweeten it. The sweet potato provides natural sweetness, while crys
     slug:'building-block-pie-crust', title:'Building Block Pie Crust', source:'The Usuals', cuisine:'American', course:'Baking', courseDisplay:'Baking', categories:['Baking'], dish:'Homemade Pie Crust (3 Ways: No-Bake, Partial & Full Blind-Bake)',dateAdded:'2026-09-27', timeStamp:'',
     isUsuals:true, usualsCategory:'BASES & CRUSTS', foundInIntro:'Recipes that use this crust...', hideRecipeTags:true,
     description:'Reliable homemade butter pie crust with instructions for no pre-bake, partial blind-bake, and full blind-bake for sweet or savoury pies.',
-    usualIntro:`This is our go-to pie crust — the one we come back to whenever a recipe needs a buttery, tender crust. Nothing fancy. Just a reliable crust that works.\n\nWe use it for sweet pies, savoury pies, and pretty much anything in between.\n\nAt Midnight Recipes, our pies take three different routes: some go into the oven with an unbaked crust (No Pre-Baking), some need a little head start (Partial Blind-Baking), and others need the crust fully baked before the filling goes in (Full Blind-Baking).\n\n**No Pre-Baking** is for pies like Sweet Cherry Pie, where the filling and crust bake together. For a double-crust pie, the second portion of dough becomes the top crust.\n\n**Partial Blind-Baking** gives the crust a head start before the filling goes in. We use this method for pies like [Classic Pumpkin Pie](recipes/recipe.html?slug=classic-pumpkin-pie) and [Sweet Potato Ginger Pie](recipes/recipe.html?slug=sweet-potato-ginger-pie), where the crust needs extra time to bake without overcooking the filling.\n\n**Full Blind-Baking** takes the crust all the way to golden and crisp before the filling is added. This is useful for pies with fillings that are already cooked or don’t need to be baked.\n\nThree methods, one dependable crust. Choose the route that suits your pie.\n\nThis recipe makes enough for one double-crust pie, or two single-crust pies. If you only need a bottom crust, use half and freeze the rest. Or make the full batch anyway. Future-you might be grateful when the midnight urge to bake strikes.`,
+    usualIntro:`**Which option should I choose?**\n\n**Option A — No pre-baking.** The crust and filling bake together. Best for fruit pies and simple custard pies like [Chess Pie](recipes/chess-pie/).\n\n**Option B — Partial blind-bake.** The crust gets a short head start before the filling goes in. Best for [Classic Pumpkin Pie](recipes/classic-pumpkin-pie/), [Sweet Potato Ginger Pie](recipes/sweet-potato-ginger-pie/), [Calabaza en Tacha Pumpkin Pie](recipes/mexican-calabaza-en-tacha-pumpkin-pie/) and [Brown Butter Maple Pecan Pie](recipes/brown-butter-maple-pecan-pie/).\n\n**Option C — Full blind-bake.** The crust is baked until golden and crisp before the filling is added. Best for fillings that are already cooked or don’t need baking.\n\nThis is our go-to pie crust — the one we come back to whenever a recipe needs a buttery, tender crust. Nothing fancy. Just a reliable crust that works.\n\nWe use it for sweet pies, savoury pies, and pretty much anything in between.\n\nThis recipe makes enough for one double-crust pie, or two single-crust pies. If you only need a bottom crust, use half and freeze the rest. Or make the full batch anyway. Future-you might be grateful when the midnight urge to bake strikes.`,
     heroImage:'images/recipes/building-block-pie-crust/hero.jpg',
     heroImageAlt: 'Golden baked pie crust in a glass pie dish on a gray linen cloth',
     unitOverrides:{imperial:{'all-purpose flour':'cup','cold unsalted butter, cubed':'cup','salt':'tsp'},metric:{'cold water':'ml'}},
@@ -1680,8 +1682,8 @@ I may not know whether Midori would have chosen this one, but how about you? If 
         title: 'LET THE WATER BATH DO THE WORK',
         clock: '10:30 PM',
         paragraphs: [
-          'Place the loaf pan inside a larger, deep oven-safe tray. Carefully pour hot water into the outer tray to create a water bath.',
-          'Bake at 150°C / 300°F for approximately 45–50 mins, checking for doneness from around 45 mins. The edges should be set while the centre still jiggles slightly when the pan is gently moved.',
+          'Place the loaf pan inside a larger, deep oven-safe tray and set it on the middle rack of the oven. Carefully pour hot water into the tray until it comes about halfway up the sides of the loaf pan.',
+          'Bake at 150°C / 300°F for 45–50 mins. It is done when the edges are set and the centre still jiggles slightly, like soft jelly, when you gently move the pan.',
           'While the cheesecake bakes, you can go take a shower. Let the oven do the work for a while.'
         ],
         stepImages: ['images/recipes/silky-cheesecake/step-04-01.jpg']
@@ -3052,8 +3054,8 @@ If you’re planning a Christmas party but don’t have much time to prepare an 
         title: 'MAKE THE MIXTURE',
         clock: '10:09 PM',
         paragraphs: [
-          'Set aside about {{fixed:1/3 cup / 80 ml}} out of {{qty:Coconut milk, full-fat}} coconut milk. Add {{qty:Cornstarch}} cornstarch and whisk until completely smooth with no lumps.',
-          'Add {{qty:Granulated sugar}} sugar and {{qty:Salt}} salt to the cornstarch mixture and stir to combine. Pour in the remaining coconut milk and add {{qty:Cinnamon stick}} cinnamon stick.'
+          'In a small bowl, set aside about {{fixed:1/3 cup / 80 ml}} out of {{qty:Coconut milk, full-fat}} coconut milk. Add {{qty:Cornstarch}} cornstarch and whisk until completely smooth with no lumps.',
+          'Add {{qty:Granulated sugar}} sugar and {{qty:Salt}} salt to the cornstarch mixture and stir to combine. Transfer to a medium saucepan, then pour in the remaining coconut milk and add {{qty:Cinnamon stick}} cinnamon stick.'
         ],
         stepImages: [
           'images/recipes/tembleque/step-01-01.jpg',
@@ -3482,8 +3484,8 @@ I hope you’ll enjoy this little twist as much as I do!`,
         clock: '12:43 AM',
         paragraphs: [
           'Preheat the oven to 175°C / 350°F.',
-          'Spread {{qty:FILLING::Pecans, toasted, chopped}} (for the filling) + {{qty:TOPPING (optional)::Pecan halves, toasted}} (for the topping) pecans on a baking sheet and toast for 5–10 mins, until fragrant.',
-          'Let cool completely. Roughly chop {{qty:FILLING::Pecans, toasted, chopped}} pecans and reserve the remaining {{qty:TOPPING (optional)::Pecan halves, toasted}} whole pecan halves for the topping.'
+          'Spread {{qty:FILLING::Pecans, toasted, chopped}} pecans (for the filling) and {{qty:TOPPING (optional)::Pecan halves, toasted}} pecan halves (for the topping) on a baking sheet. Toast for 5–10 mins, until fragrant.',
+          'Let cool completely. Roughly chop the filling pecans and keep the pecan halves whole for the topping.'
         ],
         stepImages: ['images/recipes/brown-butter-maple-pecan-pie/step-01-01.jpg']
       },
@@ -3492,7 +3494,7 @@ I hope you’ll enjoy this little twist as much as I do!`,
         stepImageAlts: ['Unbaked pie crust pricked with a fork in a glass pie dish', 'Partially blind-baked pie crust, pale golden and set'],title: 'MAKE THE CRUST',
         clock: '12:45 AM',
         paragraphs: [
-          'While the pecans are roasting… start making Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).','Line the chilled pie crust with parchment paper and fill with pie weights or dried beans. Blind-bake for 10 mins, then remove the weights and bake for another 5 mins until the crust is lightly golden.','(Alternatively, prick the base with a fork and bake for 15 minutes without weights.)',
+          'While the pecans toast, start making Building Block Pie Crust (OPTION B — PARTIAL BLIND-BAKE).','Line the chilled pie crust with parchment paper and fill with pie weights or dried beans. Blind-bake for 10 mins, then remove the weights and bake for another 5 mins until the crust is lightly golden.','(Alternatively, prick the base with a fork and bake for 15 minutes without weights.)',
           'Let the crust cool completely before filling.'
         ],
         
@@ -3875,7 +3877,7 @@ Now, I’m curious to know how close my version is to the original. If you’ve 
   {
     slug: 'japanese-tahini-chicken-salad-banbanji',
     title: 'Japanese Tahini Chicken Salad (Easy Banbanji)',
-    seoTitle: 'Tahini Chicken Salad (Easy Banbanji) Recipe',
+    seoTitle: 'Japanese Tahini Chicken Salad (Banbanji)',
     source: 'Memory',
     dish: 'Banbanji (Japanese-style Bang Bang Chicken) / 棒棒鶏',
     cuisine: 'Japanese',
@@ -4150,7 +4152,7 @@ So, this is my take on **Japanese-style Bang Bang Chicken (Banbanji)**, a light,
   isUsuals: true,
   usualsCategory: 'SAUCES & DRESSINGS',
 
-  description: 'A rich, savoury, and garlicky homemade Caesar dressing made with mayonnaise, Parmesan, anchovy paste, garlic, and fresh lemon juice. Creamy, tangy, and full of flavour — so good, you might end up enjoying the dressing more than the salad.',
+  description: 'A creamy, garlicky homemade Caesar dressing with mayonnaise, Parmesan, anchovy paste, and lemon. Ready in 10 minutes and full of flavour.',
 
   usualIntro: `Do You Actually Like Caesar Salad?
 
@@ -4450,6 +4452,7 @@ Here’s my advice: try this recipe if you want to eat the dressing, not the veg
     heroImageAlt: 'Slice of chess pie with a caramelized golden top and a custard filling on a white plate, with the whole pie behind it',
     recipeImage: 'images/recipes/chess-pie/recipe.jpg',
     recipeImageAlt: 'Whole chess pie with a slice cut out and another slice on a plate beside it, on a kitchen towel',
+    usesUsual: 'building-block-pie-crust',
     usCupFractions: true,
     stepQuantityConversion: true,
     story: `Have you ever heard of a desperation pie?
