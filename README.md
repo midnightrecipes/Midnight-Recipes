@@ -125,3 +125,11 @@ Amounts written with `{{qty:GROUP::Item}}` follow the ingredient list (Metric/US
 - The search overlay has multi-select INGREDIENT and CUISINE filters. Ingredients can match ALL or ANY of the selected items; cuisines match ANY. The ingredient list is built from each recipe's `mainIngredients`, cleaned by `window.MIDNIGHT_INGREDIENT_RULES` at the end of `assets/js/data.js` (`hide`, `strip`, `alias`). Move lines from `suggested` into `alias` to merge more names. Nothing else needs editing when you add a recipe.
 - `title` is the name shown on the site. `dish` is the original/common name of the dish: it is searched on the site and sent to Google as the recipe's alternate name. `seoTitle` is optional: only set it when `title | MIDNIGHT RECIPES` would be longer than about 60 characters or lacks the words people search for. The Recipe Builder shows the resulting length.
 - Photo ALT texts live in `stepImageAlts` (one text per step photo, in photo order). The Recipe Builder has an ALT field under every step photo.
+
+## Recipe data rules
+
+### How "Total" time is counted
+`stats.total` is the time a cook actually needs from start to finish, following the critical path:
+- Waiting time that overlaps with other steps is **not** added (for example, resting or chilling pie dough while the filling is made).
+- Waiting time with nothing else to do (final chilling, setting, overnight rests) **is** included, and is also shown in `stats.chill`.
+- `stats.cook` is optional. Leave it out for no-cook recipes (salads, dressings) instead of writing "0 mins".
