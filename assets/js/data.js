@@ -4508,7 +4508,7 @@ This pie is made from what you have☆彡`,
           ],
           [
             'BEST CHOICE',
-            'Unsalted butter, melted and **COOLED** to room temperature before adding. Always let the butter cool completely before mixing it with the eggs. I once added the butter while it was still hot, and it partially cooked the eggs. A reminder from my first kitchen test: never skip this cooling step.'
+            'Unsalted butter, melted and cooled to room temperature before adding. Always let the butter cool completely before mixing it with the eggs. I once added the butter while it was still hot, and it partially cooked the eggs. A reminder from my first kitchen test: never skip this cooling step.'
           ],
           ['SUBSTITUTE', 'Salted butter can be used; simply reduce or omit the added salt.']
         ]
@@ -4525,7 +4525,7 @@ This pie is made from what you have☆彡`,
         ]
       },
       {
-        name: 'MILK',
+        name: 'WHOLE MILK',
         tag: 'THE SOFTENING GAMBIT',
         details: [
           ['FLAVOUR', 'Adds a mild, creamy dairy flavour without making the filling too heavy.'],
@@ -4575,10 +4575,10 @@ This pie is made from what you have☆彡`,
     ingredients: [
       {group:'PIE CRUST',usualSlug:'building-block-pie-crust',usualLabel:'Building Block Pie Crust'},
       { group: 'CHESS FILLING' },
-      { amount: 135, unit: 'g', imperialAmount: 2/3, imperialUnit: 'cup', item: 'Granulated sugar' },
-      { amount: 75, unit: 'g', imperialAmount: 1/3, imperialUnit: 'cup', item: 'Unsalted butter, melted and COOLED' },
+      { amount: 150, unit: 'g', imperialAmount: 3/4, imperialUnit: 'cup', item: 'Granulated sugar' },
+      { amount: 75, unit: 'g', imperialAmount: 1/3, imperialUnit: 'cup', item: 'Unsalted butter, melted and cooled' },
       { amount: 171, unit: 'g', imperialAmount: 3, imperialUnit: 'large', item: 'Eggs' },
-      { amount: 188, unit: 'ml', imperialAmount: 3/4, imperialUnit: 'cup', item: 'Milk' },
+      { amount: 118, unit: 'ml', imperialAmount: 2/1, imperialUnit: 'cup', item: 'Whole milk' },
       { amount: 16, unit: 'g', imperialAmount: 2, imperialUnit: 'tbsp', item: 'All-purpose flour' },
       { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'White vinegar' },
       { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Vanilla extract' },
@@ -4607,16 +4607,16 @@ This pie is made from what you have☆彡`,
         title: 'MIX THE FILLING',
         clock: '10:43 PM',
         paragraphs: [
-          'Melt {{qty:CHESS FILLING::Unsalted butter, melted and COOLED}} butter and let it cool completely to room temperature.',
+          'Melt {{qty:CHESS FILLING::Unsalted butter, melted and cooled}} butter and let it cool completely to room temperature.',
 
           'In a mixing bowl, combine {{qty:CHESS FILLING::Granulated sugar}} sugar, {{qty:CHESS FILLING::All-purpose flour}} all-purpose flour, and {{qty:CHESS FILLING::Salt}} salt.',
           'Whisk until evenly distributed and no flour lumps remain.',
 
           'Gradually incorporate {{qty:CHESS FILLING::Eggs}} eggs into the dry ingredients, mixing until smooth.',
 
-          'Slowly add {{qty:CHESS FILLING::Unsalted butter, melted and COOLED}} cooled melted butter to the egg mixture, stirring gently until incorporated.',
+          'Slowly add {{qty:CHESS FILLING::Unsalted butter, melted and cooled}} cooled melted butter to the egg mixture, stirring gently until incorporated.',
 
-          'Add {{qty:CHESS FILLING::Milk}} milk in several additions, mixing gently between each addition.',
+          'Add {{qty:CHESS FILLING::Whole milk}} milk in several additions, mixing gently between each addition.',
 
           'Stir in {{qty:CHESS FILLING::White vinegar}} vinegar and {{qty:CHESS FILLING::Vanilla extract}} vanilla extract.',
 
@@ -4654,24 +4654,21 @@ This pie is made from what you have☆彡`,
         stepImages: ['images/recipes/chess-pie/step-04-01.jpg']
       }
     ],
-    notes: [
-      [
-        'WHAT I WAS AIMING FOR',
-        'TOP: A thin, lightly browned surface with a delicate crust.\n\nFILLING: Moist, rich, and custard-like, with a little density.\n\nCRUST: A flaky pastry shell baked together with the filling.\n\nFLAVOUR: Buttery, gently sweet, with a subtle touch of acidity.'
-      ],
-      [
-        'A NOT-TOO-SWEET PIE',
-        'I wanted a Chess Pie that wasn’t overwhelmingly sweet. The 135g of sugar in this test is lower than in many traditional recipes, yet I wanted to keep the characteristic brown surface with this lower-sugar version.\n\nI also wanted to keep the whole eggs at three while increasing the milk compared with my earlier experiment, hoping to make the egg flavour less prominent.'
-      ],
-      [
-        'A NOTE FROM THE TEST KITCHEN',
-        'My first test didn’t go quite as planned.\n\nThe filling puffed up much more than expected, the surface became uneven, and some butter seemed to separate and float to the top.\n\nI had mixed the filling thoroughly, so the problem may involve more than just mixing technique. The temperature of the ingredients, the way the butter combines with the egg mixture, and the baking conditions all need further testing.\n\nFor the next attempt, I focused on gently mixing the ingredients without incorporating too much air, making sure the butter has cooled, and checking the filling as it bakes.\nSame ingredients, same amounts — simply changing the way they’re mixed transforms the result completely!'
-      ],
-      [
-        'Let the melted butter cool completely before using',
-        'I learned this the hard way during my first test. I added the melted butter while it was still hot, and it partially cooked the eggs, leaving bits of cooked egg in the filling. It was a reminder that melted butter must be cooled to room temperature before being incorporated.\n\nThis is a small but important step for a smooth, evenly mixed custard filling. Don’t rush it!'
-      ]
-    ],
+    
+notes: [
+  [
+    'WHAT I WAS AIMING FOR',
+    'TOP: A thin, delicate, evenly browned surface with the characteristic golden-brown crust of a traditional Chess Pie.\n\nFILLING: Moist, smooth, rich, and custard-like, with a little density.\n\nCRUST: A flaky pastry shell baked together with the filling, without blind baking.\n\nFLAVOUR: Buttery and pleasantly sweet, balanced with a subtle touch of acidity.'
+  ],
+  [
+    'WHY I RETURNED TO THE ORIGINAL RECIPE',
+    'My first test gave me the beautiful, evenly browned surface I was hoping for, and the pie tasted good, too.\n\nI later increased the milk to soften the egg flavour and reduced the sugar to make the pie less sweet. Unfortunately, these changes resulted in a filling that puffed up much more than expected, with an uneven, patchy surface instead of the delicate brown layer I wanted.\n\nI realized that preserving the traditional appearance and texture of Chess Pie mattered more to me than reducing the sweetness further or masking the egg flavour. So I decided to return to my original ingredient amounts.\n\nSometimes, the best version is the one you started with.'
+  ],
+  [
+    'LESSONS FROM THE TEST KITCHEN',
+    'Every test teaches me something new!\n\nI once added melted butter while it was still hot, and it partially cooked the eggs, leaving little bits of cooked egg in the filling. Always let the melted butter cool completely to room temperature before using it.\n\nIn another test, I added cold milk to the egg and butter mixture. I suspect the temperature difference may have contributed to the butter separating, although I have not confirmed the exact cause.\n\nFor the next attempt, I will bring the eggs and milk to room temperature, let the melted butter cool completely, and incorporate the ingredients gradually.\n\nThese small lessons are part of developing a better recipe. Sometimes, a failed attempt teaches you just as much as a successful one.'
+  ]
+],
     finePrint: {
       'BEST EATEN': 'Tomorrow, once completely cooled. Serve at room temperature or lightly chilled.',
       'MAKE AHEAD': 'Yes. Prepare the pie a day ahead and refrigerate once cooled.',

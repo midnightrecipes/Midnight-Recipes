@@ -27,7 +27,7 @@ for (const r of recipes) {
   else {
     const files = fs.readdirSync(path.join(root, dir));
     if (!files.some(f => /^hero\.(jpe?g)$/i.test(f))) E(s, `no hero.jpg in ${dir}/`);
-    files.filter(f => /\.(jpe?g)$/i.test(f) && !/^(hero|recipe|step-\d\d-\d\d)\.(jpe?g)$/i.test(f)).forEach(f => W(s, `photo "${f}" does not follow the naming rule (hero.jpg, recipe.jpg, step-NN-MM.jpg) and will not show`));
+    files.filter(f => /\.(jpe?g)$/i.test(f) && !/^(hero|recipe|schema-(1x1|4x3|16x9)|step-\d\d-\d\d)\.(jpe?g)$/i.test(f)).forEach(f => W(s, `photo "${f}" does not follow the naming rule (hero.jpg, recipe.jpg, step-NN-MM.jpg) and will not show`));
   }
   if (!has(`recipes/${r.slug}/index.html`)) E(s, `page recipes/${r.slug}/index.html is missing -> the link 404s (the GitHub Action creates it; check the Actions tab, or run: node .github/scripts/prerender-recipes.js)`);
   if (!sitemap.includes(`/recipes/${r.slug}/`)) W(s, 'not in sitemap.xml yet (the Action adds it)');

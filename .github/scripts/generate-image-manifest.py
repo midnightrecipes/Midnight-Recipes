@@ -16,7 +16,7 @@ manifest = {}
 if IMAGE_ROOT.exists():
     for folder in sorted(p for p in IMAGE_ROOT.iterdir() if p.is_dir()):
         slug = folder.name
-        entry = {"hero": None, "recipe": None, "steps": {}}
+        entry = {"hero": None, "recipe": None, "schema": [], "steps": {}}
         files = [p for p in folder.iterdir() if p.is_file() and p.suffix.lower() in EXTS]
         for p in sorted(files, key=lambda x: x.name):
             stem = p.stem.lower()
@@ -25,6 +25,9 @@ if IMAGE_ROOT.exists():
                 continue
             if stem == "recipe" and entry["recipe"] is None:
                 entry["recipe"] = rel(p)
+                continue
+            if stem.startswith("schema-"):
+                entry["schema"].append(rel(p))
                 continue
             m = STEP_RE.match(p.name)
             if m:

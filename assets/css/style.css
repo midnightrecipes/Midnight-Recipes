@@ -1885,3 +1885,12 @@ body.mr-ready .js-footer,body.mr-ready #app[data-prerender]~.site-footer{visibil
 .skip-link{position:absolute;left:12px;top:-60px;z-index:1000;padding:10px 16px;background:var(--ink);color:#fff;font-size:15px;text-decoration:none;border-radius:4px}
 .skip-link:focus{top:12px;outline:2px solid #fff;outline-offset:2px}
 #app:focus{outline:none}
+
+/* Breadcrumb (recipe pages) */
+.breadcrumb{margin:0 0 14px;font-size:13px;letter-spacing:.04em}
+.breadcrumb ol{display:flex;flex-wrap:wrap;gap:0;margin:0;padding:0;list-style:none}
+.breadcrumb li{display:flex;align-items:center}
+.breadcrumb li+li::before{content:'›';margin:0 8px;opacity:.6}
+.breadcrumb a{text-decoration:none;border-bottom:1px solid var(--line)}
+.breadcrumb a:hover,.breadcrumb a:focus-visible{border-bottom-color:currentColor}
+.breadcrumb [aria-current]{opacity:.75}

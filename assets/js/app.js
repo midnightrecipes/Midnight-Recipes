@@ -144,7 +144,7 @@ function schemaIngredient(x){
   if(!x||!x.item||x.hideFromIngredients)return '';
   let amount='';
   if(x.minAmount!=null&&x.maxAmount!=null)amount=`${x.minAmount}–${x.maxAmount}`;
-  else if(x.amount!=null)amount=String(x.amount);
+  else if(x.amount!=null)amount=((x.unit==='g'||x.unit==='ml')&&Number(x.amount)>=1)?String(Math.round(Number(x.amount))):String(x.amount);
   else if(x.minAmount!=null)amount=String(x.minAmount);
   else if(x.maxAmount!=null)amount=String(x.maxAmount);
   return [amount,x.unit,x.item].filter(v=>v!==undefined&&v!==null&&String(v).trim()!=='').join(' ');
@@ -187,6 +187,24 @@ function schemaDate(value){
   const month=months[match[1].toUpperCase()];
   return month?`${match[3]}-${month}-${match[2].padStart(2,'0')}`:undefined;
 }
+function breadcrumbTrail(r){
+  const home={name:'Home',url:`${SITE_URL}/`};
+  return r.isUsuals?[home,{name:'The Usuals',url:`${SITE_URL}/pages/usuals.html`},{name:r.title}]:[home,{name:'Recipes',url:`${SITE_URL}/recipes/index.html`},{name:r.title}];
+}
+function breadcrumbLd(r){
+  return {'@type':'BreadcrumbList',itemListElement:breadcrumbTrail(r).map((c,i)=>Object.assign({'@type':'ListItem',position:i+1,name:c.name},c.url?{item:c.url}:{}))};
+}
+function breadcrumbHtml(r){
+  const t=breadcrumbTrail(r),link=n=>n==='Home'?(root||'./'):n==='Recipes'?href('recipes/index.html'):href('pages/usuals.html');
+  return `<nav class="breadcrumb" aria-label="Breadcrumb"><ol>${t.map((c,i)=>i===t.length-1?`<li aria-current="page">${esc(c.name)}</li>`:`<li><a href="${link(c.name)}">${esc(c.name)}</a></li>`).join('')}</ol></nav>`;
+}
+function recipeKeywords(r){
+  const lc=v=>String(v||'').trim().toLowerCase();
+  const skip=new Set([...courseValues(r),...cuisineValues(r),r.course,r.cuisine,...(window.MIDNIGHT_SOURCES||[])].map(lc).filter(Boolean));
+  const out=[];
+  for(const k of [...(Array.isArray(r.tags)?r.tags:[]),...ingredientLabels(r)]){const t=String(k||'').trim();if(t&&!skip.has(lc(t))&&!out.some(o=>lc(o)===lc(t)))out.push(t)}
+  return out.join(', ')||undefined;
+}
 function addRecipeJsonLd(r){
   document.getElementById('recipe-jsonld')?.remove();
   const abs=p=>p?`${SITE_URL}/${p}`:undefined;
@@ -197,10 +215,10 @@ function addRecipeJsonLd(r){
   }).filter(Boolean);
   if(!ing.length||!steps.length)return;
   const st=r.stats||{};
-  const data={'@context':'https://schema.org','@type':'Recipe',name:r.title,alternateName:(r.dish&&String(r.dish).trim()&&r.dish!==r.title)?String(r.dish).trim():undefined,description:r.description||undefined,url:`${SITE_URL}/recipes/${encodeURIComponent(r.slug)}/`,image:[abs((imageManifest[String(r.slug||'').toLowerCase()]||{}).recipe||r.recipeImage),abs(imageData(r).heroImage)].filter(Boolean),datePublished:schemaDate(r.dateAdded),author:{'@type':'Person',name:'Mitsuka',url:`${SITE_URL}/pages/about.html`},recipeCategory:r.course||undefined,recipeCuisine:r.cuisine||undefined,prepTime:isoDuration(st.prep)||undefined,cookTime:isoDuration(st.cook)||undefined,totalTime:isoDuration(st.total)||undefined,recipeYield:st.serves!==undefined?String(st.serves):undefined,recipeIngredient:ing,recipeInstructions:steps};
+  const data={'@context':'https://schema.org','@type':'Recipe',name:r.title,alternateName:(r.dish&&String(r.dish).trim()&&r.dish!==r.title)?String(r.dish).trim():undefined,description:r.description||undefined,url:`${SITE_URL}/recipes/${encodeURIComponent(r.slug)}/`,image:[...(((imageManifest[String(r.slug||'').toLowerCase()]||{}).schema)||[]).map(abs),abs((imageManifest[String(r.slug||'').toLowerCase()]||{}).recipe||r.recipeImage),abs(imageData(r).heroImage)].filter(Boolean),datePublished:schemaDate(r.dateAdded),author:{'@type':'Person',name:'Mitsuka',url:`${SITE_URL}/pages/about.html`},recipeCategory:r.course||undefined,recipeCuisine:r.cuisine||undefined,keywords:recipeKeywords(r),prepTime:isoDuration(st.prep)||undefined,cookTime:isoDuration(st.cook)||undefined,totalTime:isoDuration(st.total)||undefined,recipeYield:st.serves!==undefined?String(st.serves):undefined,recipeIngredient:ing,recipeInstructions:steps};
   const rating=reviewStats(r);
 if(rating.count>0){data.aggregateRating={'@type':'AggregateRating',ratingValue:Number(rating.avg.toFixed(1)),ratingCount:rating.count};}
-  const el=document.createElement('script');el.type='application/ld+json';el.id='recipe-jsonld';el.textContent=JSON.stringify(data);document.head.appendChild(el);
+  const el=document.createElement('script');el.type='application/ld+json';el.id='recipe-jsonld';const ctxUrl=data['@context'];delete data['@context'];el.textContent=JSON.stringify({'@context':ctxUrl,'@graph':[data,breadcrumbLd(r)]});document.head.appendChild(el);
 }
 
 /* ---- ingredient cleanup for the search filter (rules live in data.js: MIDNIGHT_INGREDIENT_RULES) ---- */
@@ -611,7 +629,7 @@ function recipeHtml(r){
   const foundIn=foundTitles.map(title=>{const found=recipes.find(x=>x.title===title&&!x.isUsuals);return found?`<a href="${(root+'recipes/'+encodeURIComponent(found.slug)+'/')}">${esc(title)}</a>`:`<span>${esc(title)}</span>`;}).join('<br>');
   const intro=isUsual&&hasMeaningfulValue(r.usualIntro)?`<section class="usual-intro">${String(r.usualIntro).split(/\n\s*\n/).filter(Boolean).map(x=>`<p class="body-copy">${richText(x)}</p>`).join('')}</section>`:'';
   const statsPan=(isUsual||r.showPan)&&r.stats?.pan?`<br><b>Pan</b>: ${esc(r.stats.pan)}`:'';const statsChill=r.stats?.chill?` <b>Chill</b>: ${esc(r.stats.chill)}`:'';
-  return `<div class="recipe-card${r.fixedStepPhotoCells?' fixed-step-photo-cells':''}"><div class="rtop"><div><h1 class="rtitle">${esc(cutieText(r.title))}</h1><div id="recipeRating" class="recipe-rating" aria-live="polite"></div><div class="meta-line"><span>${r.timeStamp?`📍 ${esc(r.timeStamp)}${r.dateAdded?` · ${esc(new Date(r.dateAdded+'T00:00:00').toLocaleDateString('en-CA',{month:'short',day:'numeric',year:'numeric'}).toUpperCase())}`:''}<span> · TORONTO</span>`:'The Usuals'}</span></div><div class="recipe-meta-divider"></div><p class="facts">${isUsual?`<b>The Usuals</b>: <a href="${href('pages/usuals.html',{category:r.usualsCategory})}">${esc(r.usualsCategory)}</a>`:`<b>Source</b>: <a href="${categoryLink('source',r.source)}">${esc(r.source)}</a>${r.sourceSecondary?` / <a href="${categoryLink('source',r.sourceSecondary)}">${esc(r.sourceSecondary)}</a>`:''}${hasMeaningfulValue(r.original) ? `<br><b>Inspired by</b>: ${
+  return `<div class="recipe-card${r.fixedStepPhotoCells?' fixed-step-photo-cells':''}">${breadcrumbHtml(r)}<div class="rtop"><div><h1 class="rtitle">${esc(cutieText(r.title))}</h1><div id="recipeRating" class="recipe-rating" aria-live="polite"></div><div class="meta-line"><span>${r.timeStamp?`📍 ${esc(r.timeStamp)}${r.dateAdded?` · ${esc(new Date(r.dateAdded+'T00:00:00').toLocaleDateString('en-CA',{month:'short',day:'numeric',year:'numeric'}).toUpperCase())}`:''}<span> · TORONTO</span>`:'The Usuals'}</span></div><div class="recipe-meta-divider"></div><p class="facts">${isUsual?`<b>The Usuals</b>: <a href="${href('pages/usuals.html',{category:r.usualsCategory})}">${esc(r.usualsCategory)}</a>`:`<b>Source</b>: <a href="${categoryLink('source',r.source)}">${esc(r.source)}</a>${r.sourceSecondary?` / <a href="${categoryLink('source',r.sourceSecondary)}">${esc(r.sourceSecondary)}</a>`:''}${hasMeaningfulValue(r.original) ? `<br><b>Inspired by</b>: ${
   /<[a-z][\s\S]*>/i.test(r.original) 
     ? r.original 
     : (r.originalUrl 
@@ -1198,6 +1216,15 @@ function setupOverlay(){
     const mainEl=document.getElementById('app');if(mainEl)mainEl.setAttribute('tabindex','-1');
     const syncExpanded=(btn,overlay)=>{if(!btn||!overlay)return;const f=()=>btn.setAttribute('aria-expanded',overlay.dataset.open==='true'?'true':'false');new MutationObserver(f).observe(overlay,{attributes:true,attributeFilter:['data-open']});f()};
     syncExpanded(document.getElementById('menuBtn'),menu);syncExpanded(document.getElementById('searchBtn'),search);
+    if(search){
+      search.setAttribute('role','dialog');search.setAttribute('aria-modal','true');search.setAttribute('aria-label','Search recipes');
+      const behind=()=>[document.getElementById('app'),document.querySelector('.site-footer'),document.querySelector('.skip-link')].filter(Boolean);
+      new MutationObserver(()=>{
+        const open=search.dataset.open==='true';
+        behind().forEach(e=>open?e.setAttribute('inert',''):e.removeAttribute('inert'));
+        if(!open){const ae=document.activeElement;if(!ae||ae===document.body||search.contains(ae)){const b=document.getElementById('searchBtn');if(b)b.focus()}}
+      }).observe(search,{attributes:true,attributeFilter:['data-open']});
+    }
 
   document.getElementById('searchBtn').onclick=()=>{
     const open=search.dataset.open==='true';search.dataset.open=String(!open);

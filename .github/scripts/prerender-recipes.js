@@ -72,6 +72,7 @@ function pageFor(r) {
   const stepHtml = steps.map(s => `<li><strong>${esc(s.name)}</strong>${s.paras.map(p => `<p>${esc(p)}</p>`).join('')}</li>`).join('');
   const storyHtml = clean(r.story).split(/\n{2,}/).filter(Boolean).map(p => `<p>${esc(p.replace(/\n/g, ' '))}</p>`).join('');
   const meta = [st.prep && `Prep: ${st.prep}`, st.cook && `Cook: ${st.cook}`, st.total && `Total: ${st.total}`, st.serves && `Serves: ${st.serves}`].filter(Boolean).join(' · ');
+  const crumb = `<nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="${r.isUsuals ? '../../pages/usuals.html' : '../../recipes/index.html'}">${r.isUsuals ? 'The Usuals' : 'Recipes'}</a></li><li aria-current="page">${esc(r.title)}</li></ol></nav>`;
   const rs = mr.reviewStatsCache.get(slug);
   const rating = rs && rs.count ? `<p>Rated ${(Math.round(rs.avg * 10) / 10).toFixed(1)} / 5 (${rs.count} review${rs.count === 1 ? '' : 's'})</p>` : '';
 
@@ -86,7 +87,7 @@ ${hero ? `<link rel="preload" as="image" href="/${esc(hero)}" fetchpriority="hig
 <link rel="stylesheet" href="../../assets/css/style.css"><noscript><style>#app[data-prerender]{visibility:visible!important}.site-footer{visibility:visible!important}</style></noscript>
 ${ld ? `<script type="application/ld+json" id="recipe-jsonld">${ld}</script>` : ''}</head>
 <body data-depth="2" data-page="recipe" data-slug="${esc(slug)}"><script src="../../assets/js/shell.js"></script>
-<main class="page" id="app" data-prerender><div class="wrap"><article><h1>${esc(r.title)}</h1>${rating}${meta ? `<p>${esc(meta)}</p>` : ''}<p>${esc(desc)}</p>
+<main class="page" id="app" data-prerender><div class="wrap"><article>${crumb}<h1>${esc(r.title)}</h1>${rating}${meta ? `<p>${esc(meta)}</p>` : ''}<p>${esc(desc)}</p>
 ${storyHtml}<h2>Ingredients</h2>${ingBlock}<h2>Instructions</h2><ol>${stepHtml}</ol></article></div></main>
 <script src="../../assets/js/data.js"></script><script src="../../assets/js/app.js"></script><script src="../../assets/js/privacy-consent.js"></script></body></html>
 `;

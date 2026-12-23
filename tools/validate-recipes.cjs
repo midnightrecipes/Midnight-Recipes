@@ -22,7 +22,7 @@ const LIQ=/\b(milk|cream|water|juice|oil|vinegar|sauce|wine|sake|mirin|stock|bro
 const SOLID=/\b(flour|sugar|butter|cocoa|cornstarch|salt|pepper|nutmeg|cinnamon|cloves|ginger|oats|breadcrumbs|chocolate|zest|tartar|yeast)\b/i;
 const DENS={'icing sugar':120,'powdered sugar':120,'flour':120,'granulated sugar':200,'sugar':200,'brown sugar':220,'unsalted butter':227,'butter':227,'cornstarch':128,'cocoa':86,'salt':288};
 const CUPML={cup:240,tbsp:15,tsp:5},CUPFRAC={cup:1,tbsp:1/16,tsp:1/48};
-const imgOk=/^(hero(-list)?|recipe|step-(\d\d)-(\d\d))\.(jpe?g|webp)$/i;
+const imgOk=/^(hero(-list)?|recipe|schema-(1x1|4x3|16x9)|step-(\d\d)-(\d\d))\.(jpe?g|webp)$/i; // schema-* = extra ratios for structured data only (tools/make-schema-images.py)
 
 // duplicate keys inside a recipe object (valid JS, but the last one silently wins)
 (function dupKeys(){const start=raw.indexOf('window.MIDNIGHT_RECIPES');let i=raw.indexOf('[',start),depth=0,st=null,cur=null,keys=null,prev='';

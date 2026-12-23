@@ -47,9 +47,21 @@ function inject(file, depth, html) {
   return true;
 }
 
+
+// ItemList JSON-LD for the All Recipes page: lists exactly the recipes the page shows (taken from its own rendered HTML)
+function addItemList(file, html) {
+  const slugs = [...new Set([...html.matchAll(/recipes\/([a-z0-9-]+)\//g)].map(m => m[1]))];
+  if (!slugs.length) return;
+  const ld = { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: slugs.map((slug, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://midnightrecipes.com/recipes/${slug}/` })) };
+  const tag = `<script type="application/ld+json" id="itemlist-jsonld">${JSON.stringify(ld)}</script>\n`;
+  let t = read(file).replace(/<script type="application\/ld\+json" id="itemlist-jsonld">[\s\S]*?<\/script>\n?/, '');
+  t = t.replace('</head>', () => tag + '</head>');
+  fs.writeFileSync(path.join(root, file), t);
+}
+
 const PAGES = [['index.html', 'home', 0, 'top'], ['recipes/index.html', 'all', 1, 'all'], ['pages/about.html', 'about', 1, 'about'], ['pages/contact.html', 'contact', 1, 'contact'], ['pages/usuals.html', 'usuals', 1, 'usuals']];
 for (const [file, page, depth, fn] of PAGES) {
-  try { const html = render(page, depth, fn); if (html.length < 200) throw new Error('rendered only ' + html.length + ' chars'); inject(file, depth, html); console.log('prerendered', file, '(' + html.length + ' chars)'); }
+  try { const html = render(page, depth, fn); if (html.length < 200) throw new Error('rendered only ' + html.length + ' chars'); inject(file, depth, html); if (file === 'recipes/index.html') addItemList(file, html); console.log('prerendered', file, '(' + html.length + ' chars)'); }
   catch (e) { console.warn('SKIPPED', file, '-', e.message); }
 }
 // every other page: real footer only (their content depends on the URL)
