@@ -547,8 +547,7 @@
     "hero": "images/recipes/melktert/hero.jpg",
     "recipe": "images/recipes/melktert/recipe.jpg",
     "schema": [
-      "images/recipes/melktert/schema-1x1.jpg",
-      "images/recipes/melktert/schema-4x3.jpg"
+      "images/recipes/melktert/schema-1x1.jpg"
     ],
     "og": "images/recipes/melktert/og-1200x630.jpg",
     "ogSize": [
