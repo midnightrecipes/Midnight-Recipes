@@ -2,7 +2,15 @@
   "addictive-spicy-taiwan-ground-pork": {
     "hero": "images/recipes/addictive-spicy-taiwan-ground-pork/hero.jpg",
     "recipe": "images/recipes/addictive-spicy-taiwan-ground-pork/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/addictive-spicy-taiwan-ground-pork/schema-1x1.jpg",
+      "images/recipes/addictive-spicy-taiwan-ground-pork/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/addictive-spicy-taiwan-ground-pork/og-1200x630.jpg",
+    "ogSize": [
+      797,
+      418
+    ],
     "steps": {
       "01": [
         "images/recipes/addictive-spicy-taiwan-ground-pork/step-01-01.jpg",
@@ -29,7 +37,15 @@
   "apple-creme-brulee": {
     "hero": "images/recipes/apple-creme-brulee/hero.jpg",
     "recipe": "images/recipes/apple-creme-brulee/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/apple-creme-brulee/schema-1x1.jpg",
+      "images/recipes/apple-creme-brulee/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/apple-creme-brulee/og-1200x630.jpg",
+    "ogSize": [
+      965,
+      507
+    ],
     "steps": {
       "01": [
         "images/recipes/apple-creme-brulee/step-01-01.jpg",
@@ -59,7 +75,15 @@
   "banana-banana-cream-pie": {
     "hero": "images/recipes/banana-banana-cream-pie/hero.jpg",
     "recipe": "images/recipes/banana-banana-cream-pie/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/banana-banana-cream-pie/schema-1x1.jpg",
+      "images/recipes/banana-banana-cream-pie/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/banana-banana-cream-pie/og-1200x630.jpg",
+    "ogSize": [
+      965,
+      507
+    ],
     "steps": {
       "01": [
         "images/recipes/banana-banana-cream-pie/step-01-01.jpg",
@@ -100,7 +124,15 @@
   "beef-chili": {
     "hero": "images/recipes/beef-chili/hero.jpg",
     "recipe": "images/recipes/beef-chili/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/beef-chili/schema-1x1.jpg",
+      "images/recipes/beef-chili/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/beef-chili/og-1200x630.jpg",
+    "ogSize": [
+      683,
+      359
+    ],
     "steps": {
       "01": [
         "images/recipes/beef-chili/step-01-01.jpg",
@@ -123,7 +155,15 @@
   "brown-butter-maple-pecan-pie": {
     "hero": "images/recipes/brown-butter-maple-pecan-pie/hero.jpg",
     "recipe": "images/recipes/brown-butter-maple-pecan-pie/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/brown-butter-maple-pecan-pie/schema-1x1.jpg",
+      "images/recipes/brown-butter-maple-pecan-pie/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/brown-butter-maple-pecan-pie/og-1200x630.jpg",
+    "ogSize": [
+      933,
+      490
+    ],
     "steps": {
       "01": [
         "images/recipes/brown-butter-maple-pecan-pie/step-01-01.jpg"
@@ -150,7 +190,15 @@
   "building-block-pie-crust": {
     "hero": "images/recipes/building-block-pie-crust/hero.jpg",
     "recipe": null,
-    "schema": [],
+    "schema": [
+      "images/recipes/building-block-pie-crust/schema-1x1.jpg",
+      "images/recipes/building-block-pie-crust/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/building-block-pie-crust/og-1200x630.jpg",
+    "ogSize": [
+      1086,
+      570
+    ],
     "steps": {
       "01": [
         "images/recipes/building-block-pie-crust/step-01-01.jpg",
@@ -182,7 +230,15 @@
   "carlota-de-limon": {
     "hero": "images/recipes/carlota-de-limon/hero.jpg",
     "recipe": "images/recipes/carlota-de-limon/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/carlota-de-limon/schema-1x1.jpg",
+      "images/recipes/carlota-de-limon/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/carlota-de-limon/og-1200x630.jpg",
+    "ogSize": [
+      933,
+      490
+    ],
     "steps": {
       "01": [
         "images/recipes/carlota-de-limon/step-01-01.jpg",
@@ -203,7 +259,15 @@
   "chess-pie": {
     "hero": "images/recipes/chess-pie/hero.jpg",
     "recipe": "images/recipes/chess-pie/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/chess-pie/schema-1x1.jpg",
+      "images/recipes/chess-pie/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/chess-pie/og-1200x630.jpg",
+    "ogSize": [
+      932,
+      489
+    ],
     "steps": {
       "02": [
         "images/recipes/chess-pie/step-02-01.jpg",
@@ -223,7 +287,15 @@
   "chocolate-cream-comfort-pie": {
     "hero": "images/recipes/chocolate-cream-comfort-pie/hero.jpg",
     "recipe": "images/recipes/chocolate-cream-comfort-pie/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/chocolate-cream-comfort-pie/schema-1x1.jpg",
+      "images/recipes/chocolate-cream-comfort-pie/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/chocolate-cream-comfort-pie/og-1200x630.jpg",
+    "ogSize": [
+      965,
+      507
+    ],
     "steps": {
       "01": [
         "images/recipes/chocolate-cream-comfort-pie/step-01-01.jpg",
@@ -255,7 +327,15 @@
   "classic-pumpkin-pie": {
     "hero": "images/recipes/classic-pumpkin-pie/hero.jpg",
     "recipe": "images/recipes/classic-pumpkin-pie/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/classic-pumpkin-pie/schema-1x1.jpg",
+      "images/recipes/classic-pumpkin-pie/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/classic-pumpkin-pie/og-1200x630.jpg",
+    "ogSize": [
+      965,
+      507
+    ],
     "steps": {
       "02": [
         "images/recipes/classic-pumpkin-pie/step-02-01.jpg",
@@ -272,7 +352,15 @@
   "cowboy-bbq-sauce": {
     "hero": "images/recipes/cowboy-bbq-sauce/hero.jpg",
     "recipe": null,
-    "schema": [],
+    "schema": [
+      "images/recipes/cowboy-bbq-sauce/schema-1x1.jpg",
+      "images/recipes/cowboy-bbq-sauce/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/cowboy-bbq-sauce/og-1200x630.jpg",
+    "ogSize": [
+      683,
+      359
+    ],
     "steps": {
       "01": [
         "images/recipes/cowboy-bbq-sauce/step-01-01.jpg",
@@ -284,7 +372,15 @@
   "fun-key-lime-pie": {
     "hero": "images/recipes/fun-key-lime-pie/hero.jpg",
     "recipe": "images/recipes/fun-key-lime-pie/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/fun-key-lime-pie/schema-1x1.jpg",
+      "images/recipes/fun-key-lime-pie/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/fun-key-lime-pie/og-1200x630.jpg",
+    "ogSize": [
+      925,
+      486
+    ],
     "steps": {
       "01": [
         "images/recipes/fun-key-lime-pie/step-01-01.jpg",
@@ -317,7 +413,15 @@
   "homemade-caesar-dressing": {
     "hero": "images/recipes/homemade-caesar-dressing/hero.jpg",
     "recipe": "images/recipes/homemade-caesar-dressing/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/homemade-caesar-dressing/schema-1x1.jpg",
+      "images/recipes/homemade-caesar-dressing/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/homemade-caesar-dressing/og-1200x630.jpg",
+    "ogSize": [
+      933,
+      490
+    ],
     "steps": {
       "01": [
         "images/recipes/homemade-caesar-dressing/step-01-01.jpg",
@@ -333,7 +437,15 @@
   "japanese-tahini-chicken-salad-banbanji": {
     "hero": "images/recipes/japanese-tahini-chicken-salad-banbanji/hero.jpg",
     "recipe": "images/recipes/japanese-tahini-chicken-salad-banbanji/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/japanese-tahini-chicken-salad-banbanji/schema-1x1.jpg",
+      "images/recipes/japanese-tahini-chicken-salad-banbanji/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/japanese-tahini-chicken-salad-banbanji/og-1200x630.jpg",
+    "ogSize": [
+      933,
+      490
+    ],
     "steps": {
       "01": [
         "images/recipes/japanese-tahini-chicken-salad-banbanji/step-01-01.jpg",
@@ -355,7 +467,15 @@
   "khai-yat-sai": {
     "hero": "images/recipes/khai-yat-sai/hero.jpg",
     "recipe": "images/recipes/khai-yat-sai/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/khai-yat-sai/schema-1x1.jpg",
+      "images/recipes/khai-yat-sai/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/khai-yat-sai/og-1200x630.jpg",
+    "ogSize": [
+      797,
+      418
+    ],
     "steps": {
       "01": [
         "images/recipes/khai-yat-sai/step-01-01.jpg",
@@ -386,7 +506,15 @@
   "lumberjack-cake": {
     "hero": "images/recipes/lumberjack-cake/hero.jpg",
     "recipe": "images/recipes/lumberjack-cake/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/lumberjack-cake/schema-1x1.jpg",
+      "images/recipes/lumberjack-cake/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/lumberjack-cake/og-1200x630.jpg",
+    "ogSize": [
+      965,
+      507
+    ],
     "steps": {
       "02": [
         "images/recipes/lumberjack-cake/step-02-01.jpg",
@@ -418,7 +546,15 @@
   "melktert": {
     "hero": "images/recipes/melktert/hero.jpg",
     "recipe": "images/recipes/melktert/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/melktert/schema-1x1.jpg",
+      "images/recipes/melktert/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/melktert/og-1200x630.jpg",
+    "ogSize": [
+      933,
+      490
+    ],
     "steps": {
       "01": [
         "images/recipes/melktert/step-01-01.jpg",
@@ -453,7 +589,15 @@
   "mexican-calabaza-en-tacha-pumpkin-pie": {
     "hero": "images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/hero.jpg",
     "recipe": "images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/schema-1x1.jpg",
+      "images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/og-1200x630.jpg",
+    "ogSize": [
+      798,
+      419
+    ],
     "steps": {
       "02": [
         "images/recipes/mexican-calabaza-en-tacha-pumpkin-pie/step-02-01.jpg",
@@ -479,7 +623,15 @@
   "moms-hamburg-steak": {
     "hero": "images/recipes/moms-hamburg-steak/hero.jpg",
     "recipe": "images/recipes/moms-hamburg-steak/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/moms-hamburg-steak/schema-1x1.jpg",
+      "images/recipes/moms-hamburg-steak/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/moms-hamburg-steak/og-1200x630.jpg",
+    "ogSize": [
+      965,
+      507
+    ],
     "steps": {
       "01": [
         "images/recipes/moms-hamburg-steak/step-01-01.jpg",
@@ -503,7 +655,15 @@
   "pf-changs-chicken-lettuce-wraps": {
     "hero": "images/recipes/pf-changs-chicken-lettuce-wraps/hero.jpg",
     "recipe": "images/recipes/pf-changs-chicken-lettuce-wraps/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/pf-changs-chicken-lettuce-wraps/schema-1x1.jpg",
+      "images/recipes/pf-changs-chicken-lettuce-wraps/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/pf-changs-chicken-lettuce-wraps/og-1200x630.jpg",
+    "ogSize": [
+      933,
+      490
+    ],
     "steps": {
       "01": [
         "images/recipes/pf-changs-chicken-lettuce-wraps/step-01-01.jpg"
@@ -532,7 +692,15 @@
   "sichuan-kung-pao-chicken": {
     "hero": "images/recipes/sichuan-kung-pao-chicken/hero.jpg",
     "recipe": "images/recipes/sichuan-kung-pao-chicken/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/sichuan-kung-pao-chicken/schema-1x1.jpg",
+      "images/recipes/sichuan-kung-pao-chicken/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/sichuan-kung-pao-chicken/og-1200x630.jpg",
+    "ogSize": [
+      966,
+      507
+    ],
     "steps": {
       "01": [
         "images/recipes/sichuan-kung-pao-chicken/step-01-01.jpg",
@@ -553,7 +721,15 @@
   "silky-cheesecake": {
     "hero": "images/recipes/silky-cheesecake/hero.jpg",
     "recipe": "images/recipes/silky-cheesecake/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/silky-cheesecake/schema-1x1.jpg",
+      "images/recipes/silky-cheesecake/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/silky-cheesecake/og-1200x630.jpg",
+    "ogSize": [
+      1024,
+      538
+    ],
     "steps": {
       "02": [
         "images/recipes/silky-cheesecake/step-02-01.jpg",
@@ -578,7 +754,15 @@
   "strawberry-and-arugula-salad": {
     "hero": "images/recipes/strawberry-and-arugula-salad/hero.jpg",
     "recipe": "images/recipes/strawberry-and-arugula-salad/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/strawberry-and-arugula-salad/schema-1x1.jpg",
+      "images/recipes/strawberry-and-arugula-salad/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/strawberry-and-arugula-salad/og-1200x630.jpg",
+    "ogSize": [
+      856,
+      449
+    ],
     "steps": {
       "01": [
         "images/recipes/strawberry-and-arugula-salad/step-01-01.jpg",
@@ -592,7 +776,15 @@
   "sweet-chili-peanut-chicken": {
     "hero": "images/recipes/sweet-chili-peanut-chicken/hero.jpg",
     "recipe": "images/recipes/sweet-chili-peanut-chicken/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/sweet-chili-peanut-chicken/schema-1x1.jpg",
+      "images/recipes/sweet-chili-peanut-chicken/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/sweet-chili-peanut-chicken/og-1200x630.jpg",
+    "ogSize": [
+      886,
+      465
+    ],
     "steps": {
       "01": [
         "images/recipes/sweet-chili-peanut-chicken/step-01-01.jpg",
@@ -616,7 +808,15 @@
   "sweet-potato-ginger-pie": {
     "hero": "images/recipes/sweet-potato-ginger-pie/hero.jpg",
     "recipe": "images/recipes/sweet-potato-ginger-pie/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/sweet-potato-ginger-pie/schema-1x1.jpg",
+      "images/recipes/sweet-potato-ginger-pie/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/sweet-potato-ginger-pie/og-1200x630.jpg",
+    "ogSize": [
+      965,
+      507
+    ],
     "steps": {
       "01": [
         "images/recipes/sweet-potato-ginger-pie/step-01-01.jpg",
@@ -639,7 +839,15 @@
   "syrniki-farmers-cheese-pancakes": {
     "hero": "images/recipes/syrniki-farmers-cheese-pancakes/hero.jpg",
     "recipe": "images/recipes/syrniki-farmers-cheese-pancakes/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/syrniki-farmers-cheese-pancakes/schema-1x1.jpg",
+      "images/recipes/syrniki-farmers-cheese-pancakes/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/syrniki-farmers-cheese-pancakes/og-1200x630.jpg",
+    "ogSize": [
+      965,
+      507
+    ],
     "steps": {
       "01": [
         "images/recipes/syrniki-farmers-cheese-pancakes/step-01-01.jpg",
@@ -661,7 +869,15 @@
   "tembleque": {
     "hero": "images/recipes/tembleque/hero.jpg",
     "recipe": "images/recipes/tembleque/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/tembleque/schema-1x1.jpg",
+      "images/recipes/tembleque/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/tembleque/og-1200x630.jpg",
+    "ogSize": [
+      788,
+      414
+    ],
     "steps": {
       "01": [
         "images/recipes/tembleque/step-01-01.jpg",
@@ -685,7 +901,15 @@
   "tom-kha-gai": {
     "hero": "images/recipes/tom-kha-gai/hero.jpg",
     "recipe": "images/recipes/tom-kha-gai/recipe.jpg",
-    "schema": [],
+    "schema": [
+      "images/recipes/tom-kha-gai/schema-1x1.jpg",
+      "images/recipes/tom-kha-gai/schema-4x3.jpg"
+    ],
+    "og": "images/recipes/tom-kha-gai/og-1200x630.jpg",
+    "ogSize": [
+      892,
+      468
+    ],
     "steps": {
       "01": [
         "images/recipes/tom-kha-gai/step-01-01.jpg",

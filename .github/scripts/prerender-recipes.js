@@ -19,7 +19,7 @@ try { manifest = JSON.parse(read('assets/js/image-manifest.json')); } catch (e) 
 // ---- run app.js in a sandbox with a fake DOM and pull out the helpers we need ----
 let jsonld = '';
 const el = () => ({ dataset: {}, style: {}, classList: { add() {}, remove() {}, toggle() {} }, setAttribute() {}, appendChild() {}, remove() {} });
-const doc = { body: { dataset: { depth: '0', page: 'prerender' } }, head: { appendChild(n) { if (n && n.type === 'application/ld+json') jsonld = n.textContent; } },
+const doc = { body: { dataset: { depth: '2', page: 'prerender' } }, head: { appendChild(n) { if (n && n.type === 'application/ld+json') jsonld = n.textContent; } },
   getElementById: () => null, querySelector: () => null, querySelectorAll: () => [], addEventListener() {}, createElement: () => el() };
 const ctx = { window: data.window, document: doc, location: { search: '', pathname: '/' }, URLSearchParams,
   localStorage: { getItem: () => null, setItem() {} }, navigator: {}, console, setTimeout, fetch: () => Promise.reject(new Error('no network in sandbox')) };
@@ -27,12 +27,26 @@ vm.createContext(ctx);
 let app = read('assets/js/app.js');
 const tail = /\ninit\(\);\s*\}\)\(\);\s*$/;
 if (!tail.test(app)) throw new Error('app.js no longer ends with "init(); })();" - update prerender-recipes.js');
-app = app.replace(tail, '\nwindow.__mr={schemaIngredient,schemaStepText,addRecipeJsonLd,reviewStatsCache,setManifest:m=>{imageManifest=m}};\n})();');
+app = app.replace(tail, '\nwindow.__mr={renderIngredients,recipeHtml,schemaIngredient,schemaStepText,addRecipeJsonLd,reviewStatsCache,setManifest:m=>{imageManifest=m}};\n})();');
 vm.runInContext(app, ctx);
 const mr = ctx.window.__mr;
 mr.setManifest(manifest);
+// the page defaults to US/Canadian units for visitors; make the static copy match
+ctx.window.__recipeUnit = 'imperial'; ctx.window.__recipeScale = 1;
 const SUPABASE_URL = (app.match(/const SUPABASE_URL='([^']+)'/) || [])[1];
 const SUPABASE_KEY = (app.match(/const SUPABASE_PUBLISHABLE_KEY='([^']+)'/) || [])[1];
+
+
+// The ingredient list is filled in by JS at runtime (renderIngredients). Run the same function against a stand-in element
+// so the static HTML contains the identical list.
+function ingredientListHtml(r) {
+  const list = { innerHTML: '' };
+  const saved = doc.getElementById;
+  doc.getElementById = id => (id === 'ingredientsList' ? list : null);
+  try { mr.renderIngredients(r, 1, 'imperial'); } catch (e) { console.warn('ingredient list failed for', r.slug, e.message); }
+  doc.getElementById = saved;
+  return list.innerHTML;
+}
 
 async function loadRatings() {
   if (!SUPABASE_URL || !SUPABASE_KEY || typeof fetch !== 'function') return;
@@ -53,7 +67,9 @@ const clean = s => String(s ?? '').replace(/\*+/g, '').trim();
 function pageFor(r) {
   const slug = r.slug, url = `${SITE}/recipes/${slug}/`;
   const hero = (manifest[slug] && manifest[slug].hero) || r.heroImage || '';
-  const heroUrl = hero ? `${SITE}/${hero}` : `${SITE}/images/og-default.jpg`;
+  const ogFile = (manifest[slug] && manifest[slug].og) || '';
+  const ogSize = (manifest[slug] && manifest[slug].ogSize) || null;
+  const heroUrl = ogFile ? `${SITE}/${ogFile}` : hero ? `${SITE}/${hero}` : `${SITE}/images/og-default.jpg`;
   const title = `${r.seoTitle || r.title} | ${NAME}`;
   const desc = (r.description || `${r.title} from ${NAME}.`).replace(/\s+/g, ' ').trim();
   const st = r.stats || {};
@@ -73,6 +89,7 @@ function pageFor(r) {
   const storyHtml = clean(r.story).split(/\n{2,}/).filter(Boolean).map(p => `<p>${esc(p.replace(/\n/g, ' '))}</p>`).join('');
   const meta = [st.prep && `Prep: ${st.prep}`, st.cook && `Cook: ${st.cook}`, st.total && `Total: ${st.total}`, st.serves && `Serves: ${st.serves}`].filter(Boolean).join(' · ');
   const crumb = `<nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="${r.isUsuals ? '../../pages/usuals.html' : '../../recipes/index.html'}">${r.isUsuals ? 'The Usuals' : 'Recipes'}</a></li><li aria-current="page">${esc(r.title)}</li></ol></nav>`;
+  const recipeBody = mr.recipeHtml(r).replace('<ul class="ing" id="ingredientsList"></ul>', () => `<ul class="ing" id="ingredientsList">${ingredientListHtml(r)}</ul>`);   // exactly what app.js renders for visitors: story, Ingredient File, notes, fine print, photos, breadcrumb
   const rs = mr.reviewStatsCache.get(slug);
   const rating = rs && rs.count ? `<p>Rated ${(Math.round(rs.avg * 10) / 10).toFixed(1)} / 5 (${rs.count} review${rs.count === 1 ? '' : 's'})</p>` : '';
 
@@ -80,15 +97,14 @@ function pageFor(r) {
 <meta name="google-adsense-account" content="ca-pub-7114534041155445">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><meta name="theme-color" content="#BCC8CC">
 <link rel="canonical" href="${url}"><link rel="icon" href="/favicon.png" type="image/png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest">
-<meta property="og:type" content="article"><meta property="og:site_name" content="${NAME}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${esc(heroUrl)}">
+<meta property="og:type" content="article"><meta property="og:site_name" content="${NAME}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${esc(heroUrl)}">${ogFile && ogSize ? `<meta property="og:image:width" content="${ogSize[0]}"><meta property="og:image:height" content="${ogSize[1]}">` : ''}
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${esc(heroUrl)}">
 ${hero ? `<link rel="preload" as="image" href="/${esc(hero)}" fetchpriority="high">` : ''}
 <link rel="preload" href="/assets/fonts/cutie-queues.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/js/image-manifest.json" as="fetch" crossorigin>
 <link rel="stylesheet" href="../../assets/css/style.css"><noscript><style>#app[data-prerender]{visibility:visible!important}.site-footer{visibility:visible!important}</style></noscript>
 ${ld ? `<script type="application/ld+json" id="recipe-jsonld">${ld}</script>` : ''}</head>
 <body data-depth="2" data-page="recipe" data-slug="${esc(slug)}"><script src="../../assets/js/shell.js"></script>
-<main class="page" id="app" data-prerender><div class="wrap"><article>${crumb}<h1>${esc(r.title)}</h1>${rating}${meta ? `<p>${esc(meta)}</p>` : ''}<p>${esc(desc)}</p>
-${storyHtml}<h2>Ingredients</h2>${ingBlock}<h2>Instructions</h2><ol>${stepHtml}</ol></article></div></main>
+<main class="page" id="app" data-prerender>${recipeBody}</main>
 <script src="../../assets/js/data.js"></script><script src="../../assets/js/app.js"></script><script src="../../assets/js/privacy-consent.js"></script></body></html>
 `;
 }
