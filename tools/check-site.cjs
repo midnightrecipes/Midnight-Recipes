@@ -40,6 +40,9 @@ for (const r of recipes) {
   refs.filter(p => !has(p)).forEach(p => E(s, `data.js lists ${p} but the file does not exist (check spelling / upper-lower case)`));
 }
 if (!recipes.length) E('data.js', 'no recipes found');
+// the small files visitors download must match data.js
+try { require('child_process').execFileSync(process.execPath, [path.join(__dirname, 'build-recipe-data.cjs'), '--check'], { stdio: 'pipe' }); }
+catch (e) { E('assets/js/recipes-index.js', 'out of date compared with data.js - run: node tools/build-recipe-data.cjs'); }
 
 warns.forEach(w => console.log('WARN  ' + w));
 errors.forEach(e => console.log('ERROR ' + e));

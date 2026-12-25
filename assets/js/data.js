@@ -4457,25 +4457,36 @@ Here’s my advice: try this recipe if you want to eat the dressing, not the veg
     stepQuantityConversion: true,
     story: `Have you ever heard of a desperation pie?
 
+
 I came across the term online for the first time and found the idea really interesting. Desperation pies are a family of American pies associated with times when money and ingredients were scarce. During the Great Depression, home bakers found ways to make something sweet and comforting with whatever they already had in their kitchens. I love the thought that even during difficult times, people still found joy in baking at home.
+
 
 Chess Pie is one of the pies often associated with this tradition.
 
+
 At its simplest, Chess Pie is a baked custard pie made with everyday ingredients. Most recipes start with eggs, sugar, and butter, with milk and a little flour added in many versions. Some recipes also use cornmeal or cornstarch. There are plenty of variations, too, including lemon, chocolate, and coconut Chess Pie.
+
 
 But where did the name Chess Pie come from?
 
+
 There are several theories. One of my favourites is that it came from the Southern expression "It’s jes' pie!" — meaning, quite simply, "It’s just pie!" Over time, the phrase supposedly evolved into "Chess Pie." Nobody knows for certain, but I like this little story.
+
 
 For this recipe, I wanted to make a Chess Pie using ingredients I normally keep in my kitchen.
 
+
 I almost always have eggs and milk, but cornmeal isn’t something I regularly use. So why buy a whole bag just for one pie? If you don’t have lemon on hand, a little vinegar can provide a similar touch of acidity. And if you usually reach for brown sugar rather than white sugar, you can experiment with that swap, too.
+
 
 The idea isn’t to follow a recipe so strictly that you have to make a special trip to the grocery store. It’s about making something delicious with what you already know and love.
 
+
 The most important ingredient is your own familiar kitchen staples.
 
+
 I’d love to see your version of Kitchen Staples Chess Pie. Use what you have, make it your own, and share your pie with us!
+
 
 This pie is made from what you have☆彡`,
     ingredientFile: [
@@ -4609,16 +4620,22 @@ This pie is made from what you have☆彡`,
         paragraphs: [
           'Melt {{qty:CHESS FILLING::Unsalted butter, melted and cooled}} butter and let it cool completely to room temperature.',
 
+
           'In a mixing bowl, combine {{qty:CHESS FILLING::Granulated sugar}} sugar, {{qty:CHESS FILLING::All-purpose flour}} all-purpose flour, and {{qty:CHESS FILLING::Salt}} salt.',
           'Whisk until evenly distributed and no flour lumps remain.',
 
+
           'Gradually incorporate {{qty:CHESS FILLING::Eggs}} eggs into the dry ingredients, mixing until smooth.',
+
 
           'Slowly add {{qty:CHESS FILLING::Unsalted butter, melted and cooled}} cooled melted butter to the egg mixture, stirring gently until incorporated.',
 
+
           'Add {{qty:CHESS FILLING::Whole milk}} milk in several additions, mixing gently between each addition.',
 
+
           'Stir in {{qty:CHESS FILLING::White vinegar}} vinegar and {{qty:CHESS FILLING::Vanilla extract}} vanilla extract.',
+
 
           'Let it stand briefly and remove any visible surface bubbles.'
         ],
@@ -4654,7 +4671,7 @@ This pie is made from what you have☆彡`,
         stepImages: ['images/recipes/chess-pie/step-04-01.jpg']
       }
     ],
-    
+   
 notes: [
   [
     'WHAT I WAS AIMING FOR',
@@ -4950,6 +4967,96 @@ window.MIDNIGHT_USUALS_CATEGORIES = ['SAUCES & DRESSINGS','BASES & CRUSTS','SWEE
    Capitalisation is unified automatically, so "oyster sauce" and "Oyster Sauce" are one option.
    Rule of thumb for singular / plural: a food you count one at a time is singular (Egg, Onion, Lime);
    a food that always comes in numbers is plural (Peanuts, Mushrooms, Kidney Beans). */
+window.MIDNIGHT_INGREDIENT_METRICS = {
+  // Reference conversions: Canadian/US customary measures -> metric. Used by tools/recipe-builder.html to SUGGEST the metric
+  // amount when you type an imperial one (you can always overwrite the suggestion).
+  //
+  // basis = millilitres in one measure, used for every liquid listed with metric:'ml'.
+  // NOTE: please confirm the cup size. Existing recipes mix 250 ml and 240 ml per cup (most newer ones use 250).
+  basis: { cup: 250, tbsp: 15, tsp: 5 },
+  //
+  // items: metric 'g' items give grams per cup / tbsp / tsp. Only the units that were measured are listed; the others
+  // are worked out from them (tbsp = cup / 16, tsp = cup / 48 or tbsp / 3). Matching is by name or alias (case-insensitive,
+  // longest match wins). note = where the number came from / what to double-check.
+  items: [
+    // --- baking staples (g) ---
+    { name: 'all-purpose flour', aliases: ['flour', 'all purpose flour'], metric: 'g', cup: 125, tbsp: 8, note: 'used in 4 recipes (124-125 g/cup)' },
+    { name: 'granulated sugar', aliases: ['white sugar', 'sugar'], metric: 'g', cup: 200, tbsp: 12.5, tsp: 4 },
+    { name: 'brown sugar', aliases: ['light brown sugar', 'dark brown sugar'], metric: 'g', cup: 220, note: 'recipes use 210-220 g/cup' },
+    { name: 'icing sugar', aliases: ['powdered sugar', 'confectioners sugar'], metric: 'g', cup: 120, note: 'from the old builder table; 1 recipe uses 129' },
+    { name: 'unsalted butter', aliases: ['butter'], metric: 'g', cup: 227, tbsp: 14.2 },
+    { name: 'cornstarch', metric: 'g', cup: 128, tbsp: 8, tsp: 2.7 },
+    { name: 'unsweetened cocoa powder', aliases: ['cocoa powder', 'cocoa'], metric: 'g', cup: 86, tbsp: 5.4, tsp: 1.8 },
+    { name: 'baking soda', metric: 'g', tsp: 5, note: '1 recipe' },
+    { name: 'cream of tartar', metric: 'g', tsp: 3, note: 'app.js table says 3; the recipe rounds 1/8 tsp up to 0.5 g' },
+    { name: 'molasses', metric: 'g', cup: 328, tbsp: 20.5, note: 'recipes mix ml and g for molasses - please check' },
+    { name: 'espresso powder', aliases: ['instant coffee powder'], metric: 'g', tbsp: 6, tsp: 2 },
+    // --- salt and spices (g) ---
+    { name: 'salt', aliases: ['kosher salt', 'sea salt'], metric: 'g', cup: 288, tbsp: 18, tsp: 6 },
+    { name: 'black pepper', aliases: ['ground black pepper', 'white pepper'], metric: 'g', tsp: 2.3 },
+    { name: 'cinnamon', aliases: ['ground cinnamon'], metric: 'g', tbsp: 7.8, tsp: 2.6 },
+    { name: 'ground nutmeg', aliases: ['nutmeg'], metric: 'g', tsp: 2.2 },
+    { name: 'ground cloves', aliases: ['cloves'], metric: 'g', tsp: 2.1 },
+    { name: 'ground ginger', metric: 'g', tbsp: 6, tsp: 2 },
+    { name: 'fresh ginger', aliases: ['ginger'], metric: 'g', tsp: 5, note: 'grated or minced; 4 recipes use 5 g/tsp, 3 use 3-6 g' },
+    { name: 'garlic', metric: 'g', tbsp: 8.5, note: 'minced; from app.js table' },
+    { name: 'ground cumin', aliases: ['cumin'], metric: 'g', tsp: 2 },
+    { name: 'smoked paprika', aliases: ['paprika'], metric: 'g', tsp: 2.2 },
+    { name: 'chili powder', metric: 'g', tbsp: 8, note: '1 recipe' },
+    { name: 'cayenne pepper', aliases: ['cayenne'], metric: 'g', tsp: 2 },
+    { name: 'mustard powder', metric: 'g', tsp: 2 },
+    { name: 'garlic powder', metric: 'g', tsp: 3 },
+    { name: 'onion powder', metric: 'g', tsp: 2.5 },
+    { name: 'dried oregano', aliases: ['oregano'], metric: 'g', tsp: 2 },
+    { name: 'sichuan peppercorns', metric: 'g', tsp: 2 },
+    { name: 'lime zest', aliases: ['finely grated lime zest'], metric: 'g', tbsp: 6, tsp: 2 },
+    // --- pastes, sauces and spreads (g) ---
+    { name: 'ketchup', metric: 'g', cup: 272, note: '1 recipe (app.js: 240 ml)' },
+    { name: 'mayonnaise', metric: 'g', cup: 240, note: '1 recipe' },
+    { name: 'sour cream', metric: 'g', cup: 230, note: '2 recipes (227-232 g/cup)' },
+    { name: 'cream cheese', metric: 'g', cup: 250, note: '1 recipe' },
+    { name: 'tahini', metric: 'g', cup: 240, note: '1 recipe' },
+    { name: 'dijon mustard', metric: 'g', tsp: 5 },
+    { name: 'peanut butter', metric: 'g', tbsp: 16, note: '1 recipe' },
+    { name: 'tomato paste', metric: 'g', tbsp: 16, note: '1 recipe' },
+    { name: 'anchovy paste', metric: 'g', tsp: 5, note: '1 recipe' },
+    { name: 'sambal oelek', aliases: ['gochujang'], metric: 'g', tsp: 5 },
+    // --- nuts, crumbs, fruit, cheese (g per cup) ---
+    { name: 'pecans', aliases: ['pecan halves'], metric: 'g', cup: 100 },
+    { name: 'roasted peanuts', aliases: ['peanuts'], metric: 'g', cup: 120, note: '1 recipe' },
+    { name: 'breadcrumbs', metric: 'g', cup: 125, note: '1 recipe' },
+    { name: 'graham crackers', aliases: ['plain biscuits', 'digestive biscuits'], metric: 'g', cup: 125, note: 'finely crushed. 3 recipes use 125; app.js table says 100 - please confirm' },
+    { name: 'dark chocolate', aliases: ['chocolate'], metric: 'g', cup: 150, note: 'chopped. 1 recipe uses 150; app.js table says 170 - please confirm' },
+    { name: 'unsweetened shredded coconut', aliases: ['shredded coconut'], metric: 'g', cup: 80, note: '1 recipe' },
+    { name: 'pitted dates', aliases: ['dates'], metric: 'g', cup: 150, note: '1 recipe' },
+    { name: 'corn', metric: 'g', cup: 180, note: '1 recipe' },
+    { name: 'mushrooms', metric: 'g', cup: 150, note: 'sliced. 1 recipe' },
+    { name: 'shiitake mushrooms', metric: 'g', cup: 100, note: '1 recipe' },
+    { name: 'water chestnuts', metric: 'g', cup: 230, note: '1 recipe' },
+    { name: 'arugula', metric: 'g', cup: 28, note: '1 recipe' },
+    { name: 'parmesan cheese', aliases: ['parmesan'], metric: 'g', cup: 105, note: 'grated. 1 recipe' },
+    { name: 'feta cheese', aliases: ['feta'], metric: 'g', cup: 180, note: 'crumbled. 1 recipe' },
+    { name: 'pumpkin puree', aliases: ['pumpkin purée'], metric: 'g', cup: 250 },
+    { name: 'cooked sweet potato', aliases: ['sweet potato'], metric: 'g', cup: 250, note: '1 recipe says 250 g/cup; app.js table says 200 - please confirm' },
+    { name: 'cottage cheese', aliases: ['pressed cottage cheese', 'farmer'], metric: 'g', cup: 225, note: '1 recipe (222 g/cup)' },
+    { name: 'strawberries', metric: 'g', cup: 150, note: 'sliced. 1 recipe uses 136 - please confirm' },
+    { name: 'apples', metric: 'g', cup: 150, note: 'varies with the cut: recipes use 150 g/cup (sliced) and 200 g/cup (diced)' },
+    // --- liquids (ml, from basis) ---
+    { name: 'whole milk', aliases: ['milk', '2% milk', '3.25% milk'], metric: 'ml' },
+    { name: 'cream', aliases: ['10% cream', 'half & half', '35% whipping cream', 'whipping cream', 'heavy cream'], metric: 'ml' },
+    { name: 'coconut milk', metric: 'ml' },
+    { name: 'sweetened condensed milk', metric: 'ml' },
+    { name: 'water', aliases: ['boiling water', 'chicken stock', 'beef broth', 'stock', 'broth'], metric: 'ml' },
+    { name: 'maple syrup', metric: 'ml' },
+    { name: 'vinegar', aliases: ['rice vinegar', 'apple cider vinegar', 'white vinegar', 'black vinegar'], metric: 'ml' },
+    { name: 'lemon juice', aliases: ['lime juice', 'orange juice'], metric: 'ml' },
+    { name: 'oil', aliases: ['olive oil', 'vegetable oil', 'neutral oil', 'sesame oil', 'chili oil'], metric: 'ml' },
+    { name: 'soy sauce', aliases: ['light soy sauce', 'oyster sauce', 'fish sauce', 'worcestershire sauce', 'doubanjiang'], metric: 'ml' },
+    { name: 'shaoxing wine', aliases: ['sake'], metric: 'ml' },
+    { name: 'vanilla extract', metric: 'ml' }
+  ]
+};
+
 window.MIDNIGHT_INGREDIENT_RULES = {
   hide: ['sugar','sesame seeds','water', 'salt', 'black pepper','Cornstarch','flour'],
   strip: ['shredded','unsalted', 'salted', 'cold', 'fresh', 'unsweetened', 'sweetened', 'all-purpose', 'all purpose'],

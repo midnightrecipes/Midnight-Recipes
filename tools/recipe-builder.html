@@ -78,7 +78,7 @@ const ingKey=x=>x.g!==undefined?jk([x.g]):jk([x.item,x.ma,x.mu,x.ia,x.iu]);
 function stateFromRecipe(r,man){const o=JSON.parse(jk(r)),st=o.stats||{};
  const S={edit:true,_o:o,title:o.title||'',seoTitle:o.seoTitle||'',heroAlt:o.heroImageAlt||'',recipeAlt:o.recipeImageAlt||'',slug:o.slug,source:o.source||'',sourceSecondary:o.sourceSecondary||'',original:o.original||'',originalUrl:o.originalUrl||'',dish:o.dish||'',cuisine:o.cuisine||'',cuisineSecondary:o.cuisineSecondary||'',cuisineTertiary:o.cuisineTertiary||'',dateAdded:o.dateAdded||'',ts:t24(o.timeStamp),cats:(o.categories||[]).slice(),description:o.description||'',story:o.story||'',
   prep:st.prep||'',cook:st.cook||'',chill:st.chill||'',total:st.total||'',serves:st.serves===undefined?'':String(st.serves),pan:st.pan||'',quiet:String(((st.quiet||'').match(/⭐/g)||[]).length||5),tags:(o.tags||[]).join(', '),main:(o.mainIngredients||[]).join(', '),fine:Object.assign({},o.finePrint||{})};
- S.ings=(o.ingredients||[]).map(i=>{const x=(i.group!==undefined&&i.item===undefined)?{g:i.group}:{item:i.item||'',ma:numStr(i.amount),mu:i.unit||'',ia:numStr(i.imperialAmount),iu:i.imperialUnit||''};x._o=i;x._k=ingKey(x);return x});
+ S.ings=(o.ingredients||[]).map(i=>{const x=(i.group!==undefined&&i.item===undefined)?{g:i.group}:{item:i.item||'',ma:numStr(i.amount),mu:i.unit||'',ia:numStr(i.imperialAmount),iu:i.imperialUnit||''};x._man=numStr(i.amount)!=='';x._muMan=!!i.unit;x._o=i;x._k=ingKey(x);return x});
  S.steps=(o.steps||[]).map((s,i)=>{const no=String(s.number||i+1).replace(/\D/g,'').padStart(2,'0'),a=man&&man[o.slug]&&man[o.slug].steps&&man[o.slug].steps[no],list=(a&&a.length)?a:(s.stepImages||[]);
   const alts0=Array.isArray(s.stepImageAlts)?s.stepImageAlts.slice():[],exN=Math.max(list.length,alts0.length),mx=Math.max(0,...list.map(p=>+((String(p).match(/-(\d+)\.[a-z]+$/i)||[])[1]||0)));
   const paras=s.paragraphs||[],lock=paras.some(p=>typeof p!=='string'),text=lock?'':paras.join('\n');
@@ -109,12 +109,31 @@ function editMerge(S,r){const o=S._o,b=Object.assign({},r);
  return mergeKeep(o,b,MANAGED)}
 function build(S){const r=buildNew(S);return S.edit&&S._o?editMerge(S,r):r}
 const _ev=v=>{try{return typeof v==='number'?v:(v&&v.raw!==undefined?Function('return '+v.raw)():Number(v))}catch(e){return NaN}};
+// ---- metric suggestions from MIDNIGHT_INGREDIENT_METRICS (data.js) ----
+const MET=window.MIDNIGHT_INGREDIENT_METRICS||{basis:{cup:250,tbsp:15,tsp:5},items:[]};
+function parseQty(v){v=String(v==null?'':v).trim().replace(/[–—]/g,'-').split('-')[0].trim();if(!v)return NaN;let t=0;for(const p of v.split(/\s+/)){if(/^\d+\/\d+$/.test(p)){const [a,b]=p.split('/');t+=a/b}else if(/^\d*\.?\d+$/.test(p))t+=Number(p);else return NaN}return t}
+function metricRecord(name){const n=String(name||'').toLowerCase().replace(/\(.*?\)/g,' ').replace(/,.*$/,' ').replace(/\s+/g,' ').trim();let best=null,bl=0;
+  for(const it of MET.items){for(const k of [it.name].concat(it.aliases||[])){const kk=String(k).toLowerCase();if(kk.length>bl&&(n===kk||n.includes(kk))){best=it;bl=kk.length}}}return best}
+function perUnit(rec,iu){const B=MET.basis||{};if(rec.metric==='ml')return B[iu]!=null?B[iu]:null;
+  if(rec[iu]!=null)return rec[iu];
+  if(iu==='tbsp'){if(rec.cup!=null)return rec.cup/16;if(rec.tsp!=null)return rec.tsp*3}
+  if(iu==='tsp'){if(rec.tbsp!=null)return rec.tbsp/3;if(rec.cup!=null)return rec.cup/48}
+  if(iu==='cup'){if(rec.tbsp!=null)return rec.tbsp*16;if(rec.tsp!=null)return rec.tsp*48}
+  if(iu==='lb')return 453.6;if(iu==='oz')return 28.35;return null}
+function suggestMetric(item,ia,iu){const rec=metricRecord(item),q=parseQty(ia);if(!rec||!(q>0)||!iu)return null;const per=perUnit(rec,String(iu).trim().toLowerCase());if(per==null)return null;
+  const v=q*per;const amount=v>=10?Math.round(v):v>=2?Math.round(v*2)/2:Math.round(v*10)/10;return {amount,unit:rec.metric,per,rec,iu:String(iu).trim().toLowerCase()}}
+function mhint(i){if(i.g!==undefined||!String(i.item||'').trim())return '';const rec=metricRecord(i.item);
+  if(!rec)return i.iu?'メトリックの記録なし。data.js の MIDNIGHT_INGREDIENT_METRICS に追記すると、次回から提案されます':'';
+  const s=suggestMetric(i.item,i.ia,i.iu);if(!s)return i.iu?'「'+rec.name+'」の記録に '+i.iu+' の値がありません':'記録あり: '+rec.name+' ('+rec.metric+')';
+  return '記録: 1 '+s.iu+' = '+Math.round(s.per*100)/100+' '+s.unit+(i._man?'':' → 提案を入力済み(上書き可)')+(s.rec.note?' / '+s.rec.note:'')}
+function autoMetric(i,c){if(i._man||i.g!==undefined)return;const s=suggestMetric(i.item,i.ia,i.iu);if(!s)return;i.ma=String(s.amount);if(!i._muMan)i.mu=s.unit
+  if(c){const a=c.querySelector('input.ma'),u=c.querySelector('input.mu');if(a)a.value=i.ma;if(u)u.value=i.mu}}
 const CUPML={cup:240,tbsp:15,tsp:5},CUPFRAC={cup:1,tbsp:1/16,tsp:1/48},DENS={'icing sugar':120,'powdered sugar':120,flour:120,'granulated sugar':200,sugar:200,'brown sugar':220,'unsalted butter':227,butter:227,cornstarch:128,cocoa:86,salt:288},
  LIQ=/\b(milk|cream|water|juice|oil|vinegar|sauce|wine|sake|mirin|stock|broth|extract|syrup)\b/i,NOTLIQ=/(sour cream|cream cheese|cream of tartar|peanut butter|powder|sugar|water chestnut)/i,SOLID=/\b(flour|sugar|butter|cocoa|cornstarch|salt|pepper|nutmeg|cinnamon|cloves|ginger|oats|breadcrumbs|chocolate|zest|tartar|yeast)\b/i;
 function unitCheck(items){const out=[];items.forEach(i=>{const nm=i.item;if(i.unit==='g'&&LIQ.test(nm)&&!NOTLIQ.test(nm))out.push('「'+nm+'」は液体に見えますが単位が g です');if(i.unit==='ml'&&SOLID.test(nm)&&!LIQ.test(nm))out.push('「'+nm+'」は固体に見えますが単位が ml です');
   const am=_ev(i.amount),ia=_ev(i.imperialAmount);if(i.imperialUnit&&CUPML[i.imperialUnit]&&am>0&&ia>0){const lc=nm.toLowerCase(),per=Object.keys(DENS).filter(k=>lc.includes(k)).sort((a,b)=>b.length-a.length)[0];
    if(i.unit==='ml'){const d=(ia*CUPML[i.imperialUnit]-am)/am;if(Math.abs(d)>.1)out.push('「'+nm+'」: '+am+' ml と '+numStr(ia)+' '+i.imperialUnit+' が '+Math.round(d*100)+'% ずれています')}
-   else if(i.unit==='g'&&per&&!LIQ.test(nm)){const g=ia*DENS[per]*CUPFRAC[i.imperialUnit],d=(g-am)/am;if(Math.abs(d)>.15)out.push('「'+nm+'」: '+am+' g と '+numStr(ia)+' '+i.imperialUnit+' (≈'+Math.round(g)+' g) が '+Math.round(d*100)+'% ずれています')}}});return out}
+   else if(i.unit==='g'){const sg=suggestMetric(nm,numStr(i.imperialAmount),i.imperialUnit);if(sg&&sg.unit==='g'&&am>=5){const d=(sg.amount-am)/am;if(Math.abs(d)>.15)out.push('「'+nm+'」: '+am+' g と '+numStr(ia)+' '+i.imperialUnit+' (記録では ≈'+sg.amount+' g) が '+Math.round(d*100)+'% ずれています')}}}});return out}
 function replaceRecipe(txt,slug,snip){const re=new RegExp("slug:\\s*(['\"])"+slug.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+"\\1"),m=re.exec(txt);if(!m)throw Error('data.js に slug「'+slug+'」が見つかりません');
  const s=txt.lastIndexOf('{',m.index);if(s<0||txt.slice(s+1,m.index).trim())throw Error('レシピの先頭の { が見つかりません');
  let i=s,d=0;while(i<txt.length){const c=txt[i];if(c==="'"||c==='"'||c==='`'){const q=c;i++;while(i<txt.length&&txt[i]!==q){if(txt[i]==='\\')i++;i++}i++;continue}
@@ -226,7 +245,7 @@ function thumbs(k){const s=S.steps[k],ex=s.ex||[];let h='';
 function draw(){
  $('um').innerHTML=[...new Set(UN.concat(ctx.mu||[]))].filter(Boolean).map(x=>'<option value="'+esc(x)+'">').join('');$('ui').innerHTML=[...new Set(IU.concat(ctx.iu||[]))].filter(Boolean).map(x=>'<option value="'+esc(x)+'">').join('');
  $('ings').innerHTML=S.ings.map((i,k)=>i.g!==undefined?'<div class="card row" data-k="'+k+'"><div class="w"><label>グループ見出し (例 THE FILLING)</label>'+inp(i.g,'','g')+'</div>'+mvb([can(S.ings,k,-1)[0],can(S.ings,k,1)[0]])+'<button data-del="'+k+'">削除</button></div>'
-  :'<div class="card row" data-k="'+k+'"><div class="w"><label>材料名 (item)</label>'+inp(i.item,'Ground beef','item')+'</div><div><label>量(メートル)</label>'+inp(i.ma,'454','ma')+'</div><div><label>単位(自由入力)</label>'+inp(i.mu,'g (空欄=個数)','mu').replace('<input','<input list="um"')+'</div><div><label>量(US)</label>'+inp(i.ia,'1','ia')+'</div><div><label>単位(自由入力)</label>'+inp(i.iu,'cup (空欄=個数)','iu').replace('<input','<input list="ui"')+'</div>'+mvb([can(S.ings,k,-1)[0],can(S.ings,k,1)[0]])+'<button data-del="'+k+'">削除</button></div>').join('');
+  :'<div class="card row" data-k="'+k+'"><div class="w"><label>材料名 (item)</label>'+inp(i.item,'Ground beef','item')+'<small class="mhint">'+escH(mhint(i))+'</small></div><div><label>量(メートル)</label>'+inp(i.ma,'454','ma')+'</div><div><label>単位(自由入力)</label>'+inp(i.mu,'g (空欄=個数)','mu').replace('<input','<input list="um"')+'</div><div><label>量(US)</label>'+inp(i.ia,'1','ia')+'</div><div><label>単位(自由入力)</label>'+inp(i.iu,'cup (空欄=個数)','iu').replace('<input','<input list="ui"')+'</div>'+mvb([can(S.ings,k,-1)[0],can(S.ings,k,1)[0]])+'<button data-del="'+k+'">削除</button></div>').join('');
  $('steps').innerHTML=S.steps.map((s,k)=>'<div class="card" data-s="'+k+'"><b>手順 '+String(k+1).padStart(2,'0')+'</b> '+smv(k)+'<button data-del="'+k+'">削除</button><div class="row"><div class="w"><label>見出し (大文字になります)</label>'+inp(s.title,'PREP THE VEGETABLES','title')+'</div><div><label>時刻</label>'+inp(s.clock,'10:45 PM','clock')+'</div></div><label>本文 (1行=1段落)</label>'+(s.lock?'<p class="W">この手順は構造化データのため、data.js で直接編集してください(ここでは変更されません)。</p>':'<textarea class="text">'+esc(s.text)+'</textarea>')
   +'<div class="row"><div class="w"><select class="ins"><option value="">＋ 分量を挿入…</select></div><div class="w"><label>写真 (最大4枚。追加した順が 01,02…。↑↓で並べ替え)</label><input type="file" class="ph" accept="image/*" multiple><div>'+thumbs(k)+'</div></div></div><label>補足 (任意。固定の分量は {{fixed:1 tbsp / 8 g}} と書く)</label>'+inp(s.note,'','note')+'</div>').join('');
  $('spot').innerHTML=S.spot.map((c,k)=>'<div class="card" data-c="'+k+'"><div class="row"><div class="w"><label>カード名 (材料名)</label>'+inp(c.name,'GRAHAM CRACKERS','cn').replace('<input','<input list="dl"')+'</div><div class="w"><label>ひとこと (tag)</label>'+inp(c.tag,'THE CRUST FOUNDATION','ct')+'</div></div><label>内容 (1行=1項目「ラベル | 本文」。本文が空の行は保存時に自動で除外されます)</label><textarea class="cd" placeholder="Why It Matters | ...\nSubstitute | ...">'+esc(c.d)+'</textarea><div class="row"><div class="w"><select class="lab"><option value="">＋ よく使うラベルを挿入…</select></div><div class="w"><input class="nl" placeholder="自由なラベル名 (例 MIDNIGHT FIX)"></div><button data-addlab="1" style="flex:0 0 auto">ラベル追加</button>'+mvb([k===0,k===S.spot.length-1])+'<button data-del="'+k+'">カードを削除</button></div></div>').join('');
@@ -235,7 +254,10 @@ function draw(){
 document.body.addEventListener('input',e=>{const t=e.target,c=t.closest('[data-k]'),sc=t.closest('[data-s]'),nc=t.closest('[data-n]'),cc=t.closest('[data-c]');
  if(cc){const c=S.spot[cc.dataset.c];if(t.classList.contains('cn'))c.name=t.value;if(t.classList.contains('ct'))c.tag=t.value;if(t.classList.contains('cd'))c.d=t.value}
  else if(t.classList.contains('fp')){S.fine[t.dataset.k]=t.value}
- else if(c&&c.closest('#ings')){const i=S.ings[c.dataset.k],m={g:'g',item:'item',ma:'ma',ia:'ia'};for(const cl in m)if(t.classList.contains(cl))i[m[cl]]=t.value;if(t.classList.contains('mu'))i.mu=t.value;if(t.classList.contains('iu'))i.iu=t.value}
+ else if(c&&c.closest('#ings')){const i=S.ings[c.dataset.k],m={g:'g',item:'item',ma:'ma',ia:'ia'};for(const cl in m)if(t.classList.contains(cl))i[m[cl]]=t.value;if(t.classList.contains('mu')){i.mu=t.value;i._muMan=true}if(t.classList.contains('iu'))i.iu=t.value;
+    if(t.classList.contains('ma'))i._man=t.value.trim()!=='';
+    if(t.classList.contains('item')||t.classList.contains('ia')||t.classList.contains('iu'))autoMetric(i,c);
+    const mh=c.querySelector('.mhint');if(mh)mh.textContent=mhint(i)}
  else if(sc){const s=S.steps[sc.dataset.s];for(const cl of['title','clock','text','note'])if(t.classList.contains(cl))s[cl]=t.value;if(t.classList.contains('alt')){(s.alts=s.alts||[])[+t.dataset.j]=t.value}if(t.classList.contains('alt0')){(s.exAlts=s.exAlts||[])[+t.dataset.j]=t.value}}
  else if(nc){const n=S.notes[nc.dataset.n];if(t.classList.contains('nt'))n[0]=t.value;if(t.classList.contains('nx'))n[1]=t.value}else return;run()});
 document.body.addEventListener('change',e=>{const t=e.target,sc=t.closest('[data-s]');if(t.classList.contains('mu')||t.classList.contains('iu'))document.body.dispatchEvent(new Event('input'));

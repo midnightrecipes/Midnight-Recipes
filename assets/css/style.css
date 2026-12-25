@@ -1894,3 +1894,7 @@ body.mr-ready .js-footer,body.mr-ready #app[data-prerender]~.site-footer{visibil
 .breadcrumb a{text-decoration:none;border-bottom:1px solid var(--line)}
 .breadcrumb a:hover,.breadcrumb a:focus-visible{border-bottom-color:currentColor}
 .breadcrumb [aria-current]{opacity:.75}
+
+/* Usuals landing: recipe photos below the category index */
+.usuals-recipes{margin-top:64px}
+.usuals-recipes .h3{margin:0 0 22px;letter-spacing:.08em}

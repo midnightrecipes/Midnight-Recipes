@@ -133,3 +133,11 @@ Amounts written with `{{qty:GROUP::Item}}` follow the ingredient list (Metric/US
 - Waiting time that overlaps with other steps is **not** added (for example, resting or chilling pie dough while the filling is made).
 - Waiting time with nothing else to do (final chilling, setting, overnight rests) **is** included, and is also shown in `stats.chill`.
 - `stats.cook` is optional. Leave it out for no-cook recipes (salads, dressings) instead of writing "0 mins".
+
+## How recipe data reaches visitors (since the data split)
+- **`assets/js/data.js` is the only file you edit** (the Recipe Builder reads and writes it). Nothing else changes in your workflow.
+- On every push, GitHub Actions runs `node tools/build-recipe-data.cjs`, which writes:
+  - `assets/js/recipes-index.js` - site settings + a light entry per recipe (titles, tags, times, photos, ingredient names). Every page loads this one (about 12 KB compressed).
+  - `assets/js/recipes/<slug>.js` - the complete recipe. Only that recipe's page loads it.
+- `node tools/check-site.cjs` fails if these generated files are out of date. To rebuild by hand: `node tools/build-recipe-data.cjs`.
+- `MIDNIGHT_INGREDIENT_METRICS` (in data.js) is the per-ingredient metric record used by the Recipe Builder to suggest metric amounts.

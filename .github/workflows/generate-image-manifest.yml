@@ -41,6 +41,9 @@ jobs:
       - name: Generate image manifest
         run: python .github/scripts/generate-image-manifest.py
 
+      - name: Split data.js into the small files visitors download
+        run: node tools/build-recipe-data.cjs
+
       - name: Generate sitemap and robots.txt
         run: node .github/scripts/generate-sitemap.js
 
@@ -51,7 +54,7 @@ jobs:
 
       - name: Commit generated files
         run: |
-          FILES="assets/js/image-manifest.json sitemap.xml robots.txt images/recipes recipes index.html pages"
+          FILES="assets/js/image-manifest.json assets/js/recipes-index.js assets/js/recipes sitemap.xml robots.txt images/recipes recipes index.html pages"
           if [ -z "$(git status --porcelain -- $FILES)" ]; then
             echo "Generated files are already up to date."
             exit 0

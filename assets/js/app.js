@@ -1,6 +1,6 @@
 (function(){
 'use strict';
-const recipes=window.MIDNIGHT_RECIPES||[];
+const recipes=window.MIDNIGHT_RECIPES||[]; {const FULL=window.MIDNIGHT_RECIPE_FULL||{};recipes.forEach((x,i)=>{if(FULL[x.slug])recipes[i]=FULL[x.slug]})}
 const sources=window.MIDNIGHT_SOURCES||[];
 function cutieText(value){return String(value??'').replace(/&/g,' and ').replace(/[“”]/g,'"').replace(/[‘’]/g,"'").replace(/[–—]/g,'-').replace(/…/g,'...').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^\x00-\x7F]/g,'').replace(/\s+/g,' ').trim()}
 const courses=window.MIDNIGHT_COURSES||[];
@@ -273,7 +273,9 @@ function relatedRecipes(r){
     .slice(0,3)
     .map(o=>o.x);
 }
-function recipe(){const slug=(document.body.dataset.slug||new URLSearchParams(location.search).get('slug')||'').trim();const r=slug?recipes.find(x=>String(x.slug||'').toLowerCase()===slug.toLowerCase()):null;if(!r){notFound(slug?'We could not find that recipe. It may have been moved or renamed.':'No recipe was selected.');return}setMeta(r.seoTitle||r.title,r.description);setCanonical(`${SITE_URL}/recipes/${encodeURIComponent(r.slug)}/`);{const heroPath=imageData(r).heroImage;setShareImage(heroPath?`${SITE_URL}/${heroPath}`:DEFAULT_SHARE_IMAGE,!!heroPath)}app.innerHTML=recipeHtml(r);bindRecipe(r);addRecipeJsonLd(r)}
+function loadFullRecipe(slug){return new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=root+'assets/js/recipes/'+encodeURIComponent(slug)+'.js';s.onload=resolve;s.onerror=()=>reject(new Error('recipe file missing'));document.head.appendChild(s)})}
+function recipe(){const slug=(document.body.dataset.slug||new URLSearchParams(location.search).get('slug')||'').trim();const r=slug?recipes.find(x=>String(x.slug||'').toLowerCase()===slug.toLowerCase()):null;if(!r){notFound(slug?'We could not find that recipe. It may have been moved or renamed.':'No recipe was selected.');return}
+  if(!Array.isArray(r.steps)){/* index entry only: fetch the full recipe file, then draw the page */ app.innerHTML='<div class="wrap"><p class="body-copy">Loading recipe…</p></div>';loadFullRecipe(r.slug).then(()=>{const full=(window.MIDNIGHT_RECIPE_FULL||{})[r.slug];if(!full)throw new Error('empty');const i=recipes.indexOf(r);if(i>=0)recipes[i]=full;recipe()}).catch(()=>notFound('We could not load that recipe. Please try again.'));return}setMeta(r.seoTitle||r.title,r.description);setCanonical(`${SITE_URL}/recipes/${encodeURIComponent(r.slug)}/`);{const heroPath=imageData(r).heroImage;setShareImage(heroPath?`${SITE_URL}/${heroPath}`:DEFAULT_SHARE_IMAGE,!!heroPath)}app.innerHTML=recipeHtml(r);bindRecipe(r);addRecipeJsonLd(r)}
 function favorites(){setMeta('Favorites','Recipes you have saved on this device.');setNoindex();const favs=getFavs();const list=sorted().filter(r=>favs.includes(r.slug));if(!list.length){app.innerHTML=`<div class="wrap"><section class="section"><h1 class="h2">${star()}Favorites</h1><p class="body-copy">No favorites yet. Tap “Favorite” on a recipe to keep it here.</p><p class="body-copy"><a href="${href('recipes/index.html')}">Browse all recipes</a></p></section></div>`;return}listPage('Favorites',list,'Saved on this device only.')}
 function photo(src,alt,cls='',optional=false,eager=false){
   if(!src)return '';
@@ -771,23 +773,42 @@ const NICE_CUPS=[0,1/8,1/4,1/3,3/8,1/2,5/8,2/3,3/4,7/8,1];
 const CUP_TEXT=['','1/8','1/4','1/3','3/8','1/2','5/8','2/3','3/4','7/8',''];
 function formatCupValue(n,forceCup=false){
   const value=Number(n); if(!Number.isFinite(value))return `${n} cup`;
-  const nearest=list=>list.reduce((best,f)=>Math.abs(f-value)<Math.abs(best-value)?f:best,list[0]);
-  const asTbsp=()=>{const tbsp=value*16;if(tbsp<=0.25+1e-9)return `${formatFractionMin(tbsp*3,8)} tsp`;return `${formatFractionMin(tbsp,tbsp>4?2:4)} tbsp`};
+  // Exact-to-the-teaspoon quantities: when a value is not a "nice" fraction of a cup (1/8, 1/4, 1/3 ...), write it as
+  // cups + tbsp + tsp (e.g. "1 cup 1 tbsp") instead of rounding it. Scaling a recipe then never drifts.
+  const TSP_PER_CUP=48,NICE_TSP=[[36,'3/4'],[32,'2/3'],[24,'1/2'],[16,'1/3'],[12,'1/4']];
+  const totalTsp=Math.round(value*TSP_PER_CUP);
+  const nearestNice=list=>list.reduce((best,f)=>Math.abs(f-value)<Math.abs(best-value)?f:best,list[0]);
+  const exact=(a,b)=>Math.abs(a-b)<=0.5/TSP_PER_CUP+1e-9; // within half a teaspoon
+  const tbspTsp=t=>{const tb=Math.floor(t/3),ts=t%3;return [tb?`${tb} tbsp`:'',ts?`${ts} tsp`:''].filter(Boolean).join(' ')};
+  const near=nearestNice(NICE_CUPS.slice(1));
   if(value<=0.25+1e-9){
-    const near=nearest(NICE_CUPS.slice(1));
-    return forceCup&&Math.abs(near-value)/value<=0.08?`${CUP_TEXT[NICE_CUPS.indexOf(near)]} cup`:asTbsp();
+    if(forceCup&&exact(near,value))return `${CUP_TEXT[NICE_CUPS.indexOf(near)]} cup`;
+    const tb=value*16;
+    if(Math.abs(tb-Math.round(tb*4)/4)<=0.05&&tb>0.25)return `${formatFractionMin(tb,4)} tbsp`;
+    if(tb<=0.25+1e-9)return `${formatFractionMin(tb*3,8)} tsp`;
+    return tbspTsp(totalTsp)||`${formatFractionMin(tb*3,8)} tsp`;
   }
-  if(value<0.5){
-    const near=nearest(NICE_CUPS.slice(1));
-    if(Math.abs(near-value)/value>0.06)return asTbsp();
+  if(value<0.5&&!exact(near,value)){
+    const tb=value*16;
+    if(Math.abs(tb-Math.round(tb*2)/2)<=0.1)return `${formatFractionMin(tb,2)} tbsp`;
+    return tbspTsp(totalTsp);
   }
   const steps=value>=1?[0,1/4,1/3,1/2,2/3,3/4,1]:NICE_CUPS;
   let whole=Math.floor(value+1e-9),rem=value-whole,best=steps[0];
   steps.forEach(f=>{if(Math.abs(rem-f)<Math.abs(rem-best)-1e-9)best=f});
-  if(best===1){whole+=1;best=0}
-  const frac=best?CUP_TEXT[NICE_CUPS.indexOf(best)]:'';
-  const text=whole?(frac?`${whole} ${frac}`:String(whole)):frac;
-  return `${text} ${whole+best>1+1e-9?'cups':'cup'}`;
+  if(exact(rem,best)||exact(rem,best-1)){
+    if(best===1){whole+=1;best=0}
+    const frac=best?CUP_TEXT[NICE_CUPS.indexOf(best)]:'';
+    const text=whole?(frac?`${whole} ${frac}`:String(whole)):frac;
+    return `${text} ${whole+best>1+1e-9?'cups':'cup'}`;
+  }
+  // compound: whole cups + largest nice fraction + tbsp + tsp
+  let t=totalTsp,cups=Math.floor(t/TSP_PER_CUP);t-=cups*TSP_PER_CUP;
+  let frac='',fracCup=0;
+  for(const [ts,txt] of NICE_TSP){if(t>=ts){frac=txt;fracCup=ts/TSP_PER_CUP;t-=ts;break}}
+  const cupText=cups?(frac?`${cups} ${frac}`:String(cups)):frac;
+  const unit=(cups+fracCup)>1+1e-9?'cups':'cup';
+  return [cupText?`${cupText} ${unit}`:'',tbspTsp(t)].filter(Boolean).join(' ');
 }
 function formatFraction(n,denominator=8){
   const d=Math.max(1,Math.round(Number(denominator)||8));
@@ -1187,7 +1208,8 @@ function contact(){setMeta('Contact','Questions, corrections or collaborations �
 function usuals(){const q=new URLSearchParams(location.search).get('category')||'';if(q){listPage(cutieText(q),filterRecipes('usuals',q));return}setMeta('The Usuals','The sauces, bases, toppings & little things we keep coming back to.');setCanonicalFromLocation();
   const notes={'SAUCES & DRESSINGS':'Sauces, dressings and things to drizzle','BASES & CRUSTS':'Crusts and bases to build on','SWEET STAPLES':'Sweet little things to keep on hand','MAYBE MORE…':'Whatever else turns out to be a usual'};
   const cats=(window.MIDNIGHT_USUALS_CATEGORIES||[]).map((c,i)=>{const n=recipes.filter(r=>r.isUsuals&&String(r.usualsCategory||'')===c).length;return `<a class="usuals-category" href="${href('pages/usuals.html',{category:c})}"><span class="usuals-num">${String(i+1).padStart(2,'0')}</span><span class="usuals-name">${esc(c)}</span><span class="usuals-note">${esc(notes[c]||'')}${notes[c]?' · ':''}<span class="usuals-count">${n?`${n} recipe${n===1?'':'s'}`:'Coming soon'}</span></span><span class="usuals-arrow" aria-hidden="true">→</span></a>`}).join('');
-  app.innerHTML=`<div class="wrap"><h1 class="h2">${star()}The Usuals</h1><div class="usuals-layout"><div class="usuals-main"><p class="usuals-lede">The sauces, bases, toppings & little things we keep coming back to.</p><p class="usuals-sub">The things that quietly show up again and again in our kitchen. Recipes within recipes — the sauces, crusts, bases, and little extras that make everything else easier.</p><nav class="usuals-index" aria-label="The Usuals categories">${cats}</nav></div><figure class="usuals-photo"><img src="${root}images/usuals-kitchen.jpg" width="1365" height="910" alt="Refrigerator shelves stocked with eggs, mushrooms, apples, a lemon, coconut milk, butter, fresh herbs and jars of pantry staples" loading="eager" decoding="async" onerror="this.closest('.usuals-photo').remove()"></figure></div></div>`}
+  const usualRecipes=sortedAll().filter(r=>r.isUsuals);
+  app.innerHTML=`<div class="wrap"><h1 class="h2">${star()}The Usuals</h1><div class="usuals-layout"><div class="usuals-main"><p class="usuals-lede">The sauces, bases, toppings & little things we keep coming back to.</p><p class="usuals-sub">The things that quietly show up again and again in our kitchen. Recipes within recipes — the sauces, crusts, bases, and little extras that make everything else easier.</p><nav class="usuals-index" aria-label="The Usuals categories">${cats}</nav></div><figure class="usuals-photo"><img src="${root}images/usuals-kitchen.jpg" width="1365" height="910" alt="Refrigerator shelves stocked with eggs, mushrooms, apples, a lemon, coconut milk, butter, fresh herbs and jars of pantry staples" loading="eager" decoding="async" onerror="this.closest('.usuals-photo').remove()"></figure></div>${usualRecipes.length?`<section class="usuals-recipes" aria-labelledby="usuals-all"><h2 class="h3" id="usuals-all">ALL USUALS</h2>${cards(usualRecipes,true,false,'h3')}</section>`:''}</div>`}
 function usual(){usuals()}
 function activeCuisineTree(){const out={};Object.entries(cuisineGroups).forEach(([group,vals])=>{const present=vals.filter(v=>recipes.some(r=>cuisineValues(r).some(c=>String(c).toLowerCase()===v.toLowerCase())));if(present.length)out[group]=present});return out}
 function setupMenu(){const src=document.getElementById('src'),cui=document.getElementById('cui'),course=document.getElementById('course');if(src)src.innerHTML=sources.map(v=>`<a href="${href('pages/source.html',{value:v})}">${esc(v)}</a>`).join('');if(course)course.innerHTML=courses.map(v=>`<a href="${href('pages/meal.html',{value:v})}">${esc(v)}</a>`).join('');if(cui)cui.innerHTML=Object.entries(activeCuisineTree()).map(([group,vals])=>`<div class="menu-group"><button class="menu-group-title acc" data-acc="cuisine-${esc(group).replace(/[^a-z0-9]+/gi,'-')}">${esc(group)}</button><div class="sub menu-group-sub" id="cuisine-${esc(group).replace(/[^a-z0-9]+/gi,'-')}">${vals.map(v=>`<a href="${href('pages/cuisine.html',{value:v})}">${esc(v)}</a>`).join('')}</div></div>`).join('');document.querySelectorAll('[data-acc]').forEach(b=>b.onclick=()=>{const s=document.getElementById(b.dataset.acc);if(!s)return;const open=s.classList.toggle('open');b.setAttribute('aria-expanded',String(open))});document.querySelectorAll('[data-go="all"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();location.href=href('recipes/index.html')}));document.querySelector('[data-recipes-toggle]')?.addEventListener('click',e=>{const s=document.getElementById('recipesSub');const open=s.classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',String(open))})}

@@ -105,7 +105,7 @@ ${hero ? `<link rel="preload" as="image" href="/${esc(hero)}" fetchpriority="hig
 ${ld ? `<script type="application/ld+json" id="recipe-jsonld">${ld}</script>` : ''}</head>
 <body data-depth="2" data-page="recipe" data-slug="${esc(slug)}"><script src="../../assets/js/shell.js"></script>
 <main class="page" id="app" data-prerender>${recipeBody}</main>
-<script src="../../assets/js/data.js"></script><script src="../../assets/js/app.js"></script><script src="../../assets/js/privacy-consent.js"></script></body></html>
+<script src="../../assets/js/recipes-index.js"></script><script src="../../assets/js/recipes/${slug}.js"></script><script src="../../assets/js/app.js"></script><script src="../../assets/js/privacy-consent.js"></script></body></html>
 `;
 }
 
