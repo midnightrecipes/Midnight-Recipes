@@ -4586,7 +4586,7 @@ This pie is made from what you have☆彡`,
     ingredients: [
       {group:'PIE CRUST',usualSlug:'building-block-pie-crust',usualLabel:'Building Block Pie Crust'},
       { group: 'CHESS FILLING' },
-      { amount: 180, unit: 'g', imperialAmount: 0.9, imperialUnit: 'cup', item: 'Granulated sugar' },
+      { amount: 184, unit: 'g', imperialAmount: 0.87, imperialUnit: 'cup', item: 'Granulated sugar' },
       { amount: 75, unit: 'g', imperialAmount: 1/3, imperialUnit: 'cup', item: 'Unsalted butter, melted and cooled' },
       { amount: 171, unit: 'g', imperialAmount: 3, imperialUnit: 'large', item: 'Eggs' },
       { amount: 125, unit: 'ml', imperialAmount: 1/2, imperialUnit: 'cup', item: 'Whole milk' },
