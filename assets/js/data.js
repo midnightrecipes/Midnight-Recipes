@@ -236,7 +236,7 @@ ingredients:[
       {amount:10,unit:'ml',imperialAmount:2,imperialUnit:'tsp',item:'Gochujang'},
       {amount:4,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Granulated sugar'},
       {amount:5,unit:'ml',imperialAmount:1,imperialUnit:'tsp',item:'Chicken bouillon powder'},
-      {amount:180,unit:'ml',imperialAmount:0.75,imperialUnit:'cup',item:'Water'},
+      {amount: 187.5,unit:'ml',imperialAmount:0.75,imperialUnit:'cup',item:'Water'},
       {amount:55,unit:'g',imperialAmount:1,imperialUnit:'small bunch',item:'Garlic chives or green onion, cut into 2 inch / 5 cm pieces'},
       {amount:5,unit:'ml',imperialAmount:1,imperialUnit:'tsp',item:'Sesame oil, for finishing'},
       {group:'TO SERVE'},
@@ -383,7 +383,7 @@ So, get comfortable, stretch out on the sofa, put on your favourite film, and ma
 ],
     ingredients:[
       {group:'APPLE MIXTURE'},
-      {amount:300,unit:'g',imperialAmount:1.5,imperialUnit:'cup',item:'Apples, peeled, cored, and cut into 1/2 inch / 1 cm cubes'},
+      {amount: 225,unit:'g',imperialAmount:1.5,imperialUnit:'cup',item:'Apples, peeled, cored, and cut into 1/2 inch / 1 cm cubes'},
       {amount:14,unit:'g',imperialAmount:1,imperialUnit:'tbsp',item:'Unsalted butter'},
       {amount:20,unit:'g',imperialAmount:1.5,imperialUnit:'tbsp',item:'Brown sugar'},
       {amount:15,unit:'ml',imperialAmount:1,imperialUnit:'tbsp',item:'Lemon juice'},
@@ -505,7 +505,7 @@ Tonight, I wanted to create something a little different from a standard pumpkin
    ingredients:[
       {group:'PIE CRUST',usualSlug:'building-block-pie-crust',usualLabel:'Building Block Pie Crust'},
       {group:'CALABAZA FILLING'},
-      {amount:398,unit:'ml',imperialAmount:1.59,imperialUnit:'cup',item:'Pumpkin purée'}, {amount:2,unit:'large',imperialAmount:2,imperialUnit:'large',item:'Eggs'}, {amount:180,unit:'ml',imperialAmount:0.75,imperialUnit:'cup',item:'10% cream (Half & Half)'},
+      {amount:398,unit:'ml',imperialAmount:1.59,imperialUnit:'cup',item:'Pumpkin purée'}, {amount:2,unit:'large',imperialAmount:2,imperialUnit:'large',item:'Eggs'}, {amount: 187.5,unit:'ml',imperialAmount:0.75,imperialUnit:'cup',item:'10% cream (Half & Half)'},
       {amount:55,unit:'g',imperialAmount:0.25,imperialUnit:'cup',item:'Dark brown sugar'}, {amount:10,unit:'ml',imperialAmount:2,imperialUnit:'tsp',item:'Molasses'}, {amount:15,unit:'ml',imperialAmount:1,imperialUnit:'tbsp',item:'Orange juice'}, {amount:1.5,unit:'g',imperialAmount:0.25,imperialUnit:'tsp',item:'Salt'},
       {group:'SPICE INFUSION'},
       {amount:0.5,unit:'',imperialAmount:0.5,imperialUnit:'',item:'Cinnamon stick'}, {amount:2,unit:'',imperialAmount:2,imperialUnit:'',item:'Whole cloves'}, {amount:1,unit:'',imperialAmount:1,imperialUnit:'',item:'Star anise'}, {amount:1,unit:'strip',imperialAmount:1,imperialUnit:'strip',item:'Orange peel, 1 inch / 2–3 cm long'},
@@ -618,7 +618,7 @@ ingredientFile:[
       { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Vanilla extract' },
       { amount: 1, unit: 'pinch', imperialAmount: 1, imperialUnit: 'pinch', item: 'Salt' },
       { group: 'TOPPING (OPTIONAL)' },
-      { amount: 180, unit: 'ml', imperialAmount: 0.75, imperialUnit: 'cup', item: '35% whipping cream' },
+      { amount: 187.5, unit: 'ml', imperialAmount: 0.75, imperialUnit: 'cup', item: '35% whipping cream' },
       { amount: 38, unit: 'g', imperialAmount: 3, imperialUnit: 'tbsp', item: 'Granulated sugar' },
       { unit: '', item: 'Cinnamon, for finishing', hideIngredientInfo: true },
       { unit: '', item: 'Sliced Banana, for finishing', hideIngredientInfo: true }
@@ -806,7 +806,7 @@ A slice of this pie is almost like enjoying that traditional ginger and sweet po
     ingredients:[
       {group:'PIE CRUST',usualSlug:'building-block-pie-crust',usualLabel:'Building Block Pie Crust'},
       {group:'FILLING'},
-      {amount:398,unit:'ml',imperialAmount:1.59,imperialUnit:'cup',item:'Sweet potato, cooked, mashed'}, {amount:90,unit:'ml',imperialAmount:6,imperialUnit:'tbsp',item:'10% cream (Half & Half)'}, {amount:70,unit:'g',imperialAmount:0.33,imperialUnit:'cup',item:'Granulated sugar'}, {amount:114,unit:'g',imperialAmount:2,imperialUnit:'large',item:'Eggs'}, {amount:6,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Fresh ginger, finely grated'}, {amount:2,unit:'g',imperialAmount:0.75,imperialUnit:'tsp',item:'Ground cinnamon'}, {amount:3,unit:'g',imperialAmount:0.5,imperialUnit:'tsp',item:'Salt'},
+      {amount:398,unit:'ml',imperialAmount:1.59,imperialUnit:'cup',item:'Sweet potato, cooked, mashed'}, {amount:90,unit:'ml',imperialAmount:6,imperialUnit:'tbsp',item:'10% cream (Half & Half)'}, {amount:70,unit:'g',imperialAmount:0.33,imperialUnit:'cup',item:'Granulated sugar'}, {amount:114,unit:'g',imperialAmount:2,imperialUnit:'large',item:'Eggs'}, {amount: 5,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Fresh ginger, finely grated'}, {amount:2,unit:'g',imperialAmount:0.75,imperialUnit:'tsp',item:'Ground cinnamon'}, {amount:3,unit:'g',imperialAmount:0.5,imperialUnit:'tsp',item:'Salt'},
       {group:'TOPPING (OPTIONAL)'},
       {unit:'',item:'Crystallized ginger, finely chopped, for finishing'}, {unit:'',item:'Ground cinnamon, for dusting'}
     ],
@@ -1024,11 +1024,11 @@ It isn’t a traditional Key Lime Pie, but it delivers all the creamy, tart, and
       {amount:187.5,unit:'g',imperialAmount:1.5,imperialUnit:'cup',item:'Graham crackers, finely crushed'},
       {amount:76,unit:'g',imperialAmount:0.33,imperialUnit:'cup',item:'Unsalted butter, melted'},
       {group:'LIME FILLING'},
-      {amount:300,unit:'ml',imperialAmount:1.25,imperialUnit:'cup',item:'Sweetened condensed milk'},
+      {amount:300,unit:'ml',imperialAmount: 1.2,imperialUnit:'cup',item:'Sweetened condensed milk'},
       {amount:54,unit:'g',imperialAmount:3,imperialUnit:'large',item:'Egg yolks'},
       {amount:58,unit:'g',imperialAmount:0.25,imperialUnit:'cup',item:'Sour cream'},
-      {amount:120,unit:'ml',imperialAmount:0.5,imperialUnit:'cup',item:'Fresh lime juice'},
-      {amount:6,unit:'g',imperialAmount:1.5,imperialUnit:'tsp',item:'Lime zest, finely grated'},
+      {amount: 125,unit:'ml',imperialAmount:0.5,imperialUnit:'cup',item:'Fresh lime juice'},
+      {amount: 3,unit:'g',imperialAmount:1.5,imperialUnit:'tsp',item:'Lime zest, finely grated'},
       {group:'MERINGUE'},
       {amount:90,unit:'g',imperialAmount:3,imperialUnit:'large',item:'Egg whites'},
       {amount:50,unit:'g',imperialAmount:0.25,imperialUnit:'cup',item:'Granulated sugar'},
@@ -1170,8 +1170,8 @@ If the internet was calling it the world’s best chicken soup, I just had to fi
       {group:'CHICKEN & COCONUT BASE'},
       {amount:227,unit:'g',imperialAmount:0.5,imperialUnit:'lb',item:'Chicken thighs, boneless, skinless'},
       {amount:150,unit:'g',imperialAmount:1,imperialUnit:'cup',item:'Mushrooms'},
-      {amount:400,unit:'ml',imperialAmount:1.67,imperialUnit:'cup',item:'Coconut milk'},
-      {amount:240,unit:'ml',imperialAmount:1,imperialUnit:'cup',item:'Water or chicken stock'},
+      {amount:400,unit:'ml',imperialAmount: 1.6,imperialUnit:'cup',item:'Coconut milk'},
+      {amount: 250,unit:'ml',imperialAmount:1,imperialUnit:'cup',item:'Water or chicken stock'},
       {group:'AROMATICS'},
       {amount:30,unit:'g',imperialMinAmount:10,imperialMaxAmount:12,imperialMinUnit:'slices',imperialMaxUnit:'slices',item:'Galangal, thinly sliced',compactRange:true},
       {minAmount:1,maxAmount:2,unit:'stalks',imperialMinAmount:1,imperialMaxAmount:2,imperialMinUnit:'stalks',imperialMaxUnit:'stalks',item:'Lemongrass, bruised and cut into pieces',compactRange:true},
@@ -1307,7 +1307,7 @@ And that’s how this recipe came about. Sometimes, it’s not the dish itself t
       {amount:25,unit:'g',imperialAmount:2,imperialUnit:'tbsp',item:'Granulated sugar'},
       {amount:5,unit:'ml',imperialAmount:1,imperialUnit:'tsp',item:'Soy sauce'},
       {amount:5,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Sambal oelek'},
-      {amount:5,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Garlic, finely grated'},
+      {amount: 5.5,unit:'g',imperialAmount: 2,imperialUnit:'tsp',item:'Garlic, finely grated'},
       {amount:5,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Fresh ginger, finely grated'},
       {amount:5,unit:'ml',imperialAmount:1,imperialUnit:'tsp',item:'Sesame oil'},
       {amount:1,unit:'pinch',imperialAmount:1,imperialUnit:'pinch',item:'Salt, or to taste'},
@@ -1466,7 +1466,7 @@ The patty is soft and bouncy, with a golden crust on the outside and plenty of j
     { amount: 120, unit: 'g', imperialAmount: 1, imperialUnit: 'cup', item: 'Onion, finely chopped' },
     { amount: 57, unit: 'g', imperialAmount: 1, imperialUnit: 'large', item: 'Egg' },
     { amount: 45, unit: 'g', imperialAmount: 3/4, imperialUnit: 'cup', item: 'Breadcrumbs' },
-    { amount: 60, unit: 'ml', imperialAmount: 0.25, imperialUnit: 'cup', item: 'Milk' },
+    { amount: 62.5, unit: 'ml', imperialAmount: 0.25, imperialUnit: 'cup', item: 'Milk' },
     { amount: 6, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Salt' },
     { amount: 1, unit: 'g', imperialAmount: 0.25, imperialUnit: 'tsp', item: 'Black pepper' },
     { amount: 0.5, unit: 'g', imperialAmount: 0.125, imperialUnit: 'tsp', item: 'Ground nutmeg' },
@@ -1474,8 +1474,8 @@ The patty is soft and bouncy, with a golden crust on the outside and plenty of j
     { unit: '', item: 'Sake or water, for steaming' },
 
     { group: 'JAPANESE-STYLE “DEMI-GLACE” SAUCE' },
-    { amount: 60, unit: 'ml', imperialAmount: 0.25, imperialUnit: 'cup', item: 'Sake' },
-    { amount: 60, unit: 'ml', imperialAmount: 0.25, imperialUnit: 'cup', item: 'Ketchup' },
+    { amount: 62.5, unit: 'ml', imperialAmount: 0.25, imperialUnit: 'cup', item: 'Sake' },
+    { amount: 62.5, unit: 'ml', imperialAmount: 0.25, imperialUnit: 'cup', item: 'Ketchup' },
     { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Worcestershire sauce' },
     { amount: 25, unit: 'g', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Granulated sugar' },
     { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Soy sauce' }
@@ -1797,8 +1797,8 @@ details: [
       { amount: 398, unit: 'ml', imperialAmount: 1.59, imperialUnit: 'cup', item: 'Pumpkin purée' },
       { amount: 70, unit: 'g', imperialAmount: 0.33, imperialUnit: 'cup', item: 'Brown sugar' },
       { amount: 114, unit: 'g', imperialAmount: 2, imperialUnit: 'large', item: 'Eggs' },
-      { amount: 80, unit: 'ml', imperialAmount: 0.33, imperialUnit: 'cup', item: 'Whole milk' },
-      { amount: 80, unit: 'ml', imperialAmount: 0.33, imperialUnit: 'cup', item: '35% whipping cream' },
+      { amount: 83.33, unit: 'ml', imperialAmount: 1/3, imperialUnit: 'cup', item: 'Whole milk' },
+      { amount: 83.33, unit: 'ml', imperialAmount: 1/3, imperialUnit: 'cup', item: '35% whipping cream' },
       { amount: 2, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Ground cinnamon' },
       { amount: 1, unit: 'g', imperialAmount: 0.5, imperialUnit: 'tsp', item: 'Ground ginger' },
       { amount: 0.5, unit: 'g', imperialAmount: 0.25, imperialUnit: 'tsp', item: 'Ground nutmeg' },
@@ -2075,10 +2075,10 @@ Keep a jar in the fridge, and you’re always ready.`,
       item:'Ketchup',amount:204,unit:'g',imperialAmount:0.75,imperialUnit:'cup'
     },
     {
-      item:'Apple cider vinegar',amount:60,unit:'ml',imperialAmount:0.25,imperialUnit:'cup'
+      item:'Apple cider vinegar',amount: 62.5,unit:'ml',imperialAmount:0.25,imperialUnit:'cup'
     },
     {
-      item:'Water',amount:60,unit:'ml',imperialAmount:0.25,imperialUnit:'cup'
+      item:'Water',amount: 62.5,unit:'ml',imperialAmount:0.25,imperialUnit:'cup'
     },
     {
       item:'Brown sugar',amount:15,unit:'g',imperialAmount:1,imperialUnit:'tbsp'
@@ -2247,14 +2247,14 @@ With its soft, buttery crumb, sweet apples and dates, and golden caramelized coc
       {amount:115,unit:'g',imperialAmount:0.5,imperialUnit:'cup',item:'Unsalted butter, softened'},
       {amount:100,unit:'g',imperialAmount:0.5,imperialUnit:'cup',item:'Granulated sugar'},
       {amount:57,unit:'g',imperialAmount:1,imperialUnit:'large',item:'Egg'},
-      {amount:180,unit:'ml',imperialAmount:0.75,imperialUnit:'cup',item:'Boiling water'},
+      {amount: 187.5,unit:'ml',imperialAmount:0.75,imperialUnit:'cup',item:'Boiling water'},
       {amount:5,unit:'g',imperialAmount:1,imperialUnit:'tsp',item:'Baking soda'},
       {amount:3,unit:'g',imperialAmount:0.5,imperialUnit:'tsp',item:'Salt'},
       {amount:5,unit:'ml',imperialAmount:1,imperialUnit:'tsp',item:'Vanilla extract'},
       {group:'WOOD SHAVINGS TOPPING'},
       {amount:60,unit:'g',imperialAmount:0.25,imperialUnit:'cup',item:'Unsalted butter'},
       {amount:70,unit:'g',imperialAmount:0.33,imperialUnit:'cup',item:'Brown sugar'},
-      {amount:60,unit:'ml',imperialAmount:0.25,imperialUnit:'cup',item:'Milk (2% or whole)'},
+      {amount: 62.5,unit:'ml',imperialAmount:0.25,imperialUnit:'cup',item:'Milk (2% or whole)'},
       {amount:80,unit:'g',imperialAmount:1,imperialUnit:'cup',item:'Unsweetened shredded coconut'},
       {amount:1,unit:'pinch',imperialAmount:1,imperialUnit:'pinch',item:'Salt'}
     ],
@@ -2869,7 +2869,7 @@ No poison this time. Just a dangerously good late-night dinner. I hope it won’
       { amount: 2, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Sichuan peppercorns (huajiao), lightly crushed' },
       { amount: 5, unit: '', imperialAmount: 5, imperialUnit: '', item: 'Fresh red chilies, lightly crushed' },
       { amount: 10, unit: 'g', imperialAmount: 2, imperialUnit: 'clove', item: 'Garlic, minced' },
-      { amount: 10, unit: 'g', imperialAmount: 1, imperialUnit: 'tbsp', item: 'Fresh ginger, minced' },
+      { amount: 15, unit: 'g', imperialAmount: 1, imperialUnit: 'tbsp', item: 'Fresh ginger, minced' },
       { amount: 15, unit: 'g', imperialAmount: 1, imperialUnit: 'stalk', item: 'Scallion, cut into 1–2 cm pieces' },
       { amount: 60, unit: 'g', imperialAmount: 1/2, imperialUnit: 'cup', item: 'Roasted peanuts, chopped' },
       { item: 'Neutral oil, for pan-frying' },
@@ -4589,7 +4589,7 @@ This pie is made from what you have☆彡`,
       { amount: 180, unit: 'g', imperialAmount: 0.9, imperialUnit: 'cup', item: 'Granulated sugar' },
       { amount: 75, unit: 'g', imperialAmount: 1/3, imperialUnit: 'cup', item: 'Unsalted butter, melted and cooled' },
       { amount: 171, unit: 'g', imperialAmount: 3, imperialUnit: 'large', item: 'Eggs' },
-      { amount: 118, unit: 'ml', imperialAmount: 2/1, imperialUnit: 'cup', item: 'Whole milk' },
+      { amount: 125, unit: 'ml', imperialAmount: 1/2, imperialUnit: 'cup', item: 'Whole milk' },
       { amount: 16, unit: 'g', imperialAmount: 2, imperialUnit: 'tbsp', item: 'All-purpose flour' },
       { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'White vinegar' },
       { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Vanilla extract' },
@@ -4972,7 +4972,7 @@ window.MIDNIGHT_INGREDIENT_METRICS = {
   // amount when you type an imperial one (you can always overwrite the suggestion).
   //
   // basis = millilitres in one measure, used for every liquid listed with metric:'ml'.
-  // NOTE: please confirm the cup size. Existing recipes mix 250 ml and 240 ml per cup (most newer ones use 250).
+  // Confirmed: 1 Canadian cup = 250 ml. Recipe rows follow it (canned goods keep the can size and the cup figure is derived from it).
   basis: { cup: 250, tbsp: 15, tsp: 5 },
   //
   // items: metric 'g' items give grams per cup / tbsp / tsp. Only the units that were measured are listed; the others

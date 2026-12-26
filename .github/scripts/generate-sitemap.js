@@ -25,6 +25,9 @@ for (const r of recipes) {
   if (!r.slug) continue;
   urls.push({ loc: base + 'recipes/' + r.slug + '/', lastmod: r.dateAdded });
 }
+// theme pages written by prerender-hubs.js (collections/<type>-<name>/); lastmod = newest recipe date in that theme is not known here, so none is given
+const collDir = path.join(__dirname, '..', '..', 'collections');
+if (fs.existsSync(collDir)) for (const d of fs.readdirSync(collDir).sort()) if (fs.existsSync(path.join(collDir, d, 'index.html'))) urls.push({ loc: base + 'collections/' + d + '/' });
 const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   urls.map(u => `  <url><loc>${u.loc}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}</url>`).join('\n') + '\n</urlset>\n';
 fs.writeFileSync(path.join(root, 'sitemap.xml'), xml);
