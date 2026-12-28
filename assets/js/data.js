@@ -4031,8 +4031,7 @@ So, this is my take on **Japanese-style Bang Bang Chicken (Banbanji)**, a light,
     ],
     ingredients: [
       { amount: 454, unit: 'g', imperialAmount: 1, imperialUnit: 'lb', item: 'Chicken breast, poached' },
-      { amount: 2, unit: 'L', imperialAmount: 8, imperialUnit: 'cup', item: 'Water' },
-      { amount: 12, unit: 'g', imperialAmount: 2, imperialUnit: 'tsp', item: 'Salt' },
+      { amount: 1/2, unit: '', imperialAmount: 1/2, imperialUnit: '', item: 'Cucumber, thinly sliced' },
       { group: 'BANBANJI SAUCE' },
       { amount: 60, unit: 'g', imperialAmount: 1/4, imperialUnit: 'cup', item: 'Tahini' },
       { amount: 30, unit: 'ml', imperialAmount: 2, imperialUnit: 'tbsp', item: 'Soy sauce' },
@@ -4044,7 +4043,6 @@ So, this is my take on **Japanese-style Bang Bang Chicken (Banbanji)**, a light,
       { amount: 5, unit: 'ml', imperialAmount: 1, imperialUnit: 'tsp', item: 'Sesame oil' },
       { item: 'Chicken poaching liquid, to adjust' },
       { group: 'TO SERVE' },
-      { amount: 1/2, unit: '', imperialAmount: 1/2, imperialUnit: '', item: 'Cucumber, thinly sliced' },
       { item: 'Chili crisp, for garnishing' },
       { item: 'Sesame seeds, for garnishing' }
     ],
@@ -4056,12 +4054,13 @@ So, this is my take on **Japanese-style Bang Bang Chicken (Banbanji)**, a light,
         clock: '9:32 PM',
         paragraphs: [
           'Take {{qty:Chicken breast, poached}} chicken breast out of the fridge before cooking so it cooks evenly.',
-          'Add water and salt to a large pot and bring to a boil. Add the chicken so that it is fully submerged.',
+          'Fill a large pot with enough water to fully submerge the chicken. Add salt equal to about 0.5% of the weight of the water (1 tsp / 5 g per 1 L of water) and bring to a boil.',
+          'Add the chicken to the boiling water, making sure it is fully submerged.',
           'Once the water starts boiling again, turn off the heat completely. Cover with a lid and leave the chicken in the hot water for about 30 mins, without opening the lid.',
           'Check that the thickest part of the chicken reaches an internal temperature of 74°C / 165°F. If it hasn’t, continue cooking until it reaches that temperature.',
           'Let the chicken cool in the poaching liquid to help keep it moist. Reserve some of the liquid for the sesame sauce.'
         ],
-        stepNote: '★ The chicken should be fully submerged in the water!',
+        stepNote: '★ The chicken should be fully submerged in the water!  (about 2 L for 1 lb of chicken)',
         stepImages: [
           'images/recipes/japanese-tahini-chicken-salad-banbanji/step-01-01.jpg',
           'images/recipes/japanese-tahini-chicken-salad-banbanji/step-01-02.jpg'
