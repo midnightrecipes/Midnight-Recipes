@@ -4878,7 +4878,7 @@ Sweet strawberries (red), peppery arugula (green), creamy feta (white), and crun
     course: 'Salads',
     courseDisplay: 'Salads',
     categories: ['Salads'],
-    dateAdded: '2026-12-28',
+    dateAdded: '2026-12-27',
     timeStamp: '9:04 PM',
     description: 'Easy Chicken Curry Salad with apples, celery, and homemade curry mayonnaise. A small-batch recipe with tender chicken and a lightly spiced dressing.',
     heroImage: 'images/recipes/chicken-curry-salad-with-apples/hero.jpg',
