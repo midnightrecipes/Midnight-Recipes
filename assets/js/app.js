@@ -8,7 +8,7 @@ const cuisineGroups=window.MIDNIGHT_CUISINES||{};
 const usualsCategories=window.MIDNIGHT_USUALS_CATEGORIES||[];
 const depth=Number(document.body.dataset.depth||0), root=depth?'../'.repeat(depth):'./';
 let imageManifest={};
-function imageData(r){const slug=String(r?.slug||'').toLowerCase();const auto=imageManifest[slug]||{};const base=slug?`images/recipes/${slug}/`:'';return {heroImage:auto.hero||r.heroImage||(base?base+'hero.jpg':''),recipeImage:Object.keys(auto).length?(auto.recipe||''):(r.recipeImage||(base?base+'recipe.jpg':'')),steps:auto.steps||{}}}
+function imageData(r){const slug=String(r?.slug||'').toLowerCase();const auto=imageManifest[slug]||(window.MIDNIGHT_IMAGES_EMBEDDED?{hero:r.heroImage,recipe:r.recipeImage,steps:(r.imageInfo||{}).steps||{}}:{});const base=slug?`images/recipes/${slug}/`:'';return {heroImage:auto.hero||r.heroImage||(base?base+'hero.jpg':''),recipeImage:Object.keys(auto).length?(auto.recipe||''):(r.recipeImage||(base?base+'recipe.jpg':'')),steps:auto.steps||{}}}
 function resolvedStepImages(s,r,index){const stepNo=String(s?.number||index+1).replace(/\D/g,'')||String(index+1);const auto=imageData(r).steps?.[stepNo.padStart(2,'0')];if(Array.isArray(auto)&&auto.length)return auto.filter(Boolean);return Array.isArray(s?.stepImages)?s.stepImages.filter(Boolean):(Array.isArray(s?.stepPhotos)?s.stepPhotos.filter(Boolean):[])}
 const page=document.body.dataset.page, app=document.getElementById('app');
 const SITE_NAME='MIDNIGHT RECIPES';
@@ -66,6 +66,66 @@ const searchText=r=>[
   ...(r.ingredients||[]).map(x=>x.item||''),
   ...(r.mainIngredients||[]),r.usualsCategory
 ].filter(hasMeaningfulValue).join(' ').toLowerCase();
+/* ---------- Japanese version ----------
+   A page with <html lang="ja"> shows a translated copy of the recipe. Quantities, times, photos and links always come from the
+   English data; only the words come from assets/js/ja/<slug>.js, plus a few fixed labels from assets/js/ja-ui.js. */
+const LANG=(document.documentElement&&document.documentElement.lang==='ja')?'ja':'en';
+const JA_UI=window.MIDNIGHT_JA_UI||{ui:{},attrs:{},names:{}};
+function jaTime(s){return String(s).replace(/(\d+)\s*(?:hrs?|hours?)/gi,'$1時間').replace(/(\d+)\s*(?:mins?|minutes?)/gi,'$1分').replace(/時間\s+(?=\d)/g,'時間').replace(/\s*\+\s*$/,'以上').replace(/\s*\(optional\)/i,'（お好みで）')}
+function jaServes(s){return /^[\d\s.,–—\-/]+$/.test(String(s).trim())?String(s).trim().replace(/\s*[-–—]\s*/,'〜')+'人分':s}
+function jaUnits(t){const N='(\\d+(?: \\d+\\/\\d+)?|\\d+\\/\\d+|\\d+\\.\\d+)',R=`${N}(?:\\s?[–-]\\s?${N})?`;
+  return t.replace(new RegExp(`\\b(${R}) cups?\\b`,'g'),'$1カップ').replace(new RegExp(`\\b(${R}) tbsp\\b`,'g'),'大さじ$1').replace(new RegExp(`\\b(${R}) tsp\\b`,'g'),'小さじ$1')
+    .replace(/\b1 pinch\b/g,'ひとつまみ').replace(new RegExp(`\\b(${R}) pinch(?:es)?\\b`,'g'),'$1つまみ').replace(new RegExp(`\\b(${R}) large\\b`,'g'),'$1個')}
+function jaNames(t){const parts=t.split(/,\s*/);const n=JA_UI.names||{};return parts.every(p=>n[p])?parts.map(p=>n[p]).join('、'):(n[t]!==undefined?n[t]:undefined)}
+function localizeHtml(html){
+  if(LANG!=='ja')return html;
+  const U=JA_UI.ui||{},A=JA_UI.attrs||{};
+  html=html.replace(/>([^<>]+)</g,(m,text)=>{const k=text.trim();if(!k)return m;let v=U[k];if(v===undefined)v=jaNames(k);
+    if(v===undefined){const colon=k.match(/^(:\s*)(.*)$/);if(colon&&!/[぀-ヿ一-鿿]/.test(colon[2])){const u=jaUnits(colon[2]);if(u!==colon[2])return '>'+text.replace(colon[2],u)+'<'}
+      const u=jaUnits(k);return u!==k?'>'+text.replace(k,u)+'<':m}
+    return '>'+text.replace(k,v)+'<'});
+  html=html.replace(/\b(aria-label|title|placeholder)="([^"]*)"/g,(m,attr,val)=>{let v=A[val];
+    if(v===undefined){const s=val.match(/^(\d) stars?$/);if(s)v='星'+s[1];const f=val.match(/^Ingredient File: (.*)$/);if(f)v='材料ファイル：'+f[1]}
+    return v===undefined?m:`${attr}="${v}"`});
+  return html;
+}
+function translateRecipe(r,t){
+  const o=Object.assign({},r);
+  for(const k of ['description','dish','heroImageAlt','recipeImageAlt','story','storyQuote','usualIntro','foundInIntro'])if(t[k]!==undefined)o[k]=t[k];
+  o.titleJa=t.title||r.title;
+  o.statsEn=r.stats;
+  const st=Object.assign({},r.stats||{});
+  for(const k of ['prep','cook','chill','total'])if(st[k])st[k]=jaTime(st[k]);
+  if(st.serves)st.serves=(t.stats&&t.stats.serves)||jaServes(st.serves);
+  if(t.stats&&t.stats.pan)st.pan=t.stats.pan;
+  o.stats=st;
+  o.ingredients=(r.ingredients||[]).map(i=>(i.group!==undefined&&i.item===undefined)?Object.assign({},i,{groupJa:(t.ingredientGroups||{})[i.group]||i.group}):Object.assign({},i,{itemJa:(t.ingredientItems||{})[i.item]||i.item}));
+  if(Array.isArray(t.ingredientFile)&&Array.isArray(r.ingredientFile)){
+    o.ingredientFile=r.ingredientFile.map((g,i)=>{const x=t.ingredientFile[i];return x?Object.assign({},g,{nameJa:x.name,tag:x.tag!==undefined?x.tag:g.tag,details:x.details||g.details}):g});
+    o._fileJa=Object.fromEntries(r.ingredientFile.map((g,i)=>[g.name,(t.ingredientFile[i]||{}).name||g.name]));
+  }
+  o.steps=(r.steps||[]).map((s,i)=>{const x=(t.steps||[])[i];if(!x)return s;const n=Object.assign({},s,{title:x.title||s.title,paragraphs:x.paragraphs||s.paragraphs});if(x.stepNote!==undefined)n.stepNote=x.stepNote;if(x.stepImageAlts)n.stepImageAlts=x.stepImageAlts;return n});
+  if(t.notes)o.notes=t.notes;
+  if(t.finePrint)o.finePrint=Object.fromEntries(t.finePrint);
+  return o;
+}
+function langSwitchHtml(r){
+  if(LANG==='ja')return `<a class="lang-switch" href="${href('recipes/'+encodeURIComponent(r.slug)+'/')}" hreflang="en" lang="en">English</a>`;
+  return (window.MIDNIGHT_JA_LIVE||[]).includes(r.slug)?`<a class="lang-switch" href="${href('ja/recipes/'+encodeURIComponent(r.slug)+'/')}" hreflang="ja" lang="ja">日本語</a>`:'';
+}
+const pageUrl=r=>`${SITE_URL}${LANG==='ja'?'/ja':''}/recipes/${encodeURIComponent(r.slug)}/`;
+/* Search text (descriptions, ingredient names, times ...) lives in recipes-search.js and is fetched the first time Search is used. */
+let searchState=(recipes.length&&recipes[0].description!==undefined)?true:null;   // full objects (build scripts) already have everything
+function searchReady(){return searchState===true}
+function applySearchData(){const S=window.MIDNIGHT_SEARCH||{};recipes.forEach(r=>{const x=S[r.slug];if(x)for(const k in x)if(r[k]===undefined)r[k]=x[k]});searchState=true}
+function loadSearchData(){
+  if(searchState===true)return Promise.resolve();
+  if(searchState)return searchState;
+  if(window.MIDNIGHT_SEARCH){applySearchData();return Promise.resolve()}
+  searchState=new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=root+'assets/js/recipes-search.js';
+    s.onload=()=>{applySearchData();resolve()};s.onerror=()=>{searchState=null;reject(new Error('search data missing'))};document.head.appendChild(s)});
+  return searchState;
+}
 const searchMatches=(r,query)=>{
   const text=searchText(r);
   const tokens=String(query||'').trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -147,7 +207,7 @@ function schemaIngredient(x){
   else if(x.amount!=null)amount=((x.unit==='g'||x.unit==='ml')&&Number(x.amount)>=1)?String(Math.round(Number(x.amount))):String(x.amount);
   else if(x.minAmount!=null)amount=String(x.minAmount);
   else if(x.maxAmount!=null)amount=String(x.maxAmount);
-  return [amount,x.unit,x.item].filter(v=>v!==undefined&&v!==null&&String(v).trim()!=='').join(' ');
+  return [amount,x.unit,x.itemJa||x.item].filter(v=>v!==undefined&&v!==null&&String(v).trim()!=='').join(' ');
 }
 function schemaStepText(t,r){
   if(t&&typeof t==='object'&&typeof t.text==='string')t=structuredInstructionText(t,r,1,'metric','');
@@ -188,15 +248,16 @@ function schemaDate(value){
   return month?`${match[3]}-${month}-${match[2].padStart(2,'0')}`:undefined;
 }
 function breadcrumbTrail(r){
+  const nm=r.titleJa||r.title;
   const home={name:'Home',url:`${SITE_URL}/`};
-  return r.isUsuals?[home,{name:'The Usuals',url:`${SITE_URL}/pages/usuals.html`},{name:r.title}]:[home,{name:'Recipes',url:`${SITE_URL}/recipes/index.html`},{name:r.title}];
+  return r.isUsuals?[home,{name:'The Usuals',url:`${SITE_URL}/pages/usuals.html`},{name:nm}]:[home,{name:'Recipes',url:`${SITE_URL}/recipes/index.html`},{name:nm}];
 }
 function breadcrumbLd(r){
   return {'@type':'BreadcrumbList',itemListElement:breadcrumbTrail(r).map((c,i)=>Object.assign({'@type':'ListItem',position:i+1,name:c.name},c.url?{item:c.url}:{}))};
 }
 function breadcrumbHtml(r){
   const t=breadcrumbTrail(r),link=n=>n==='Home'?(root||'./'):n==='Recipes'?href('recipes/index.html'):href('pages/usuals.html');
-  return `<nav class="breadcrumb" aria-label="Breadcrumb"><ol>${t.map((c,i)=>i===t.length-1?`<li aria-current="page">${esc(c.name)}</li>`:`<li><a href="${link(c.name)}">${esc(c.name)}</a></li>`).join('')}</ol></nav>`;
+  return `<nav class="breadcrumb" aria-label="Breadcrumb"><ol>${t.map((c,i)=>i===t.length-1?`<li aria-current="page">${esc(c.name)}</li>`:`<li><a href="${link(c.name)}">${esc(c.name)}</a></li>`).join('')}</ol>${langSwitchHtml(r)}</nav>`;
 }
 function recipeKeywords(r){
   const lc=v=>String(v||'').trim().toLowerCase();
@@ -214,8 +275,8 @@ function addRecipeJsonLd(r){
     return text?{'@type':'HowToStep',name:st.title||st.label||`Step ${i+1}`,text}:null;
   }).filter(Boolean);
   if(!ing.length||!steps.length)return;
-  const st=r.stats||{};
-  const data={'@context':'https://schema.org','@type':'Recipe',name:r.title,alternateName:(r.dish&&String(r.dish).trim()&&r.dish!==r.title)?String(r.dish).trim():undefined,description:r.description||undefined,url:`${SITE_URL}/recipes/${encodeURIComponent(r.slug)}/`,image:[...(((imageManifest[String(r.slug||'').toLowerCase()]||{}).schema)||[]).map(abs),abs((imageManifest[String(r.slug||'').toLowerCase()]||{}).recipe||r.recipeImage),abs(imageData(r).heroImage)].filter(Boolean),datePublished:schemaDate(r.dateAdded),author:{'@type':'Person',name:'Mitsuka',url:`${SITE_URL}/pages/about.html`},recipeCategory:r.course||undefined,recipeCuisine:r.cuisine||undefined,keywords:recipeKeywords(r),prepTime:isoDuration(st.prep)||undefined,cookTime:isoDuration(st.cook)||undefined,totalTime:isoDuration(st.total)||undefined,recipeYield:st.serves!==undefined?String(st.serves):undefined,recipeIngredient:ing,recipeInstructions:steps};
+  const st=r.statsEn||r.stats||{};
+  const data={'@context':'https://schema.org','@type':'Recipe',inLanguage:LANG,name:r.titleJa||r.title,alternateName:(r.dish&&String(r.dish).trim()&&r.dish!==r.title)?String(r.dish).trim():undefined,description:r.description||undefined,url:pageUrl(r),image:[...(((imageManifest[String(r.slug||'').toLowerCase()]||{}).schema)||[]).map(abs),abs((imageManifest[String(r.slug||'').toLowerCase()]||{}).recipe||r.recipeImage),abs(imageData(r).heroImage)].filter(Boolean),datePublished:schemaDate(r.dateAdded),author:{'@type':'Person',name:'Mitsuka',url:`${SITE_URL}/pages/about.html`},recipeCategory:r.course||undefined,recipeCuisine:r.cuisine||undefined,keywords:recipeKeywords(r),prepTime:isoDuration(st.prep)||undefined,cookTime:isoDuration(st.cook)||undefined,totalTime:isoDuration(st.total)||undefined,recipeYield:st.serves!==undefined?String(st.serves):undefined,recipeIngredient:ing,recipeInstructions:steps};
   const rating=reviewStats(r);
 if(rating.count>0){data.aggregateRating={'@type':'AggregateRating',ratingValue:Number(rating.avg.toFixed(1)),ratingCount:rating.count};}
   const el=document.createElement('script');el.type='application/ld+json';el.id='recipe-jsonld';const ctxUrl=data['@context'];delete data['@context'];el.textContent=JSON.stringify({'@context':ctxUrl,'@graph':[data,breadcrumbLd(r)]});document.head.appendChild(el);
@@ -274,13 +335,14 @@ function relatedRecipes(r){
     .map(o=>o.x);
 }
 function loadFullRecipe(slug){return new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=root+'assets/js/recipes/'+encodeURIComponent(slug)+'.js';s.onload=resolve;s.onerror=()=>reject(new Error('recipe file missing'));document.head.appendChild(s)})}
-function recipe(){const slug=(document.body.dataset.slug||new URLSearchParams(location.search).get('slug')||'').trim();const r=slug?recipes.find(x=>String(x.slug||'').toLowerCase()===slug.toLowerCase()):null;if(!r){notFound(slug?'We could not find that recipe. It may have been moved or renamed.':'No recipe was selected.');return}
-  if(!Array.isArray(r.steps)){/* index entry only: fetch the full recipe file, then draw the page */ app.innerHTML='<div class="wrap"><p class="body-copy">Loading recipe…</p></div>';loadFullRecipe(r.slug).then(()=>{const full=(window.MIDNIGHT_RECIPE_FULL||{})[r.slug];if(!full)throw new Error('empty');const i=recipes.indexOf(r);if(i>=0)recipes[i]=full;recipe()}).catch(()=>notFound('We could not load that recipe. Please try again.'));return}setMeta(r.seoTitle||r.title,r.description);setCanonical(`${SITE_URL}/recipes/${encodeURIComponent(r.slug)}/`);{const heroPath=imageData(r).heroImage;setShareImage(heroPath?`${SITE_URL}/${heroPath}`:DEFAULT_SHARE_IMAGE,!!heroPath)}app.innerHTML=recipeHtml(r);bindRecipe(r);addRecipeJsonLd(r)}
+function recipe(){const slug=(document.body.dataset.slug||new URLSearchParams(location.search).get('slug')||'').trim();let r=slug?recipes.find(x=>String(x.slug||'').toLowerCase()===slug.toLowerCase()):null;if(!r){notFound(slug?'We could not find that recipe. It may have been moved or renamed.':'No recipe was selected.');return}
+  if(!Array.isArray(r.steps)){/* index entry only: fetch the full recipe file, then draw the page */ app.innerHTML='<div class="wrap"><p class="body-copy">Loading recipe…</p></div>';loadFullRecipe(r.slug).then(()=>{const full=(window.MIDNIGHT_RECIPE_FULL||{})[r.slug];if(!full)throw new Error('empty');const i=recipes.indexOf(r);if(i>=0)recipes[i]=full;recipe()}).catch(()=>notFound('We could not load that recipe. Please try again.'));return}if(LANG==='ja'){const tr=(window.MIDNIGHT_JA||{})[r.slug];if(!tr){notFound('This recipe is not available in Japanese yet.');return}r=translateRecipe(r,tr)}
+  setMeta(LANG==='ja'?r.titleJa:(r.seoTitle||r.title),r.description);setCanonical(pageUrl(r));{const heroPath=imageData(r).heroImage;setShareImage(heroPath?`${SITE_URL}/${heroPath}`:DEFAULT_SHARE_IMAGE,!!heroPath)}app.innerHTML=recipeHtml(r);bindRecipe(r);addRecipeJsonLd(r)}
 function favorites(){setMeta('Favorites','Recipes you have saved on this device.');setNoindex();const favs=getFavs();const list=sorted().filter(r=>favs.includes(r.slug));if(!list.length){app.innerHTML=`<div class="wrap"><section class="section"><h1 class="h2">${star()}Favorites</h1><p class="body-copy">No favorites yet. Tap “Favorite” on a recipe to keep it here.</p><p class="body-copy"><a href="${href('recipes/index.html')}">Browse all recipes</a></p></section></div>`;return}listPage('Favorites',list,'Saved on this device only.')}
 function photo(src,alt,cls='',optional=false,eager=false){
   if(!src)return '';
   const jpgPath=String(src);
-  const useWebP=/^images\/recipes\/chocolate-cream-comfort-pie\/(hero|recipe)\.jpg$/i.test(jpgPath);
+  const useWebP=false; /* was: chocolate-cream-comfort-pie hero/recipe .webp - those files do not exist, so every visit produced a 404 */
   const img=`<img class="photo" ${eager?'fetchpriority="high" ':'loading="lazy" '}decoding="async" src="${esc(root+jpgPath)}" alt="${esc(alt)}" onerror="${imageErrorHandler(cls,optional)}"/>`;
   if(!useWebP)return `<div class="photo-frame ${cls}">${img}</div>`;
   const webpPath=jpgPath.replace(/\.jpg$/i,'.webp');
@@ -315,7 +377,7 @@ function categoryLink(type,value){if(isHub(type,value))return href('collections/
 function normalizeIngredientFile(value){
   if(!value)return {groups:[],name:'',items:[]};
   if(Array.isArray(value)&&value.some(x=>x&&typeof x==='object'&&!Array.isArray(x)&&('details' in x||'items' in x))){
-    const groups=value.map(g=>{const name=g?.name||g?.label||'';const details=g?.details||g?.items||[];const items=Array.isArray(details)?details.map(item=>{if(Array.isArray(item))return [String(item[0]||''),String(item[1]??'')];const label=item?.label||item?.name;const text=item?.text??item?.value??item?.description;return label&&text!=null?[String(label),String(text)]:null}).filter(Boolean).filter(([k])=>!/^\d+$/.test(k.trim())):[];return {name:String(name),tag:String(g?.tag||g?.role||''),items};}).filter(g=>g.name||g.items.length||g.tag);
+    const groups=value.map(g=>{const name=g?.name||g?.label||'';const details=g?.details||g?.items||[];const items=Array.isArray(details)?details.map(item=>{if(Array.isArray(item))return [String(item[0]||''),String(item[1]??'')];const label=item?.label||item?.name;const text=item?.text??item?.value??item?.description;return label&&text!=null?[String(label),String(text)]:null}).filter(Boolean).filter(([k])=>!/^\d+$/.test(k.trim())):[];return {name:String(name),nameJa:String(g?.nameJa||''),tag:String(g?.tag||g?.role||''),items};}).filter(g=>g.name||g.items.length||g.tag);
     return {groups,name:'',items:[]};
   }
   if(Array.isArray(value)){
@@ -607,13 +669,13 @@ function ingredientInfoLink(r,item,enabled=true){
 
   if(!actual)return '';
 
-  return ` <a class="ingredient-info" href="#ingredient-file-${slugify(actual)}" aria-label="Ingredient File: ${esc(actual)}">ⓘ</a>`;
+  return ` <a class="ingredient-info" href="#ingredient-file-${slugify(actual)}" aria-label="Ingredient File: ${esc((r._fileJa||{})[actual]||actual)}">ⓘ</a>`;
 }
 function ingredientFileMarkup(r,ingredientFile){
   const groups=ingredientFile.groups;
   return groups.map(g=>`<article class="ingredient-file-group" id="ingredient-file-${slugify(g.name)}">
     ${g.tag?`<p class="ingredient-file-tag">${esc(g.tag)}</p>`:''}
-    <h3 class="ingredient-file-name">${esc(g.name)}</h3>
+    <h3 class="ingredient-file-name">${esc(g.nameJa||g.name)}</h3>
     <div class="ingredient-file-details">${g.items.filter(([k,v])=>hasMeaningfulValue(k)&&hasMeaningfulValue(v)&&!/^origin$/i.test(k.trim())).map(([k,v])=>`<div class="ingredient-file-detail"><div class="ingredient-file-subtitle"><strong>${esc(k)}</strong></div><p>${richText(v)}</p></div>`).join('')}</div>
   </article>`).join('')
 }
@@ -633,7 +695,8 @@ function footerIngredientValues(r){
   if(Array.isArray(r.mainIngredients)&&r.mainIngredients.length)return r.mainIngredients;
   return [];
 }
-function recipeHtml(r){
+function recipeHtml(r){return localizeHtml(recipeHtmlRaw(r))}
+function recipeHtmlRaw(r){
   const ingredientFile=normalizeIngredientFile(r.ingredientFile);
   const file=ingredientFile.items;
   const fileGroups=ingredientFile.groups;
@@ -652,7 +715,7 @@ function recipeHtml(r){
   cuisineValues(r).map(c =>
     `<a href="${categoryLink('cuisine',c)}">${esc(c)}</a>`
   ).join(', ')
-}<br><b>Course</b>: <a href="${categoryLink('course',canonicalCourse(r))}">${esc(courseDisplay(r))}</a>`}</p>${r.stats&&(r.stats.prep||r.stats.total)?`<dl class="rglance">${[['Prep',r.stats.prep],['Cook',r.stats.cook],['Chill',r.stats.chill],['Total',r.stats.total],['Serves',r.stats.serves]].filter(x=>x[1]&&String(x[1]).length<=24).map(x=>`<div><dt>${x[0]}</dt><dd>${esc(x[1])}</dd></div>`).join('')}</dl>`:''}<div class="recipe-jump-top"><button class="btn" data-jump="the-recipe">Jump To Recipe</button></div></div>${photo(imageData(r).heroImage,r.heroImageAlt||r.title,'',false,true)}</div>${intro}${!isUsual&&(r.story||r.storyQuote)?`<section><h2 class="h3">THE STORY</h2>${r.storyQuote?`<p class="story-quote"><em>${esc(r.storyQuote)}</em></p>`:''}${r.story?`<p class="body-copy${r.compactStory?' story-compact':''}">${r.compactStory?richText(r.story).replace(/<br><br>/g,'<br>'):richText(r.story)}</p>`:''}</section>`:''}${(ingredientFile.name||file.length||fileGroups.length)?`<section id="ingredient-file-section"><h2 class="h3">INGREDIENT FILE</h2><div class="ingredient-file">${ingredientFileMarkup(r,ingredientFile)}${ingredientFile.name?`<div class="ingredient-file-name">${esc(ingredientFile.name)}</div>`:''}${file.length?`<div class="ingredient-file-details">${file.map(([k,v])=>`<div class="ingredient-file-detail"><div class="ingredient-file-subtitle"><strong>${esc(k)}</strong></div><p>${esc(v)}</p></div>`).join('')}</div>`:''}</div></section>`:''}<div class="recipe-practical-box"><section id="the-recipe"><h2 class="h3">THE RECIPE</h2><div class="recipe-inner"><div>${imageData(r).recipeImage?photo(imageData(r).recipeImage,r.recipeImageAlt||r.title,'',true):''}<h3 class="rname">${esc(r.recipeTitle||r.title)}</h3><p class="stats"><b>Total</b>: ${esc(r.stats?.total||'—')}　<b>Serves</b>: ${esc(r.stats?.serves||'—')}<br><b>Prep</b>: ${esc(r.stats?.prep||'—')}${r.stats?.cook?` <b>Cook</b>: ${esc(r.stats.cook)}`:''}${statsChill}${statsPan}<br><b>Quiet level</b>: ${esc(r.stats?.quiet||'—')}</p><div class="recipe-actions recipe-action-row"><div class="stay-awake-control"><div class="stay-awake-main"><span class="stay-awake-label">Stay Awake</span><button type="button" id="cookOpen" class="cook-switch" role="switch" aria-checked="false" aria-label="Keep your screen on while cooking"><span class="cook-switch-knob"></span></button></div><p class="stay-awake-help">Keep your screen on while cooking.</p></div><div class="recipe-action-icons"><button class="btn recipe-icon-btn" id="shareRecipe" aria-label="Share recipe" title="Share recipe"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.6 6.6-4.1M8.7 13.4l6.6 4.1"/></svg><span class="visually-hidden">Share</span></button><button class="btn recipe-icon-btn" id="printRecipe" aria-label="Print recipe" title="Print recipe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v7H6zM18 12h.01"/></svg><span class="visually-hidden">Print</span></button><button class="btn recipe-icon-btn" id="favRecipe" aria-label="Add to favorites" aria-pressed="false" title="Favorite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg><span class="visually-hidden">Favorite</span></button></div></div><div class="ingredient-heading-row"><h4 class="block-title" style="margin:0">INGREDIENTS</h4></div><div class="toggle-row" id="unitToggle"><button data-unit="imperial" aria-pressed="true">Canadian</button><button data-unit="metric" aria-pressed="false">Metric</button></div><div class="toggle-row small" id="scaleToggle"><span aria-hidden="true">×</span><div class="scale-stepper"><button type="button" class="scale-step-button" data-scale-step="down" aria-label="Decrease quantity multiplier">−</button><input id="recipeScale" data-scale type="number" inputmode="decimal" min="0.5" step="0.5" value="1" aria-label="Quantity multiplier"><button type="button" class="scale-step-button" data-scale-step="up" aria-label="Increase quantity multiplier">+</button></div></div><ul class="ing" id="ingredientsList"></ul>${fileGroups.length?`<p class="ingredient-file-guide">ⓘ <a href="#ingredient-file-section">Click for substitutions &amp; ingredient tips</a></p>`:''}</div><div><h4 class="block-title" style="margin-top:34px">INSTRUCTIONS</h4>${(r.steps||[]).map((s,i)=>{const label=s.number&&s.title?`${s.number} — ${s.title}`:(s.title||s.label||'');const paragraphs=Array.isArray(s.paragraphs)?s.paragraphs:(s.text||'').split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);return `<div class="step"><div class="step-head"><span>${esc(label)}</span><span>${esc(s.clock||'')}</span></div><div class="step-copy">${instructionBlock(paragraphs,r,window.__recipeScale||1,window.__recipeUnit||'metric',s.title||'')}${s.stepNote?instructionParagraph(s.stepNote,true,r,window.__recipeScale||1,window.__recipeUnit||'metric',false,s.title||''):''}</div>${stepPhotoMarkup(s,r,i)}</div>`}).join('')}</div></div></section></div>${r.notes?.length?`<section><h2 class="h3">MIDNIGHT NOTES</h2><p class="note-sub">How I made it work in my kitchen.</p><div class="notes-list">${r.notes.map(n=>`<div class="note-item"><div class="note-title"><b>${esc(n[0])}</b></div><div class="note-body">${r.richTextNotes?richText(n[1]):plainRichText(n[1])}</div></div>`).join('')}</div></section>`:''}${isUsual&&foundTitles.length?`<section class="found-in"><h2 class="h3">FOUND IN</h2><p class="note-sub">${esc(r.foundInIntro||'Recipes that use this usual...')}</p><div class="body-copy found-in-list">${foundIn}</div></section>`:''}${r.finePrint?`<section><h2 class="h3">THE FINE PRINT</h2><p class="note-sub">Tonight or tomorrow?</p><p class="body-copy">${Object.entries(r.finePrint).filter(([k,v])=>hasMeaningfulValue(k)&&hasMeaningfulValue(v)).map(([k,v])=>`<b>${esc(k)}</b>: ${richText(v)}<br>`).join('')}</p></section>`:''}${(r.footerRating||reviewsEnabled)?`<footer class="recipe-footer">${r.footerRating?`<p class="footer-rating">${esc(r.footerRating)}</p>`:''}${reviewsEnabled?`<div class="review-form"><h2 class="h3">THE AFTERTASTE</h2><p class="review-intro">Made it? Tell us how it turned out.</p><div class="star-picker" id="starPicker" aria-label="Choose a rating">${[1,2,3,4,5].map(n=>`<button type="button" data-star="${n}" aria-label="${n} stars" aria-pressed="false">☆</button>`).join('')}</div><input id="reviewName" maxlength="60" placeholder="Name (optional)"><textarea id="reviewComment" maxlength="2000" placeholder="Comment (optional)"></textarea><div id="reviewTurnstile" style="margin:12px 0"></div><button class="btn" id="submitReview" type="button">SUBMIT</button><p class="review-status" id="reviewStatus" role="status" aria-live="polite">Loading shared reviews…</p><div id="reviewList" class="review-list"></div></div>`:''}</footer>`:''}${(()=>{const rel=relatedRecipes(r);return rel.length?`<section class="related"><h2 class="h3">YOU MIGHT ALSO LIKE</h2>${cards(rel)}</section>`:''})()}</div>`
+}<br><b>Course</b>: <a href="${categoryLink('course',canonicalCourse(r))}">${esc(courseDisplay(r))}</a>`}</p>${r.stats&&(r.stats.prep||r.stats.total)?`<dl class="rglance">${[['Prep',r.stats.prep],['Cook',r.stats.cook],['Chill',r.stats.chill],['Total',r.stats.total],['Serves',r.stats.serves]].filter(x=>x[1]&&String(x[1]).length<=24).map(x=>`<div><dt>${x[0]}</dt><dd>${esc(x[1])}</dd></div>`).join('')}</dl>`:''}<div class="recipe-jump-top"><button class="btn" data-jump="the-recipe">Jump To Recipe</button></div></div>${photo(imageData(r).heroImage,r.heroImageAlt||r.title,'',false,true)}</div>${intro}${!isUsual&&(r.story||r.storyQuote)?`<section><h2 class="h3">THE STORY</h2>${r.storyQuote?`<p class="story-quote"><em>${esc(r.storyQuote)}</em></p>`:''}${r.story?`<p class="body-copy${r.compactStory?' story-compact':''}">${r.compactStory?richText(r.story).replace(/<br><br>/g,'<br>'):richText(r.story)}</p>`:''}</section>`:''}${(ingredientFile.name||file.length||fileGroups.length)?`<section id="ingredient-file-section"><h2 class="h3">INGREDIENT FILE</h2><div class="ingredient-file">${ingredientFileMarkup(r,ingredientFile)}${ingredientFile.name?`<div class="ingredient-file-name">${esc(ingredientFile.name)}</div>`:''}${file.length?`<div class="ingredient-file-details">${file.map(([k,v])=>`<div class="ingredient-file-detail"><div class="ingredient-file-subtitle"><strong>${esc(k)}</strong></div><p>${esc(v)}</p></div>`).join('')}</div>`:''}</div></section>`:''}<div class="recipe-practical-box"><section id="the-recipe"><h2 class="h3">THE RECIPE</h2><div class="recipe-inner"><div>${imageData(r).recipeImage?photo(imageData(r).recipeImage,r.recipeImageAlt||r.title,'',true):''}<h3 class="rname">${esc(r.titleJa||r.recipeTitle||r.title)}</h3><p class="stats"><b>Total</b>: ${esc(r.stats?.total||'—')}　<b>Serves</b>: ${esc(r.stats?.serves||'—')}<br><b>Prep</b>: ${esc(r.stats?.prep||'—')}${r.stats?.cook?` <b>Cook</b>: ${esc(r.stats.cook)}`:''}${statsChill}${statsPan}<br><b>Quiet level</b>: ${esc(r.stats?.quiet||'—')}</p><div class="recipe-actions recipe-action-row"><div class="stay-awake-control"><div class="stay-awake-main"><span class="stay-awake-label">Stay Awake</span><button type="button" id="cookOpen" class="cook-switch" role="switch" aria-checked="false" aria-label="Keep your screen on while cooking"><span class="cook-switch-knob"></span></button></div><p class="stay-awake-help">Keep your screen on while cooking.</p></div><div class="recipe-action-icons"><button class="btn recipe-icon-btn" id="shareRecipe" aria-label="Share recipe" title="Share recipe"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.6 6.6-4.1M8.7 13.4l6.6 4.1"/></svg><span class="visually-hidden">Share</span></button><button class="btn recipe-icon-btn" id="printRecipe" aria-label="Print recipe" title="Print recipe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v7H6zM18 12h.01"/></svg><span class="visually-hidden">Print</span></button><button class="btn recipe-icon-btn" id="favRecipe" aria-label="Add to favorites" aria-pressed="false" title="Favorite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg><span class="visually-hidden">Favorite</span></button></div></div><div class="ingredient-heading-row"><h4 class="block-title" style="margin:0">INGREDIENTS</h4></div><div class="toggle-row" id="unitToggle"><button data-unit="imperial" aria-pressed="true">Canadian</button><button data-unit="metric" aria-pressed="false">Metric</button></div><div class="toggle-row small" id="scaleToggle"><span aria-hidden="true">×</span><div class="scale-stepper"><button type="button" class="scale-step-button" data-scale-step="down" aria-label="Decrease quantity multiplier">−</button><input id="recipeScale" data-scale type="number" inputmode="decimal" min="0.5" step="0.5" value="1" aria-label="Quantity multiplier"><button type="button" class="scale-step-button" data-scale-step="up" aria-label="Increase quantity multiplier">+</button></div></div><ul class="ing" id="ingredientsList"></ul>${fileGroups.length?`<p class="ingredient-file-guide">ⓘ <a href="#ingredient-file-section">Click for substitutions &amp; ingredient tips</a></p>`:''}</div><div><h4 class="block-title" style="margin-top:34px">INSTRUCTIONS</h4>${(r.steps||[]).map((s,i)=>{const label=s.number&&s.title?`${s.number} — ${s.title}`:(s.title||s.label||'');const paragraphs=Array.isArray(s.paragraphs)?s.paragraphs:(s.text||'').split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);return `<div class="step"><div class="step-head"><span>${esc(label)}</span><span>${esc(s.clock||'')}</span></div><div class="step-copy">${instructionBlock(paragraphs,r,window.__recipeScale||1,window.__recipeUnit||'metric',s.title||'')}${s.stepNote?instructionParagraph(s.stepNote,true,r,window.__recipeScale||1,window.__recipeUnit||'metric',false,s.title||''):''}</div>${stepPhotoMarkup(s,r,i)}</div>`}).join('')}</div></div></section></div>${r.notes?.length?`<section><h2 class="h3">MIDNIGHT NOTES</h2><p class="note-sub">How I made it work in my kitchen.</p><div class="notes-list">${r.notes.map(n=>`<div class="note-item"><div class="note-title"><b>${esc(n[0])}</b></div><div class="note-body">${r.richTextNotes?richText(n[1]):plainRichText(n[1])}</div></div>`).join('')}</div></section>`:''}${isUsual&&foundTitles.length?`<section class="found-in"><h2 class="h3">FOUND IN</h2><p class="note-sub">${esc(r.foundInIntro||'Recipes that use this usual...')}</p><div class="body-copy found-in-list">${foundIn}</div></section>`:''}${r.finePrint?`<section><h2 class="h3">THE FINE PRINT</h2><p class="note-sub">Tonight or tomorrow?</p><p class="body-copy">${Object.entries(r.finePrint).filter(([k,v])=>hasMeaningfulValue(k)&&hasMeaningfulValue(v)).map(([k,v])=>`<b>${esc(k)}</b>: ${richText(v)}<br>`).join('')}</p></section>`:''}${(r.footerRating||reviewsEnabled)?`<footer class="recipe-footer">${r.footerRating?`<p class="footer-rating">${esc(r.footerRating)}</p>`:''}${reviewsEnabled?`<div class="review-form"><h2 class="h3">THE AFTERTASTE</h2><p class="review-intro">Made it? Tell us how it turned out.</p><div class="star-picker" id="starPicker" aria-label="Choose a rating">${[1,2,3,4,5].map(n=>`<button type="button" data-star="${n}" aria-label="${n} stars" aria-pressed="false">☆</button>`).join('')}</div><input id="reviewName" maxlength="60" placeholder="Name (optional)"><textarea id="reviewComment" maxlength="2000" placeholder="Comment (optional)"></textarea><div id="reviewTurnstile" style="margin:12px 0"></div><button class="btn" id="submitReview" type="button">SUBMIT</button><p class="review-status" id="reviewStatus" role="status" aria-live="polite">Loading shared reviews…</p><div id="reviewList" class="review-list"></div></div>`:''}</footer>`:''}${(()=>{const rel=relatedRecipes(r);return rel.length?`<section class="related"><h2 class="h3">YOU MIGHT ALSO LIKE</h2>${cards(rel)}</section>`:''})()}</div>`
 }
 function normalizeQuantityIngredient(value){
   return String(value??'').toLowerCase().replace(/[’']/g,"'").replace(/[^a-z0-9%.]+/g,' ').replace(/\s+/g,' ').trim();
@@ -930,10 +993,10 @@ function renderIngredients(r,scale=1,unit='metric'){
   const list=document.getElementById('ingredientsList');
   if(!list)return;
   let currentGroup='';
-  list.innerHTML=(r.ingredients||[]).map(x=>{
+  list.innerHTML=localizeHtml((r.ingredients||[]).map(x=>{
     if(x&&typeof x==='object'&&x.hideFromIngredients)return '';
     if(typeof x==='string')return `<li><label class="ingredient-check"><input type="checkbox"><span>${esc(x)}</span></label></li>`;
-    if(x.group){currentGroup=String(x.group);return `<li><span class="group"><b>${esc(x.group)}</b>${x.usualSlug?`<span class="usual-reference">One of our usuals: <a href="${(root+'recipes/'+encodeURIComponent(x.usualSlug)+'/')}">${esc(x.usualLabel||x.usualSlug)}</a></span>`:''}</span></li>`;}
+    if(x.group){currentGroup=String(x.group);return `<li><span class="group"><b>${esc(x.groupJa||x.group)}</b>${x.usualSlug?`<span class="usual-reference">One of our usuals: <a href="${(root+'recipes/'+encodeURIComponent(x.usualSlug)+'/')}">${esc(x.usualLabel||x.usualSlug)}</a></span>`:''}</span></li>`;}
     const item=String(x.item??'').trim();
     const hasRange=x.minAmount!==undefined&&x.maxAmount!==undefined;
     const hasAmount=x.amount!==undefined&&x.amount!==null&&x.amount!=='';
@@ -967,10 +1030,10 @@ function renderIngredients(r,scale=1,unit='metric'){
       }
     }
     if(hasRange)v=compactSameUnit(v);
-    return `<li><label class="ingredient-check"><input type="checkbox"><span>${v?`<strong class="ingredient-quantity">${esc(v)}</strong> `:''}${esc(fixPlurals(`${v} ${scaleApprox(item,scale)}`).slice(String(v).length+1))}</span></label>${ingredientInfoLink(r,item,!x.hideIngredientInfo)}</li>`
-  }).join('')
+    return `<li><label class="ingredient-check"><input type="checkbox"><span>${v?`<strong class="ingredient-quantity">${esc(v)}</strong> `:''}${esc(fixPlurals(`${v} ${scaleApprox(LANG==='ja'&&x.itemJa?x.itemJa:item,scale)}`).slice(String(v).length+1))}</span></label>${ingredientInfoLink(r,item,!x.hideIngredientInfo)}</li>`
+  }).join(''))
 }
-function renderInstructionSteps(r,scale,unit){document.querySelectorAll('.step').forEach((stepEl,i)=>{const s=r.steps?.[i];if(!s)return;const paragraphs=Array.isArray(s.paragraphs)?s.paragraphs:(s.text||'').split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);const copy=stepEl.querySelector('.step-copy');if(copy)copy.innerHTML=instructionBlock(paragraphs,r,scale,unit,s.title||'')+(s.stepNote?instructionParagraph(s.stepNote,true,r,scale,unit,false,s.title||''):'');});}
+function renderInstructionSteps(r,scale,unit){document.querySelectorAll('.step').forEach((stepEl,i)=>{const s=r.steps?.[i];if(!s)return;const paragraphs=Array.isArray(s.paragraphs)?s.paragraphs:(s.text||'').split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);const copy=stepEl.querySelector('.step-copy');if(copy)copy.innerHTML=localizeHtml(instructionBlock(paragraphs,r,scale,unit,s.title||'')+(s.stepNote?instructionParagraph(s.stepNote,true,r,scale,unit,false,s.title||''):''));});}
 function bindStepPhotoLightbox(){
   const photos=document.querySelectorAll('.step-photos .step-photo-frame img');
   if(!photos.length)return;
@@ -1220,7 +1283,7 @@ function setupOverlay(){
     const open=search.dataset.open==='true';search.dataset.open=String(!open);
     const btn=document.getElementById('searchBtn');
     btn.setAttribute('aria-label',open?'Open search':'Close search');
-    if(!open)input.focus();
+    if(!open){input.focus();loadSearchData().catch(()=>{})}
   };
 
   [menu,search].forEach(o=>o.addEventListener('click',e=>{
@@ -1297,7 +1360,7 @@ function setupOverlay(){
   const clear=document.createElement('button');clear.type='button';clear.className='sf-clear';clear.textContent='Clear filters';
   panel.appendChild(clear);
   results.parentNode.insertBefore(panel,results);
-  function updateResults(){
+  function updateResults(){if(!searchReady()){loadSearchData().then(updateResults).catch(()=>{results.innerHTML='<p class="sf-count">Search is unavailable right now. Please try again.</p>'});return}
     const f={q:input.value.trim().toLowerCase(),time:timeFilter.value,ings:ingredientFilter.get(),cuis:cuisineFilter.get(),mode:mode.value};
     const filtering=!!(f.q||f.time||f.ings.length||f.cuis.length);
     const hits=filtering?recipes.filter(r=>searchFilterHit(r,f)):[];
@@ -1315,8 +1378,8 @@ function category(){const p=new URLSearchParams(location.search),v=p.get('value'
     const crumb=`<nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="${root||'./'}">Home</a></li><li><a href="${href('recipes/index.html')}">Recipes</a></li><li aria-current="page">${esc(h.title)}</li></ol></nav>`;
     listPage(h.title,list,h.sub,{crumb,metaTitle:h.title,metaDesc:h.sub});return}
   listPage(cutieText(v)||({source:'By Source',cuisine:'By Cuisine',course:'By Course'}[type]),list)}
-function all(){const q=new URLSearchParams(location.search).get('q')||'';const tag=(new URLSearchParams(location.search).get('tag')||'').trim();if(tag&&!q){const tl=tag.toLowerCase();const list=sortedAll().filter(r=>!r.isUsuals&&Array.isArray(r.tags)&&r.tags.some(t=>String(t).toLowerCase()===tl));const tagIntro={'holiday staples':'The pies, bakes and festive dishes we come back to every holiday season. Make-ahead friendly and tested for a busy table.'}[tl]||'';listPage(tag,list,tagIntro);setMeta(tag,tagIntro?`${tagIntro} ${list.length} recipes from ${SITE_NAME}.`:`${tag}: ${list.length} recipe${list.length===1?'':'s'} from ${SITE_NAME}.`);return}listPage(q?`Recipes: ${q}`:'View All',q?filterRecipes('search',q):sortedAll());if(!q)setMeta('All Recipes','Every recipe from MIDNIGHT RECIPES: pies and bakes, comfort food all over the world, and the last-night cooking stories.')}
-async function init(){try{setupMenu();setupOverlay();try{const res=await fetch(root+'assets/js/image-manifest.json');if(res.ok)imageManifest=await res.json();}catch(e){imageManifest={}}if(page==='home')top();else if(page==='all')all();else if(page==='latest')listPage('Latest Recipes',recipes.filter(r=>!r.isUsuals));else if(page==='recipe')recipe();else if(['source','cuisine','meal'].includes(page))category();else if(page==='about')about();else if(page==='contact')contact();else if(page==='favorites')favorites();else if(page==='usuals')usuals();else if(page==='usual')usual()}finally{revealPage()}}
+function all(){const q=new URLSearchParams(location.search).get('q')||'';const tag=(new URLSearchParams(location.search).get('tag')||'').trim();if(tag&&!q){const tl=tag.toLowerCase();const list=sortedAll().filter(r=>!r.isUsuals&&Array.isArray(r.tags)&&r.tags.some(t=>String(t).toLowerCase()===tl));const tagIntro={'holiday staples':'The pies, bakes and festive dishes we come back to every holiday season. Make-ahead friendly and tested for a busy table.'}[tl]||'';listPage(tag,list,tagIntro);setMeta(tag,tagIntro?`${tagIntro} ${list.length} recipes from ${SITE_NAME}.`:`${tag}: ${list.length} recipe${list.length===1?'':'s'} from ${SITE_NAME}.`);return}if(q&&!searchReady()){app.innerHTML='<div class="wrap"><p class="body-copy">Searching…</p></div>';loadSearchData().then(all).catch(()=>listPage('View All',sortedAll()));return}listPage(q?`Recipes: ${q}`:'View All',q?filterRecipes('search',q):sortedAll());if(!q)setMeta('All Recipes','Every recipe from MIDNIGHT RECIPES: pies and bakes, comfort food all over the world, and the last-night cooking stories.')}
+async function init(){try{setupMenu();setupOverlay();if(!window.MIDNIGHT_IMAGES_EMBEDDED){try{const res=await fetch(root+'assets/js/image-manifest.json');if(res.ok)imageManifest=await res.json();}catch(e){imageManifest={}}}if(page==='home')top();else if(page==='all')all();else if(page==='latest')listPage('Latest Recipes',recipes.filter(r=>!r.isUsuals));else if(page==='recipe')recipe();else if(['source','cuisine','meal'].includes(page))category();else if(page==='about')about();else if(page==='contact')contact();else if(page==='favorites')favorites();else if(page==='usuals')usuals();else if(page==='usual')usual()}finally{revealPage()}}
 function revealPage(){document.body.classList.add('mr-ready');const a=document.getElementById('app');if(a)a.removeAttribute('data-prerender')}
 init();
 })();

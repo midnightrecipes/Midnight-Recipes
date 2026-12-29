@@ -13,6 +13,9 @@ const data = { window: {} };
 vm.createContext(data);
 vm.runInContext(read('assets/js/data.js'), data);
 const recipes = data.window.MIDNIGHT_RECIPES || [];
+const TL = require('../../tools/translation-lib.cjs');
+const jaLive = TL.status(recipes, TL.loadTranslations()).filter(s => s.live).map(s => s.slug);
+data.window.MIDNIGHT_JA_LIVE = jaLive;   // lets the page show its language switch
 let manifest = {};
 try { manifest = JSON.parse(read('assets/js/image-manifest.json')); } catch (e) {}
 
@@ -96,11 +99,11 @@ function pageFor(r) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="google-adsense-account" content="ca-pub-7114534041155445">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><meta name="theme-color" content="#BCC8CC">
-<link rel="canonical" href="${url}"><link rel="icon" href="/favicon.png" type="image/png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest">
+<link rel="canonical" href="${url}">${jaLive.includes(slug) ? `<link rel="alternate" hreflang="en" href="${url}"><link rel="alternate" hreflang="ja" href="${SITE}/ja/recipes/${slug}/"><link rel="alternate" hreflang="x-default" href="${url}">` : ''}<link rel="icon" href="/favicon.png" type="image/png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest">
 <meta property="og:type" content="article"><meta property="og:site_name" content="${NAME}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${esc(heroUrl)}">${ogFile && ogSize ? `<meta property="og:image:width" content="${ogSize[0]}"><meta property="og:image:height" content="${ogSize[1]}">` : ''}
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${esc(heroUrl)}">
 ${hero ? `<link rel="preload" as="image" href="/${esc(hero)}" fetchpriority="high">` : ''}
-<link rel="preload" href="/assets/fonts/cutie-queues.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/js/image-manifest.json" as="fetch" crossorigin>
+<link rel="preload" href="/assets/fonts/cutie-queues.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/css/style.css"><noscript><style>#app[data-prerender]{visibility:visible!important}.site-footer{visibility:visible!important}</style></noscript>
 ${ld ? `<script type="application/ld+json" id="recipe-jsonld">${ld}</script>` : ''}</head>
 <body data-depth="2" data-page="recipe" data-slug="${esc(slug)}"><script src="../../assets/js/shell.js"></script>

@@ -1898,3 +1898,10 @@ body.mr-ready .js-footer,body.mr-ready #app[data-prerender]~.site-footer{visibil
 /* Usuals landing: recipe photos below the category index */
 .usuals-recipes{margin-top:64px}
 .usuals-recipes .h3{margin:0 0 22px;letter-spacing:.08em}
+
+/* Language switch (shown only for recipes that have a reviewed Japanese version) */
+.breadcrumb{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.lang-switch{font-size:13px;letter-spacing:.06em;text-decoration:none;border:1px solid var(--line);border-radius:4px;padding:3px 10px}
+.lang-switch:hover,.lang-switch:focus-visible{border-color:currentColor}
+html[lang="ja"] body{line-height:1.9}
+html[lang="ja"] .body-copy,html[lang="ja"] .recipe-card p{line-break:strict;overflow-wrap:anywhere}

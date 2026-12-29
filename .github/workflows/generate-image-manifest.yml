@@ -49,6 +49,9 @@ jobs:
           node .github/scripts/prerender-recipes.js
           node .github/scripts/prerender-pages.js
 
+      - name: Prerender Japanese pages (published only when reviewed)
+        run: node .github/scripts/prerender-ja.js
+
       - name: Prerender theme pages (courses, cuisines, sources)
         run: node .github/scripts/prerender-hubs.js
 
@@ -57,7 +60,7 @@ jobs:
 
       - name: Commit generated files
         run: |
-          FILES="assets/js/image-manifest.json assets/js/recipes-index.js assets/js/recipes collections sitemap.xml robots.txt images/recipes recipes index.html pages"
+          FILES="assets/js/image-manifest.json assets/js/recipes-index.js assets/js/recipes collections ja sitemap.xml robots.txt images/recipes recipes index.html pages"
           if [ -z "$(git status --porcelain -- $FILES)" ]; then
             echo "Generated files are already up to date."
             exit 0
