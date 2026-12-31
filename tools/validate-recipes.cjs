@@ -36,6 +36,12 @@ const imgOk=/^(hero(-list)?|recipe|schema-(1x1|4x3|16x9)|og-1200x630|step-(\d\d)
     if(!/\s/.test(c))prev=c}})();
 if(/\d\.\d{7,}/.test(raw))add('W','(data.js)','very long decimals found (e.g. 0.3333333333333333) — write fractions like 1/3');
 
+// A recipe pasted INSIDE another recipe (e.g. into ingredientFile) silently disappears from the site - catch it.
+R.forEach(r=>{const seen=new Set();(function walk(o,path){if(!o||typeof o!=='object'||seen.has(o))return;seen.add(o);
+  if(!Array.isArray(o)&&o!==r&&typeof o.slug==='string'&&typeof o.title==='string')add('E',r.slug||'(no slug)',`another recipe ("${o.slug}") is pasted INSIDE this recipe at ${path}. Move it out: it must be its own entry in the recipes list (after the last recipe's } , a comma, and before ];).`);
+  else for(const k of Object.keys(o))walk(o[k],path+(Array.isArray(o)?`[${k}]`:'.'+k))})(r,'recipe');
+  (r.ingredients||[]).forEach(g=>{if(typeof g.group==='string'&&g.group!==g.group.toUpperCase())add('W',r.slug||'(no slug)',`ingredient group "${g.group}" should be written in capitals (${g.group.toUpperCase()}) like the other recipes`)});
+  if(Array.isArray(r.ingredientFile))r.ingredientFile.forEach((g,i)=>{if(!g||typeof g!=='object'||(typeof g.name!=='string'&&!g.slug))add('E',r.slug||'(no slug)',`ingredientFile[${i}] has no name`)})});
 R.forEach(r=>{const id=r.slug||'(no slug)';
   if(!r.slug||!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(r.slug))add('E',id,'slug must be lowercase letters, numbers and hyphens');
   if(R.filter(x=>x.slug===r.slug).length>1)add('E',id,'duplicate slug');

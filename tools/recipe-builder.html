@@ -113,17 +113,22 @@ const _ev=v=>{try{return typeof v==='number'?v:(v&&v.raw!==undefined?Function('r
 const MET=window.MIDNIGHT_INGREDIENT_METRICS||{basis:{cup:250,tbsp:15,tsp:5},items:[]};
 function parseQty(v){v=String(v==null?'':v).trim().replace(/[–—]/g,'-').split('-')[0].trim();if(!v)return NaN;let t=0;for(const p of v.split(/\s+/)){if(/^\d+\/\d+$/.test(p)){const [a,b]=p.split('/');t+=a/b}else if(/^\d*\.?\d+$/.test(p))t+=Number(p);else return NaN}return t}
 function metricRecord(name){const n=String(name||'').toLowerCase().replace(/\(.*?\)/g,' ').replace(/,.*$/,' ').replace(/\s+/g,' ').trim();let best=null,bl=0;
-  for(const it of MET.items){for(const k of [it.name].concat(it.aliases||[])){const kk=String(k).toLowerCase();if(kk.length>bl&&(n===kk||n.includes(kk))){best=it;bl=kk.length}}}return best}
-function perUnit(rec,iu){const B=MET.basis||{};if(rec.metric==='ml')return B[iu]!=null?B[iu]:null;
+  for(const it of MET.items){for(const k of [it.name].concat(it.aliases||[])){const kk=String(k).toLowerCase();const hit=n===kk||new RegExp('(^|[^a-z])'+kk.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(es|s)?($|[^a-z])').test(n);if(kk.length>bl&&hit){best=it;bl=kk.length}}}return best}
+function perUnit(rec,iu){const B=MET.basis||{};if(rec.each&&rec.each[iu]!=null)return rec.each[iu];if(rec.metric==='ml')return B[iu]!=null?B[iu]:null;
   if(rec[iu]!=null)return rec[iu];
   if(iu==='tbsp'){if(rec.cup!=null)return rec.cup/16;if(rec.tsp!=null)return rec.tsp*3}
   if(iu==='tsp'){if(rec.tbsp!=null)return rec.tbsp/3;if(rec.cup!=null)return rec.cup/48}
   if(iu==='cup'){if(rec.tbsp!=null)return rec.tbsp*16;if(rec.tsp!=null)return rec.tsp*48}
   if(iu==='lb')return 453.6;if(iu==='oz')return 28.35;return null}
-function suggestMetric(item,ia,iu){const rec=metricRecord(item),q=parseQty(ia);if(!rec||!(q>0)||!iu)return null;const per=perUnit(rec,String(iu).trim().toLowerCase());if(per==null)return null;
+function suggestMetric(item,ia,iu){let rec=metricRecord(item);const q=parseQty(ia);if(!(q>0)||!iu)return null;
+  if(!rec){const u=String(iu).trim().toLowerCase();if(u==='lb'||u==='oz'){rec={name:'(重さの単位 '+u+')',metric:'g'}}else return null}const per=perUnit(rec,String(iu).trim().toLowerCase());if(per==null)return null;
   const v=q*per;const amount=v>=10?Math.round(v):v>=2?Math.round(v*2)/2:Math.round(v*10)/10;return {amount,unit:rec.metric,per,rec,iu:String(iu).trim().toLowerCase()}}
+function addRow(i){const q=parseQty(i.ia),m=parseQty(i.ma),u=String(i.iu||'').trim().toLowerCase();if(!(q>0&&m>0&&u)||!String(i.mu||'').trim())return '';
+  const per=Math.round(m/q*100)/100,nm=String(i.item).toLowerCase().replace(/\(.*?\)/g,' ').replace(/,.*$/,' ').replace(/\s+/g,' ').trim().replace(/'/g,"\\'");
+  const vol=['cup','tbsp','tsp'].includes(u);return "{ name: '"+nm+"', metric: '"+i.mu+"', "+(vol?u+': '+per:'each: { \''+u+'\': '+per+' }')+' },'}
 function mhint(i){if(i.g!==undefined||!String(i.item||'').trim())return '';const rec=metricRecord(i.item);
-  if(!rec)return i.iu?'メトリックの記録なし。data.js の MIDNIGHT_INGREDIENT_METRICS に追記すると、次回から提案されます':'';
+  if(!rec){const gs=suggestMetric(i.item,i.ia,i.iu);if(gs)return '重さの換算: 1 '+gs.iu+' = '+Math.round(gs.per*100)/100+' g'+(i._man?'':' → 提案を入力済み(上書き可)');
+    if(!i.iu)return '';const row=addRow(i);return 'メトリックの記録なし。'+(row?'この量を記録に追加する場合は、data.js の MIDNIGHT_INGREDIENT_METRICS の items に次の行を足します → '+row:'imperial と metric の両方を入れると、記録に足す行をここに出します')}
   const s=suggestMetric(i.item,i.ia,i.iu);if(!s)return i.iu?'「'+rec.name+'」の記録に '+i.iu+' の値がありません':'記録あり: '+rec.name+' ('+rec.metric+')';
   return '記録: 1 '+s.iu+' = '+Math.round(s.per*100)/100+' '+s.unit+(i._man?'':' → 提案を入力済み(上書き可)')+(s.rec.note?' / '+s.rec.note:'')}
 function autoMetric(i,c){if(i._man||i.g!==undefined)return;const s=suggestMetric(i.item,i.ia,i.iu);if(!s)return;i.ma=String(s.amount);if(!i._muMan)i.mu=s.unit
@@ -290,7 +295,7 @@ function run(){fx();cnt();persist();S.quiet=$('quiet').value;save();res=check(S,
 const snip=()=>ser(res.r,2);
 function place(txt){return S.edit?replaceRecipe(txt,S.slug,snip()):insertRecipe(txt,snip())}
 const dl=(blob,name)=>{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click()};
-$('b_snip').onclick=async()=>{await navigator.clipboard.writeText(snip());alert(S.edit?'コピーしました。data.js の「'+S.slug+'」のレシピ全体(先頭の { から対応する } まで)を、これで置き換えてください。':'コピーしました。data.js の最後のレシピの } の後に , を付けて、]; の直前に貼り付けてください。')};
+$('b_snip').onclick=async()=>{await navigator.clipboard.writeText(snip());alert(S.edit?'コピーしました。data.js の「'+S.slug+'」のレシピ全体(先頭の { から対応する } まで)を、これで置き換えてください。':'コピーしました。貼り付け位置は data.js の一番下です: 最後のレシピの } のすぐ後ろに , を付けて、その次の行(]; の直前)に貼り付けます。レシピの中(材料ファイルなど)に貼らないでください。迷ったら「data.js をダウンロード」のボタンを使うと、正しい位置に自動で入ります。')};
 $('b_data').onclick=()=>{try{const t=place(dataText);new Function('window',t)({});dl(new Blob([t],{type:'text/javascript'}),'data.js')}catch(e){alert('作成できませんでした: '+e.message)}};
 async function photoFiles(){const f=[],d='images/recipes/'+S.slug+'/',buf=async b=>new Uint8Array(await b.arrayBuffer());
  if(ph.hero)f.push({name:d+'hero.jpg',data:await buf(ph.hero.blob)});if(ph.recipe)f.push({name:d+'recipe.jpg',data:await buf(ph.recipe.blob)});
@@ -301,7 +306,7 @@ $('b_zip').onclick=async()=>{const E=new TextEncoder(),f=[],d='images/recipes/'+
  for(let k=0;k<S.steps.length;k++)for(let j=0;j<(ph.steps[k]||[]).length;j++)f.push({name:d+'step-'+stepNo(S,k)+'-'+String((S.steps[k].exN||0)+j+1).padStart(2,'0')+'.jpg',data:await buf(ph.steps[k][j].blob)});
  let tx;try{tx=dataText?place(dataText):null}catch(e){}
  f.push(tx?{name:'assets/js/data.js',data:E.encode(tx)}:{name:'new-recipe.js',data:E.encode(snip())});
- f.push({name:'UPLOAD-STEPS.txt',data:E.encode('1. この ZIP を展開\n2. images フォルダ'+(tx?' と assets フォルダ':'')+' を GitHub のリポジトリへ上書きアップロード'+(tx?'':'\n   new-recipe.js の中身は data.js の最後のレシピの } の後に , を付けて ]; の直前へ貼り付け')+'\n3. GitHub の Actions タブが緑になるまで待つ(1〜2分)\n4. https://midnightrecipes.com/recipes/'+S.slug+'/ を開いて確認\n')});
+ f.push({name:'UPLOAD-STEPS.txt',data:E.encode('1. この ZIP を展開\n2. images フォルダ'+(tx?' と assets フォルダ':'')+' を GitHub のリポジトリへ上書きアップロード'+(tx?'':'\n   new-recipe.js の中身は data.js の一番下(最後のレシピの } の後に , を付けて、]; の直前)へ貼り付け。レシピの中には貼らないでください')+'\n3. GitHub の Actions タブが緑になるまで待つ(1〜2分)\n4. https://midnightrecipes.com/recipes/'+S.slug+'/ を開いて確認\n')});
  dl(zip(f),S.slug+'-upload.zip')};
 $('b_clear').onclick=()=>{if(confirm('入力内容を消して新規にしますか?')){localStorage.removeItem(DKEY);idbDel().then(()=>location.reload())}};
 

@@ -4869,201 +4869,7 @@ Sweet strawberries (red), peppery arugula (green), creamy feta (white), and crun
           ],
           ['STORAGE', 'You can keep fresh ginger in a jar of water in the refrigerator, changing the water regularly. For longer storage, peel and chop or grate the ginger, then freeze it in small portions. You can use it straight from the freezer whenever you need it.']
         ]
-      },
-      {
-    slug: 'chicken-curry-salad-with-apples',
-    title: 'Chicken Curry Salad with Apples',
-    source: 'Grocery Store Find',
-    cuisine: 'American',
-    course: 'Salads',
-    courseDisplay: 'Salads',
-    categories: ['Salads'],
-    dateAdded: '2026-12-27',
-    timeStamp: '9:04 PM',
-    description: 'Easy Chicken Curry Salad with apples, celery, and homemade curry mayonnaise. A small-batch recipe with tender chicken and a lightly spiced dressing.',
-    heroImage: 'images/recipes/chicken-curry-salad-with-apples/hero.jpg',
-    recipeImage: 'images/recipes/chicken-curry-salad-with-apples/recipe.jpg',
-    usCupFractions: true,
-    stepQuantityConversion: true,
-    story: `Whenever I walk past the deli counter at a grocery store, I find myself wondering what happens to all the prepared food that doesn’t sell by the end of the day. There always seems to be so much to get through.
-One evening, after work, I stopped by a grocery store near my home and noticed a large container of chicken salad still sitting in the deli section. It looked perfectly good, so I decided to take some home.
-It was delicious, but the portion was much bigger than I needed. I couldn’t finish it all at once (I finished it the next day, don't worry!).
-That’s one of the things I love about cooking at home. You get to decide how much to make. Whether you’re preparing meals for the week or simply making dinner for one, you can make just enough without paying for a larger portion than you’ll actually eat.
-That experience gave me the idea to make different kinds of chicken salad in smaller batches. Once I poach the chicken, all I have to do is change up the vegetables and dressing. I’ve found that I can enjoy the same chicken in so many different ways!
-This is how my chicken salad journey started. These are all easy ways to turn cooked chicken into something delicious, without making more than you need. A little less, just enough!
-Tonight, I’m starting with this Chicken Curry Salad.`,
-    ingredientFile: [
-      {
-        name: 'CHICKEN BREAST',
-        tag: '',
-        details: [
-          ['WHY HERE', 'Lean, high-protein, and tender'],
-          ['BEST CHOICE', 'Boneless, skinless chicken breast.'],
-          [
-            'SUBSTITUTE',
-            'Chicken tenderloins or boneless, skinless chicken thighs. Thighs will be a little richer and juicier. pre cooked chicken ( like rostari chicken) is easy substitute if you are short time.'
-          ],
-          [
-            'PREP TIP',
-            'For extra-moist chicken, soak it in a simple salt-and-sugar brine (4% salt and 2% sugar by weight of the water) before cooking. You can also freeze the raw chicken directly in the brine for easy meal prep.'
-          ]
-        ]
-      },
-      {
-        name: 'APPLES, DICED',
-        tag: 'CRUNCH COUNTERWEIGHT',
-        details: [
-          [
-            'WHY HERE',
-            'Adds a crisp texture and a fresh sweetness that balances the rich curry mayonnaise.'
-          ],
-          ['BEST CHOICE', 'A crisp, slightly tart apple such as Honeycrisp, Gala, or Granny Smith.'],
-          ['SUBSTITUTE', 'Pears or finely diced grapes.\'],'],
-          ['PREP TIP', 'Keep the apple skin on for extra colour and texture.\'']
-        ]
-      },
-      {
-        name: 'OUR OWN CURRY POWDER',
-        tag: 'HOUSE ALCHEMY',
-        details: [
-          ['Ground coriander', 'The main aromatic spice. Gives the salad a fresh, citrusy character.'],
-          ['Ground turmeric', 'Adds golden colour without overpowering the flavour.'],
-          ['Garlic powder', 'Adds a savoury depth without the sharpness of raw garlic.'],
-          ['Onion powder', 'Adds a mellow sweetness and rounds out the spice blend.'],
-          ['Ground ginger', 'Adds warmth and a subtle spicy aroma.'],
-          ['Cayenne pepper', 'Adds gentle heat.'],
-          ['FLAVOUR', 'Warm, earthy, and gently spicy, with a fresh, citrusy aroma.'],
-          ['SUBSTITUTE', 'Store-bought curry powder']
-        ]
-      },
-      {
-        name: 'HONEY',
-        tag: 'ROUNDING GLOW',
-        details: [
-          ['WHY HERE', 'Balances the spices and complements the apple.'],
-          ['BEST CHOICE', 'A mild liquid honey that blends easily into the mayonnaise.'],
-          ['SUBSTITUTE', 'Granulated sugar. Granulated sugar. Start with 1 tsp and adjust to taste.']
-        ]
-      },
-      {
-        name: 'LEMON JUICE',
-        tag: 'ACID LIFT',
-        details: [
-          ['WHY HERE', 'Adds acidity to balance the richness of the mayonnaise and brightens the spices.'],
-          ['BEST CHOICE', 'Freshly squeezed lemon juice.'],
-          ['SUBSTITUTE', 'The same amount of white wine vinegar or distilled white vinegar.']
-        ]
       }
-    ],
-    ingredients: [
-      { amount: 227, unit: 'g', imperialAmount: 1/2, imperialUnit: 'lb', item: 'Chicken breast' },
-      { amount: 100, unit: 'g', imperialAmount: 2/3, imperialUnit: 'cup', item: 'Apples, diced' },
-      { amount: 40, unit: 'g', imperialAmount: 1, imperialUnit: 'stalk', item: 'Celery, diced' },
-      { amount: 55, unit: 'g', imperialAmount: 1, imperialUnit: 'small bunch', item: 'Green onion, for garnishing' },
-      { group: 'Curry mayonnaise' },
-      { amount: 84, unit: 'g', imperialAmount: 1/3, imperialUnit: 'cup', item: 'Mayonnaise' },
-      { amount: 7, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Honey' },
-      { amount: 10, unit: 'ml', imperialAmount: 2, imperialUnit: 'tsp', item: 'Lemon juice' },
-      { amount: 5, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Dijon mustard' },
-      { amount: 2, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Ground coriander' },
-      { amount: 0.7, unit: 'g', imperialAmount: 1/4, imperialUnit: 'tsp', item: 'Ground turmeric' },
-      { amount: 0.5, unit: 'g', imperialAmount: 1/8, imperialUnit: 'tsp', item: 'Garlic powder' },
-      { amount: 0.5, unit: 'g', imperialAmount: 1/8, imperialUnit: 'tsp', item: 'Onion powder' },
-      { amount: 0.5, unit: 'g', imperialAmount: 1/4, imperialUnit: 'tsp', item: 'Ground ginger' },
-      { amount: 0.2, unit: 'g', imperialAmount: 1/8, imperialUnit: 'tsp', item: 'Cayenne pepper' },
-      { amount: 1.5, unit: 'g', imperialAmount: 1/4, imperialUnit: 'tsp', item: 'Salt, or more to taste' },
-      { amount: 0.5, unit: 'g', imperialAmount: 1/4, imperialUnit: 'tsp', item: 'Black pepper' }
-    ],
-    stats: { prep: '10 mins', cook: '30 mins', total: '40 mins', serves: '2-3', quiet: '⭐⭐⭐⭐⭐' },
-    steps: [
-      {
-        number: '01',
-        title: 'POACH THE CHICKEN',
-        clock: '9:04 PM',
-        paragraphs: [
-          'Fill a large pot with enough water to fully submerge {{qty:Chicken breast}} chicken. Add salt equal to about 0.5% of the weight of the water ({{fixed:1 tsp / 5 g}} per {{fixed:1 L}} of water) and bring to a boil.',
-          'Add the chicken to the boiling water, making sure it is fully submerged.',
-          'Once the water starts boiling again, turn off the heat completely. Cover with a lid and leave the chicken in the hot water for about 30 mins, without opening the lid.',
-          'Check that the thickest part of the chicken reaches an internal temperature of 74°C / 165°F. If it hasn’t, continue cooking until it reaches that temperature.',
-          'Remove from the water, cool, and cut into approximately 1–1.5 cm cubes.'
-        ],
-        stepNote: '★ The chicken should be fully submerged in the water! Cooking time may vary depending on the thickness of the chicken breast.',
-        stepImages: [
-          'images/recipes/chicken-curry-salad-with-apples/step-01-01.jpg',
-          'images/recipes/chicken-curry-salad-with-apples/step-01-02.jpg',
-          'images/recipes/chicken-curry-salad-with-apples/step-01-03.jpg',
-          'images/recipes/chicken-curry-salad-with-apples/step-01-04.jpg'
-        ],
-        stepImageAlts: [
-          'apples, celery, chicken beast',
-          'Raw chicken breast prepared for poaching',
-          'Chicken breast submerged in salted water',
-          'Poached chicken breast cut into small cubes'
-        ]
-      },
-      {
-        number: '02',
-        title: 'PREP VEGETABLES',
-        clock: '9:34 PM',
-        paragraphs: [
-          'Cut {{qty:Apples, diced}} apple into approximately 5–7 mm dice.',
-          'Finely {{qty:Celery, diced}} dice the celery into approximately 3–4 mm pieces.'
-        ],
-        stepImages: ['images/recipes/chicken-curry-salad-with-apples/step-02-01.jpg'],
-        stepImageAlts: ['Finely diced apples and celery']
-      },
-      {
-        number: '03',
-        title: 'MAKE THE CURRY MAYONNAISE',
-        clock: '9:39 PM',
-        paragraphs: [
-          'Combine {{qty:Curry mayonnaise::Mayonnaise}} mayonnaise, {{qty:Curry mayonnaise::Honey}} honey, {{qty:Curry mayonnaise::Lemon juice}} lemon juice, {{qty:Curry mayonnaise::Dijon mustard}} Dijon mustard in a bowl.',
-          'Add {{qty:Curry mayonnaise::Ground coriander}} coriander, {{qty:Curry mayonnaise::Ground turmeric}} turmeric, {{qty:Curry mayonnaise::Garlic powder}} garlic powder, {{qty:Curry mayonnaise::Onion powder}} onion powder, {{qty:Curry mayonnaise::Ground ginger}} ginger, {{qty:Curry mayonnaise::Cayenne pepper}} cayenne pepper, and {{qty:Curry mayonnaise::Black pepper}} black pepper.',
-          'Mix until smooth and evenly combined.'
-        ],
-        stepImages: ['images/recipes/chicken-curry-salad-with-apples/step-03-01.jpg'],
-        stepImageAlts: ['Homemade curry mayonnaise mixed in a bowl']
-      },
-      {
-        number: '04',
-        title: 'PREPARE THE SALAD',
-        clock: '9:45 PM',
-        paragraphs: [
-          'Add the chicken, apple, and celery. Gently fold until evenly coated.',
-          'Taste and adjust salt as needed.',
-          'Garnish with sliced green onion before serving.'
-        ],
-        stepImages: [
-          'images/recipes/chicken-curry-salad-with-apples/step-04-01.jpg',
-          'images/recipes/chicken-curry-salad-with-apples/step-04-02.jpg',
-          'images/recipes/chicken-curry-salad-with-apples/step-04-03.jpg'
-        ],
-        stepImageAlts: [
-          'Chicken, apples and celery added to curry mayonnaise',
-          'Chicken curry salad gently folded together',
-          'Finished chicken curry salad garnished with green onion'
-        ]
-      }
-    ],
-    notes: [
-      [
-        'COOL & REST',
-        'Let the chicken cool completely before mixing to prevent excess moisture from diluting the dressing. Refrigerate the salad for about 30 mins before serving to allow the flavours to meld.'
-      ]
-    ],
-    finePrint: {
-      'BEST EATEN': 'Tonight and Tomorrow.',
-      'MAKE AHEAD': 'Yes.',
-      STORAGE: 'Refrigerate leftovers in an airtight container for up to 4 days.',
-      FREEZER: 'Cooked chicken can be frozen separately for up to 2 months. Thaw overnight in the refrigerator before using.',
-      REHEAT: 'This salad is best served cold or at room temperature.'
-    },
-    tags: ['Chicken Salad', 'Curry', 'Meal Prep', 'Make Ahead', 'Small Batch'],
-    mainIngredients: ['chicken breast', 'curry spices', 'apple', 'celery', 'mayonnaise'],
-    usualsCategory: '',
-    heroImageAlt: 'Chicken curry salad with diced apples and celery',
-    recipeImageAlt: 'Chicken curry salad tossed in homemade curry mayonnaise'
-  }
     ],
     ingredients: [
       { group: 'HONEY GINGER DRESSING' },
@@ -5131,7 +4937,201 @@ Tonight, I’m starting with this Chicken Curry Salad.`,
     ],
     mainIngredients: ['Strawberries', 'Arugula', 'Feta Cheese', 'Pecans', 'Olive Oil', 'Rice Vinegar', 'Dijon Mustard', 'Honey', 'Fresh Ginger'],
     usualsCategory: ''
-  }
+  },
+  {
+      slug: 'chicken-curry-salad-with-apples',
+      title: 'Chicken Curry Salad with Apples',
+      source: 'Grocery Store Find',
+      cuisine: 'American',
+      course: 'Salads',
+      courseDisplay: 'Salads',
+      categories: ['Salads'],
+      dateAdded: '2026-12-28',
+      timeStamp: '9:04 PM',
+      description: 'Easy Chicken Curry Salad with apples, celery, and homemade curry mayonnaise. A small-batch recipe with tender chicken and a lightly spiced dressing.',
+      heroImage: 'images/recipes/chicken-curry-salad-with-apples/hero.jpg',
+      recipeImage: 'images/recipes/chicken-curry-salad-with-apples/recipe.jpg',
+      usCupFractions: true,
+      stepQuantityConversion: true,
+      story: `Whenever I walk past the deli counter at a grocery store, I find myself wondering what happens to all the prepared food that doesn’t sell by the end of the day. There always seems to be so much to get through.
+  One evening, after work, I stopped by a grocery store near my home and noticed a large container of chicken salad still sitting in the deli section. It looked perfectly good, so I decided to take some home.
+  It was delicious, but the portion was much bigger than I needed. I couldn’t finish it all at once (I finished it the next day, don't worry!).
+  That’s one of the things I love about cooking at home. You get to decide how much to make. Whether you’re preparing meals for the week or simply making dinner for one, you can make just enough without paying for a larger portion than you’ll actually eat.
+  That experience gave me the idea to make different kinds of chicken salad in smaller batches. Once I poach the chicken, all I have to do is change up the vegetables and dressing. I’ve found that I can enjoy the same chicken in so many different ways!
+  This is how my chicken salad journey started. These are all easy ways to turn cooked chicken into something delicious, without making more than you need. A little less, just enough!
+  Tonight, I’m starting with this Chicken Curry Salad.`,
+      ingredientFile: [
+        {
+          name: 'CHICKEN BREAST',
+          tag: '',
+          details: [
+            ['WHY HERE', 'Lean, high-protein, and tender'],
+            ['BEST CHOICE', 'Boneless, skinless chicken breast.'],
+            [
+              'SUBSTITUTE',
+              'Chicken tenderloins or boneless, skinless chicken thighs. Thighs will be a little richer and juicier. pre cooked chicken ( like rostari chicken) is easy substitute if you are short time.'
+            ],
+            [
+              'PREP TIP',
+              'For extra-moist chicken, soak it in a simple salt-and-sugar brine (4% salt and 2% sugar by weight of the water) before cooking. You can also freeze the raw chicken directly in the brine for easy meal prep.'
+            ]
+          ]
+        },
+        {
+          name: 'APPLES, DICED',
+          tag: 'CRUNCH COUNTERWEIGHT',
+          details: [
+            [
+              'WHY HERE',
+              'Adds a crisp texture and a fresh sweetness that balances the rich curry mayonnaise.'
+            ],
+            ['BEST CHOICE', 'A crisp, slightly tart apple such as Honeycrisp, Gala, or Granny Smith.'],
+            ['SUBSTITUTE', 'Pears or finely diced grapes.\'],'],
+            ['PREP TIP', 'Keep the apple skin on for extra colour and texture.\'']
+          ]
+        },
+        {
+          name: 'OUR OWN CURRY POWDER',
+          tag: 'HOUSE ALCHEMY',
+          details: [
+            ['Ground coriander', 'The main aromatic spice. Gives the salad a fresh, citrusy character.'],
+            ['Ground turmeric', 'Adds golden colour without overpowering the flavour.'],
+            ['Garlic powder', 'Adds a savoury depth without the sharpness of raw garlic.'],
+            ['Onion powder', 'Adds a mellow sweetness and rounds out the spice blend.'],
+            ['Ground ginger', 'Adds warmth and a subtle spicy aroma.'],
+            ['Cayenne pepper', 'Adds gentle heat.'],
+            ['FLAVOUR', 'Warm, earthy, and gently spicy, with a fresh, citrusy aroma.'],
+            ['SUBSTITUTE', 'Store-bought curry powder']
+          ]
+        },
+        {
+          name: 'HONEY',
+          tag: 'ROUNDING GLOW',
+          details: [
+            ['WHY HERE', 'Balances the spices and complements the apple.'],
+            ['BEST CHOICE', 'A mild liquid honey that blends easily into the mayonnaise.'],
+            ['SUBSTITUTE', 'Granulated sugar. Granulated sugar. Start with 1 tsp and adjust to taste.']
+          ]
+        },
+        {
+          name: 'LEMON JUICE',
+          tag: 'ACID LIFT',
+          details: [
+            ['WHY HERE', 'Adds acidity to balance the richness of the mayonnaise and brightens the spices.'],
+            ['BEST CHOICE', 'Freshly squeezed lemon juice.'],
+            ['SUBSTITUTE', 'The same amount of white wine vinegar or distilled white vinegar.']
+          ]
+        }
+      ],
+      ingredients: [
+        { amount: 227, unit: 'g', imperialAmount: 1/2, imperialUnit: 'lb', item: 'Chicken breast' },
+        { amount: 100, unit: 'g', imperialAmount: 2/3, imperialUnit: 'cup', item: 'Apples, diced' },
+        { amount: 40, unit: 'g', imperialAmount: 1, imperialUnit: 'stalk', item: 'Celery, diced' },
+        { amount: 55, unit: 'g', imperialAmount: 1, imperialUnit: 'small bunch', item: 'Green onion, for garnishing' },
+        { group: 'CURRY MAYONNAISE' },
+        { amount: 84, unit: 'g', imperialAmount: 1/3, imperialUnit: 'cup', item: 'Mayonnaise' },
+        { amount: 7, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Honey' },
+        { amount: 10, unit: 'ml', imperialAmount: 2, imperialUnit: 'tsp', item: 'Lemon juice' },
+        { amount: 5, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Dijon mustard' },
+        { amount: 2, unit: 'g', imperialAmount: 1, imperialUnit: 'tsp', item: 'Ground coriander' },
+        { amount: 0.7, unit: 'g', imperialAmount: 1/4, imperialUnit: 'tsp', item: 'Ground turmeric' },
+        { amount: 0.5, unit: 'g', imperialAmount: 1/8, imperialUnit: 'tsp', item: 'Garlic powder' },
+        { amount: 0.5, unit: 'g', imperialAmount: 1/8, imperialUnit: 'tsp', item: 'Onion powder' },
+        { amount: 0.5, unit: 'g', imperialAmount: 1/4, imperialUnit: 'tsp', item: 'Ground ginger' },
+        { amount: 0.2, unit: 'g', imperialAmount: 1/8, imperialUnit: 'tsp', item: 'Cayenne pepper' },
+        { amount: 1.5, unit: 'g', imperialAmount: 1/4, imperialUnit: 'tsp', item: 'Salt, or more to taste' },
+        { amount: 0.5, unit: 'g', imperialAmount: 1/4, imperialUnit: 'tsp', item: 'Black pepper' }
+      ],
+      stats: { prep: '10 mins', cook: '30 mins', total: '40 mins', serves: '2-3', quiet: '⭐⭐⭐⭐⭐' },
+      steps: [
+        {
+          number: '01',
+          title: 'POACH THE CHICKEN',
+          clock: '9:04 PM',
+          paragraphs: [
+            'Fill a large pot with enough water to fully submerge {{qty:Chicken breast}} chicken. Add salt equal to about 0.5% of the weight of the water ({{fixed:1 tsp / 5 g}} per {{fixed:1 L}} of water) and bring to a boil.',
+            'Add the chicken to the boiling water, making sure it is fully submerged.',
+            'Once the water starts boiling again, turn off the heat completely. Cover with a lid and leave the chicken in the hot water for about 30 mins, without opening the lid.',
+            'Check that the thickest part of the chicken reaches an internal temperature of 74°C / 165°F. If it hasn’t, continue cooking until it reaches that temperature.',
+            'Remove from the water, cool, and cut into approximately 1–1.5 cm cubes.'
+          ],
+          stepNote: '★ The chicken should be fully submerged in the water! Cooking time may vary depending on the thickness of the chicken breast.',
+          stepImages: [
+            'images/recipes/chicken-curry-salad-with-apples/step-01-01.jpg',
+            'images/recipes/chicken-curry-salad-with-apples/step-01-02.jpg',
+            'images/recipes/chicken-curry-salad-with-apples/step-01-03.jpg',
+            'images/recipes/chicken-curry-salad-with-apples/step-01-04.jpg'
+          ],
+          stepImageAlts: [
+            'apples, celery, chicken beast',
+            'Raw chicken breast prepared for poaching',
+            'Chicken breast submerged in salted water',
+            'Poached chicken breast cut into small cubes'
+          ]
+        },
+        {
+          number: '02',
+          title: 'PREP VEGETABLES',
+          clock: '9:34 PM',
+          paragraphs: [
+            'Cut {{qty:Apples, diced}} apple into approximately 5–7 mm dice.',
+            'Finely {{qty:Celery, diced}} dice the celery into approximately 3–4 mm pieces.'
+          ],
+          stepImages: ['images/recipes/chicken-curry-salad-with-apples/step-02-01.jpg'],
+          stepImageAlts: ['Finely diced apples and celery']
+        },
+        {
+          number: '03',
+          title: 'MAKE THE CURRY MAYONNAISE',
+          clock: '9:39 PM',
+          paragraphs: [
+            'Combine {{qty:Curry mayonnaise::Mayonnaise}} mayonnaise, {{qty:Curry mayonnaise::Honey}} honey, {{qty:Curry mayonnaise::Lemon juice}} lemon juice, {{qty:Curry mayonnaise::Dijon mustard}} Dijon mustard in a bowl.',
+            'Add {{qty:Curry mayonnaise::Ground coriander}} coriander, {{qty:Curry mayonnaise::Ground turmeric}} turmeric, {{qty:Curry mayonnaise::Garlic powder}} garlic powder, {{qty:Curry mayonnaise::Onion powder}} onion powder, {{qty:Curry mayonnaise::Ground ginger}} ginger, {{qty:Curry mayonnaise::Cayenne pepper}} cayenne pepper, and {{qty:Curry mayonnaise::Black pepper}} black pepper.',
+            'Mix until smooth and evenly combined.'
+          ],
+          stepImages: ['images/recipes/chicken-curry-salad-with-apples/step-03-01.jpg'],
+          stepImageAlts: ['Homemade curry mayonnaise mixed in a bowl']
+        },
+        {
+          number: '04',
+          title: 'PREPARE THE SALAD',
+          clock: '9:45 PM',
+          paragraphs: [
+            'Add the chicken, apple, and celery. Gently fold until evenly coated.',
+            'Taste and adjust salt as needed.',
+            'Garnish with sliced green onion before serving.'
+          ],
+          stepImages: [
+            'images/recipes/chicken-curry-salad-with-apples/step-04-01.jpg',
+            'images/recipes/chicken-curry-salad-with-apples/step-04-02.jpg',
+            'images/recipes/chicken-curry-salad-with-apples/step-04-03.jpg'
+          ],
+          stepImageAlts: [
+            'Chicken, apples and celery added to curry mayonnaise',
+            'Chicken curry salad gently folded together',
+            'Finished chicken curry salad garnished with green onion'
+          ]
+        }
+      ],
+      notes: [
+        [
+          'COOL & REST',
+          'Let the chicken cool completely before mixing to prevent excess moisture from diluting the dressing. Refrigerate the salad for about 30 mins before serving to allow the flavours to meld.'
+        ]
+      ],
+      finePrint: {
+        'BEST EATEN': 'Tonight and Tomorrow.',
+        'MAKE AHEAD': 'Yes.',
+        STORAGE: 'Refrigerate leftovers in an airtight container for up to 4 days.',
+        FREEZER: 'Cooked chicken can be frozen separately for up to 2 months. Thaw overnight in the refrigerator before using.',
+        REHEAT: 'This salad is best served cold or at room temperature.'
+      },
+      tags: ['Chicken Salad', 'Curry', 'Meal Prep', 'Make Ahead', 'Small Batch'],
+      mainIngredients: ['chicken breast', 'curry spices', 'apple', 'celery', 'mayonnaise'],
+      usualsCategory: '',
+      heroImageAlt: 'Chicken curry salad with diced apples and celery',
+      recipeImageAlt: 'Chicken curry salad tossed in homemade curry mayonnaise'
+    }
 ];
 
 window.MIDNIGHT_SOURCES = ['Restaurant','Grocery Store Find','Movie & TV','Book','Family & Tradition','Memory','Internet Find','Midnight Experiment'];
@@ -5169,7 +5169,7 @@ window.MIDNIGHT_INGREDIENT_METRICS = {
   // Confirmed: 1 Canadian cup = 250 ml. Recipe rows follow it (canned goods keep the can size and the cup figure is derived from it).
   basis: { cup: 250, tbsp: 15, tsp: 5 },
   //
-  // items: metric 'g' items give grams per cup / tbsp / tsp. Only the units that were measured are listed; the others
+  // items: metric 'g' items give grams per cup / tbsp / tsp, and per piece (each: { large: 57 }) for counted items. Only the units that were measured are listed; the others
   // are worked out from them (tbsp = cup / 16, tsp = cup / 48 or tbsp / 3). Matching is by name or alias (case-insensitive,
   // longest match wins). note = where the number came from / what to double-check.
   items: [
@@ -5235,6 +5235,19 @@ window.MIDNIGHT_INGREDIENT_METRICS = {
     { name: 'cottage cheese', aliases: ['pressed cottage cheese', 'farmer'], metric: 'g', cup: 225, note: '1 recipe (222 g/cup)' },
     { name: 'strawberries', metric: 'g', cup: 150, note: 'sliced. 1 recipe uses 136 - please confirm' },
     { name: 'apples', metric: 'g', cup: 150, note: 'varies with the cut: recipes use 150 g/cup (sliced) and 200 g/cup (diced)' },
+    // --- counted items (grams per piece; the unit you type is the key, e.g. 2 large / 1 stalk) ---
+    { name: 'eggs', aliases: ['egg', 'large eggs'], metric: 'g', each: { large: 57 }, note: 'recipes use 57 g per large egg (in the shell)' },
+    { name: 'egg yolks', aliases: ['egg yolk'], metric: 'g', each: { large: 18 }, note: 'recipes use 18 g per large yolk' },
+    { name: 'egg whites', aliases: ['egg white'], metric: 'g', each: { large: 30 }, note: 'recipes use 30 g per large white' },
+    { name: 'onion', aliases: ['yellow onion', 'white onion', 'red onion'], metric: 'g', cup: 120, each: { medium: 140 }, note: 'chopped: 120 g/cup; 140 g per medium onion' },
+    { name: 'celery', metric: 'g', each: { stalk: 40 }, note: 'recipes use 40 g per stalk' },
+    { name: 'green onions', aliases: ['green onion', 'scallion', 'scallions'], metric: 'g', each: { stalk: 15, 'small bunch': 55 } },
+    { name: 'tomato', aliases: ['tomatoes'], metric: 'g', each: { medium: 110 } },
+    { name: 'red bell pepper', aliases: ['bell pepper'], metric: 'g', each: { medium: 120 } },
+    // --- more spices and sweeteners ---
+    { name: 'honey', metric: 'g', tbsp: 21, tsp: 7, note: 'recipes use 6-7 g/tsp; 7 g/tsp is the usual reference' },
+    { name: 'ground coriander', aliases: ['coriander'], metric: 'g', tsp: 2 },
+    { name: 'ground turmeric', aliases: ['turmeric'], metric: 'g', tsp: 2.8 },
     // --- liquids (ml, from basis) ---
     { name: 'whole milk', aliases: ['milk', '2% milk', '3.25% milk'], metric: 'ml' },
     { name: 'cream', aliases: ['10% cream', 'half & half', '35% whipping cream', 'whipping cream', 'heavy cream'], metric: 'ml' },
